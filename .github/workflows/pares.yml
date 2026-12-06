@@ -1,6 +1,11 @@
 name: PARES manuscript retrieval
 
 on:
+  push:
+    branches:
+      - main
+    paths:
+      - 'pares-request.json'
   workflow_dispatch:
     inputs:
       record_id:
@@ -36,20 +41,63 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
+      - name: Checkout committed request
+        if: github.event_name == 'push'
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - name: Validate retrieval request
+        id: request
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          MANUAL_RECORD: ${{ inputs.record_id }}
+          MANUAL_SIGNATURE: ${{ inputs.signature }}
+          MANUAL_FIRST: ${{ inputs.first_image }}
+          MANUAL_LAST: ${{ inputs.last_image }}
+        run: |
+          python - <<'PY'
+          import json, os, re
+          from pathlib import Path
+
+          if os.environ['EVENT_NAME'] == 'push':
+              request = json.loads(Path('pares-request.json').read_text(encoding='utf-8'))
+          else:
+              request = dict(record_id=os.environ['MANUAL_RECORD'],
+                             signature=os.environ['MANUAL_SIGNATURE'],
+                             first_image=os.environ['MANUAL_FIRST'],
+                             last_image=os.environ['MANUAL_LAST'])
+          record = str(request['record_id']).strip()
+          signature = str(request['signature']).strip()
+          first = str(request['first_image']).strip()
+          last = str(request['last_image']).strip()
+          if not re.fullmatch(r'[0-9]{1,12}', record):
+              raise ValueError('Invalid PARES record ID')
+          if not signature or len(signature) > 200 or any(ord(c) < 32 or ord(c) == 127 for c in signature):
+              raise ValueError('Invalid archival signature')
+          if not re.fullmatch(r'[0-9]{1,8}', first) or not re.fullmatch(r'[0-9]{1,8}', last):
+              raise ValueError('Invalid image numbers')
+          first, last = int(first), int(last)
+          if not 1 <= first <= last or last-first+1 > 150:
+              raise ValueError('Use an inclusive range of 1–150 images')
+          with open(os.environ['GITHUB_OUTPUT'], 'a', encoding='utf-8') as f:
+              for key, value in dict(record_id=record,signature=signature,first_image=first,last_image=last).items():
+                  f.write(f'{key}={value}\n')
+          print(f'Validated PARES request: {record}, {signature}, images {first}–{last}')
+          PY
       - name: Install browser and image validator
         run: |
           python -m pip install --disable-pip-version-check playwright Pillow
           python -m playwright install --with-deps chromium
       - name: Retrieve original PARES facsimiles
         env:
-          PARES_ID: ${{ inputs.record_id }}
-          PARES_SIGNATURE: ${{ inputs.signature }}
-          FIRST_IMAGE: ${{ inputs.first_image }}
-          LAST_IMAGE: ${{ inputs.last_image }}
+          PARES_ID: ${{ steps.request.outputs.record_id }}
+          PARES_SIGNATURE: ${{ steps.request.outputs.signature }}
+          FIRST_IMAGE: ${{ steps.request.outputs.first_image }}
+          LAST_IMAGE: ${{ steps.request.outputs.last_image }}
         run: |
           python - <<'PYTHON'
           import hashlib
@@ -259,10 +307,10 @@ jobs:
               run()
           PYTHON
       - name: Upload facsimiles and provenance manifest
-        if: always()
+        if: always() && steps.request.outcome == 'success'
         uses: actions/upload-artifact@v4
         with:
-          name: pares-${{ inputs.record_id }}-${{ inputs.first_image }}-${{ inputs.last_image }}
+          name: pares-${{ steps.request.outputs.record_id }}-${{ steps.request.outputs.first_image }}-${{ steps.request.outputs.last_image }}
           path: pares-output/
           if-no-files-found: warn
           retention-days: 3
