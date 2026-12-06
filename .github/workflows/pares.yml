@@ -1,0 +1,230 @@
+name: PARES manuscript retrieval
+
+on:
+  workflow_dispatch:
+    inputs:
+      record_id:
+        description: 'PARES numeric catalogue ID'
+        required: true
+        default: '362709'
+        type: string
+      signature:
+        description: 'Exact archival signature shown in PARES'
+        required: true
+        default: 'MEXICO,48,R.1,N.39'
+        type: string
+      first_image:
+        description: 'First global image number (inclusive)'
+        required: true
+        default: '1'
+        type: string
+      last_image:
+        description: 'Last global image number (maximum 20 per run)'
+        required: true
+        default: '5'
+        type: string
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pares-manuscript-retrieval
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install browser and image validator
+        run: |
+          python -m pip install --disable-pip-version-check playwright Pillow
+          python -m playwright install --with-deps chromium
+      - name: Retrieve original PARES facsimiles
+        env:
+          PARES_ID: ${{ inputs.record_id }}
+          PARES_SIGNATURE: ${{ inputs.signature }}
+          FIRST_IMAGE: ${{ inputs.first_image }}
+          LAST_IMAGE: ${{ inputs.last_image }}
+        run: |
+          python - <<'PYTHON'
+          import hashlib
+          import json
+          import os
+          import re
+          import sys
+          import time
+          from datetime import datetime, timezone
+          from io import BytesIO
+          from pathlib import Path
+          from urllib.parse import urljoin, urlparse, parse_qs
+
+          from PIL import Image
+          from playwright.sync_api import sync_playwright
+
+          BASE = 'https://pares.cultura.gob.es/ParesBusquedas20/catalogo/show/'
+          HOST = 'pares.cultura.gob.es'
+          OUT = Path('pares-output')
+          OUT.mkdir(exist_ok=True)
+          MANIFEST = OUT / 'manifest.json'
+
+
+          def norm(s):
+              return re.sub(r'\s+', '', s).upper()
+
+
+          def check_url(url):
+              u = urlparse(url)
+              if u.scheme != 'https' or u.hostname != HOST:
+                  raise ValueError(f'Unexpected PARES URL: {url}')
+              return url
+
+
+          def image_info(data):
+              with Image.open(BytesIO(data)) as im:
+                  fmt, size = im.format, im.size
+                  im.verify()
+              if fmt not in {'JPEG', 'PNG', 'TIFF', 'WEBP', 'GIF'} or min(size) < 450:
+                  raise ValueError(f'Not a full-size facsimile: {fmt} {size}')
+              return fmt, size
+
+
+          def write_manifest(m):
+              MANIFEST.write_text(json.dumps(m, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+
+
+          def run():
+              record = os.environ['PARES_ID'].strip()
+              signature = os.environ['PARES_SIGNATURE'].strip()
+              first, last = int(os.environ['FIRST_IMAGE']), int(os.environ['LAST_IMAGE'])
+              if not re.fullmatch(r'\d{1,12}', record) or not signature:
+                  raise ValueError('Enter a numeric PARES record ID and its archival signature.')
+              if first < 1 or last < first or last-first+1 > 20:
+                  raise ValueError('Use an inclusive range of 1–20 images.')
+              url = BASE + record
+              m = {'archive': 'Archivo General de Indias', 'credit': 'Ministerio de Cultura, Archivos Estatales, PARES',
+                   'record_id': record, 'signature': signature, 'viewer_url': url,
+                   'requested_range': [first, last], 'retrieved_utc': datetime.now(timezone.utc).isoformat(),
+                   'images': [], 'status': 'incomplete', 'reviewed_images': 0}
+              write_manifest(m)
+              with sync_playwright() as pw:
+                  browser = pw.chromium.launch(headless=True)
+                  ctx = browser.new_context(viewport={'width': 1440, 'height': 1100})
+                  ctx.add_init_script('window.print = () => {}; window.close = () => {};')
+                  page = ctx.new_page()
+                  try:
+                      response = page.goto(url, wait_until='domcontentloaded', timeout=45000)
+                      if response and not response.ok:
+                          raise RuntimeError(f'Viewer HTTP {response.status}')
+                      check_url(page.url)
+                      link = page.locator('a[href*="visorImpresionForm"]').first
+                      link.wait_for(state='attached', timeout=30000)
+                      headings = page.locator('h3').all_text_contents()
+                      if not any(norm(signature) in norm(h) for h in headings):
+                          raise RuntimeError(f'Archival signature not verified in viewer headings: {headings}')
+                      # The viewer advertises total images in its primary image URL.
+                      totals = page.locator('img[src*="txt_totalImagenes="]').evaluate_all('(xs)=>xs.map(x=>x.src)')
+                      counts = {int(v) for u in totals for v in parse_qs(urlparse(u).query).get('txt_totalImagenes', []) if v.isdigit()}
+                      if len(counts) != 1:
+                          raise RuntimeError(f'Could not verify total manuscript image count: {counts}')
+                      total = counts.pop()
+                      m['total_images'] = total
+                      write_manifest(m)
+                      if last > total:
+                          raise ValueError(f'Last requested image exceeds manuscript size ({total}).')
+                      form_url = check_url(urljoin(page.url, link.get_attribute('href')))
+                      print_page = ctx.new_page()
+                      print_page.goto(form_url, wait_until='domcontentloaded', timeout=45000)
+                      print_page.locator('input[name=rangoImagenes]').fill(f'{first}-{last}', timeout=20000)
+                      print_page.locator('input[name=enviar]').click(timeout=20000)
+                      sel = f'img[src*="txt_id_imagen={first}&"]'
+                      # Same-tab navigation was used in the successful Firecrawl protocol.
+                      # Also accept a new tab if PARES changes the form behavior.
+                      deadline = time.monotonic() + 65
+                      result_page = None
+                      while time.monotonic() < deadline and result_page is None:
+                          for candidate in reversed(ctx.pages):
+                              if candidate != page and candidate.locator(sel).count():
+                                  result_page = candidate
+                                  break
+                          if result_page is None:
+                              time.sleep(0.5)
+                      if result_page is None:
+                          raise RuntimeError('Print-range response did not contain the requested first image.')
+                      check_url(result_page.url)
+                      m['print_response_url'] = result_page.url.split(';jsessionid=')[0]
+                      errors = []
+                      for n in range(first, last+1):
+                          row = {'image_number': n, 'status': 'failed', 'review_status': 'not reviewed'}
+                          try:
+                              selector = f'img[src*="txt_id_imagen={n}&"]'
+                              loc = result_page.locator(selector).first
+                              loc.wait_for(state='attached', timeout=20000)
+                              loc.scroll_into_view_if_needed(timeout=15000)
+                              result_page.wait_for_function('s=>{const x=document.querySelector(s);return x && x.complete && x.naturalWidth>0}', arg=selector, timeout=30000)
+                              info = loc.evaluate('x=>({url:x.currentSrc||x.src,width:x.naturalWidth,height:x.naturalHeight})')
+                              src = check_url(info['url'])
+                              q = parse_qs(urlparse(src).query)
+                              if q.get('txt_id_imagen') != [str(n)]:
+                                  raise RuntimeError('Image number mismatch')
+                              # Same browser session, same-origin request, no recompression.
+                              api = ctx.request.get(src, headers={'Referer': result_page.url}, timeout=30000)
+                              if not api.ok:
+                                  raise RuntimeError(f'Image HTTP {api.status}')
+                              check_url(api.url)
+                              data = api.body()
+                              api.dispose()
+                              fmt, size = image_info(data)
+                              if size != (info['width'], info['height']):
+                                  raise RuntimeError(f'Image dimension mismatch: {size} vs displayed dimensions')
+                              ext = {'JPEG':'jpg','PNG':'png','TIFF':'tif','WEBP':'webp','GIF':'gif'}[fmt]
+                              name = f'image_{n:04d}.{ext}'
+                              (OUT / name).write_bytes(data)
+                              row.update(status='retrieved', filename=name, width=size[0], height=size[1],
+                                         bytes=len(data), sha256=hashlib.sha256(data).hexdigest(),
+                                         source_url=src, method='original print-range image response')
+                              print(f'Image {n}: {size[0]}x{size[1]}, {len(data)} bytes', flush=True)
+                          except Exception as exc:
+                              row['error'] = str(exc)[:700]
+                              errors.append(n)
+                              print(f'Image {n}: FAILED: {exc}', flush=True)
+                          m['images'].append(row)
+                          write_manifest(m)
+                          time.sleep(0.7)
+                      m['status'] = 'complete' if not errors else 'partial'
+                      m['retrieved_count'] = sum(i['status'] == 'retrieved' for i in m['images'])
+                      m['failed_images'] = errors
+                      write_manifest(m)
+                      if errors:
+                          raise RuntimeError(f'Images not retrieved: {errors}')
+                  except Exception as exc:
+                      m['error'] = str(exc)[:1500]
+                      write_manifest(m)
+                      # Screenshot of current state is diagnostics only, not a facsimile.
+                      try:
+                          ctx.pages[-1].screenshot(path=str(OUT / 'diagnostic.png'), timeout=10000)
+                      except Exception:
+                          pass
+                      raise
+                  finally:
+                      browser.close()
+              print(f'Retrieved {m["retrieved_count"]} images. Visual review has not been performed.')
+
+
+          if __name__ == '__main__':
+              run()
+          PYTHON
+      - name: Upload facsimiles and provenance manifest
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: pares-${{ inputs.record_id }}-${{ inputs.first_image }}-${{ inputs.last_image }}
+          path: pares-output/
+          if-no-files-found: warn
+          retention-days: 3
+    
+        
