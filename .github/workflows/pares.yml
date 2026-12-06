@@ -126,12 +126,21 @@ jobs:
                       headings = page.locator('h3').all_text_contents()
                       if not any(norm(signature) in norm(h) for h in headings):
                           raise RuntimeError(f'Archival signature not verified in viewer headings: {headings}')
-                      # The viewer advertises total images in its primary image URL.
-                      totals = page.locator('img[src*="txt_totalImagenes="]').evaluate_all('(xs)=>xs.map(x=>x.src)')
-                      counts = {int(v) for u in totals for v in parse_qs(urlparse(u).query).get('txt_totalImagenes', []) if v.isdigit()}
+                      # The visible toolbar count works even when the main image is not loaded.
+                      deadline = time.monotonic() + 25
+                      counts = set()
+                      while time.monotonic() < deadline:
+                          toolbar_counts = {int(v) for v in re.findall(r'\b(\d+)\s*(?:imgs\.?|imágenes|imagenes)\b', page.locator('body').inner_text(), re.I)}
+                          urls = page.locator('img[src*="txt_totalImagenes="]').evaluate_all('(xs)=>xs.map(x=>x.src)')
+                          url_counts = {int(v) for u in urls for v in parse_qs(urlparse(u).query).get('txt_totalImagenes', []) if v.isdigit()}
+                          counts = toolbar_counts | url_counts
+                          if len(counts) == 1:
+                              break
+                          page.wait_for_timeout(500)
                       if len(counts) != 1:
                           raise RuntimeError(f'Could not verify total manuscript image count: {counts}')
                       total = counts.pop()
+                      print(f'Verified manuscript image count: {total}', flush=True)
                       m['total_images'] = total
                       write_manifest(m)
                       if last > total:
@@ -226,5 +235,3 @@ jobs:
           path: pares-output/
           if-no-files-found: warn
           retention-days: 3
-    
-        
