@@ -16,12 +16,12 @@ on:
       first_image:
         description: 'First global image number (inclusive)'
         required: true
-        default: '1'
+        default: '6'
         type: string
       last_image:
-        description: 'Last global image number (maximum 20 per run)'
+        description: 'Last global image number (maximum 150 per run)'
         required: true
-        default: '5'
+        default: '155'
         type: string
 
 permissions:
@@ -34,7 +34,7 @@ concurrency:
 jobs:
   fetch:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 45
     steps:
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -103,8 +103,8 @@ jobs:
               first, last = int(os.environ['FIRST_IMAGE']), int(os.environ['LAST_IMAGE'])
               if not re.fullmatch(r'\d{1,12}', record) or not signature:
                   raise ValueError('Enter a numeric PARES record ID and its archival signature.')
-              if first < 1 or last < first or last-first+1 > 20:
-                  raise ValueError('Use an inclusive range of 1–20 images.')
+              if first < 1 or last < first or last-first+1 > 150:
+                  raise ValueError('Use an inclusive range of 1–150 images.')
               url = BASE + record
               m = {'archive': 'Archivo General de Indias', 'credit': 'Ministerio de Cultura, Archivos Estatales, PARES',
                    'record_id': record, 'signature': signature, 'viewer_url': url,
@@ -145,73 +145,104 @@ jobs:
                       write_manifest(m)
                       if last > total:
                           raise ValueError(f'Last requested image exceeds manuscript size ({total}).')
-                      form_url = check_url(urljoin(page.url, link.get_attribute('href')))
-                      print_page = ctx.new_page()
-                      print_page.goto(form_url, wait_until='domcontentloaded', timeout=45000)
-                      print_page.locator('input[name=rangoImagenes]').fill(f'{first}-{last}', timeout=20000)
-                      print_page.locator('input[name=enviar]').click(timeout=20000)
-                      sel = f'img[src*="txt_id_imagen={first}&"]'
-                      # Same-tab navigation was used in the successful Firecrawl protocol.
-                      # Also accept a new tab if PARES changes the form behavior.
-                      deadline = time.monotonic() + 65
-                      result_page = None
-                      while time.monotonic() < deadline and result_page is None:
-                          for candidate in reversed(ctx.pages):
-                              if candidate != page and candidate.locator(sel).count():
-                                  result_page = candidate
-                                  break
-                          if result_page is None:
-                              time.sleep(0.5)
-                      if result_page is None:
-                          raise RuntimeError('Print-range response did not contain the requested first image.')
-                      check_url(result_page.url)
-                      m['print_response_url'] = result_page.url.split(';jsessionid=')[0]
                       errors = []
-                      for n in range(first, last+1):
-                          row = {'image_number': n, 'status': 'failed', 'review_status': 'not reviewed'}
-                          try:
-                              selector = f'img[src*="txt_id_imagen={n}&"]'
-                              loc = result_page.locator(selector).first
-                              loc.wait_for(state='attached', timeout=20000)
-                              loc.scroll_into_view_if_needed(timeout=15000)
-                              result_page.wait_for_function('s=>{const x=document.querySelector(s);return x && x.complete && x.naturalWidth>0}', arg=selector, timeout=30000)
-                              info = loc.evaluate('x=>({url:x.currentSrc||x.src,width:x.naturalWidth,height:x.naturalHeight})')
-                              src = check_url(info['url'])
-                              q = parse_qs(urlparse(src).query)
-                              if q.get('txt_id_imagen') != [str(n)]:
-                                  raise RuntimeError('Image number mismatch')
-                              # Same browser session, same-origin request, no recompression.
-                              api = ctx.request.get(src, headers={'Referer': result_page.url}, timeout=30000)
-                              if not api.ok:
-                                  raise RuntimeError(f'Image HTTP {api.status}')
-                              check_url(api.url)
-                              data = api.body()
-                              api.dispose()
-                              fmt, size = image_info(data)
-                              if size != (info['width'], info['height']):
-                                  raise RuntimeError(f'Image dimension mismatch: {size} vs displayed dimensions')
-                              ext = {'JPEG':'jpg','PNG':'png','TIFF':'tif','WEBP':'webp','GIF':'gif'}[fmt]
-                              name = f'image_{n:04d}.{ext}'
-                              (OUT / name).write_bytes(data)
-                              row.update(status='retrieved', filename=name, width=size[0], height=size[1],
-                                         bytes=len(data), sha256=hashlib.sha256(data).hexdigest(),
-                                         source_url=src, method='original print-range image response')
-                              print(f'Image {n}: {size[0]}x{size[1]}, {len(data)} bytes', flush=True)
-                          except Exception as exc:
-                              row['error'] = str(exc)[:700]
-                              errors.append(n)
-                              print(f'Image {n}: FAILED: {exc}', flush=True)
-                          m['images'].append(row)
+                      m['batches'] = []
+                      for batch_first in range(first, last+1, 20):
+                          batch_last = min(batch_first+19, last)
+                          batch = {'range': [batch_first, batch_last], 'status': 'incomplete'}
+                          m['batches'].append(batch)
                           write_manifest(m)
-                          time.sleep(0.7)
-                      m['status'] = 'complete' if not errors else 'partial'
+                          print(f'Requesting print range {batch_first}-{batch_last}', flush=True)
+                          if batch_first != first:
+                              for tab in list(ctx.pages):
+                                  if tab != page:
+                                      tab.close()
+                              response = page.goto(url, wait_until='domcontentloaded', timeout=45000)
+                              if response and not response.ok:
+                                  raise RuntimeError(f'Viewer HTTP {response.status}')
+                              check_url(page.url)
+                              link = page.locator('a[href*="visorImpresionForm"]').first
+                              link.wait_for(state='attached', timeout=30000)
+                              if not any(norm(signature) in norm(h) for h in page.locator('h3').all_text_contents()):
+                                  raise RuntimeError('Archival signature mismatch after viewer refresh')
+                          form_url = check_url(urljoin(page.url, link.get_attribute('href')))
+                          print_page = ctx.new_page()
+                          print_page.goto(form_url, wait_until='domcontentloaded', timeout=45000)
+                          print_page.locator('input[name=rangoImagenes]').fill(f'{batch_first}-{batch_last}', timeout=20000)
+                          print_page.locator('input[name=enviar]').click(timeout=20000)
+                          sel = f'img[src*="txt_id_imagen={batch_first}&"]'
+                          # Same-tab navigation was used in the successful Firecrawl protocol.
+                          # Also accept a new tab if PARES changes the form behavior.
+                          deadline = time.monotonic() + 65
+                          result_page = None
+                          while time.monotonic() < deadline and result_page is None:
+                              for candidate in reversed(ctx.pages):
+                                  if candidate != page and candidate.locator(sel).count():
+                                      result_page = candidate
+                                      break
+                              if result_page is None:
+                                  time.sleep(0.5)
+                          if result_page is None:
+                              raise RuntimeError('Print-range response did not contain the requested first image.')
+                          check_url(result_page.url)
+                          batch['print_response_url'] = result_page.url.split(';jsessionid=')[0]
+                          for n in range(batch_first, batch_last+1):
+                              row = {'image_number': n, 'status': 'failed', 'review_status': 'not reviewed'}
+                              try:
+                                  selector = f'img[src*="txt_id_imagen={n}&"]'
+                                  loc = result_page.locator(selector).first
+                                  loc.wait_for(state='attached', timeout=20000)
+                                  loc.scroll_into_view_if_needed(timeout=15000)
+                                  result_page.wait_for_function('s=>{const x=document.querySelector(s);return x && x.complete && x.naturalWidth>0}', arg=selector, timeout=30000)
+                                  info = loc.evaluate('x=>({url:x.currentSrc||x.src,width:x.naturalWidth,height:x.naturalHeight})')
+                                  src = check_url(info['url'])
+                                  q = parse_qs(urlparse(src).query)
+                                  if q.get('txt_id_imagen') != [str(n)]:
+                                      raise RuntimeError('Image number mismatch')
+                                  # Same browser session, same-origin request, no recompression.
+                                  api = ctx.request.get(src, headers={'Referer': result_page.url}, timeout=30000)
+                                  if not api.ok:
+                                      raise RuntimeError(f'Image HTTP {api.status}')
+                                  check_url(api.url)
+                                  data = api.body()
+                                  api.dispose()
+                                  fmt, size = image_info(data)
+                                  if size != (info['width'], info['height']):
+                                      raise RuntimeError(f'Image dimension mismatch: {size} vs displayed dimensions')
+                                  ext = {'JPEG':'jpg','PNG':'png','TIFF':'tif','WEBP':'webp','GIF':'gif'}[fmt]
+                                  name = f'image_{n:04d}.{ext}'
+                                  (OUT / name).write_bytes(data)
+                                  row.update(status='retrieved', filename=name, width=size[0], height=size[1],
+                                             bytes=len(data), sha256=hashlib.sha256(data).hexdigest(),
+                                             source_url=src, method='original print-range image response')
+                                  print(f'Image {n}: {size[0]}x{size[1]}, {len(data)} bytes', flush=True)
+                              except Exception as exc:
+                                  row['error'] = str(exc)[:700]
+                                  errors.append(n)
+                                  print(f'Image {n}: FAILED: {exc}', flush=True)
+                              m['images'].append(row)
+                              write_manifest(m)
+                              time.sleep(0.7)
+                          batch['retrieved_count'] = sum(i['status'] == 'retrieved' for i in m['images'] if batch_first <= i['image_number'] <= batch_last)
+                          batch['status'] = 'complete' if batch['retrieved_count'] == batch_last-batch_first+1 else 'partial'
+                          m['retrieved_count'] = sum(i['status'] == 'retrieved' for i in m['images'])
+                          m['failed_images'] = list(errors)
+                          write_manifest(m)
+                          if batch_last < last:
+                              page.wait_for_timeout(2000)
+                      m['status'] = 'complete' if not errors and len(m['images']) == last-first+1 else 'partial'
                       m['retrieved_count'] = sum(i['status'] == 'retrieved' for i in m['images'])
                       m['failed_images'] = errors
                       write_manifest(m)
-                      if errors:
+                      if m['status'] != 'complete':
                           raise RuntimeError(f'Images not retrieved: {errors}')
                   except Exception as exc:
                       m['error'] = str(exc)[:1500]
+                      m['retrieved_count'] = sum(i['status'] == 'retrieved' for i in m['images'])
+                      m['failed_images'] = [i['image_number'] for i in m['images'] if i['status'] != 'retrieved']
+                      seen = {i['image_number'] for i in m['images']}
+                      m['unattempted_images'] = [n for n in range(first, last+1) if n not in seen]
+                      m['status'] = 'partial' if m['retrieved_count'] else 'failed'
                       write_manifest(m)
                       # Screenshot of current state is diagnostics only, not a facsimile.
                       try:
