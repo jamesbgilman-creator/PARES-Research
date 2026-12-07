@@ -203,9 +203,38 @@
             "image_sha256": "6466cb35596ec2fbc7d5ff69aabc5579a700b19c2804aeafd1199ed2d23de39c"
           },
           "reviewed_utc": "2026-12-07T03:28:00Z"
+        },
+        {
+          "key": "399574:2-4:16068501502:visual-screen",
+          "range": [
+            2,
+            4
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "Opened each actual original JPEG; rotated image 4 by 90 degrees for reading. Verified ZIP digest, manifest identity, total and range, and all three individual SHA256 hashes in current runtime.",
+          "blank_images": [
+            2,
+            3
+          ],
+          "legibility": "2 and 3 are identical archive-designated Imagen en blanco placeholders; image 4 main docket text legible, overlapping marginal annotations partly uncertain.",
+          "note": "Image 4: Havana, governor Diego de Viana, 18 April 1689; summary of launch serving Castillo del Morro to carry infantry across the water, maintenance expenditure (635 pesos annually, reading probable), proposed leasing/contract to reduce royal treasury expenses. Explicit annotation that referenced supporting testimony is not present (que no viene). No direct Cayman reference identified.",
+          "provenance": {
+            "artifact_id": 16068501502,
+            "run_id": 47838387274,
+            "request_commit": "d7c15f0cf2d0628916fa22fe192c2a74d0af1f0b",
+            "zip_sha256": "b7cbaf40d472e1878738f030f617e30528d9c6f0748eb29ad68876c95e2c3508",
+            "image_sha256": {
+              "2": "4ec5417960c1a5bc6b1040b93402400a6b9535229e0a20f74704a33cfa7d3b2f",
+              "3": "4ec5417960c1a5bc6b1040b93402400a6b9535229e0a20f74704a33cfa7d3b2f",
+              "4": "3b060bf8ee8294c40c3a8721717b1cf3b2d3d497f9bf12869a3f7dee75d4165f"
+            },
+            "manifest_identity_range_verified": true
+          },
+          "reviewed_utc": "2026-12-07T14:18:31.348Z"
         }
       ],
-      "status": "completion_queued",
+      "status": "reviewed_complete",
       "catalogue_url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/399574",
       "retrieved_ranges": [
         {
@@ -216,21 +245,28 @@
           "artifact_id": 16026691026,
           "run_id": 47742088983,
           "hashes_verified": true
+        },
+        {
+          "range": [
+            2,
+            4
+          ],
+          "artifact_id": 16068501502,
+          "run_id": 47838387274,
+          "zip_sha256": "b7cbaf40d472e1878738f030f617e30528d9c6f0748eb29ad68876c95e2c3508",
+          "hashes_verified": true
         }
       ],
-      "unexamined_ranges": [
-        [
-          2,
-          4
-        ]
-      ],
+      "unexamined_ranges": [],
       "completion_policy": {
         "version": "V5",
         "class": "mandatory_complete",
         "reactivated_utc": "2026-12-07T14:02:46.148Z",
         "previous_status": "deferred_opening_only",
         "reason": "User-authorized completion policy; prior opening-only deferral is not final exclusion."
-      }
+      },
+      "completion_class": "mandatory_1_50",
+      "completion_note": "All four images screened, including two verified archive blank placeholders; separate testimony noted as absent."
     },
     "399575": {
       "signature": "SANTO_DOMINGO,110,R.2,N.14",
