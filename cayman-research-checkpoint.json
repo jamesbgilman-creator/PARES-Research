@@ -83,7 +83,8 @@
         4
       ]
     ],
-    "priority_score": 45
+    "priority_score": 45,
+    "active_run_id": 47838387274
   },
   "queue": [
     "399574",
@@ -195,10 +196,5 @@
     "priority_remaining": 73,
     "large_reserve_remaining": 567,
     "last_reconciled_utc": "2026-12-07T14:08:25.939Z"
-  },
-  "lease": {
-    "owner": "manual",
-    "cycle_id": "manual-v5-backlog-2026-12-07T14:06:47.990Z",
-    "expires_utc": "2026-12-07T14:21:47.990Z"
   }
 }
