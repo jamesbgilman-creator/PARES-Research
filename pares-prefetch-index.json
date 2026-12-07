@@ -22,12 +22,12 @@
         1,
         1
       ],
-      "artifact_id": 16030491615,
-      "run_id": 47752399016,
-      "status": "failed",
+      "artifact_id": 16033905820,
+      "run_id": 47759862111,
+      "status": "success",
       "review_status": "not reviewed",
-      "attempts": 1,
-      "recorded_utc": "2026-12-07T04:55:05.388018+00:00"
+      "attempts": 0,
+      "recorded_utc": "2026-12-07T05:56:44.002251+00:00"
     }
   }
 }
