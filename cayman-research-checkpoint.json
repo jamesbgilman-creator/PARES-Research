@@ -200,6 +200,18 @@
     "reason": "Explicit user instruction: pause everything for focused investigation of Batabanó geographical finding in PARES 399588.",
     "paused_utc": "2026-12-07T17:15:59.357Z",
     "resume_requires_explicit_user_instruction": true,
-    "previous_state": "ACTIVE"
+    "previous_state": "ACTIVE",
+    "preserved_pending_artifact": {
+      "record_id": "399588",
+      "range": [
+        42,
+        81
+      ],
+      "artifact_id": 16082887903,
+      "run_id": 47873674700,
+      "zip_sha256": "debd823c08d43df2882a6b94ba8c9a8c159db56cb9c5791238d103743cd120b9",
+      "library_preservation": true,
+      "review_status": "not reviewed; no coverage credited"
+    }
   }
 }
