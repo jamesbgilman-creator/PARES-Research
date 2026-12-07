@@ -250,7 +250,7 @@
   },
   "lease": {
     "owner": "manual",
-    "cycle_id": "manual-399577-2026-12-07T23:35:58.218Z",
-    "expires_utc": "2026-12-07T23:50:58.218Z"
+    "cycle_id": "manual-recovery-399577-2026-12-07T23:51:10.771Z",
+    "expires_utc": "2026-12-08T00:06:10.771Z"
   }
 }
