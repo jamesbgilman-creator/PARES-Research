@@ -2087,6 +2087,76 @@
             "manifest_identity_range_verified": true
           },
           "reviewed_utc": "2026-12-07T17:01:18.361Z"
+        },
+        {
+          "key": "399588:42-47:16082887903:visual-screen",
+          "range": [
+            42,
+            47
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "Actual original image pairs individually opened after ZIP and per-image hash verification; thematic visual paleography, not complete transcription.",
+          "blank_images": [],
+          "legibility": "Main text readable; some abbreviations, names and marginal words uncertain.",
+          "note": "42–43 concludes Micaela's examination and orders her release from prison; 44–45 Joseph de Sierra deposition 13 June 1689, concerning purchases and sales; 46–47 Miguel de Sierra testimony about fabrics and local transactions.",
+          "provenance": {
+            "artifact_id": 16082887903,
+            "run_id": 47873674700,
+            "request_commit": "16cd3146782557ae3b53fd0882b9b51fe96bf03b",
+            "zip_sha256": "debd823c08d43df2882a6b94ba8c9a8c159db56cb9c5791238d103743cd120b9",
+            "all_40_image_hashes_verified": true,
+            "manifest_identity_range_verified": true
+          },
+          "reviewed_utc": "2026-12-07T17:23:23.453Z"
+        },
+        {
+          "key": "399588:48-53:16082887903:visual-screen",
+          "range": [
+            48,
+            53
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "Actual original image pairs individually opened after ZIP and per-image hash verification; thematic visual paleography, not complete transcription.",
+          "blank_images": [],
+          "legibility": "Main text readable; some abbreviations, names and marginal words uncertain.",
+          "note": "48 order for detention of Joseph and Miguel de Sierra and further witnesses; 49 Thomas de los Reyes testimony; 50–52 Bartolomé de Burgos, Juan Francisco de Barrios and Silvestre de Fuentes (names provisional) testify regarding local sales; 53 opens confession of Andrés Cupido de Castro.",
+          "provenance": {
+            "artifact_id": 16082887903,
+            "run_id": 47873674700,
+            "request_commit": "16cd3146782557ae3b53fd0882b9b51fe96bf03b",
+            "zip_sha256": "debd823c08d43df2882a6b94ba8c9a8c159db56cb9c5791238d103743cd120b9",
+            "all_40_image_hashes_verified": true,
+            "manifest_identity_range_verified": true
+          },
+          "reviewed_utc": "2026-12-07T17:23:23.453Z"
+        },
+        {
+          "key": "399588:54-61:16082887903:visual-screen",
+          "range": [
+            54,
+            61
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "Actual original image pairs individually opened after ZIP and per-image hash verification; thematic visual paleography, not complete transcription.",
+          "blank_images": [
+            58,
+            59,
+            60
+          ],
+          "legibility": "Main text readable; some abbreviations, names and marginal words uncertain.",
+          "note": "54–56 Andrés Cupido confession mentions he learned family had come from Jamaica to Batabano (not firsthand voyage), local sale of fabrics, no explicit Cayman; 56–57 appointment of fiscal Juan Díaz de León and defense counsel; 58–60 blank placeholders; 61 petition of Miguel and Joseph de Sierra for release from prison.",
+          "provenance": {
+            "artifact_id": 16082887903,
+            "run_id": 47873674700,
+            "request_commit": "16cd3146782557ae3b53fd0882b9b51fe96bf03b",
+            "zip_sha256": "debd823c08d43df2882a6b94ba8c9a8c159db56cb9c5791238d103743cd120b9",
+            "all_40_image_hashes_verified": true,
+            "manifest_identity_range_verified": true
+          },
+          "reviewed_utc": "2026-12-07T17:23:23.453Z"
         }
       ],
       "status": "active_partial",
@@ -2110,11 +2180,21 @@
           "run_id": 47872409018,
           "zip_sha256": "8942c85f56b41943a4fefbd959f9e9ce997b44123fc93cb423d9dadbd7baff71",
           "hashes_verified": true
+        },
+        {
+          "range": [
+            42,
+            81
+          ],
+          "artifact_id": 16082887903,
+          "run_id": 47873674700,
+          "zip_sha256": "debd823c08d43df2882a6b94ba8c9a8c159db56cb9c5791238d103743cd120b9",
+          "hashes_verified": true
         }
       ],
       "unexamined_ranges": [
         [
-          42,
+          62,
           180
         ]
       ],
