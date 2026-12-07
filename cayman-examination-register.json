@@ -121,22 +121,59 @@
           "direct_cayman": "none_reported",
           "method": "historical checkpoint import; not independently revalidated in this setup",
           "note": "Judicial dispute; opening only."
+        },
+        {
+          "key": "399572:2-4:16075832032:visual-screen",
+          "range": [
+            2,
+            4
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "Original JPEGs individually opened; image 4 rotated 90 degrees. ZIP digest, manifest identity/range/total and all individual hashes actually verified.",
+          "blank_images": [
+            3
+          ],
+          "legibility": "Main text readable, some dense marginal annotations and names uncertain.",
+          "note": "2 concludes governor letter Havana 18 April 1689. 3 archive-designated blank. 4 docket discusses complaint against lieutenant Francisco Manuel de Roa (name reading probable) over judicial conduct, recusation and kinship/conflict of interest, with proceedings mentioned. No explicit Cayman identified. Opening image 1 is historical prior-reported screening only, not revalidated this cycle.",
+          "provenance": {
+            "artifact_id": 16075832032,
+            "run_id": 47855661239,
+            "request_commit": "57ddebe8deba5c78584dadabab3bca3ad8fdfe17",
+            "zip_sha256": "8ba1fc523feba10ced4358bc701bba87aff9aed27939c11ae8187f3ecf017d19",
+            "image_sha256": {
+              "2": "4474ea474ffaef45cd46d72347ae53e5be5c9584ca43a18f526eba8d5337f75b",
+              "3": "4ec5417960c1a5bc6b1040b93402400a6b9535229e0a20f74704a33cfa7d3b2f",
+              "4": "16cdf2fc76df8cae1aa718ac569cccf6a1fd4226e3dcae2f6efede997a634217"
+            },
+            "manifest_identity_range_verified": true
+          },
+          "reviewed_utc": "2026-12-07T15:52:21.143Z"
         }
       ],
-      "status": "completion_queued",
-      "unexamined_ranges": [
-        [
-          2,
-          4
-        ]
-      ],
+      "status": "reviewed_complete",
+      "unexamined_ranges": [],
       "completion_policy": {
         "version": "V5",
         "class": "mandatory_complete",
         "reactivated_utc": "2026-12-07T14:02:46.148Z",
         "previous_status": "deferred_opening_only",
         "reason": "User-authorized completion policy; prior opening-only deferral is not final exclusion."
-      }
+      },
+      "retrieved_ranges": [
+        {
+          "range": [
+            2,
+            4
+          ],
+          "artifact_id": 16075832032,
+          "run_id": 47855661239,
+          "hashes_verified": true,
+          "zip_sha256": "8ba1fc523feba10ced4358bc701bba87aff9aed27939c11ae8187f3ecf017d19"
+        }
+      ],
+      "completion_note": "Coverage complete using prior-reported opening and fresh verified screening of 2–4; not full transcription.",
+      "completion_class": "mandatory_1_50"
     },
     "399573": {
       "signature": "SANTO_DOMINGO,110,R.2,N.12",
@@ -1458,21 +1495,65 @@
     "399587": {
       "signature": "SANTO_DOMINGO,110,R.2,N.26",
       "catalogue_date": "1689-09-16",
-      "identity_status": "catalogue_reported",
+      "identity_status": "verified_viewer",
       "priority": {
         "components": {
-          "chronology": 10,
-          "source_type": 5,
-          "geography": 5,
+          "chronology": 15,
+          "source_type": 10,
+          "geography": 10,
           "entities": 0,
           "enclosures": 0
         },
-        "score": 20,
-        "basis": "Chronological proximity to reported early-1689 incidents; Cuban governors' correspondence. Actual subject and enclosures unknown."
+        "score": 35,
+        "basis": "Havana harbor wreck, naval supply to Campeche and pirate threat; no direct Cayman on opening."
       },
-      "total_images": null,
-      "screening": [],
-      "status": "queued"
+      "total_images": 4,
+      "screening": [
+        {
+          "key": "399587:1-1:16078136015:visual-screen",
+          "range": [
+            1,
+            1
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "Original JPEG individually opened after ZIP and manifest identity/range/total and individual hash verification.",
+          "legibility": "Main text legible; personal names provisional.",
+          "note": "Admiral Ignacio Pérez Caro (reading probable) left six iron cannons to send to Campeche, one sent earlier and remaining five via Armada de Barlovento. Refers to 8 May letter and March wreck of galleon of Captain Francisco Blanco (reading probable) at entrance of Havana harbor, salvaged iron artillery retained for crown use, Campeche threatened by pirates. No explicit Cayman.",
+          "provenance": {
+            "artifact_id": 16078136015,
+            "run_id": 47858360601,
+            "zip_sha256": "8ca5a878f8a2ae1083324a73544923a1340a7d963a5a4a1552fe4696ebeecdc4",
+            "image_sha256": "2b1287e7b52acef1ed60c4a1f5879bfcab4cbe9f787e6081a460937993fe300d",
+            "manifest_identity_range_verified": true
+          },
+          "reviewed_utc": "2026-12-07T15:52:21.143Z"
+        }
+      ],
+      "status": "completion_queued",
+      "catalogue_url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/399587",
+      "retrieved_ranges": [
+        {
+          "range": [
+            1,
+            1
+          ],
+          "artifact_id": 16078136015,
+          "run_id": 47858360601,
+          "hashes_verified": true
+        }
+      ],
+      "unexamined_ranges": [
+        [
+          2,
+          4
+        ]
+      ],
+      "completion_policy": {
+        "version": "V5",
+        "class": "mandatory_complete",
+        "reason": "Verified four images."
+      }
     },
     "399588": {
       "signature": "SANTO_DOMINGO,110,R.2,N.27",
