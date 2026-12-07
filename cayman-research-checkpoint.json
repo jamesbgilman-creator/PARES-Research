@@ -193,5 +193,10 @@
         "new_outstanding_at_screening": 3
       }
     }
+  },
+  "lease": {
+    "owner": "scheduled",
+    "cycle_id": "scheduled-399575-20261207T155617Z",
+    "expires_utc": "2026-12-07T16:11:17Z"
   }
 }
