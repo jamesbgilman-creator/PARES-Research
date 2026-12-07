@@ -1,8 +1,7 @@
 name: PARES manuscript retrieval
 
 on:
-  schedule:
-    - cron: '7,17,27,37,47,57 * * * *'
+  # Scheduled opening-image prefetch paused while the examination backlog is cleared.
   push:
     branches:
       - main
