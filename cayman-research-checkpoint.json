@@ -60,27 +60,34 @@
     }
   },
   "current": {
-    "record_id": "399588",
-    "signature": "SANTO_DOMINGO,110,R.2,N.27",
-    "status": "reviewed_complete",
-    "total_images": 180,
-    "next_commit": "3623e27ff1ff406ea6dfc0139fdf426cbd7523cf",
+    "record_id": "399587",
+    "signature": "SANTO_DOMINGO,110,R.2,N.26",
+    "status": "retrieval_requested",
+    "next_range": [
+      2,
+      4
+    ],
+    "total_images": 4,
+    "next_commit": "98cdf758fbc82b4aeed12c87c373ec686c14009e",
     "reviewed": [
       1,
-      180
+      1
     ],
     "retrieved": [
       1,
-      180
+      1
     ],
-    "unexamined_ranges": [],
-    "priority_score": 88,
-    "last_run_id": 47893567106,
-    "last_artifact_id": 16091529206
+    "unexamined_ranges": [
+      [
+        2,
+        4
+      ]
+    ],
+    "priority_score": 35
   },
   "queue": [
-    "399568",
     "399587",
+    "399568",
     "399589"
   ],
   "direct_cayman_found": false,
@@ -217,10 +224,5 @@
       "resumed_utc": "2026-12-07T17:21:37.562Z",
       "authorization": "Continue search"
     }
-  ],
-  "lease": {
-    "owner": "manual",
-    "cycle_id": "manual-399588-2026-12-07T18:59:22.683Z",
-    "expires_utc": "2026-12-07T19:14:22.683Z"
-  }
+  ]
 }
