@@ -1403,6 +1403,31 @@
             "manifest_identity_range_verified": true
           },
           "reviewed_utc": "2026-12-07T21:21:42.175Z"
+        },
+        {
+          "key": "399577:332-347:16105414540:visual-screen",
+          "range": [
+            332,
+            347
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "Recovered original ZIP verified digest, manifest and all 60 individual hashes and decodability; actually reopened all 16 original pages 332–347 in paired views after expired lease recovery.",
+          "blank_images": [
+            345,
+            346
+          ],
+          "legibility": "Mostly legible, some faded script and inner-margin clipping; thematic screening only.",
+          "note": "332 notification dated 10 April 1687. 333–336 royal treasury officials' accusation against Pedro Rodríguez Lindo regarding illicit importation of enslaved people from Canary Islands on San Juan Bautista y Nuestra Señora de Guadalupe, confiscation and penalties, order dated 21 April. 337–338 Felipe Bambelle petition to appoint defender for absent Lorenzo Rodríguez Lindo. 339–344 Domingo Álvarez petition, delivery and sureties for Joseph and Ventura, orders of 28 April–2 May. 347 Bambelle demands response, 2 May 1687. No explicit Cayman.",
+          "provenance": {
+            "artifact_id": 16105414540,
+            "run_id": 47922068138,
+            "request_commit": "3881bbfdf8c58b46527476724d866ded6cbef1fc",
+            "zip_sha256": "239f73f2d08d533100f6d50fe7451833a4a97e327602927278c64ff352a99ba0",
+            "all_60_image_hashes_verified": true,
+            "manifest_identity_range_verified": true
+          },
+          "reviewed_utc": "2026-12-07T23:21:59.972Z"
         }
       ],
       "status": "active_partial",
@@ -1496,11 +1521,21 @@
           "run_id": 47917478518,
           "zip_sha256": "ac90d1d74d49e31f8c1b78fcb150f2a19ec073a18f218c3b8a0a04c63646f1ce",
           "hashes_verified": true
+        },
+        {
+          "range": [
+            332,
+            391
+          ],
+          "artifact_id": 16105414540,
+          "run_id": 47922068138,
+          "zip_sha256": "239f73f2d08d533100f6d50fe7451833a4a97e327602927278c64ff352a99ba0",
+          "hashes_verified": true
         }
       ],
       "unexamined_ranges": [
         [
-          332,
+          348,
           688
         ]
       ],
