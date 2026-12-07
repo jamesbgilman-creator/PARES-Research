@@ -1109,6 +1109,107 @@
             "error": "Viewer HTTP 502 before images 202–271"
           },
           "reviewed_utc": "2026-12-07T20:32:41.206Z"
+        },
+        {
+          "key": "399577:202-214:16100303975:visual-screen",
+          "range": [
+            202,
+            214
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "All original facsimiles 202–241 opened in 20 full-resolution paired views; actual ZIP digest, manifest identity/range/count, image decodability and all 40 retrieved image SHA-256 verified.",
+          "blank_images": [],
+          "legibility": "Main text legible; inner margins clipped and some names uncertain. Thematic screening, not full diplomatic transcription.",
+          "note": "Havana, 21–22 January 1687: searches for Juan allegedly intended to embark to Tierra Firme; testimony of Antonio Beltrán and Diego Álvarez regarding enslaved men Joseph and Bentura/Ventura at Domingo Álvarez's estate; embargo of the vessel San Juan Bautista y Nuestra Señora de Guadalupe, cargo and freight, master Agustín de Roxas, captain Pedro Rodríguez Lindo, Canary Islands. No explicit Cayman.",
+          "provenance": {
+            "artifact_id": 16100303975,
+            "run_id": 47912755601,
+            "request_commit": "9f331e69a29c4617230392c6b8b5a733e484612f",
+            "zip_sha256": "7cb6cb367adc7e53d9622bb4b6e6828f9b43441f0029735dc89752d8ba75f557",
+            "verified_retrieved_range": [
+              202,
+              241
+            ],
+            "requested_range": [
+              202,
+              271
+            ],
+            "all_40_retrieved_image_hashes_verified": true,
+            "manifest_identity_range_verified": true,
+            "retrieval_status": "partial",
+            "error": "Viewer HTTP 502 before images 242–271"
+          },
+          "reviewed_utc": "2026-12-07T20:51:28.158Z"
+        },
+        {
+          "key": "399577:215-228:16100303975:visual-screen",
+          "range": [
+            215,
+            228
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "All original facsimiles 202–241 opened in 20 full-resolution paired views; actual ZIP digest, manifest identity/range/count, image decodability and all 40 retrieved image SHA-256 verified.",
+          "blank_images": [
+            215,
+            216
+          ],
+          "legibility": "Main text legible; inner margins clipped and some names uncertain. Thematic screening, not full diplomatic transcription.",
+          "note": "Orders and examinations of Domingo Álvarez, Joseph, Ventura, Andrés Álvarez and Beatriz de Páquez/Pazquez y Sandoval (surname provisional), 23 January 1687. Joseph confirms vessel and balandra transport described by Miguel; Ventura describes arrival from La Laguna aboard a urca, subsequent transfer (details provisional). Image 227 folio 92r contains 'la villa del cayo' and reference to Isabel; toponym unresolved, no basis to identify as Cayman. No explicit Cayman.",
+          "provenance": {
+            "artifact_id": 16100303975,
+            "run_id": 47912755601,
+            "request_commit": "9f331e69a29c4617230392c6b8b5a733e484612f",
+            "zip_sha256": "7cb6cb367adc7e53d9622bb4b6e6828f9b43441f0029735dc89752d8ba75f557",
+            "verified_retrieved_range": [
+              202,
+              241
+            ],
+            "requested_range": [
+              202,
+              271
+            ],
+            "all_40_retrieved_image_hashes_verified": true,
+            "manifest_identity_range_verified": true,
+            "retrieval_status": "partial",
+            "error": "Viewer HTTP 502 before images 242–271"
+          },
+          "reviewed_utc": "2026-12-07T20:51:28.158Z"
+        },
+        {
+          "key": "399577:229-241:16100303975:visual-screen",
+          "range": [
+            229,
+            241
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "All original facsimiles 202–241 opened in 20 full-resolution paired views; actual ZIP digest, manifest identity/range/count, image decodability and all 40 retrieved image SHA-256 verified.",
+          "blank_images": [
+            232
+          ],
+          "legibility": "Main text legible; inner margins clipped and some names uncertain. Thematic screening, not full diplomatic transcription.",
+          "note": "Petition and surety concerning Joseph and Ventura, 24 January 1687; sworn deposition of Juan (Dagome, spelling provisional), images 234–236, regarding transport from Tenerife with Pedro Lindo and the pilot Juan Pérez, other enslaved passengers, including an English woman Isabel reportedly associated with a shoemaker Benítez of La Orotava; movement by balandra and into estates. Miguel Portugués and Águeda examinations, local whereabouts and Canary Islands origins; order concerning Antonio. No explicit Cayman.",
+          "provenance": {
+            "artifact_id": 16100303975,
+            "run_id": 47912755601,
+            "request_commit": "9f331e69a29c4617230392c6b8b5a733e484612f",
+            "zip_sha256": "7cb6cb367adc7e53d9622bb4b6e6828f9b43441f0029735dc89752d8ba75f557",
+            "verified_retrieved_range": [
+              202,
+              241
+            ],
+            "requested_range": [
+              202,
+              271
+            ],
+            "all_40_retrieved_image_hashes_verified": true,
+            "manifest_identity_range_verified": true,
+            "retrieval_status": "partial",
+            "error": "Viewer HTTP 502 before images 242–271"
+          },
+          "reviewed_utc": "2026-12-07T20:51:28.158Z"
         }
       ],
       "status": "active_partial",
@@ -1166,11 +1267,27 @@
             271
           ],
           "error": "Viewer HTTP 502"
+        },
+        {
+          "range": [
+            202,
+            241
+          ],
+          "artifact_id": 16100303975,
+          "run_id": 47912755601,
+          "zip_sha256": "7cb6cb367adc7e53d9622bb4b6e6828f9b43441f0029735dc89752d8ba75f557",
+          "hashes_verified": true,
+          "partial_retrieval": true,
+          "unattempted_range": [
+            242,
+            271
+          ],
+          "error": "Viewer HTTP 502"
         }
       ],
       "unexamined_ranges": [
         [
-          202,
+          242,
           688
         ]
       ],
