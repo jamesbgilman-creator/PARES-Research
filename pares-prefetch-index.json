@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "entries": {
+    "399578": {
+      "record_id": "399578",
+      "signature": "SANTO_DOMINGO,110,R.2,N.17",
+      "range": [
+        1,
+        1
+      ],
+      "artifact_id": 16026379422,
+      "run_id": 47744523193,
+      "status": "success",
+      "review_status": "not reviewed",
+      "attempts": 0,
+      "recorded_utc": "2026-12-07T03:47:02.979967+00:00"
+    }
+  }
+}
