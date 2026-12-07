@@ -14,6 +14,20 @@
       "review_status": "not reviewed",
       "attempts": 0,
       "recorded_utc": "2026-12-07T03:47:02.979967+00:00"
+    },
+    "399580": {
+      "record_id": "399580",
+      "signature": "SANTO_DOMINGO,110,R.2,N.19",
+      "range": [
+        1,
+        1
+      ],
+      "artifact_id": 16030491615,
+      "run_id": 47752399016,
+      "status": "failed",
+      "review_status": "not reviewed",
+      "attempts": 1,
+      "recorded_utc": "2026-12-07T04:55:05.388018+00:00"
     }
   }
 }
