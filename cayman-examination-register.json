@@ -999,21 +999,60 @@
     "399585": {
       "signature": "SANTO_DOMINGO,110,R.2,N.24",
       "catalogue_date": "1689-09-16",
-      "identity_status": "catalogue_reported",
+      "identity_status": "verified_viewer",
       "priority": {
         "components": {
           "chronology": 10,
           "source_type": 5,
-          "geography": 5,
+          "geography": 4,
           "entities": 0,
-          "enclosures": 0
+          "enclosures": 5
         },
-        "score": 20,
-        "basis": "Chronological proximity to reported early-1689 incidents; Cuban governors' correspondence. Actual subject and enclosures unknown."
+        "score": 24,
+        "basis": "Governor reports conservation of reserved woodland from Castillo del Morro to Cojímar, reconnaissance by officials and local inhabitants of Guanabacoa, restrictions on timber cutting and earlier litigation. Local land and fortification administration; no direct Cayman on image 1."
       },
-      "total_images": null,
-      "screening": [],
-      "status": "queued"
+      "total_images": 12,
+      "screening": [
+        {
+          "key": "399585:1-1:16065540037:visual-screen",
+          "range": [
+            1,
+            1
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "Actual original image opened; visual thematic screening",
+          "legibility": "Main text legible; some name readings uncertain",
+          "note": "Governor reports conservation of reserved woodland from Castillo del Morro to Cojímar, reconnaissance by officials and local inhabitants of Guanabacoa, restrictions on timber cutting and earlier litigation. Local land and fortification administration; no direct Cayman on image 1.",
+          "provenance": {
+            "run_id": 47831019955,
+            "artifact_id": 16065540037,
+            "zip_sha256": "fa1e0a8f8f9119867222f79ba37c0f4c31cfad1cc425d118c5594aec9f8a51a3",
+            "image_sha256": "d225b30308d632b17cb82fb6c62f407a41260fdd7e36d68b239bb2b5405ef868",
+            "manifest_identity_range_verified": true
+          },
+          "reviewed_utc": "2026-12-07T13:54:10.975Z"
+        }
+      ],
+      "status": "deferred_opening_only",
+      "catalogue_url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/399585",
+      "retrieved_ranges": [
+        {
+          "range": [
+            1,
+            1
+          ],
+          "artifact_id": 16065540037,
+          "run_id": 47831019955,
+          "hashes_verified": true
+        }
+      ],
+      "unexamined_ranges": [
+        [
+          2,
+          12
+        ]
+      ]
     },
     "399586": {
       "signature": "SANTO_DOMINGO,110,R.2,N.25",
