@@ -71,7 +71,7 @@
     "next_commit": "27ef651260314861efd68d509616b60f4478a6ee",
     "reviewed": [
       1,
-      433
+      453
     ],
     "retrieved": [
       1,
@@ -79,7 +79,7 @@
     ],
     "unexamined_ranges": [
       [
-        434,
+        454,
         688
       ]
     ],
@@ -87,7 +87,7 @@
     "last_run_id": 47944316688,
     "last_artifact_id": 16115946450,
     "next_review_range": [
-      434,
+      454,
       541
     ]
   },
@@ -125,17 +125,17 @@
     }
   },
   "progress_watchdog": {
-    "last_cycle_utc": "2026-12-07T23:55:24.813Z",
+    "last_cycle_utc": "2026-12-07T23:57:06.571Z",
     "last_cycle_id": "manual-recovery-399577-2026-12-07T23:51:10.771Z",
-    "last_cycle_new_screened": 42,
+    "last_cycle_new_screened": 62,
     "consecutive_zero_review_cycles": 0,
-    "last_review_progress_utc": "2026-12-07T23:55:24.813Z",
+    "last_review_progress_utc": "2026-12-07T23:57:06.571Z",
     "last_blocker_stage": null,
     "last_blocker_summary": null,
     "last_alert_utc": null,
     "stall_alerted": false,
     "last_cycle_reconciled_prior_turn": 0,
-    "last_cycle_actual_new_screened_this_turn": 42
+    "last_cycle_actual_new_screened_this_turn": 62
   },
   "deferred_manuscripts": {},
   "completion_policy": {
@@ -151,11 +151,11 @@
     "unknown_count_records": [],
     "source_register_commit": "850acd4e16bf7a8a7073b7d0bc0b773d377bc5ea",
     "note": "Adoption snapshot only; recompute live coverage each cycle. Current retrieval unchanged; historical deferrals retained in register.",
-    "known_completion_remaining": 255,
+    "known_completion_remaining": 235,
     "mandatory_remaining": 0,
     "priority_remaining": 0,
     "large_reserve_remaining": 0,
-    "last_reconciled_utc": "2026-12-07T23:55:24.813Z",
+    "last_reconciled_utc": "2026-12-07T23:57:06.571Z",
     "additional_completion_records": {
       "399586": {
         "new_outstanding_at_screening": 11
@@ -180,7 +180,7 @@
       ],
       "completed_utc": "2026-12-07T19:05:00.315Z"
     },
-    "large_completion_remaining": 255,
+    "large_completion_remaining": 235,
     "full_backlog_required": true,
     "full_backlog_adoption_utc": "2026-12-07T19:31:41.800Z",
     "full_backlog_remaining_at_adoption": 716
