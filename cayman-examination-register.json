@@ -2940,9 +2940,63 @@
             "manifest_identity_range_verified": true
           },
           "reviewed_utc": "2026-12-07T20:17:53.804Z"
+        },
+        {
+          "key": "399589:42-58:16100285772:visual-screen",
+          "range": [
+            42,
+            58
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "All paired original facsimiles actually opened at legible resolution; image 74 individually opened; prior verified original ZIP and individual image hashes. Thematic paleographic screening.",
+          "blank_images": [
+            42,
+            44,
+            46,
+            54
+          ],
+          "legibility": "Main text generally legible; some abbreviations and words provisional.",
+          "note": "43–58 certificates from local notaries and administrative orders June 1689 relating to fines, financing and accounting for waterfront fortification and workers. Image 50 is reverse with bleed-through, not archive-designated blank. No explicit Cayman.",
+          "provenance": {
+            "artifact_id": 16100285772,
+            "run_id": 47907998009,
+            "request_commit": "446371a7dab75f227633b11455901a9fa2a0a139",
+            "zip_sha256": "9e7a576dd66301a5c84fc4f8918ed87c0dc7774fa257414178a769fc1aad286c",
+            "all_73_image_hashes_verified": true,
+            "manifest_identity_range_verified": true
+          },
+          "reviewed_utc": "2026-12-07T20:20:43.087Z"
+        },
+        {
+          "key": "399589:59-74:16100285772:visual-screen",
+          "range": [
+            59,
+            74
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "All paired original facsimiles actually opened at legible resolution; image 74 individually opened; prior verified original ZIP and individual image hashes. Thematic paleographic screening.",
+          "blank_images": [
+            59,
+            60,
+            66,
+            74
+          ],
+          "legibility": "Main text generally legible; some abbreviations and words provisional.",
+          "note": "61–62 submission of account; 63–65 charges and expenditures, including turtle provisioning; 67–72 certification and detailed account of supplies and labor including turtle, no origin identified; 73 archival separation notice for waterfront plan in MAPAS Y PLANOS, SANTO DOMINGO,90. No explicit Cayman.",
+          "provenance": {
+            "artifact_id": 16100285772,
+            "run_id": 47907998009,
+            "request_commit": "446371a7dab75f227633b11455901a9fa2a0a139",
+            "zip_sha256": "9e7a576dd66301a5c84fc4f8918ed87c0dc7774fa257414178a769fc1aad286c",
+            "all_73_image_hashes_verified": true,
+            "manifest_identity_range_verified": true
+          },
+          "reviewed_utc": "2026-12-07T20:20:43.087Z"
         }
       ],
-      "status": "active_partial",
+      "status": "reviewed_complete",
       "catalogue_url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/399589",
       "retrieved_ranges": [
         {
@@ -2965,17 +3019,13 @@
           "hashes_verified": true
         }
       ],
-      "unexamined_ranges": [
-        [
-          42,
-          74
-        ]
-      ],
+      "unexamined_ranges": [],
       "completion_policy": {
         "version": "V5",
         "class": "priority_51_150",
         "reason": "Verified 74-image total; priority complete after existing queue."
-      }
+      },
+      "completion_note": "74/74 screened. Havana waterfront expansion, small craft owners, militia, construction accounts; no explicit Cayman."
     }
   }
 }
