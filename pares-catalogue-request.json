@@ -3,5 +3,6 @@
     "SANTO_DOMINGO,108",
     "SANTO_DOMINGO,110"
   ],
-  "expand_parents": true
+  "expand_parents": true,
+  "purpose": "Enumerate subordinate catalogue inventory and pagination for captured fishermen research"
 }
