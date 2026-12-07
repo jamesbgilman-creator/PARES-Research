@@ -62,28 +62,32 @@
   "current": {
     "record_id": "399588",
     "signature": "SANTO_DOMINGO,110,R.2,N.27",
-    "status": "retrieval_requested",
+    "status": "retrieved_review_pending",
     "total_images": 180,
     "next_commit": "3be8c9df514f0a438762508b8500c3ead2b2b86c",
     "reviewed": [
       1,
-      81
+      91
     ],
     "retrieved": [
       1,
-      81
+      121
     ],
     "unexamined_ranges": [
       [
-        82,
+        92,
         180
       ]
     ],
     "priority_score": 88,
-    "last_run_id": 47873674700,
-    "last_artifact_id": 16082887903,
+    "last_run_id": 47878504511,
+    "last_artifact_id": 16085634387,
     "next_range": [
       82,
+      121
+    ],
+    "next_review_range": [
+      92,
       121
     ]
   },
@@ -116,11 +120,11 @@
   },
   "opening_screening_followups": {},
   "progress_watchdog": {
-    "last_cycle_utc": "2026-12-07T17:24:50.592Z",
-    "last_cycle_id": "manual-399588-2026-12-07T17:21:37.562Z",
-    "last_cycle_new_screened": 40,
+    "last_cycle_utc": "2026-12-07T18:33:50.088Z",
+    "last_cycle_id": "manual-399588-2026-12-07T18:32:05.437Z",
+    "last_cycle_new_screened": 10,
     "consecutive_zero_review_cycles": 0,
-    "last_review_progress_utc": "2026-12-07T17:24:50.592Z",
+    "last_review_progress_utc": "2026-12-07T18:33:50.088Z",
     "last_blocker_stage": null,
     "last_blocker_summary": null,
     "last_alert_utc": null,
@@ -170,11 +174,11 @@
     ],
     "source_register_commit": "850acd4e16bf7a8a7073b7d0bc0b773d377bc5ea",
     "note": "Adoption snapshot only; recompute live coverage each cycle. Current retrieval unchanged; historical deferrals retained in register.",
-    "known_completion_remaining": 175,
+    "known_completion_remaining": 165,
     "mandatory_remaining": 3,
     "priority_remaining": 73,
     "large_reserve_remaining": 567,
-    "last_reconciled_utc": "2026-12-07T17:24:50.592Z",
+    "last_reconciled_utc": "2026-12-07T18:33:50.088Z",
     "additional_completion_records": {
       "399586": {
         "new_outstanding_at_screening": 11
@@ -186,7 +190,7 @@
         "new_outstanding_at_screening": 179
       }
     },
-    "sequential_remaining": 99,
+    "sequential_remaining": 89,
     "priority_interrupt": {
       "record_id": "399588",
       "reason": "Explicit Jamaica to south Cuba declarations and Flemish vessel seizure; score 88; stronger lead than remaining completion records.",
@@ -217,10 +221,5 @@
       "resumed_utc": "2026-12-07T17:21:37.562Z",
       "authorization": "Continue search"
     }
-  ],
-  "lease": {
-    "owner": "manual",
-    "cycle_id": "manual-399588-2026-12-07T18:32:05.437Z",
-    "expires_utc": "2026-12-07T18:47:05.437Z"
-  }
+  ]
 }
