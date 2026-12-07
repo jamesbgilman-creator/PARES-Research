@@ -220,11 +220,6 @@
     "previous_schedule": "7,17,27,37,47,57 * * * *",
     "full_backlog_required": true
   },
-  "lease": {
-    "owner": "manual",
-    "cycle_id": "manual-backlog-policy-2026-12-07T19:31:41.800Z",
-    "expires_utc": "2026-12-07T19:46:41.800Z"
-  },
   "historical_deferrals": {
     "399577": {
       "record_id": "399577",
