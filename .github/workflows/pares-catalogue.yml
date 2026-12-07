@@ -34,6 +34,7 @@ jobs:
           config=json.loads(Path('pares-catalogue-request.json').read_text(encoding='utf-8'))
           requests=config['signatures']
           expand_parents=config.get('expand_parents',False)
+          parent_ids=config.get('verified_parent_ids',{})
           assert isinstance(requests,list) and 1<=len(requests)<=5
           out=Path('catalogue-output')
           out.mkdir(exist_ok=True)
@@ -46,6 +47,10 @@ jobs:
                   url=base+'find?'+urlencode({'signatura':sig,'signaturaCompleta':'S'})
                   row={'signature':sig,'search_url':url,'status':'unverified'}
                   try:
+                      parent_id=str(parent_ids.get(sig,''))
+                      if parent_id:
+                          assert re.fullmatch(r'[0-9]{1,12}',parent_id)
+                          url=base+'description/'+parent_id
                       response=page.goto(url,wait_until='domcontentloaded',timeout=60000)
                       if not response or not response.ok:
                           raise RuntimeError(f'HTTP {response.status if response else "no response"}')
@@ -57,6 +62,10 @@ jobs:
                       page.screenshot(path=str(out/f'search_{i+1}.png'),full_page=True)
                       if expand_parents:
                           parents=list(dict.fromkeys(link['href'] for link in row['links'] if '/catalogo/description/' in link['href'] and sig in link['context']))
+                          if parent_id:
+                              if sig not in row['body']:
+                                  raise RuntimeError('Verified parent signature not present in returned description')
+                              parents=[url]
                           if len(parents)==1 and urlparse(parents[0]).hostname=='pares.cultura.gob.es':
                               response=page.goto(parents[0],wait_until='domcontentloaded',timeout=60000)
                               if not response or not response.ok:
@@ -73,6 +82,13 @@ jobs:
                                       raise RuntimeError(f'Inventory HTTP {response.status if response else "no response"}')
                                   page.wait_for_timeout(2500)
                                   row['inventory_url']=page.url
+                                  size=page.locator('select#tambloque')
+                                  if size.count():
+                                      try:
+                                          size.select_option(label='100',timeout=10000)
+                                          page.wait_for_timeout(2500)
+                                      except Exception as e:
+                                          row['page_size_error']=str(e)[:1000]
                                   row['inventory_pages']=[]
                                   seen=set()
                                   for pg in range(1,9):
