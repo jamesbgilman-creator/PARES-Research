@@ -707,6 +707,20 @@
           "basis": "Governor's report"
         }
       ]
+    },
+    {
+      "id": "person:399584-joseph-gonzalez",
+      "type": "person",
+      "label": "Joseph González (reading probable)",
+      "aliases": [],
+      "mentions": [
+        {
+          "record_id": "399584",
+          "image": 7,
+          "role": "French witness; reported arrival from Santo Domingo aboard vessel associated with Ignacio Pérez Caro",
+          "basis": "Sworn examination, 17 September 1689, continues images 8–9"
+        }
+      ]
     }
   ],
   "relations": [
