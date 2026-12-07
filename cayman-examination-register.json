@@ -1600,9 +1600,55 @@
             "manifest_identity_range_verified": true
           },
           "reviewed_utc": "2026-12-07T13:54:10.975Z"
+        },
+        {
+          "key": "399585:2-7:16080253283:visual-screen",
+          "range": [
+            2,
+            7
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "Opened every actual original image in legible pairs or individually; image 4 rotated separately for reading; verified ZIP digest and individual hashes and manifest identity/count/range.",
+          "blank_images": [
+            3
+          ],
+          "legibility": "Main text thematically legible despite dense ornamental pen strokes and some uncertain personal names/abbreviations; not a full diplomatic transcription.",
+          "note": "2 signed conclusion of governor's letter Havana 16 September 1689; 3 archive blank placeholder; 4 separately rotated docket describes conservation of reserved woodland from Castillo del Morro to Cojímar and reports that inspectors declared no damage since prohibition; 5–7 governor's order and official arrangements for inspection, local judicial officers and notarial record.",
+          "provenance": {
+            "artifact_id": 16080253283,
+            "run_id": 47866802542,
+            "request_commit": "c08f3cbce8d4d9d6e8191eda409b4937d6d75ecd",
+            "zip_sha256": "e5ce84bf115a92dbcf58ef180a7831fa548690dd001d5000dd58d865939bf869",
+            "all_11_image_hashes_verified": true,
+            "manifest_identity_range_verified": true
+          },
+          "reviewed_utc": "2026-12-07T16:39:38.081Z"
+        },
+        {
+          "key": "399585:8-12:16080253283:visual-screen",
+          "range": [
+            8,
+            12
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "Opened every actual original image in legible pairs or individually; image 4 rotated separately for reading; verified ZIP digest and individual hashes and manifest identity/count/range.",
+          "blank_images": [],
+          "legibility": "Main text thematically legible despite dense ornamental pen strokes and some uncertain personal names/abbreviations; not a full diplomatic transcription.",
+          "note": "8–12 inspection of woodland along route between Morro and Cojímar, descriptions of cut vegetation, palms, timber and estimates of when cutting occurred; local witnesses including Alonso de Aguilar, Pedro Ximénez and Juan de los Santos (readings provisional); concludes with official certification. No direct Cayman identified.",
+          "provenance": {
+            "artifact_id": 16080253283,
+            "run_id": 47866802542,
+            "request_commit": "c08f3cbce8d4d9d6e8191eda409b4937d6d75ecd",
+            "zip_sha256": "e5ce84bf115a92dbcf58ef180a7831fa548690dd001d5000dd58d865939bf869",
+            "all_11_image_hashes_verified": true,
+            "manifest_identity_range_verified": true
+          },
+          "reviewed_utc": "2026-12-07T16:39:38.081Z"
         }
       ],
-      "status": "completion_queued",
+      "status": "reviewed_complete",
       "catalogue_url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/399585",
       "retrieved_ranges": [
         {
@@ -1613,21 +1659,28 @@
           "artifact_id": 16065540037,
           "run_id": 47831019955,
           "hashes_verified": true
+        },
+        {
+          "range": [
+            2,
+            12
+          ],
+          "artifact_id": 16080253283,
+          "run_id": 47866802542,
+          "zip_sha256": "e5ce84bf115a92dbcf58ef180a7831fa548690dd001d5000dd58d865939bf869",
+          "hashes_verified": true
         }
       ],
-      "unexamined_ranges": [
-        [
-          2,
-          12
-        ]
-      ],
+      "unexamined_ranges": [],
       "completion_policy": {
         "version": "V5",
         "class": "mandatory_complete",
         "reactivated_utc": "2026-12-07T14:02:46.148Z",
         "previous_status": "deferred_opening_only",
         "reason": "User-authorized completion policy; prior opening-only deferral is not final exclusion."
-      }
+      },
+      "completion_note": "All 12 images screened including one archive-designated blank (3); local protected woodland inspection. No direct Cayman.",
+      "completion_class": "mandatory_1_50"
     },
     "399586": {
       "signature": "SANTO_DOMINGO,110,R.2,N.25",
