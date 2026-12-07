@@ -356,6 +356,33 @@
             "all_40_image_hashes_verified": true
           },
           "reviewed_utc": "2026-12-07T03:49:32.492Z"
+        },
+        {
+          "key": "399577:16-41:16026629360:visual-screen",
+          "range": [
+            16,
+            41
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "Visual thematic reading of all individual original page images (paired at original resolution; image 39 separately opened); not full diplomatic transcription",
+          "blank_images": [
+            30,
+            31,
+            32,
+            34,
+            35,
+            36
+          ],
+          "legibility": "Generally readable; image 33 damaged right edge; image 39 port name uncertain, some clipped line ends; no assertion of exhaustive word-level coverage.",
+          "note": "16–29 legal appeals, valuation, customs and confiscation proceeds; 21 and 24 refer to Armada de Barlovento in fiscal context. 33 cover dated 1686. 37 order opening investigation. 38–40 declaration of witness Urbano (first name uncertain), reporting clandestine transport via Baracoa in balandra of Marcos Dias to port whose spelling is uncertain, described as four leagues to windward of Havana; testimony includes secondhand information. 40–41 original sworn declaration of enslaved Juan, native of La Laguna in Canary Islands as stated, names Pedro Lindo, Baracoa, patron Marcos Dias and a ten-day wait at another port before Havana; no direct Cayman identified. Continue original depositions from image 42.",
+          "provenance": {
+            "artifact_id": 16026629360,
+            "run_id": 47744454974,
+            "zip_sha256": "27e23ce9cb0eed475ebc8a950431cbf60d771676cfb0c5ff380cdc00f6842250",
+            "all_40_image_hashes_verified": true
+          },
+          "reviewed_utc": "2026-12-07T03:52:54.864Z"
         }
       ],
       "status": "active_partial",
@@ -382,7 +409,7 @@
       ],
       "unexamined_ranges": [
         [
-          16,
+          42,
           688
         ]
       ]
