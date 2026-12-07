@@ -243,7 +243,7 @@
     "399576": {
       "signature": "SANTO_DOMINGO,110,R.2,N.15",
       "catalogue_date": "1689-04-18",
-      "identity_status": "catalogue_reported",
+      "identity_status": "verified_viewer",
       "priority": {
         "components": {
           "chronology": 25,
@@ -253,11 +253,49 @@
           "enclosures": 0
         },
         "score": 35,
-        "basis": "Chronological proximity to reported early-1689 incidents; Cuban governors' correspondence. Actual subject and enclosures unknown."
+        "basis": "Local jurisdictional dispute between governor and military auditor; earlier judicial documents referenced as already sent, not confirmed enclosures."
       },
-      "total_images": null,
-      "screening": [],
-      "status": "queued"
+      "total_images": 4,
+      "screening": [
+        {
+          "key": "399576:1-1:16026098239:visual-screen",
+          "range": [
+            1,
+            1
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "visual thematic reading of original opening page and enlarged crop; not full diplomatic transcription",
+          "legibility": "Main text legible; verso show-through and abbreviations; name reading provisional.",
+          "note": "Governor complains that lieutenant general and military auditor (name tentatively read Francisco Manuel de Roa) asserts equal jurisdiction, spreads statements against governor, and has powerful family connections through marriage. Refers to dispute over his mother-in-law cutting wood in a reserved forest and a sugar mill, earlier documents sent in a fleet. No direct Cayman reference on image 1; maritime fleet mention is document transmission, not a Cayman encounter.",
+          "provenance": {
+            "run_id": 47742639889,
+            "artifact_id": 16026098239,
+            "zip_sha256": "1092905afed5a38978f0d7d4f634e2a9f928519ba4815214d59c5f5e334b6e4f",
+            "image_sha256": "b10169e6daf83e789a9ebb413c7aa5917ed5094f5534ca3e0afd11843309b336"
+          },
+          "reviewed_utc": "2026-12-07T03:41:06.270Z"
+        }
+      ],
+      "status": "deferred_opening_only",
+      "catalogue_url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/399576",
+      "retrieved_ranges": [
+        {
+          "range": [
+            1,
+            1
+          ],
+          "artifact_id": 16026098239,
+          "run_id": 47742639889,
+          "hashes_verified": true
+        }
+      ],
+      "unexamined_ranges": [
+        [
+          2,
+          4
+        ]
+      ]
     },
     "399577": {
       "signature": "SANTO_DOMINGO,110,R.2,N.16",
