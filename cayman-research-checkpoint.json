@@ -62,7 +62,7 @@
   "current": {
     "record_id": "399577",
     "signature": "SANTO_DOMINGO,110,R.2,N.16",
-    "status": "retrieval_requested",
+    "status": "retrieved_review_pending",
     "next_range": [
       122,
       271
@@ -71,19 +71,41 @@
     "next_commit": "5d9a32f7120dee691d0a221bef34af4d572275f6",
     "reviewed": [
       1,
-      121
+      157
     ],
     "retrieved": [
       1,
-      121
+      201
     ],
     "unexamined_ranges": [
       [
-        122,
+        158,
         688
       ]
     ],
-    "priority_score": 61
+    "priority_score": 61,
+    "next_review_range": [
+      158,
+      201
+    ],
+    "last_run_id": 47910367254,
+    "last_artifact_id": 16099259765,
+    "partial_retrieval": {
+      "requested_range": [
+        122,
+        271
+      ],
+      "available_range": [
+        122,
+        201
+      ],
+      "unattempted_range": [
+        202,
+        271
+      ],
+      "error": "Viewer HTTP 502",
+      "retry_only_after_available_images_reviewed": true
+    }
   },
   "queue": [
     "399577"
@@ -119,17 +141,17 @@
     }
   },
   "progress_watchdog": {
-    "last_cycle_utc": "2026-12-07T20:20:43.087Z",
-    "last_cycle_id": "manual-399589-2026-12-07T20:14:20.683Z",
-    "last_cycle_new_screened": 73,
+    "last_cycle_utc": "2026-12-07T20:29:20.563Z",
+    "last_cycle_id": "manual-399577-2026-12-07T20:26:14.813Z",
+    "last_cycle_new_screened": 36,
     "consecutive_zero_review_cycles": 0,
-    "last_review_progress_utc": "2026-12-07T20:20:43.087Z",
+    "last_review_progress_utc": "2026-12-07T20:29:20.563Z",
     "last_blocker_stage": null,
     "last_blocker_summary": null,
     "last_alert_utc": null,
     "stall_alerted": false,
     "last_cycle_reconciled_prior_turn": 0,
-    "last_cycle_actual_new_screened_this_turn": 73
+    "last_cycle_actual_new_screened_this_turn": 36
   },
   "deferred_manuscripts": {},
   "completion_policy": {
@@ -145,11 +167,11 @@
     "unknown_count_records": [],
     "source_register_commit": "850acd4e16bf7a8a7073b7d0bc0b773d377bc5ea",
     "note": "Adoption snapshot only; recompute live coverage each cycle. Current retrieval unchanged; historical deferrals retained in register.",
-    "known_completion_remaining": 567,
+    "known_completion_remaining": 531,
     "mandatory_remaining": 0,
     "priority_remaining": 0,
     "large_reserve_remaining": 0,
-    "last_reconciled_utc": "2026-12-07T20:20:43.087Z",
+    "last_reconciled_utc": "2026-12-07T20:29:20.563Z",
     "additional_completion_records": {
       "399586": {
         "new_outstanding_at_screening": 11
@@ -174,7 +196,7 @@
       ],
       "completed_utc": "2026-12-07T19:05:00.315Z"
     },
-    "large_completion_remaining": 567,
+    "large_completion_remaining": 531,
     "full_backlog_required": true,
     "full_backlog_adoption_utc": "2026-12-07T19:31:41.800Z",
     "full_backlog_remaining_at_adoption": 716
