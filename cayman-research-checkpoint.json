@@ -60,18 +60,16 @@
     }
   },
   "current": {
-    "record_id": "399576",
-    "signature": "SANTO_DOMINGO,110,R.2,N.15",
-    "status": "retrieval_requested",
+    "record_id": "399577",
+    "signature": "SANTO_DOMINGO,110,R.2,N.16",
+    "status": "submission_pending",
     "next_range": [
       1,
       1
     ],
-    "total_images": null,
-    "next_commit": "5f1f3cda219a11e0c44cca406b1af08e2ed54206"
+    "total_images": null
   },
   "queue": [
-    "399576",
     "399577",
     "399578",
     "399580",
@@ -87,8 +85,8 @@
   ],
   "direct_cayman_found": false,
   "last_completed": {
-    "record_id": "399574",
-    "signature": "SANTO_DOMINGO,110,R.2,N.13",
+    "record_id": "399576",
+    "signature": "SANTO_DOMINGO,110,R.2,N.15",
     "total_images": 4,
     "retrieved": [
       1,
@@ -104,12 +102,12 @@
         4
       ]
     ],
-    "run_id": 47742088983,
-    "artifact_id": 16026691026,
+    "run_id": 47742639889,
+    "artifact_id": 16026098239,
     "zip_sha256_verified": true,
     "image_sha256_verified": true,
     "status": "deferred_opening_only",
-    "observation": "Local Havana Morro garrison shuttle; no direct Cayman on opening image."
+    "observation": "Local jurisdictional dispute; no direct Cayman on opening image."
   },
   "lease": {
     "owner": "manual",
