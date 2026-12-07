@@ -62,31 +62,23 @@
   "current": {
     "record_id": "399582",
     "signature": "SANTO_DOMINGO,110,R.2,N.21",
-    "status": "retrieval_requested",
-    "next_range": [
-      2,
-      4
-    ],
+    "status": "reviewed_complete",
     "total_images": 4,
     "next_commit": "3de45be608136ddef96acfbb5d4e13098359ab49",
     "reviewed": [
       1,
-      1
+      4
     ],
     "retrieved": [
       1,
-      1
+      4
     ],
-    "unexamined_ranges": [
-      [
-        2,
-        4
-      ]
-    ],
-    "priority_score": 38
+    "unexamined_ranges": [],
+    "priority_score": 38,
+    "last_run_id": 47841779496,
+    "last_artifact_id": 16067204980
   },
   "queue": [
-    "399582",
     "399581",
     "399572",
     "399575",
@@ -102,32 +94,32 @@
   ],
   "direct_cayman_found": false,
   "last_completed": {
-    "record_id": "399578",
-    "signature": "SANTO_DOMINGO,110,R.2,N.17",
+    "record_id": "399582",
+    "signature": "SANTO_DOMINGO,110,R.2,N.21",
     "status": "reviewed_complete",
-    "total_images": 28,
-    "next_commit": "ae9a616d878abf2a2228ba9d338f3202c62fed49",
+    "total_images": 4,
+    "next_commit": "3de45be608136ddef96acfbb5d4e13098359ab49",
     "reviewed": [
       1,
-      28
+      4
     ],
     "retrieved": [
       1,
-      28
+      4
     ],
     "unexamined_ranges": [],
-    "priority_score": 45,
-    "last_run_id": 47840388670,
-    "last_artifact_id": 16068348601,
-    "observation": "Havana military inventories and defense correspondence; six archive blank placeholders; no direct Cayman identified."
+    "priority_score": 38,
+    "last_run_id": 47841779496,
+    "last_artifact_id": 16067204980,
+    "observation": "Recruitment dispute concerning five men; one blank; no direct Cayman."
   },
   "opening_screening_followups": {},
   "progress_watchdog": {
-    "last_cycle_utc": "2026-12-07T14:25:32.388Z",
-    "last_cycle_id": "manual-399578-2026-12-07T14:22:24.814Z",
-    "last_cycle_new_screened": 27,
+    "last_cycle_utc": "2026-12-07T14:30:25.506Z",
+    "last_cycle_id": "manual-399582-2026-12-07T14:29:02.399Z",
+    "last_cycle_new_screened": 3,
     "consecutive_zero_review_cycles": 0,
-    "last_review_progress_utc": "2026-12-07T14:25:32.388Z",
+    "last_review_progress_utc": "2026-12-07T14:30:25.506Z",
     "last_blocker_stage": null,
     "last_blocker_summary": null,
     "last_alert_utc": null,
@@ -164,7 +156,6 @@
     "version": "V5",
     "updated_utc": "2026-12-07T14:02:46.148Z",
     "completion_queue": [
-      "399582",
       "399581",
       "399572",
       "399575",
@@ -186,11 +177,11 @@
     ],
     "source_register_commit": "850acd4e16bf7a8a7073b7d0bc0b773d377bc5ea",
     "note": "Adoption snapshot only; recompute live coverage each cycle. Current retrieval unchanged; historical deferrals retained in register.",
-    "known_completion_remaining": 136,
-    "mandatory_remaining": 63,
+    "known_completion_remaining": 133,
+    "mandatory_remaining": 60,
     "priority_remaining": 73,
     "large_reserve_remaining": 567,
-    "last_reconciled_utc": "2026-12-07T14:25:32.388Z"
+    "last_reconciled_utc": "2026-12-07T14:30:25.506Z"
   },
   "lease": {
     "owner": "manual",
