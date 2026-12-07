@@ -1718,9 +1718,81 @@
             "manifest_identity_range_verified": true
           },
           "reviewed_utc": "2026-12-07T15:33:28.722Z"
+        },
+        {
+          "key": "399586:2-5:16082626612:visual-screen",
+          "range": [
+            2,
+            5
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "Individual original JPEGs opened; docket rotated and identical blank placeholders viewed in composite. ZIP digest, manifest identity/range/count, and all individual hashes verified. Thematic visual paleography, not full diplomatic transcription.",
+          "blank_images": [
+            2,
+            3
+          ],
+          "legibility": "Main text legible; some names and marginal annotations uncertain.",
+          "note": "2–3 archive blank placeholders; 4 rotated council docket: December 1688 two registered Canary Islands vessels departed Havana; one arrived at Matanzas and other grounded on a cay. 5 governor's order dated 16 June 1689 to examine Pascual Ferrera (name probable), administrator and master of Nuestra Señora del Rosario, and investigate delay, storm and rescue.",
+          "provenance": {
+            "artifact_id": 16082626612,
+            "run_id": 47869259346,
+            "request_commit": "90d7e92794b15a8333372f93a6950e37814a757c",
+            "zip_sha256": "b35cb27e9560ffe525a88e2f51dbe89ed877a3eb1065c358b99910e1271881de",
+            "all_11_image_hashes_verified": true,
+            "manifest_identity_range_verified": true
+          },
+          "reviewed_utc": "2026-12-07T16:55:03.307Z"
+        },
+        {
+          "key": "399586:6-10:16082626612:visual-screen",
+          "range": [
+            6,
+            10
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "Individual original JPEGs opened; docket rotated and identical blank placeholders viewed in composite. ZIP digest, manifest identity/range/count, and all individual hashes verified. Thematic visual paleography, not full diplomatic transcription.",
+          "blank_images": [],
+          "legibility": "Main text legible; some names and marginal annotations uncertain.",
+          "note": "6–8 sworn declaration of master Pascual Ferrera dated 17 June 1689: waited for vessel of Captain Juan de Padilla; storm before leaving channel, Nuestra Señora del Rosario grounded and dismasted at Cayo Largo (image 7: baró en Cayo largo); governor dispatched craft, cargo and vessel salvaged. 8–9 original orders to Juan Romero and Luis Bernal to sail their balandras to rescue passengers and cargo; both dated Havana 29 December 1688. 9–10 notarial certifications dated September 1689. No explicit Cayman; geographical context of departure through channel toward Canary Islands and Matanzas makes Cayman identification unlikely; exact cay unresolved.",
+          "provenance": {
+            "artifact_id": 16082626612,
+            "run_id": 47869259346,
+            "request_commit": "90d7e92794b15a8333372f93a6950e37814a757c",
+            "zip_sha256": "b35cb27e9560ffe525a88e2f51dbe89ed877a3eb1065c358b99910e1271881de",
+            "all_11_image_hashes_verified": true,
+            "manifest_identity_range_verified": true
+          },
+          "reviewed_utc": "2026-12-07T16:55:03.307Z"
+        },
+        {
+          "key": "399586:11-12:16082626612:visual-screen",
+          "range": [
+            11,
+            12
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "Individual original JPEGs opened; docket rotated and identical blank placeholders viewed in composite. ZIP digest, manifest identity/range/count, and all individual hashes verified. Thematic visual paleography, not full diplomatic transcription.",
+          "blank_images": [
+            11,
+            12
+          ],
+          "legibility": "Main text legible; some names and marginal annotations uncertain.",
+          "note": "Archive-designated blank placeholders, identical hashes and actually viewed.",
+          "provenance": {
+            "artifact_id": 16082626612,
+            "run_id": 47869259346,
+            "request_commit": "90d7e92794b15a8333372f93a6950e37814a757c",
+            "zip_sha256": "b35cb27e9560ffe525a88e2f51dbe89ed877a3eb1065c358b99910e1271881de",
+            "all_11_image_hashes_verified": true,
+            "manifest_identity_range_verified": true
+          },
+          "reviewed_utc": "2026-12-07T16:55:03.307Z"
         }
       ],
-      "status": "completion_queued",
+      "status": "reviewed_complete",
       "catalogue_url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/399586",
       "retrieved_ranges": [
         {
@@ -1731,19 +1803,25 @@
           "artifact_id": 16071742655,
           "run_id": 47845476777,
           "hashes_verified": true
+        },
+        {
+          "range": [
+            2,
+            12
+          ],
+          "artifact_id": 16082626612,
+          "run_id": 47869259346,
+          "zip_sha256": "b35cb27e9560ffe525a88e2f51dbe89ed877a3eb1065c358b99910e1271881de",
+          "hashes_verified": true
         }
       ],
-      "unexamined_ranges": [
-        [
-          2,
-          12
-        ]
-      ],
+      "unexamined_ranges": [],
       "completion_policy": {
         "version": "V5",
         "class": "mandatory_complete",
         "reason": "Verified 12-image total; maritime incident and supporting testimony."
-      }
+      },
+      "completion_note": "12/12 images screened, four blank placeholders (2,3,11,12). Named vessel Nuestra Señora del Rosario, sworn deposition and salvage orders; no explicit Cayman."
     },
     "399587": {
       "signature": "SANTO_DOMINGO,110,R.2,N.26",
@@ -1811,21 +1889,65 @@
     "399588": {
       "signature": "SANTO_DOMINGO,110,R.2,N.27",
       "catalogue_date": "1689-09-16",
-      "identity_status": "catalogue_reported",
+      "identity_status": "verified_viewer",
       "priority": {
         "components": {
-          "chronology": 10,
-          "source_type": 5,
-          "geography": 5,
-          "entities": 0,
-          "enclosures": 0
+          "chronology": 20,
+          "source_type": 25,
+          "geography": 25,
+          "entities": 8,
+          "enclosures": 10
         },
-        "score": 20,
-        "basis": "Chronological proximity to reported early-1689 incidents; Cuban governors' correspondence. Actual subject and enclosures unknown."
+        "score": 88,
+        "basis": "Opening explicitly refers to declarations of people from Jamaica arriving southern Cuba, loss of Flemish vessel, and later judicial investigation; primary voyage/deposition potential, no direct Cayman yet."
       },
-      "total_images": null,
-      "screening": [],
-      "status": "queued"
+      "total_images": 180,
+      "screening": [
+        {
+          "key": "399588:1-1:16082671297:visual-screen",
+          "range": [
+            1,
+            1
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "Original JPEG opened; verified ZIP digest, manifest identity/range/total and actual individual image hash.",
+          "legibility": "Main text legible; some names and exact seizure context uncertain.",
+          "note": "Opening: Con carta de 20 de Febrero remití a V. Magd. las declaraciones de unos sujetos que de Xamayca llegaron a la costa del Sur de esta Isla, donde les avian quitado una Nao Flamenca, en que passavan a esse Reyno. Refers to Gregorio de Hoyos y Montoya (reading provisional) and family, visitor Nicolás de Larraz y Molinet (reading provisional), departure in royal squadron 21 April, later investigation of introduction of merchandise. Earlier declarations sent with 20 February letter may be separate record; seek voyage testimony in current enclosures and earlier correspondence. No explicit Cayman on opening.",
+          "provenance": {
+            "artifact_id": 16082671297,
+            "run_id": 47870414615,
+            "zip_sha256": "e293494011bb490d8b3506bfbbe580cab4db13cf07cf18d6a0ab24d976781d90",
+            "image_sha256": "6ba4975ff5b1b063eb149746b647ab10e16dc7248707c70a420c9099c8d059f0",
+            "manifest_identity_range_verified": true
+          },
+          "reviewed_utc": "2026-12-07T16:55:03.307Z"
+        }
+      ],
+      "status": "completion_queued",
+      "catalogue_url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/399588",
+      "retrieved_ranges": [
+        {
+          "range": [
+            1,
+            1
+          ],
+          "artifact_id": 16082671297,
+          "run_id": 47870414615,
+          "hashes_verified": true
+        }
+      ],
+      "unexamined_ranges": [
+        [
+          2,
+          180
+        ]
+      ],
+      "completion_policy": {
+        "version": "V5",
+        "class": "sequential_151_300",
+        "reason": "Verified total 180; high-priority Jamaica–southern Cuba voyage/deposition lead; advance ahead of lower-priority remainder under V5 documented exception."
+      }
     },
     "399589": {
       "signature": "SANTO_DOMINGO,110,R.2,N.28",
