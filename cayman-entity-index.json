@@ -31,6 +31,12 @@
           "locator": "catalogue scope and content",
           "role": "letter author",
           "basis": "prior catalogue retrieval"
+        },
+        {
+          "record_id": "399574",
+          "image": 1,
+          "role": "Governor of Havana, letter author",
+          "basis": "visual manuscript examination"
         }
       ]
     },
@@ -103,6 +109,12 @@
           "record_id": "399575",
           "locator": "catalogue creation place",
           "basis": "prior catalogue retrieval"
+        },
+        {
+          "record_id": "399574",
+          "image": 1,
+          "role": "Letter creation place",
+          "basis": "visual manuscript examination"
         }
       ]
     },
@@ -136,6 +148,22 @@
           "image": 20,
           "role": "Referenced in summary of military petition",
           "basis": "visual manuscript examination"
+        }
+      ]
+    },
+    {
+      "id": "place:castillo-del-morro-havana",
+      "type": "place",
+      "label": "Castillo del Morro, Havana",
+      "aliases": [
+        "Castillo del Morro"
+      ],
+      "mentions": [
+        {
+          "record_id": "399574",
+          "image": 1,
+          "basis": "visual manuscript examination",
+          "role": "Destination of local garrison shuttle boat"
         }
       ]
     }
