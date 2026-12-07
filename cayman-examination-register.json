@@ -1436,9 +1436,101 @@
             "manifest_identity_range_verified": true
           },
           "reviewed_utc": "2026-12-07T13:25:30.002Z"
+        },
+        {
+          "key": "399584:2-6:16078419090:visual-screen",
+          "range": [
+            2,
+            6
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "Opened legible paired original facsimiles covering every image, rotated image 4 separately and reopened image 7 individually; thematic paleographic screening, not complete transcription.",
+          "blank_images": [
+            3
+          ],
+          "legibility": "Main text legible; some personal names and marginal words provisional.",
+          "note": "2 signed conclusion of governor letter, Havana 16 September 1689; 3 blank placeholder; 4 rotated Council docket: Francisco Manuel de Roa intervened to prevent ordinary alcalde detaining French sailor for squadron of Nicolás de Gregorio; 5–6 governor's order and introduction to inquiry dated 17 September 1689.",
+          "provenance": {
+            "artifact_id": 16078419090,
+            "run_id": 47864787451,
+            "request_commit": "5d24db344e7dff2c132e209cb7539686a1da9196",
+            "zip_sha256": "90c1444f78864b34c8f0cb762d40c4a6d9921f21562190ebbf27eb8b1ccc4e75",
+            "all_22_image_hashes_verified": true,
+            "manifest_identity_range_verified": true
+          },
+          "reviewed_utc": "2026-12-07T16:27:33.551Z"
+        },
+        {
+          "key": "399584:7-11:16078419090:visual-screen",
+          "range": [
+            7,
+            11
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "Opened legible paired original facsimiles covering every image, rotated image 4 separately and reopened image 7 individually; thematic paleographic screening, not complete transcription.",
+          "blank_images": [],
+          "legibility": "Main text legible; some personal names and marginal words provisional.",
+          "note": "7–9 sworn examination of Joseph González (name reading probable), French by nationality, Roman Catholic, aged 30; says came from Santo Domingo aboard vessel associated with Ignacio Pérez Caro, escaped captivity (captor name/word uncertain), approximately eleven months earlier; worked for Gonzalo [surname uncertain], then Valeriano de Soto in tobacco milling; dispute concerning detention/release for naval recruitment. 10–11 testimony of Domingo Pérez de Silva y Abendaño, ordinary alcalde, confirms detention and intervention by lieutenant Roa.",
+          "provenance": {
+            "artifact_id": 16078419090,
+            "run_id": 47864787451,
+            "request_commit": "5d24db344e7dff2c132e209cb7539686a1da9196",
+            "zip_sha256": "90c1444f78864b34c8f0cb762d40c4a6d9921f21562190ebbf27eb8b1ccc4e75",
+            "all_22_image_hashes_verified": true,
+            "manifest_identity_range_verified": true
+          },
+          "reviewed_utc": "2026-12-07T16:27:33.551Z"
+        },
+        {
+          "key": "399584:12-17:16078419090:visual-screen",
+          "range": [
+            12,
+            17
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "Opened legible paired original facsimiles covering every image, rotated image 4 separately and reopened image 7 individually; thematic paleographic screening, not complete transcription.",
+          "blank_images": [],
+          "legibility": "Main text legible; some personal names and marginal words provisional.",
+          "note": "12–13 deposition of Alonso López de Avilés (reading probable); 14–16 deposition of Juan de Argote (name reading provisional); corroborating events of recruitment and release, and governor order 18 September 1689 to certify proceedings; 17 begins certification and cites squadron under Nicolás Gregorio.",
+          "provenance": {
+            "artifact_id": 16078419090,
+            "run_id": 47864787451,
+            "request_commit": "5d24db344e7dff2c132e209cb7539686a1da9196",
+            "zip_sha256": "90c1444f78864b34c8f0cb762d40c4a6d9921f21562190ebbf27eb8b1ccc4e75",
+            "all_22_image_hashes_verified": true,
+            "manifest_identity_range_verified": true
+          },
+          "reviewed_utc": "2026-12-07T16:27:33.551Z"
+        },
+        {
+          "key": "399584:18-23:16078419090:visual-screen",
+          "range": [
+            18,
+            23
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "Opened legible paired original facsimiles covering every image, rotated image 4 separately and reopened image 7 individually; thematic paleographic screening, not complete transcription.",
+          "blank_images": [
+            23
+          ],
+          "legibility": "Main text legible; some personal names and marginal words provisional.",
+          "note": "18 certification of recruitment inquiries in April; 19–20 official bando of 18 April 1689 orders sailors of wrecked ship at Morro and eligible foreigners to present themselves, penalties and Florida presidio; 20–22 publication and notarial certification in Havana dated September 1689; 23 blank placeholder.",
+          "provenance": {
+            "artifact_id": 16078419090,
+            "run_id": 47864787451,
+            "request_commit": "5d24db344e7dff2c132e209cb7539686a1da9196",
+            "zip_sha256": "90c1444f78864b34c8f0cb762d40c4a6d9921f21562190ebbf27eb8b1ccc4e75",
+            "all_22_image_hashes_verified": true,
+            "manifest_identity_range_verified": true
+          },
+          "reviewed_utc": "2026-12-07T16:27:33.551Z"
         }
       ],
-      "status": "completion_queued",
+      "status": "reviewed_complete",
       "catalogue_url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/399584",
       "retrieved_ranges": [
         {
@@ -1450,21 +1542,27 @@
           "run_id": 47816872334,
           "zip_sha256": "4838ca2794a97dfdcd7870231a4ef003a2911bde96964e68455195558c75a632",
           "hashes_verified": true
+        },
+        {
+          "range": [
+            2,
+            23
+          ],
+          "artifact_id": 16078419090,
+          "run_id": 47864787451,
+          "zip_sha256": "90c1444f78864b34c8f0cb762d40c4a6d9921f21562190ebbf27eb8b1ccc4e75",
+          "hashes_verified": true
         }
       ],
-      "unexamined_ranges": [
-        [
-          2,
-          23
-        ]
-      ],
+      "unexamined_ranges": [],
       "completion_policy": {
         "version": "V5",
         "class": "mandatory_complete",
         "reactivated_utc": "2026-12-07T14:02:46.148Z",
         "previous_status": "deferred_opening_only",
         "reason": "User-authorized completion policy; prior opening-only deferral is not final exclusion."
-      }
+      },
+      "completion_note": "All 23 images screened including two archive-designated blank placeholders (3,23). No explicit Cayman; firsthand examination of French witness on images 7–9."
     },
     "399585": {
       "signature": "SANTO_DOMINGO,110,R.2,N.24",
