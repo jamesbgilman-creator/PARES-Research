@@ -83,7 +83,7 @@ jobs:
                                       links=page.locator('a[href]').evaluate_all('xs=>xs.map(x=>({text:x.innerText,href:x.href,context:x.closest("tr")?.innerText||x.parentElement?.innerText||"",title:x.title})).filter(x=>/catalogo\\/(description|show)\\/[0-9]+/.test(x.href))')
                                       row['inventory_pages'].append({'page':pg,'url':page.url,'body':body[:90000],'links':links})
                                       page.screenshot(path=str(out/f'inventory_{i+1}_{pg}.png'),full_page=True)
-                                      next_link=page.locator('a[rel="next"], a[title="Siguiente"], a[aria-label="Siguiente"]').first
+                                      next_link=page.locator(f'a[title="Ir a página {pg+1}"]').first
                                       if not next_link.count() or not next_link.is_visible():
                                           break
                                       try:
