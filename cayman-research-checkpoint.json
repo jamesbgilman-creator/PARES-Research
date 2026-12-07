@@ -62,7 +62,7 @@
   "current": {
     "record_id": "399577",
     "signature": "SANTO_DOMINGO,110,R.2,N.16",
-    "status": "retrieved_review_pending",
+    "status": "reviewed_partial",
     "next_range": [
       122,
       271
@@ -71,7 +71,7 @@
     "next_commit": "5d9a32f7120dee691d0a221bef34af4d572275f6",
     "reviewed": [
       1,
-      157
+      201
     ],
     "retrieved": [
       1,
@@ -79,15 +79,11 @@
     ],
     "unexamined_ranges": [
       [
-        158,
+        202,
         688
       ]
     ],
     "priority_score": 61,
-    "next_review_range": [
-      158,
-      201
-    ],
     "last_run_id": 47910367254,
     "last_artifact_id": 16099259765,
     "partial_retrieval": {
@@ -141,17 +137,17 @@
     }
   },
   "progress_watchdog": {
-    "last_cycle_utc": "2026-12-07T20:29:20.563Z",
+    "last_cycle_utc": "2026-12-07T20:32:41.206Z",
     "last_cycle_id": "manual-399577-2026-12-07T20:26:14.813Z",
-    "last_cycle_new_screened": 36,
+    "last_cycle_new_screened": 80,
     "consecutive_zero_review_cycles": 0,
-    "last_review_progress_utc": "2026-12-07T20:29:20.563Z",
-    "last_blocker_stage": null,
-    "last_blocker_summary": null,
+    "last_review_progress_utc": "2026-12-07T20:32:41.206Z",
+    "last_blocker_stage": "partial_retrieval",
+    "last_blocker_summary": "PARES HTTP 502 at 202–221; recovered and reviewed all 80 images 122–201; 202–271 unattempted, retry only missing range.",
     "last_alert_utc": null,
     "stall_alerted": false,
     "last_cycle_reconciled_prior_turn": 0,
-    "last_cycle_actual_new_screened_this_turn": 36
+    "last_cycle_actual_new_screened_this_turn": 80
   },
   "deferred_manuscripts": {},
   "completion_policy": {
@@ -167,11 +163,11 @@
     "unknown_count_records": [],
     "source_register_commit": "850acd4e16bf7a8a7073b7d0bc0b773d377bc5ea",
     "note": "Adoption snapshot only; recompute live coverage each cycle. Current retrieval unchanged; historical deferrals retained in register.",
-    "known_completion_remaining": 531,
+    "known_completion_remaining": 487,
     "mandatory_remaining": 0,
     "priority_remaining": 0,
     "large_reserve_remaining": 0,
-    "last_reconciled_utc": "2026-12-07T20:29:20.563Z",
+    "last_reconciled_utc": "2026-12-07T20:32:41.206Z",
     "additional_completion_records": {
       "399586": {
         "new_outstanding_at_screening": 11
@@ -196,7 +192,7 @@
       ],
       "completed_utc": "2026-12-07T19:05:00.315Z"
     },
-    "large_completion_remaining": 531,
+    "large_completion_remaining": 487,
     "full_backlog_required": true,
     "full_backlog_adoption_utc": "2026-12-07T19:31:41.800Z",
     "full_backlog_remaining_at_adoption": 716
