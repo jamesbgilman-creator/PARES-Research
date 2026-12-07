@@ -266,13 +266,13 @@
       "priority": {
         "components": {
           "chronology": 20,
-          "source_type": 10,
+          "source_type": 5,
           "geography": 10,
           "entities": 0,
           "enclosures": 10
         },
-        "score": 50,
-        "basis": "Opening letter recommends Antonio Montaña of Torre de la Chorrera; supporting memorial and certificates reported."
+        "score": 45,
+        "basis": "Service and pay records and military petition; thematic screening completed, no direct Cayman reference identified."
       },
       "total_images": 20,
       "screening": [
@@ -285,14 +285,50 @@
           "direct_cayman": "none_reported",
           "method": "historical checkpoint import; not independently revalidated in this setup",
           "note": "Opening letter recommends Antonio Montaña of Torre de la Chorrera; supporting memorial and certificates reported."
+        },
+        {
+          "key": "399579:2-20:16023504062:visual-screen",
+          "range": [
+            1,
+            20
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "visual thematic screening of all numbered images; original opening, individual service certificate, separate petition and rotated docket annotations inspected; not complete diplomatic transcription",
+          "blank_images": [
+            2,
+            4,
+            7,
+            8,
+            9,
+            10,
+            11,
+            15
+          ],
+          "legibility": "Some ink bleed-through and edge damage; no complete line-by-line transcription.",
+          "note": "Opening and enclosures concern Antonio Montaña's military service, pay arrears and royal disposition; images 17–20 concern a separate Havana petition for reserved military posts for inhabitants' sons, mentioning Armada de Barlovento. No direct Cayman reference identified.",
+          "provenance": {
+            "opening_artifact": 16023559233,
+            "artifact_id": 16023504062,
+            "run_id": 47736621118,
+            "zip_sha256": "c66ed47c0eb3b426fb6c0d359afe8a7fdc280935135f82d37f8faa891fd0e87b",
+            "batch_image_hashes_verified": true
+          },
+          "reviewed_utc": "2026-12-07T03:23:01.922Z"
         }
       ],
-      "status": "active",
-      "unexamined_ranges": [
-        [
-          2,
-          20
-        ]
+      "status": "reviewed_complete",
+      "unexamined_ranges": [],
+      "retrieved_ranges": [
+        {
+          "range": [
+            2,
+            20
+          ],
+          "artifact_id": 16023504062,
+          "run_id": 47736621118,
+          "hashes_verified": true
+        }
       ]
     },
     "399580": {
