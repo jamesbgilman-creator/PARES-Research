@@ -1278,6 +1278,56 @@
             "manifest_identity_range_verified": true
           },
           "reviewed_utc": "2026-12-07T20:57:51.979Z"
+        },
+        {
+          "key": "399577:272-282:16104121202:visual-screen",
+          "range": [
+            272,
+            282
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "Actual original paired facsimiles opened 272–295, rotated 294–295; verified ZIP digest, manifest identity/range/count, all 60 original hashes and image decodability. Thematic visual screening, not full transcription.",
+          "blank_images": [
+            272,
+            273,
+            274,
+            278,
+            282
+          ],
+          "legibility": "Generally readable; some inner-margin clipping, names and toponyms provisional.",
+          "note": "275–277 Diego Juan petition and house detention order, 3 February 1687; 279–281 Antonio de la Cruz petition regarding ill enslaved Manuel, followed by Manuel's sworn declaration, Canary Islands voyage with Lorenzo Lindo, arrival Baracoa, transfer by launch and overland via estate of Juan de la Guerra; landing port unnamed by witness.",
+          "provenance": {
+            "artifact_id": 16104121202,
+            "run_id": 47917478518,
+            "request_commit": "8b8657b8919aaaded4da42e64284daefdc700855",
+            "zip_sha256": "ac90d1d74d49e31f8c1b78fcb150f2a19ec073a18f218c3b8a0a04c63646f1ce",
+            "all_60_image_hashes_verified": true,
+            "manifest_identity_range_verified": true
+          },
+          "reviewed_utc": "2026-12-07T21:16:47.942Z"
+        },
+        {
+          "key": "399577:283-295:16104121202:visual-screen",
+          "range": [
+            283,
+            295
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "Actual original paired facsimiles opened 272–295, rotated 294–295; verified ZIP digest, manifest identity/range/count, all 60 original hashes and image decodability. Thematic visual screening, not full transcription.",
+          "blank_images": [],
+          "legibility": "Generally readable; some inner-margin clipping, names and toponyms provisional.",
+          "note": "283–288 orders and sworn declaration of Domingo Fernández, native of the Canary Islands, 4 February 1687; identifies Boca de Jaruco (reading probable), described as ten leagues to windward of Havana, clandestine arrival by small craft, transfer via estancia and Casablanca, mentions launch and two canoes believed to belong to fishermen at river mouth. 289–295 orders on subsistence, petitions, surety and release, Felipe Bambelle and Antonio de la Cruz. 294–295 upside down in source, rotated for review. No explicit Cayman.",
+          "provenance": {
+            "artifact_id": 16104121202,
+            "run_id": 47917478518,
+            "request_commit": "8b8657b8919aaaded4da42e64284daefdc700855",
+            "zip_sha256": "ac90d1d74d49e31f8c1b78fcb150f2a19ec073a18f218c3b8a0a04c63646f1ce",
+            "all_60_image_hashes_verified": true,
+            "manifest_identity_range_verified": true
+          },
+          "reviewed_utc": "2026-12-07T21:16:47.942Z"
         }
       ],
       "status": "active_partial",
@@ -1361,11 +1411,21 @@
           "run_id": 47916268260,
           "zip_sha256": "50de4a549e02dade759dab447a3a25e2f8534a5c124d3ce400963180b6878dfe",
           "hashes_verified": true
+        },
+        {
+          "range": [
+            272,
+            331
+          ],
+          "artifact_id": 16104121202,
+          "run_id": 47917478518,
+          "zip_sha256": "ac90d1d74d49e31f8c1b78fcb150f2a19ec073a18f218c3b8a0a04c63646f1ce",
+          "hashes_verified": true
         }
       ],
       "unexamined_ranges": [
         [
-          272,
+          296,
           688
         ]
       ],
