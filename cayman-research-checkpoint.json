@@ -1,0 +1,95 @@
+{
+  "state": "ACTIVE",
+  "catalogue_coverage": {
+    "108": [
+      62,
+      65
+    ],
+    "109": [
+      25,
+      82
+    ],
+    "110": [
+      73,
+      73
+    ]
+  },
+  "prior_reported_screening": {
+    "399568": {
+      "reviewed": [
+        1,
+        1
+      ],
+      "deferred": true
+    },
+    "399571": {
+      "reviewed": [
+        1,
+        1
+      ],
+      "deferred": true
+    },
+    "399572": {
+      "reviewed": [
+        1,
+        1
+      ],
+      "deferred": true
+    },
+    "399573": {
+      "reviewed": [
+        1,
+        44
+      ],
+      "direct_cayman": false
+    },
+    "399575": {
+      "reviewed": [
+        1,
+        1
+      ],
+      "deferred": true
+    }
+  },
+  "current": {
+    "record_id": "399579",
+    "signature": "SANTO_DOMINGO,110,R.2,N.18",
+    "total_images": 20,
+    "retrieved": [
+      1,
+      1
+    ],
+    "reviewed": [
+      1,
+      1
+    ],
+    "run_id": 47736280590,
+    "artifact_id": 16023559233,
+    "commit": "19568b8875bce799a869cceac986387c5e5ce429",
+    "zip_sha256_verified": true,
+    "image_sha256_verified": true,
+    "observation": "17 May 1689 Havana letter recommends Antonio Montaña, lieutenant governor of Torre de la Chorrera, referencing accompanying service memorial and certificates. No direct Cayman reference on opening image; enclosures may describe maritime service.",
+    "next_range": [
+      2,
+      20
+    ],
+    "next_commit": "a5ca9791577b9274f3dc61c533311cafae31964c"
+  },
+  "queue": [
+    "399574",
+    "399576",
+    "399577",
+    "399578",
+    "399580",
+    "399581",
+    "399582",
+    "399583",
+    "399584",
+    "399585",
+    "399586",
+    "399587",
+    "399588",
+    "399589"
+  ],
+  "direct_cayman_found": false
+}
