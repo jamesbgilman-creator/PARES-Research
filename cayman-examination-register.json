@@ -418,9 +418,37 @@
             "image_sha256": "b10169e6daf83e789a9ebb413c7aa5917ed5094f5534ca3e0afd11843309b336"
           },
           "reviewed_utc": "2026-12-07T03:41:06.270Z"
+        },
+        {
+          "key": "399576:2-4:16076803631:visual-screen",
+          "range": [
+            2,
+            4
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "Opened each original JPEG individually; rotated image 4 by 90 degrees; verified actual ZIP SHA256, manifest record/signature/range/total and all three image hashes in current runtime.",
+          "blank_images": [
+            3
+          ],
+          "legibility": "Main text readable; dense overlapping council annotations and some abbreviations uncertain.",
+          "note": "2: conclusion of governor Diego Antonio de Viana Hinojosa's letter, Havana 18 April 1689, defending his judicial authority and administration; mentions preventing fraud, military discipline, construction of the wall and enclosure of the shore, royal treasury savings and opposition by Francisco Manuel. 3: archive-designated blank placeholder. 4: council docket explicitly names lieutenant Don Francisco Manuel de Roa, his claim to superior authority and family connections by marriage; referral to fiscal and later annotations concerning disputes. No explicit Cayman reference identified. Thematic paleographic screening, not complete diplomatic transcription.",
+          "provenance": {
+            "artifact_id": 16076803631,
+            "run_id": 47860406487,
+            "request_commit": "9f7019946bf4108394b90b12ab803533cb0d16b5",
+            "zip_sha256": "1d583a1a327d51c94e2d40660e27d360e20cc589425bb8a5065a8f57f67e0bde",
+            "image_sha256": {
+              "2": "02f999cc754505ae0b057d3df9a15101b94f15e5f5266b09509a62e2bdbc4911",
+              "3": "4ec5417960c1a5bc6b1040b93402400a6b9535229e0a20f74704a33cfa7d3b2f",
+              "4": "3166e2dee1398db65b9d5a7d573389a374acd36422aeb0fbc158992d3f208f1f"
+            },
+            "manifest_identity_range_verified": true
+          },
+          "reviewed_utc": "2026-12-07T16:06:37.501Z"
         }
       ],
-      "status": "completion_queued",
+      "status": "reviewed_complete",
       "catalogue_url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/399576",
       "retrieved_ranges": [
         {
@@ -431,21 +459,28 @@
           "artifact_id": 16026098239,
           "run_id": 47742639889,
           "hashes_verified": true
+        },
+        {
+          "range": [
+            2,
+            4
+          ],
+          "artifact_id": 16076803631,
+          "run_id": 47860406487,
+          "hashes_verified": true,
+          "zip_sha256": "1d583a1a327d51c94e2d40660e27d360e20cc589425bb8a5065a8f57f67e0bde"
         }
       ],
-      "unexamined_ranges": [
-        [
-          2,
-          4
-        ]
-      ],
+      "unexamined_ranges": [],
       "completion_policy": {
         "version": "V5",
         "class": "mandatory_complete",
         "reactivated_utc": "2026-12-07T14:02:46.148Z",
         "previous_status": "deferred_opening_only",
         "reason": "User-authorized completion policy; prior opening-only deferral is not final exclusion."
-      }
+      },
+      "completion_note": "All four images screened, including one archive-designated blank. No direct Cayman identified.",
+      "completion_class": "mandatory_1_50"
     },
     "399577": {
       "signature": "SANTO_DOMINGO,110,R.2,N.16",
