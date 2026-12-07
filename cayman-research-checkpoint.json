@@ -217,5 +217,10 @@
       "resumed_utc": "2026-12-07T17:21:37.562Z",
       "authorization": "Continue search"
     }
-  ]
+  ],
+  "lease": {
+    "owner": "manual",
+    "cycle_id": "manual-399588-2026-12-07T17:29:55.784Z",
+    "expires_utc": "2026-12-07T17:44:55.784Z"
+  }
 }
