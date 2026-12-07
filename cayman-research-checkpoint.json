@@ -64,14 +64,14 @@
     "signature": "SANTO_DOMINGO,110,R.2,N.16",
     "status": "retrieved_review_pending",
     "next_range": [
-      94,
+      106,
       121
     ],
     "total_images": 688,
     "next_commit": "1be8aca8d60fb9ecec928984b64c6553e96acea5",
     "reviewed": [
       1,
-      93
+      105
     ],
     "retrieved": [
       1,
@@ -79,7 +79,7 @@
     ],
     "unexamined_ranges": [
       [
-        94,
+        106,
         688
       ]
     ],
@@ -87,7 +87,7 @@
     "last_artifact_id": 16028521286,
     "priority_score": 70,
     "next_review_range": [
-      94,
+      106,
       121
     ]
   },
