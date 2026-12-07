@@ -853,13 +853,13 @@
       "priority": {
         "components": {
           "chronology": 20,
-          "source_type": 23,
+          "source_type": 18,
           "geography": 25,
-          "entities": 0,
-          "enclosures": 0
+          "entities": 10,
+          "enclosures": 10
         },
-        "score": 68,
-        "basis": "Governor reports notice from justice of Trinidad: vessel from Cuba entered port; locally maintained piragua de guerra, search of vessel and goods, dispute involving privateering captain. Investigation ordered; Diego de Peñalver Angulo provisionally read as appointed official. Judicial context and southern Cuban geography justify follow-up; witness enclosures not independently established on opening. No direct Cayman on image 1. No separate supporting testimony has yet been identified; enclosure score zero."
+        "score": 83,
+        "basis": "Completed governor letters, commission and related official correspondence; named privateering captain and vessel in Trinidad incident (identity comparison pending). Related letters referred to; seek separate underlying investigation."
       },
       "total_images": 36,
       "screening": [
@@ -882,9 +882,36 @@
             "manifest_identity_range_verified": true
           },
           "reviewed_utc": "2026-12-07T13:25:30.002Z"
+        },
+        {
+          "key": "399583:2-36:16065173964:visual-screen",
+          "range": [
+            2,
+            36
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "Visual thematic examination of 35 original images via readable paired views, rotated dockets 4,32,36. ZIP digest and all 35 manifest image SHA256 hashes independently verified; not full diplomatic transcription.",
+          "blank_images": [
+            3,
+            6,
+            7,
+            8,
+            35
+          ],
+          "legibility": "Generally readable, some marginal text and names uncertain; blank PARES placeholders verified visually.",
+          "note": "2 conclusion of governor letter dated 16 Sep 1689; 4 docket summarizes Trinidad port incident and seizure; 5 departure certification of Diego de Peñalver Angulo (July 1689). 9–16 royal treasury inspection authority, royal decree dated 5 June 1687. 17 explicitly names Juan Nicolás (source spelling provisional; compare Juan Nicolao without assuming identity), captain of galeota de corso named El Cachimbo, as having seized a vessel arriving from Ciudad de Cuba on the Trinidad coast; Antonio/Andrés Francisco (given name uncertain), lieutenant of that galeota, reported from Sancti Spíritus the alcalde's proceedings. 18–28 commission to Peñalver Angulo, issued 18 July 1689, for general visitation and anti-smuggling investigation, including ports and inland settlements. 29–32 letter of Peñalver dated 25 July 1689, mentions Spanish frigate from Cuba, Juan Nicolás's galeota, a letter from Andrés Francisco (reading probable), goods from Castile and Campeche, dispute over search of vessel; departure and commission, not underlying eyewitness depositions. 33–36 later accounting and visit results, March 1690; administrative docket. No direct Cayman reference identified; strong named maritime lead, seek separate underlying judicial proceedings and letters. No confirmed identity with earlier research target without independent comparison.",
+          "provenance": {
+            "artifact_id": 16065173964,
+            "run_id": 47833603871,
+            "request_commit": "d19ab8a586f5e68015aa59c23af61844ee63ae32",
+            "zip_sha256": "98bfe4f27b34c43d726ee0f4a736690dd3c9d7bb04f0f780fdf551313749ebac",
+            "all_35_image_hashes_verified": true
+          },
+          "reviewed_utc": "2026-12-07T13:53:11.648Z"
         }
       ],
-      "status": "opening_screened_followup",
+      "status": "reviewed_complete",
       "catalogue_url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/399583",
       "retrieved_ranges": [
         {
@@ -896,14 +923,19 @@
           "run_id": 47807388113,
           "zip_sha256": "5a34de1a0fd560ee1790fb943f0ee56c8cf5d6ae5f6ade34df78832d7fdd3bf8",
           "hashes_verified": true
+        },
+        {
+          "range": [
+            2,
+            36
+          ],
+          "artifact_id": 16065173964,
+          "run_id": 47833603871,
+          "zip_sha256": "98bfe4f27b34c43d726ee0f4a736690dd3c9d7bb04f0f780fdf551313749ebac",
+          "hashes_verified": true
         }
       ],
-      "unexamined_ranges": [
-        [
-          2,
-          36
-        ]
-      ]
+      "unexamined_ranges": []
     },
     "399584": {
       "signature": "SANTO_DOMINGO,110,R.2,N.23",
