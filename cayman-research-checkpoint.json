@@ -62,34 +62,37 @@
   "current": {
     "record_id": "399577",
     "signature": "SANTO_DOMINGO,110,R.2,N.16",
-    "status": "retrieval_requested",
+    "status": "retrieved_review_pending",
     "next_range": [
-      2,
+      16,
       41
     ],
     "total_images": 688,
     "next_commit": "0d6ca104f126f5aff5c9b13a45fbd38bd641325f",
     "reviewed": [
       1,
-      1
+      15
     ],
     "retrieved": [
       1,
-      1
+      41
     ],
     "unexamined_ranges": [
       [
-        2,
+        16,
         688
       ]
     ],
-    "last_run_id": 47744114287,
-    "last_artifact_id": 16027356856,
-    "priority_score": 70
+    "last_run_id": 47744454974,
+    "last_artifact_id": 16026629360,
+    "priority_score": 70,
+    "next_review_range": [
+      16,
+      41
+    ]
   },
   "queue": [
     "399577",
-    "399578",
     "399580",
     "399581",
     "399582",
@@ -103,9 +106,9 @@
   ],
   "direct_cayman_found": false,
   "last_completed": {
-    "record_id": "399576",
-    "signature": "SANTO_DOMINGO,110,R.2,N.15",
-    "total_images": 4,
+    "record_id": "399578",
+    "signature": "SANTO_DOMINGO,110,R.2,N.17",
+    "total_images": 28,
     "retrieved": [
       1,
       1
@@ -117,19 +120,14 @@
     "unexamined_ranges": [
       [
         2,
-        4
+        28
       ]
     ],
-    "run_id": 47742639889,
-    "artifact_id": 16026098239,
+    "run_id": 47744523193,
+    "artifact_id": 16026379422,
     "zip_sha256_verified": true,
     "image_sha256_verified": true,
     "status": "deferred_opening_only",
-    "observation": "Local jurisdictional dispute; no direct Cayman on opening image."
-  },
-  "lease": {
-    "owner": "manual",
-    "cycle_id": "manual-399577-batch-20261207T0347Z",
-    "expires_utc": "2026-12-07T04:02:14.406Z"
+    "observation": "Local Havana military supplies and fortifications; no direct Cayman on opening image."
   }
 }
