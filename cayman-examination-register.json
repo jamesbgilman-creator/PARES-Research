@@ -1866,9 +1866,33 @@
             "manifest_identity_range_verified": true
           },
           "reviewed_utc": "2026-12-07T15:52:21.143Z"
+        },
+        {
+          "key": "399587:2-4:16096120093:visual-screen",
+          "range": [
+            2,
+            4
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "Original image 2 and archive blank 3 opened individually; image 4 rotated 90 degrees and read; verified ZIP, manifest and all 3 individual hashes.",
+          "blank_images": [
+            3
+          ],
+          "legibility": "Main text legible; abbreviated Council annotations partly uncertain.",
+          "note": "2 signed conclusion of governor Diego Antonio de Viana Hinojosa, Havana 16 September 1689, mentions sending three artillery pieces with mountings for reinforcement. 3 archive blank. 4 Council docket confirms Admiral Ignacio Pérez Caro left six iron artillery pieces for Campeche, one previously sent and five to be sent by Armada de Barlovento; artillery recovered from wrecked galleon of Captain Francisco Blanco retained for royal defenses. Additional three pieces and mounts to Campeche due to threat of enemies. No explicit Cayman. Council annotation 16 July 1690 (reading probable).",
+          "provenance": {
+            "artifact_id": 16096120093,
+            "run_id": 47898277558,
+            "request_commit": "98cdf758fbc82b4aeed12c87c373ec686c14009e",
+            "zip_sha256": "cc1a78de8748c8d08e66dfe864077397ca06997e0d47aec266b95cae4e7dd7b1",
+            "all_3_image_hashes_verified": true,
+            "manifest_identity_range_verified": true
+          },
+          "reviewed_utc": "2026-12-07T19:46:35.674Z"
         }
       ],
-      "status": "completion_queued",
+      "status": "reviewed_complete",
       "catalogue_url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/399587",
       "retrieved_ranges": [
         {
@@ -1879,19 +1903,25 @@
           "artifact_id": 16078136015,
           "run_id": 47858360601,
           "hashes_verified": true
+        },
+        {
+          "range": [
+            2,
+            4
+          ],
+          "artifact_id": 16096120093,
+          "run_id": 47898277558,
+          "zip_sha256": "cc1a78de8748c8d08e66dfe864077397ca06997e0d47aec266b95cae4e7dd7b1",
+          "hashes_verified": true
         }
       ],
-      "unexamined_ranges": [
-        [
-          2,
-          4
-        ]
-      ],
+      "unexamined_ranges": [],
       "completion_policy": {
         "version": "V5",
         "class": "mandatory_complete",
         "reason": "Verified four images."
-      }
+      },
+      "completion_note": "All 4 images screened; 1 blank; artillery and maritime defense, no explicit Cayman."
     },
     "399588": {
       "signature": "SANTO_DOMINGO,110,R.2,N.27",
