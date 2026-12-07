@@ -2248,6 +2248,30 @@
             "manifest_identity_range_verified": true
           },
           "reviewed_utc": "2026-12-07T17:24:50.592Z"
+        },
+        {
+          "key": "399588:82-91:16085634387:visual-screen",
+          "range": [
+            82,
+            91
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "Actually opened original paired images 82–91 at readable resolution; thematic paleography.",
+          "blank_images": [
+            84
+          ],
+          "legibility": "Main text legible, some abbreviations uncertain.",
+          "note": "82–83 petitions and court orders/notifications June 1689; 84 blank; 85–86 Andrés Cupido petition and refusal; 87–89 fiscal Juan Díaz de León submissions on Jamaica goods and witness ratifications; 90–91 Francisca Sánchez de las Alas declaration and Joseph de Sierra ratification. No direct Cayman identified.",
+          "provenance": {
+            "artifact_id": 16085634387,
+            "run_id": 47878504511,
+            "request_commit": "3be8c9df514f0a438762508b8500c3ead2b2b86c",
+            "zip_sha256": "44ccd07ca1ccce270d8876fe69f9a7bd58068894040cac706904db297bad6b8c",
+            "all_40_image_hashes_verified": true,
+            "manifest_identity_range_verified": true
+          },
+          "reviewed_utc": "2026-12-07T18:33:50.088Z"
         }
       ],
       "status": "active_partial",
@@ -2281,11 +2305,21 @@
           "run_id": 47873674700,
           "zip_sha256": "debd823c08d43df2882a6b94ba8c9a8c159db56cb9c5791238d103743cd120b9",
           "hashes_verified": true
+        },
+        {
+          "range": [
+            82,
+            121
+          ],
+          "artifact_id": 16085634387,
+          "run_id": 47878504511,
+          "zip_sha256": "44ccd07ca1ccce270d8876fe69f9a7bd58068894040cac706904db297bad6b8c",
+          "hashes_verified": true
         }
       ],
       "unexamined_ranges": [
         [
-          82,
+          92,
           180
         ]
       ],
