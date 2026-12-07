@@ -217,8 +217,8 @@
     "resume_condition": "All four existing backlog manuscripts fully screened, including 399577 images 122–688. Report completion and obtain explicit user authorization before restoring scheduled prefetch or adding new targets.",
     "previous_schedule": "7,17,27,37,47,57 * * * *",
     "full_backlog_required": true,
-    "preferred_batch_size": 60,
-    "preferred_batch_reason": "Repeated HTTP 502 interruptions during longer requests; use smaller backlog batches, recover partial artifacts, retry only missing images."
+    "preferred_batch_size": 120,
+    "preferred_batch_reason": "User requested larger batches; target 120 within 150 maximum, recover partial artifacts and retry only missing images."
   },
   "historical_deferrals": {
     "399577": {
