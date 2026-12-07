@@ -202,5 +202,10 @@
     ],
     "source_register_commit": "850acd4e16bf7a8a7073b7d0bc0b773d377bc5ea",
     "note": "Adoption snapshot only; recompute live coverage each cycle. Current retrieval unchanged; historical deferrals retained in register."
+  },
+  "lease": {
+    "owner": "manual",
+    "cycle_id": "manual-v5-backlog-2026-12-07T14:06:47.990Z",
+    "expires_utc": "2026-12-07T14:21:47.990Z"
   }
 }
