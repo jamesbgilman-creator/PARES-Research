@@ -1609,6 +1609,30 @@
             "manifest_identity_range_verified": true
           },
           "reviewed_utc": "2026-12-07T23:57:06.571Z"
+        },
+        {
+          "key": "399577:454-473:16115946450:visual-screen",
+          "range": [
+            454,
+            473
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "Actually opened ten paired original facsimile views 454–473; verified ZIP and original image hashes earlier in this cycle.",
+          "blank_images": [
+            462
+          ],
+          "legibility": "Generally readable, some names and abbreviations provisional; thematic screening, not diplomatic transcription.",
+          "note": "454–461 July 1687 ratifications of previous testimony, including Pedro de la Cruz, Joseph Milán, Miguel, Domingo Álvarez, Andrés Álvarez, Antonio, Isabel, Isidro de Mayorga, Manuel and two witnesses named Francisco (some readings provisional). 463–464 defense interrogatory for Pedro and Lorenzo Rodríguez Lindo about vessel arrival at Havana May 1686, division of responsibility between owner and master, and purchases. 465–473 sworn defense witnesses July 1687, including Antonio and Alonso (surnames provisional), Luis de Armas and Antonio Matheo (reading provisional). Discuss vessel from La Orotava/Canary Islands, age/condition of ship, cargo management, and local sale of Florencia and others; contested defense evidence, not new Cayman voyage account. No explicit Cayman.",
+          "provenance": {
+            "artifact_id": 16115946450,
+            "run_id": 47944316688,
+            "request_commit": "27ef651260314861efd68d509616b60f4478a6ee",
+            "zip_sha256": "383a39fddf5843028fae5c499c4dbcf8589560092674242f320aa78e80eb9ffa",
+            "all_150_image_hashes_verified": true,
+            "manifest_identity_range_verified": true
+          },
+          "reviewed_utc": "2026-12-07T23:58:44.581Z"
         }
       ],
       "status": "active_partial",
@@ -1726,7 +1750,7 @@
       ],
       "unexamined_ranges": [
         [
-          454,
+          474,
           688
         ]
       ],
