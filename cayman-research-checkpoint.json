@@ -1,5 +1,5 @@
 {
-  "state": "ACTIVE",
+  "state": "PAUSED",
   "catalogue_coverage": {
     "108": [
       62,
@@ -195,5 +195,11 @@
         "399568"
       ]
     }
+  },
+  "pause": {
+    "reason": "Explicit user instruction: pause everything for focused investigation of Batabanó geographical finding in PARES 399588.",
+    "paused_utc": "2026-12-07T17:15:59.357Z",
+    "resume_requires_explicit_user_instruction": true,
+    "previous_state": "ACTIVE"
   }
 }
