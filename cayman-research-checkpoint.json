@@ -62,28 +62,26 @@
   "current": {
     "record_id": "399588",
     "signature": "SANTO_DOMINGO,110,R.2,N.27",
-    "status": "retrieval_requested",
-    "next_range": [
-      2,
-      41
-    ],
+    "status": "reviewed_partial",
     "total_images": 180,
     "next_commit": "75c867f93490a6ef0bddd060817c9f9c967b3a19",
     "reviewed": [
       1,
-      1
+      41
     ],
     "retrieved": [
       1,
-      1
+      41
     ],
     "unexamined_ranges": [
       [
-        2,
+        42,
         180
       ]
     ],
-    "priority_score": 88
+    "priority_score": 88,
+    "last_run_id": 47872409018,
+    "last_artifact_id": 16082717993
   },
   "queue": [
     "399588",
@@ -114,11 +112,11 @@
   },
   "opening_screening_followups": {},
   "progress_watchdog": {
-    "last_cycle_utc": "2026-12-07T16:55:03.307Z",
-    "last_cycle_id": "manual-399586-2026-12-07T16:52:23.097Z",
-    "last_cycle_new_screened": 12,
+    "last_cycle_utc": "2026-12-07T17:01:18.361Z",
+    "last_cycle_id": "manual-399588-2026-12-07T16:57:58.026Z",
+    "last_cycle_new_screened": 40,
     "consecutive_zero_review_cycles": 0,
-    "last_review_progress_utc": "2026-12-07T16:55:03.307Z",
+    "last_review_progress_utc": "2026-12-07T17:01:18.361Z",
     "last_blocker_stage": null,
     "last_blocker_summary": null,
     "last_alert_utc": null,
@@ -168,11 +166,11 @@
     ],
     "source_register_commit": "850acd4e16bf7a8a7073b7d0bc0b773d377bc5ea",
     "note": "Adoption snapshot only; recompute live coverage each cycle. Current retrieval unchanged; historical deferrals retained in register.",
-    "known_completion_remaining": 255,
+    "known_completion_remaining": 215,
     "mandatory_remaining": 3,
     "priority_remaining": 73,
     "large_reserve_remaining": 567,
-    "last_reconciled_utc": "2026-12-07T16:55:03.307Z",
+    "last_reconciled_utc": "2026-12-07T17:01:18.361Z",
     "additional_completion_records": {
       "399586": {
         "new_outstanding_at_screening": 11
@@ -184,7 +182,7 @@
         "new_outstanding_at_screening": 179
       }
     },
-    "sequential_remaining": 179,
+    "sequential_remaining": 139,
     "priority_interrupt": {
       "record_id": "399588",
       "reason": "Explicit Jamaica to south Cuba declarations and Flemish vessel seizure; score 88; stronger lead than remaining completion records.",
