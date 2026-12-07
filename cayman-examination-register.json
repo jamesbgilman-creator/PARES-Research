@@ -331,22 +331,57 @@
           "direct_cayman": "none_reported",
           "method": "historical checkpoint import; not independently revalidated in this setup",
           "note": "Ecclesiastical administration; opening only."
+        },
+        {
+          "key": "399575:2-4:16078506495:visual-screen",
+          "range": [
+            2,
+            4
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "blank_images": [
+            2,
+            3
+          ],
+          "method": "Opened each original JPEG; rotated image 4 for reading; ZIP and all image hashes matched manifest and artifact digest.",
+          "legibility": "Main docket legible; dense marginal annotations partly uncertain.",
+          "note": "Images 2 and 3 archive blank placeholders. Image 4 concerns royal patronage over churches, appointment of persons entrusted with Holy Thursday keys, and opposition by convent of Santo Domingo; Havana governor Diego Antonio de Viana, April 18 1689. No explicit Cayman.",
+          "provenance": {
+            "artifact_id": 16078506495,
+            "run_id": 47859437680,
+            "zip_sha256": "2fbf27c991620272e7dd00969cd541ce7398fb00755b8ad456a4cdef4498bd50",
+            "manifest_identity_range_verified": true,
+            "image_sha256": {
+              "2": "4ec5417960c1a5bc6b1040b93402400a6b9535229e0a20f74704a33cfa7d3b2f",
+              "3": "4ec5417960c1a5bc6b1040b93402400a6b9535229e0a20f74704a33cfa7d3b2f",
+              "4": "ddcdacf7bda6ab5977d8542f01ae2ff510255951a93e52092a902a6883d00c65"
+            }
+          },
+          "reviewed_utc": "2026-12-07T15:57:14.748Z"
         }
       ],
-      "status": "completion_queued",
-      "unexamined_ranges": [
-        [
-          2,
-          4
-        ]
-      ],
+      "status": "reviewed_complete",
+      "unexamined_ranges": [],
       "completion_policy": {
         "version": "V5",
         "class": "mandatory_complete",
         "reactivated_utc": "2026-12-07T14:02:46.148Z",
         "previous_status": "deferred_opening_only",
         "reason": "User-authorized completion policy; prior opening-only deferral is not final exclusion."
-      }
+      },
+      "retrieved_ranges": [
+        {
+          "range": [
+            2,
+            4
+          ],
+          "artifact_id": 16078506495,
+          "run_id": 47859437680,
+          "hashes_verified": true
+        }
+      ],
+      "completion_note": "Opening prior-reported; images 2–4 freshly screened, including two blanks."
     },
     "399576": {
       "signature": "SANTO_DOMINGO,110,R.2,N.15",
