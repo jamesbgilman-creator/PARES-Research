@@ -237,5 +237,10 @@
     ],
     "resume_condition": "Existing completion queue cleared; obtain explicit user instruction before resuming scheduled prefetch. Large strategic reserve remains separate.",
     "previous_schedule": "7,17,27,37,47,57 * * * *"
+  },
+  "lease": {
+    "owner": "manual",
+    "cycle_id": "manual-backlog-policy-2026-12-07T19:31:41.800Z",
+    "expires_utc": "2026-12-07T19:46:41.800Z"
   }
 }
