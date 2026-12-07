@@ -1073,9 +1073,37 @@
             "manifest_identity_range_verified": true
           },
           "reviewed_utc": "2026-12-07T13:25:30.002Z"
+        },
+        {
+          "key": "399582:2-4:16067204980:visual-screen",
+          "range": [
+            2,
+            4
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "Opened each original JPEG, rotated image 4 by 90 degrees for legibility. Verified actual ZIP SHA256 and manifest record, signature, range, total, and all three individual SHA256 hashes.",
+          "blank_images": [
+            3
+          ],
+          "legibility": "Main handwriting legible; overlapping marginal annotations on image 4 and some names uncertain.",
+          "note": "2 concludes governor Diego Antonio de Viana Hinojosa's letter dated Havana 18 May 1689, describing orders to captains of the countryside to find men and embark them. 3 archive-designated blank placeholder. 4 administrative summary and resolution concerning five men sought for the squadron of Nicolás de Gregorio (name reading probable), opposition by procurator of Santo Domingo convent, debt and recruitment obligations. No explicit Cayman reference identified. The underlying proceedings are referred to, not separately identified among these four facsimiles.",
+          "provenance": {
+            "artifact_id": 16067204980,
+            "run_id": 47841779496,
+            "request_commit": "3de45be608136ddef96acfbb5d4e13098359ab49",
+            "zip_sha256": "77f1964363fbf5a7966df5bc2b8bde5071afdd05ae2e67d1820621459252bf3b",
+            "image_sha256": {
+              "2": "c9c8c3b0a5866cd786bbee9137817f9832a8c3c9cca5f8beb3f29fca41c78d72",
+              "3": "4ec5417960c1a5bc6b1040b93402400a6b9535229e0a20f74704a33cfa7d3b2f",
+              "4": "e3e2b9248884a7f6fd2e451e224896f6bbddcd775bad6cd7052ef5d6624eb84d"
+            },
+            "manifest_identity_range_verified": true
+          },
+          "reviewed_utc": "2026-12-07T14:30:22.768Z"
         }
       ],
-      "status": "completion_queued",
+      "status": "reviewed_complete",
       "catalogue_url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/399582",
       "retrieved_ranges": [
         {
@@ -1087,21 +1115,28 @@
           "run_id": 47795413039,
           "zip_sha256": "7b99a88ba393b492b98d5083910b2edf100ea1b104f95a1d33e4e4e17b9538d3",
           "hashes_verified": true
+        },
+        {
+          "range": [
+            2,
+            4
+          ],
+          "artifact_id": 16067204980,
+          "run_id": 47841779496,
+          "zip_sha256": "77f1964363fbf5a7966df5bc2b8bde5071afdd05ae2e67d1820621459252bf3b",
+          "hashes_verified": true
         }
       ],
-      "unexamined_ranges": [
-        [
-          2,
-          4
-        ]
-      ],
+      "unexamined_ranges": [],
       "completion_policy": {
         "version": "V5",
         "class": "mandatory_complete",
         "reactivated_utc": "2026-12-07T14:02:46.148Z",
         "previous_status": "deferred_opening_only",
         "reason": "User-authorized completion policy; prior opening-only deferral is not final exclusion."
-      }
+      },
+      "completion_class": "mandatory_1_50",
+      "completion_note": "All four facsimiles screened; one verified blank placeholder, no explicit Cayman. Thematic screening, not full transcription."
     },
     "399583": {
       "signature": "SANTO_DOMINGO,110,R.2,N.22",
