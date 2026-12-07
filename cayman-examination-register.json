@@ -2157,6 +2157,97 @@
             "manifest_identity_range_verified": true
           },
           "reviewed_utc": "2026-12-07T17:23:23.453Z"
+        },
+        {
+          "key": "399588:62-66:16082887903:visual-screen",
+          "range": [
+            62,
+            66
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "Opened all original paired facsimiles at readable resolution, verified ZIP and individual hashes; thematic paleographic screening, not full diplomatic transcription.",
+          "blank_images": [],
+          "legibility": "Main text legible; some names and legal abbreviations uncertain.",
+          "note": "62–64 court order and surety for release of Miguel and Joseph de Sierra, dated 14 June 1689; 65–66 Andrés Cupido de Castro petitions release, refused, notarial notification.",
+          "provenance": {
+            "artifact_id": 16082887903,
+            "run_id": 47873674700,
+            "request_commit": "16cd3146782557ae3b53fd0882b9b51fe96bf03b",
+            "zip_sha256": "debd823c08d43df2882a6b94ba8c9a8c159db56cb9c5791238d103743cd120b9",
+            "all_40_image_hashes_verified": true,
+            "manifest_identity_range_verified": true
+          },
+          "reviewed_utc": "2026-12-07T17:24:50.592Z"
+        },
+        {
+          "key": "399588:67-70:16082887903:visual-screen",
+          "range": [
+            67,
+            70
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "Opened all original paired facsimiles at readable resolution, verified ZIP and individual hashes; thematic paleographic screening, not full diplomatic transcription.",
+          "blank_images": [],
+          "legibility": "Main text legible; some names and legal abbreviations uncertain.",
+          "note": "67–69 fiscal Juan Díaz de León's accusation against Manuela del Campo, Andrés Cupido and enslaved Micaela. Image 68 summarizes Gregorio de Montoya and family's departure from Panama intending to reach Castile, stay in Jamaica, subsequent passage to Havana, sale of imported goods in March and April. This is prosecutor's account, not independently witnessed voyage. 69–70 orders for defense and notice.",
+          "provenance": {
+            "artifact_id": 16082887903,
+            "run_id": 47873674700,
+            "request_commit": "16cd3146782557ae3b53fd0882b9b51fe96bf03b",
+            "zip_sha256": "debd823c08d43df2882a6b94ba8c9a8c159db56cb9c5791238d103743cd120b9",
+            "all_40_image_hashes_verified": true,
+            "manifest_identity_range_verified": true
+          },
+          "reviewed_utc": "2026-12-07T17:24:50.592Z"
+        },
+        {
+          "key": "399588:71-75:16082887903:visual-screen",
+          "range": [
+            71,
+            75
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "Opened all original paired facsimiles at readable resolution, verified ZIP and individual hashes; thematic paleographic screening, not full diplomatic transcription.",
+          "blank_images": [],
+          "legibility": "Main text legible; some names and legal abbreviations uncertain.",
+          "note": "71–74 defense submission by Juan de Balmaceda (name reading provisional), argues no illicit commerce and goods intended for family use and necessity after husband's death. 74–75 orders and notifications dated 20 June 1689.",
+          "provenance": {
+            "artifact_id": 16082887903,
+            "run_id": 47873674700,
+            "request_commit": "16cd3146782557ae3b53fd0882b9b51fe96bf03b",
+            "zip_sha256": "debd823c08d43df2882a6b94ba8c9a8c159db56cb9c5791238d103743cd120b9",
+            "all_40_image_hashes_verified": true,
+            "manifest_identity_range_verified": true
+          },
+          "reviewed_utc": "2026-12-07T17:24:50.592Z"
+        },
+        {
+          "key": "399588:76-81:16082887903:visual-screen",
+          "range": [
+            76,
+            81
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "Opened all original paired facsimiles at readable resolution, verified ZIP and individual hashes; thematic paleographic screening, not full diplomatic transcription.",
+          "blank_images": [
+            76,
+            80
+          ],
+          "legibility": "Main text legible; some names and legal abbreviations uncertain.",
+          "note": "76,80 archive blank placeholders. 77–78 petition of Doña Francisca Sánchez de las Alas (name reading provisional) on behalf of enslaved Micaela, asserting lack of guilt. 79 orders/notifications. 81 Andrés Cupido's petition contesting charges for distribution of goods; continues beyond batch.",
+          "provenance": {
+            "artifact_id": 16082887903,
+            "run_id": 47873674700,
+            "request_commit": "16cd3146782557ae3b53fd0882b9b51fe96bf03b",
+            "zip_sha256": "debd823c08d43df2882a6b94ba8c9a8c159db56cb9c5791238d103743cd120b9",
+            "all_40_image_hashes_verified": true,
+            "manifest_identity_range_verified": true
+          },
+          "reviewed_utc": "2026-12-07T17:24:50.592Z"
         }
       ],
       "status": "active_partial",
@@ -2194,7 +2285,7 @@
       ],
       "unexamined_ranges": [
         [
-          62,
+          82,
           180
         ]
       ],
