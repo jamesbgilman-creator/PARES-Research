@@ -2387,9 +2387,201 @@
             "manifest_identity_range_verified": true
           },
           "reviewed_utc": "2026-12-07T18:40:47.595Z"
+        },
+        {
+          "key": "399588:122-129:16091529206:visual-screen",
+          "range": [
+            122,
+            129
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "Actual original facsimiles opened in readable pairs (180 individually); 164 rotated separately. ZIP and all individual hashes and identity/range/count verified. Thematic paleography, not full diplomatic transcription.",
+          "blank_images": [
+            127,
+            128
+          ],
+          "legibility": "Main text generally legible; some abbreviations and personal names uncertain.",
+          "note": "122–124 military rolls and pay certification for Andrés de Castro alias Cupido; 125 fiscal submission concerning Jamaican goods and embargo of wages; 126 procedural order; 127–128 blanks; 129 governor orders preparation of testimony for Council of Indies.",
+          "provenance": {
+            "artifact_id": 16091529206,
+            "run_id": 47893567106,
+            "request_commit": "3623e27ff1ff406ea6dfc0139fdf426cbd7523cf",
+            "zip_sha256": "95658fe0c260dde67e8f76e6014ee3ceb1fbd656d0af0f30ca128b977b3637d6",
+            "all_59_image_hashes_verified": true,
+            "manifest_identity_range_verified": true
+          },
+          "reviewed_utc": "2026-12-07T19:05:00.315Z"
+        },
+        {
+          "key": "399588:130-136:16091529206:visual-screen",
+          "range": [
+            130,
+            136
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "Actual original facsimiles opened in readable pairs (180 individually); 164 rotated separately. ZIP and all individual hashes and identity/range/count verified. Thematic paleography, not full diplomatic transcription.",
+          "blank_images": [
+            134
+          ],
+          "legibility": "Main text generally legible; some abbreviations and personal names uncertain.",
+          "note": "130–133 assessment and allocation of judicial costs, July 1689; 134 blank; 135–136 sentence against Joseph and Miguel de Sierra and Thomas de los Reyes, fines or work on royal wall, notifications.",
+          "provenance": {
+            "artifact_id": 16091529206,
+            "run_id": 47893567106,
+            "request_commit": "3623e27ff1ff406ea6dfc0139fdf426cbd7523cf",
+            "zip_sha256": "95658fe0c260dde67e8f76e6014ee3ceb1fbd656d0af0f30ca128b977b3637d6",
+            "all_59_image_hashes_verified": true,
+            "manifest_identity_range_verified": true
+          },
+          "reviewed_utc": "2026-12-07T19:05:00.315Z"
+        },
+        {
+          "key": "399588:137-143:16091529206:visual-screen",
+          "range": [
+            137,
+            143
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "Actual original facsimiles opened in readable pairs (180 individually); 164 rotated separately. ZIP and all individual hashes and identity/range/count verified. Thematic paleography, not full diplomatic transcription.",
+          "blank_images": [
+            140
+          ],
+          "legibility": "Main text generally legible; some abbreviations and personal names uncertain.",
+          "note": "137 governor orders referral to Council of Indies since Manuela del Campo, widow of Gregorio de Montoya, embarked in vessel of Nicolás de Gregorio's squadron for Spain; 138–139 enforcement of sentences; 140 blank; 141–142 final sentence on Jamaican goods, Andrés Cupido ordered to serve two years at St Augustine Florida, Micaela sentenced to lashes and monetary penalty; 143 notifications.",
+          "provenance": {
+            "artifact_id": 16091529206,
+            "run_id": 47893567106,
+            "request_commit": "3623e27ff1ff406ea6dfc0139fdf426cbd7523cf",
+            "zip_sha256": "95658fe0c260dde67e8f76e6014ee3ceb1fbd656d0af0f30ca128b977b3637d6",
+            "all_59_image_hashes_verified": true,
+            "manifest_identity_range_verified": true
+          },
+          "reviewed_utc": "2026-12-07T19:05:00.315Z"
+        },
+        {
+          "key": "399588:144-151:16091529206:visual-screen",
+          "range": [
+            144,
+            151
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "Actual original facsimiles opened in readable pairs (180 individually); 164 rotated separately. ZIP and all individual hashes and identity/range/count verified. Thematic paleography, not full diplomatic transcription.",
+          "blank_images": [],
+          "legibility": "Main text generally legible; some abbreviations and personal names uncertain.",
+          "note": "144–150 notifications, appeal by Francisca Sánchez de las Alas regarding enslaved Micaela, medical certification and orders for release on surety, payment of penalties; 151 notarial certification, Havana September 1689.",
+          "provenance": {
+            "artifact_id": 16091529206,
+            "run_id": 47893567106,
+            "request_commit": "3623e27ff1ff406ea6dfc0139fdf426cbd7523cf",
+            "zip_sha256": "95658fe0c260dde67e8f76e6014ee3ceb1fbd656d0af0f30ca128b977b3637d6",
+            "all_59_image_hashes_verified": true,
+            "manifest_identity_range_verified": true
+          },
+          "reviewed_utc": "2026-12-07T19:05:00.315Z"
+        },
+        {
+          "key": "399588:152-158:16091529206:visual-screen",
+          "range": [
+            152,
+            158
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "Actual original facsimiles opened in readable pairs (180 individually); 164 rotated separately. ZIP and all individual hashes and identity/range/count verified. Thematic paleography, not full diplomatic transcription.",
+          "blank_images": [
+            152,
+            153,
+            154,
+            155
+          ],
+          "legibility": "Main text generally legible; some abbreviations and personal names uncertain.",
+          "note": "152–155 blank; 156 docket; 157–158 Council fiscal review of judicial case, sentences and governor's separate letter 28 September 1689; no new voyage detail.",
+          "provenance": {
+            "artifact_id": 16091529206,
+            "run_id": 47893567106,
+            "request_commit": "3623e27ff1ff406ea6dfc0139fdf426cbd7523cf",
+            "zip_sha256": "95658fe0c260dde67e8f76e6014ee3ceb1fbd656d0af0f30ca128b977b3637d6",
+            "all_59_image_hashes_verified": true,
+            "manifest_identity_range_verified": true
+          },
+          "reviewed_utc": "2026-12-07T19:05:00.315Z"
+        },
+        {
+          "key": "399588:159-164:16091529206:visual-screen",
+          "range": [
+            159,
+            164
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "Actual original facsimiles opened in readable pairs (180 individually); 164 rotated separately. ZIP and all individual hashes and identity/range/count verified. Thematic paleography, not full diplomatic transcription.",
+          "blank_images": [
+            159,
+            160,
+            163
+          ],
+          "legibility": "Main text generally legible; some abbreviations and personal names uncertain.",
+          "note": "159–160 blanks; 161–162 separate governor's signed letter Havana 28 September 1689 (N.27D), records Gregorio de Montoya and family arriving from Jamaica in a balandra to the southern coast, Nicolás de Varaez/Baráez (reading provisional; full identity unresolved) assisted entry to Havana with baggage; vessels sailed 21 April with family after Gregorio died. 163 blank; 164 rotated Council docket confirms letter and refers to other papers.",
+          "provenance": {
+            "artifact_id": 16091529206,
+            "run_id": 47893567106,
+            "request_commit": "3623e27ff1ff406ea6dfc0139fdf426cbd7523cf",
+            "zip_sha256": "95658fe0c260dde67e8f76e6014ee3ceb1fbd656d0af0f30ca128b977b3637d6",
+            "all_59_image_hashes_verified": true,
+            "manifest_identity_range_verified": true
+          },
+          "reviewed_utc": "2026-12-07T19:05:00.315Z"
+        },
+        {
+          "key": "399588:165-172:16091529206:visual-screen",
+          "range": [
+            165,
+            172
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "Actual original facsimiles opened in readable pairs (180 individually); 164 rotated separately. ZIP and all individual hashes and identity/range/count verified. Thematic paleography, not full diplomatic transcription.",
+          "blank_images": [],
+          "legibility": "Main text generally legible; some abbreviations and personal names uncertain.",
+          "note": "165 opens certified proceedings 1 June 1689 concerning visitor Nicolás de Varaez Molinet (reading provisional), family and entry by city gate; depositions of Captain Joseph de Calatayud, sergeant Diego de Morales, Juan Fernández de Chávez and Cristóbal de Herrera (readings provisional); eyewitnesses to baggage and entry, not voyage.",
+          "provenance": {
+            "artifact_id": 16091529206,
+            "run_id": 47893567106,
+            "request_commit": "3623e27ff1ff406ea6dfc0139fdf426cbd7523cf",
+            "zip_sha256": "95658fe0c260dde67e8f76e6014ee3ceb1fbd656d0af0f30ca128b977b3637d6",
+            "all_59_image_hashes_verified": true,
+            "manifest_identity_range_verified": true
+          },
+          "reviewed_utc": "2026-12-07T19:05:00.315Z"
+        },
+        {
+          "key": "399588:173-180:16091529206:visual-screen",
+          "range": [
+            173,
+            180
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "Actual original facsimiles opened in readable pairs (180 individually); 164 rotated separately. ZIP and all individual hashes and identity/range/count verified. Thematic paleography, not full diplomatic transcription.",
+          "blank_images": [],
+          "legibility": "Main text generally legible; some abbreviations and personal names uncertain.",
+          "note": "173–174 Domingo Alonso deposition; 175–176 Diego Faxardo/Fajardo states visitor went to meet accountant and wife who were coming from port of Batabano (not firsthand sea voyage); 176–177 Joseph Gavilán deposition; 177–178 Alonso de Herrera de los Santos says visitor stated accountant and wife came from Batabano. 178–180 orders and certification dated 1 September 1689. No direct Cayman identified.",
+          "provenance": {
+            "artifact_id": 16091529206,
+            "run_id": 47893567106,
+            "request_commit": "3623e27ff1ff406ea6dfc0139fdf426cbd7523cf",
+            "zip_sha256": "95658fe0c260dde67e8f76e6014ee3ceb1fbd656d0af0f30ca128b977b3637d6",
+            "all_59_image_hashes_verified": true,
+            "manifest_identity_range_verified": true
+          },
+          "reviewed_utc": "2026-12-07T19:05:00.315Z"
         }
       ],
-      "status": "active_partial",
+      "status": "reviewed_complete",
       "catalogue_url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/399588",
       "retrieved_ranges": [
         {
@@ -2430,19 +2622,25 @@
           "run_id": 47878504511,
           "zip_sha256": "44ccd07ca1ccce270d8876fe69f9a7bd58068894040cac706904db297bad6b8c",
           "hashes_verified": true
+        },
+        {
+          "range": [
+            122,
+            180
+          ],
+          "artifact_id": 16091529206,
+          "run_id": 47893567106,
+          "zip_sha256": "95658fe0c260dde67e8f76e6014ee3ceb1fbd656d0af0f30ca128b977b3637d6",
+          "hashes_verified": true
         }
       ],
-      "unexamined_ranges": [
-        [
-          122,
-          180
-        ]
-      ],
+      "unexamined_ranges": [],
       "completion_policy": {
         "version": "V5",
         "class": "sequential_151_300",
         "reason": "Verified total 180; high-priority Jamaica–southern Cuba voyage/deposition lead; advance ahead of lower-priority remainder under V5 documented exception."
-      }
+      },
+      "completion_note": "180/180 screened across recorded batches. Jamaica–Batabano–Havana route, coastal vigilance and Isla de Pinos, judicial proceedings, no explicit Cayman. Earlier governor letter 20 February 1689 and associated original voyage declarations remain distinct unresolved target, not located here."
     },
     "399589": {
       "signature": "SANTO_DOMINGO,110,R.2,N.28",
