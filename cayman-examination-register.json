@@ -754,9 +754,34 @@
             "manifest_identity_range_verified": true
           },
           "reviewed_utc": "2026-12-07T13:25:30.002Z"
+        },
+        {
+          "key": "399580:2-4:16066148228:visual-screen",
+          "range": [
+            2,
+            4
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "Opened individual original JPEGs, rotated image 3 by 180 degrees and image 4 by 90 degrees for legibility; ZIP SHA256, manifest identity, range, total and individual image SHA256 verified in current runtime. Thematic paleographic screening, not full diplomatic transcription.",
+          "legibility": "Main text legible; docket annotations overlap on image 4 and some abbreviations and names remain uncertain.",
+          "note": "Image 2 concludes and signs governor letter, Havana, 18 May 1689, referring to New Spain and Marqués de Brenes. Image 3 administrative summary of visit by Dutch ships and French prize, dispatch of Diego de Peñalver (reading provisional), prohibition on trade, departure on 5 May after burning the balandra, and reports of war with France; dated Madrid 23 September 1697 (year reading provisional). Image 4 docket reiterates three Dutch ships and captured French ship of 50 cannon and 300 men, capture off Santo Domingo, provisioning at Matanzas, departure 5 May, and explicitly states remite testimonio de los autos hechos sobre la entrada de estos navios. Actual separate testimony not present in these four images; seek separately. No direct Cayman reference identified in images 2–4.",
+          "provenance": {
+            "artifact_id": 16066148228,
+            "run_id": 47835896577,
+            "request_commit": "554268033f0a93a83379fddaffde638c2a865d7a",
+            "zip_sha256": "25a081c3f9815f1d738b16e41e9a1ab5967a4f742b9f7ad980b6ce4f64625b1a",
+            "image_sha256": {
+              "2": "0dfe02e056235fccde2f459d27d8f0b52f3f050dae10fe1b014cbecd02713b7f",
+              "3": "45a833d9ff6e77dfb02119c4f60e368095da2d152cd45b7b242b0eee42f8f93c",
+              "4": "61b5a8f7376e718ebb9040ac3d800fe66f9162ca88069c5b65ca8e7db02e013d"
+            },
+            "manifest_identity_range_verified": true
+          },
+          "reviewed_utc": "2026-12-07T14:08:23.459Z"
         }
       ],
-      "status": "opening_screened_followup",
+      "status": "reviewed_complete",
       "catalogue_url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/399580",
       "retrieved_ranges": [
         {
@@ -768,14 +793,21 @@
           "run_id": 47759862111,
           "zip_sha256": "06bffa4793fa9d06c3a95aee020233be0d58272b3e6189d68e9f1b91b8cab1f8",
           "hashes_verified": true
+        },
+        {
+          "range": [
+            2,
+            4
+          ],
+          "artifact_id": 16066148228,
+          "run_id": 47835896577,
+          "zip_sha256": "25a081c3f9815f1d738b16e41e9a1ab5967a4f742b9f7ad980b6ce4f64625b1a",
+          "hashes_verified": true
         }
       ],
-      "unexamined_ranges": [
-        [
-          2,
-          4
-        ]
-      ]
+      "unexamined_ranges": [],
+      "completion_class": "mandatory_1_50",
+      "completion_note": "All 4 images screened; referred separate proceedings not present within these four images."
     },
     "399581": {
       "signature": "SANTO_DOMINGO,110,R.2,N.20",
