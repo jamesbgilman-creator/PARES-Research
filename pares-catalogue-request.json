@@ -1,9 +1,14 @@
 {
   "signatures": [
     "SANTO_DOMINGO,108",
+    "SANTO_DOMINGO,109",
     "SANTO_DOMINGO,110"
   ],
   "expand_parents": true,
-  "purpose": "Enumerate subordinate catalogue inventory and pagination for captured fishermen research",
-  "revision": 3
+  "verified_parent_ids": {
+    "SANTO_DOMINGO,108": "399412",
+    "SANTO_DOMINGO,109": "399478",
+    "SANTO_DOMINGO,110": "399561"
+  },
+  "revision": 4
 }
