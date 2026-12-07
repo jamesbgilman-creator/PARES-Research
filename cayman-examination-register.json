@@ -2839,9 +2839,110 @@
             "manifest_identity_range_verified": true
           },
           "reviewed_utc": "2026-12-07T18:40:47.595Z"
+        },
+        {
+          "key": "399589:2-10:16100285772:visual-screen",
+          "range": [
+            2,
+            10
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "All paired original facsimiles visually opened; image 4 separately rotated; verified original ZIP digest, manifest identity/range/count and all 73 individual image hashes. Thematic paleographic screening, not diplomatic transcription.",
+          "blank_images": [
+            3,
+            6,
+            10
+          ],
+          "legibility": "Main text legible; some names and abbreviations uncertain.",
+          "note": "2 signed governor letter Havana 16 September 1689, fill from city waste and fines for militia desertion of guard posts, proposed half-moon battery; 4 rotated Council docket; 5 title of proceedings; 7–9 order of 15 January 1688 (year reading provisional) for owners of small craft bringing fill to Havana waterfront, quotas and alternating crews.",
+          "provenance": {
+            "artifact_id": 16100285772,
+            "run_id": 47907998009,
+            "request_commit": "446371a7dab75f227633b11455901a9fa2a0a139",
+            "zip_sha256": "9e7a576dd66301a5c84fc4f8918ed87c0dc7774fa257414178a769fc1aad286c",
+            "all_73_image_hashes_verified": true,
+            "manifest_identity_range_verified": true
+          },
+          "reviewed_utc": "2026-12-07T20:17:53.804Z"
+        },
+        {
+          "key": "399589:11-18:16100285772:visual-screen",
+          "range": [
+            11,
+            18
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "All paired original facsimiles visually opened; image 4 separately rotated; verified original ZIP digest, manifest identity/range/count and all 73 individual image hashes. Thematic paleographic screening, not diplomatic transcription.",
+          "blank_images": [
+            18
+          ],
+          "legibility": "Main text legible; some names and abbreviations uncertain.",
+          "note": "11–14 named list of owners of piraguas, launches and canoes, fishermen and small craft operators of Havana bay; certified 5 February 1689; 15–17 militia absentees, fines and payment list. No explicit Cayman.",
+          "provenance": {
+            "artifact_id": 16100285772,
+            "run_id": 47907998009,
+            "request_commit": "446371a7dab75f227633b11455901a9fa2a0a139",
+            "zip_sha256": "9e7a576dd66301a5c84fc4f8918ed87c0dc7774fa257414178a769fc1aad286c",
+            "all_73_image_hashes_verified": true,
+            "manifest_identity_range_verified": true
+          },
+          "reviewed_utc": "2026-12-07T20:17:53.804Z"
+        },
+        {
+          "key": "399589:19-29:16100285772:visual-screen",
+          "range": [
+            19,
+            29
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "All paired original facsimiles visually opened; image 4 separately rotated; verified original ZIP digest, manifest identity/range/count and all 73 individual image hashes. Thematic paleographic screening, not diplomatic transcription.",
+          "blank_images": [],
+          "legibility": "Main text legible; some names and abbreviations uncertain.",
+          "note": "19–20 order 31 May 1689 about prison labor; 21–24 order 16 June 1689 on waterfront plaza enlargement, defenses, engineering plan, financing and notifications; 25–29 declarations of Pedro de Arango, Luis Palaván and Joseph de Rojas y Córdova (names provisional), harbor geometry, unloading and watering convenience. No explicit Cayman.",
+          "provenance": {
+            "artifact_id": 16100285772,
+            "run_id": 47907998009,
+            "request_commit": "446371a7dab75f227633b11455901a9fa2a0a139",
+            "zip_sha256": "9e7a576dd66301a5c84fc4f8918ed87c0dc7774fa257414178a769fc1aad286c",
+            "all_73_image_hashes_verified": true,
+            "manifest_identity_range_verified": true
+          },
+          "reviewed_utc": "2026-12-07T20:17:53.804Z"
+        },
+        {
+          "key": "399589:30-41:16100285772:visual-screen",
+          "range": [
+            30,
+            41
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "All paired original facsimiles visually opened; image 4 separately rotated; verified original ZIP digest, manifest identity/range/count and all 73 individual image hashes. Thematic paleographic screening, not diplomatic transcription.",
+          "blank_images": [
+            30,
+            31,
+            32,
+            38,
+            39,
+            40
+          ],
+          "legibility": "Main text legible; some names and abbreviations uncertain.",
+          "note": "33–36 engineer Juan de Síscara (signature provisional), report and dimensions of waterfront defenses 21 June 1689, note image35 foreign sailors had stolen small boats and escaped harbor, no destination given; 37 treasury certification of no expenditure, 18 June 1689; 41 notarial certification of local fines on street meat selling. No explicit Cayman.",
+          "provenance": {
+            "artifact_id": 16100285772,
+            "run_id": 47907998009,
+            "request_commit": "446371a7dab75f227633b11455901a9fa2a0a139",
+            "zip_sha256": "9e7a576dd66301a5c84fc4f8918ed87c0dc7774fa257414178a769fc1aad286c",
+            "all_73_image_hashes_verified": true,
+            "manifest_identity_range_verified": true
+          },
+          "reviewed_utc": "2026-12-07T20:17:53.804Z"
         }
       ],
-      "status": "completion_queued",
+      "status": "active_partial",
       "catalogue_url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/399589",
       "retrieved_ranges": [
         {
@@ -2852,11 +2953,21 @@
           "artifact_id": 16085654655,
           "run_id": 47882142649,
           "hashes_verified": true
+        },
+        {
+          "range": [
+            2,
+            74
+          ],
+          "artifact_id": 16100285772,
+          "run_id": 47907998009,
+          "zip_sha256": "9e7a576dd66301a5c84fc4f8918ed87c0dc7774fa257414178a769fc1aad286c",
+          "hashes_verified": true
         }
       ],
       "unexamined_ranges": [
         [
-          2,
+          42,
           74
         ]
       ],
