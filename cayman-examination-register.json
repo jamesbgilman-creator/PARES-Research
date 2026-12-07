@@ -1922,9 +1922,174 @@
             "manifest_identity_range_verified": true
           },
           "reviewed_utc": "2026-12-07T16:55:03.307Z"
+        },
+        {
+          "key": "399588:2-8:16082717993:visual-screen",
+          "range": [
+            2,
+            8
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "Opened every original image in readable pairs; separately rotated docket images 3–4; thematic visual paleography, not full diplomatic transcription.",
+          "blank_images": [],
+          "legibility": "Main text readable; some marginal annotations, names and abbreviations uncertain.",
+          "note": "2 concludes governor letter 16 September 1689; 3–4 overlapping rotated Council docket identifies Manuela del Campo, widow of Gregorio de Hoyos y Montoya, and case against vendors; 5–8 memorial ajustado: family came via Jamaica to south coast and port of Batabano, alleged contraband sale, judicial summary dated 15 September 1689. Earlier proceedings separately referenced.",
+          "provenance": {
+            "artifact_id": 16082717993,
+            "run_id": 47872409018,
+            "request_commit": "75c867f93490a6ef0bddd060817c9f9c967b3a19",
+            "zip_sha256": "8942c85f56b41943a4fefbd959f9e9ce997b44123fc93cb423d9dadbd7baff71",
+            "all_40_image_hashes_verified": true,
+            "manifest_identity_range_verified": true
+          },
+          "reviewed_utc": "2026-12-07T17:01:18.361Z"
+        },
+        {
+          "key": "399588:9-13:16082717993:visual-screen",
+          "range": [
+            9,
+            13
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "Opened every original image in readable pairs; separately rotated docket images 3–4; thematic visual paleography, not full diplomatic transcription.",
+          "blank_images": [
+            10,
+            11,
+            12
+          ],
+          "legibility": "Main text readable; some marginal annotations, names and abbreviations uncertain.",
+          "note": "9 title of proceedings against Manuela del Campo for prohibited commerce; 10–12 blank placeholders; 13 initiating order 31 May 1689 reports English balandra carrying family of Panama accountant Gregorio and illicit merchandise, port of Batabano.",
+          "provenance": {
+            "artifact_id": 16082717993,
+            "run_id": 47872409018,
+            "request_commit": "75c867f93490a6ef0bddd060817c9f9c967b3a19",
+            "zip_sha256": "8942c85f56b41943a4fefbd959f9e9ce997b44123fc93cb423d9dadbd7baff71",
+            "all_40_image_hashes_verified": true,
+            "manifest_identity_range_verified": true
+          },
+          "reviewed_utc": "2026-12-07T17:01:18.361Z"
+        },
+        {
+          "key": "399588:14-18:16082717993:visual-screen",
+          "range": [
+            14,
+            18
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "Opened every original image in readable pairs; separately rotated docket images 3–4; thematic visual paleography, not full diplomatic transcription.",
+          "blank_images": [],
+          "legibility": "Main text readable; some marginal annotations, names and abbreviations uncertain.",
+          "note": "14–15 Francisco Pérez testimony (31 May 1689); hearsay that family travelling from Panama was captured and taken to Jamaica and bought goods there. 16–18 Antonio Martín testimony repeats capture/Jamaica hearsay and local street vending.",
+          "provenance": {
+            "artifact_id": 16082717993,
+            "run_id": 47872409018,
+            "request_commit": "75c867f93490a6ef0bddd060817c9f9c967b3a19",
+            "zip_sha256": "8942c85f56b41943a4fefbd959f9e9ce997b44123fc93cb423d9dadbd7baff71",
+            "all_40_image_hashes_verified": true,
+            "manifest_identity_range_verified": true
+          },
+          "reviewed_utc": "2026-12-07T17:01:18.361Z"
+        },
+        {
+          "key": "399588:19-25:16082717993:visual-screen",
+          "range": [
+            19,
+            25
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "Opened every original image in readable pairs; separately rotated docket images 3–4; thematic visual paleography, not full diplomatic transcription.",
+          "blank_images": [
+            22,
+            23,
+            24
+          ],
+          "legibility": "Main text readable; some marginal annotations, names and abbreviations uncertain.",
+          "note": "19–21 orders and governor response about inquiry and detention of Andrés Cupido de Castro; 22–24 blank placeholders; 25 lieutenant Roa order dated 1 June 1689 concerning local commerce and jurisdiction.",
+          "provenance": {
+            "artifact_id": 16082717993,
+            "run_id": 47872409018,
+            "request_commit": "75c867f93490a6ef0bddd060817c9f9c967b3a19",
+            "zip_sha256": "8942c85f56b41943a4fefbd959f9e9ce997b44123fc93cb423d9dadbd7baff71",
+            "all_40_image_hashes_verified": true,
+            "manifest_identity_range_verified": true
+          },
+          "reviewed_utc": "2026-12-07T17:01:18.361Z"
+        },
+        {
+          "key": "399588:26-31:16082717993:visual-screen",
+          "range": [
+            26,
+            31
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "Opened every original image in readable pairs; separately rotated docket images 3–4; thematic visual paleography, not full diplomatic transcription.",
+          "blank_images": [],
+          "legibility": "Main text readable; some marginal annotations, names and abbreviations uncertain.",
+          "note": "26–29 Micaela de Salas, enslaved woman, examination 3 June 1689, reports goods brought from Jamaica by Manuela and associates aboard balandra through port of Batabano where they disembarked; local sales firsthand, voyage details not established as firsthand. 29–31 Juan de León and Alonso Ximénez testimonies on local sales.",
+          "provenance": {
+            "artifact_id": 16082717993,
+            "run_id": 47872409018,
+            "request_commit": "75c867f93490a6ef0bddd060817c9f9c967b3a19",
+            "zip_sha256": "8942c85f56b41943a4fefbd959f9e9ce997b44123fc93cb423d9dadbd7baff71",
+            "all_40_image_hashes_verified": true,
+            "manifest_identity_range_verified": true
+          },
+          "reviewed_utc": "2026-12-07T17:01:18.361Z"
+        },
+        {
+          "key": "399588:32-37:16082717993:visual-screen",
+          "range": [
+            32,
+            37
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "Opened every original image in readable pairs; separately rotated docket images 3–4; thematic visual paleography, not full diplomatic transcription.",
+          "blank_images": [
+            35,
+            36
+          ],
+          "legibility": "Main text readable; some marginal annotations, names and abbreviations uncertain.",
+          "note": "32 Joseph Hernández testimony regarding local merchandise; 33–34 petition and governor order regarding Andrés Cupido de Castro; 35–36 blank placeholders; 37 June certification names proceedings on commerce with foreigners through port of Batabano, further orders.",
+          "provenance": {
+            "artifact_id": 16082717993,
+            "run_id": 47872409018,
+            "request_commit": "75c867f93490a6ef0bddd060817c9f9c967b3a19",
+            "zip_sha256": "8942c85f56b41943a4fefbd959f9e9ce997b44123fc93cb423d9dadbd7baff71",
+            "all_40_image_hashes_verified": true,
+            "manifest_identity_range_verified": true
+          },
+          "reviewed_utc": "2026-12-07T17:01:18.361Z"
+        },
+        {
+          "key": "399588:38-41:16082717993:visual-screen",
+          "range": [
+            38,
+            41
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "Opened every original image in readable pairs; separately rotated docket images 3–4; thematic visual paleography, not full diplomatic transcription.",
+          "blank_images": [],
+          "legibility": "Main text readable; some marginal annotations, names and abbreviations uncertain.",
+          "note": "38–39 orders to obtain further statements and detain Micaela de Salas; 39–41 sworn examination dated 13 June 1689, local sale of merchandise, her enslaved status, proceeds and statements about Jamaica origin of goods. Continues image 42.",
+          "provenance": {
+            "artifact_id": 16082717993,
+            "run_id": 47872409018,
+            "request_commit": "75c867f93490a6ef0bddd060817c9f9c967b3a19",
+            "zip_sha256": "8942c85f56b41943a4fefbd959f9e9ce997b44123fc93cb423d9dadbd7baff71",
+            "all_40_image_hashes_verified": true,
+            "manifest_identity_range_verified": true
+          },
+          "reviewed_utc": "2026-12-07T17:01:18.361Z"
         }
       ],
-      "status": "completion_queued",
+      "status": "active_partial",
       "catalogue_url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/399588",
       "retrieved_ranges": [
         {
@@ -1935,11 +2100,21 @@
           "artifact_id": 16082671297,
           "run_id": 47870414615,
           "hashes_verified": true
+        },
+        {
+          "range": [
+            2,
+            41
+          ],
+          "artifact_id": 16082717993,
+          "run_id": 47872409018,
+          "zip_sha256": "8942c85f56b41943a4fefbd959f9e9ce997b44123fc93cb423d9dadbd7baff71",
+          "hashes_verified": true
         }
       ],
       "unexamined_ranges": [
         [
-          2,
+          42,
           180
         ]
       ],
