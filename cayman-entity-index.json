@@ -200,14 +200,22 @@
     {
       "id": "person:399577-master",
       "type": "person",
-      "label": "Agustín de Rojas Martínez (provisional reading)",
-      "aliases": [],
+      "label": "Agustín de Roxas Martínez",
+      "aliases": [
+        "Agustín de Rojas Martínez"
+      ],
       "mentions": [
         {
           "record_id": "399577",
           "image": 1,
           "role": "Master and administrator, tentative reading",
           "basis": "visual manuscript examination"
+        },
+        {
+          "record_id": "399577",
+          "image": 8,
+          "role": "Master and administrator named in docket",
+          "basis": "visual reading of rotated original"
         }
       ]
     },
@@ -224,6 +232,22 @@
           "image": 1,
           "role": "Reported departure region of vessel",
           "basis": "original governor letter"
+        }
+      ]
+    },
+    {
+      "id": "place:baracoa",
+      "type": "place",
+      "label": "Baracoa, Cuba",
+      "aliases": [
+        "Baracoa"
+      ],
+      "mentions": [
+        {
+          "record_id": "399577",
+          "image": 9,
+          "role": "Departure port in summarized witness evidence of transport by balandra",
+          "basis": "visual examination of judicial summary"
         }
       ]
     }
