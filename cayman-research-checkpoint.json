@@ -91,5 +91,10 @@
     "399588",
     "399589"
   ],
-  "direct_cayman_found": false
+  "direct_cayman_found": false,
+  "lease": {
+    "owner": "manual",
+    "cycle_id": "manual-399579-review-2026-12-07T03:20:38.632Z",
+    "expires_utc": "2026-12-07T03:35:38.632Z"
+  }
 }
