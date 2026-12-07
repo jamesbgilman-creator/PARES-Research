@@ -2272,6 +2272,121 @@
             "manifest_identity_range_verified": true
           },
           "reviewed_utc": "2026-12-07T18:33:50.088Z"
+        },
+        {
+          "key": "399588:92-98:16085634387:visual-screen",
+          "range": [
+            92,
+            98
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "Actually opened legible paired images for all 30 newly screened facsimiles after verifying ZIP, signature, total, range and individual hashes; thematic paleography, not full transcription.",
+          "blank_images": [],
+          "legibility": "Main text readable; personal names and abbreviations occasionally uncertain.",
+          "note": "Ratifications of earlier sworn declarations, including Juan Francisco de Barrios, Thomas de los Reyes, Miguel de Sierra, Bartolomé de Burgos, Antonio Martín, Alonso Ximénez and Joseph Hernández; main text repeated procedural formulas.",
+          "provenance": {
+            "artifact_id": 16085634387,
+            "run_id": 47878504511,
+            "request_commit": "3be8c9df514f0a438762508b8500c3ead2b2b86c",
+            "zip_sha256": "44ccd07ca1ccce270d8876fe69f9a7bd58068894040cac706904db297bad6b8c",
+            "all_40_image_hashes_verified": true,
+            "manifest_identity_range_verified": true
+          },
+          "reviewed_utc": "2026-12-07T18:40:47.595Z"
+        },
+        {
+          "key": "399588:99-104:16085634387:visual-screen",
+          "range": [
+            99,
+            104
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "Actually opened legible paired images for all 30 newly screened facsimiles after verifying ZIP, signature, total, range and individual hashes; thematic paleography, not full transcription.",
+          "blank_images": [],
+          "legibility": "Main text readable; personal names and abbreviations occasionally uncertain.",
+          "note": "Petition of Francisca Sánchez de las Alas concerning enslaved Micaela, defense submission by Juan de Balmaceda y Leiva on behalf of Manuela del Campo, petition of Andrés Cupido de Castro and court order to add official coastal orders, July 1689.",
+          "provenance": {
+            "artifact_id": 16085634387,
+            "run_id": 47878504511,
+            "request_commit": "3be8c9df514f0a438762508b8500c3ead2b2b86c",
+            "zip_sha256": "44ccd07ca1ccce270d8876fe69f9a7bd58068894040cac706904db297bad6b8c",
+            "all_40_image_hashes_verified": true,
+            "manifest_identity_range_verified": true
+          },
+          "reviewed_utc": "2026-12-07T18:40:47.595Z"
+        },
+        {
+          "key": "399588:105-107:16085634387:visual-screen",
+          "range": [
+            105,
+            107
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "Actually opened legible paired images for all 30 newly screened facsimiles after verifying ZIP, signature, total, range and individual hashes; thematic paleography, not full transcription.",
+          "blank_images": [],
+          "legibility": "Main text readable; personal names and abbreviations occasionally uncertain.",
+          "note": "Governor's order to Thomé Rodríguez (reading probable), captain of company of Batabano, to maintain readiness against enemy vessels, monitor coast and Isla de Pinos; signed Havana 28 November 1687 (year reading probable). Image 106 explicitly mentions Isla de Pinos. Separate order opens 14 February 1688. This is coastal vigilance evidence, not a direct account of Cayman passage.",
+          "provenance": {
+            "artifact_id": 16085634387,
+            "run_id": 47878504511,
+            "request_commit": "3be8c9df514f0a438762508b8500c3ead2b2b86c",
+            "zip_sha256": "44ccd07ca1ccce270d8876fe69f9a7bd58068894040cac706904db297bad6b8c",
+            "all_40_image_hashes_verified": true,
+            "manifest_identity_range_verified": true
+          },
+          "reviewed_utc": "2026-12-07T18:40:47.595Z"
+        },
+        {
+          "key": "399588:108-113:16085634387:visual-screen",
+          "range": [
+            108,
+            113
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "Actually opened legible paired images for all 30 newly screened facsimiles after verifying ZIP, signature, total, range and individual hashes; thematic paleography, not full transcription.",
+          "blank_images": [],
+          "legibility": "Main text readable; personal names and abbreviations occasionally uncertain.",
+          "note": "Orders concerning Juan Fernández Izquierdo, jurisdiction and seizure of contraband, 14 February 1688; orders on Havana guard and contraband 24 March 1688; livestock/slaughter controls; new bando on foreign vessels begins image 113.",
+          "provenance": {
+            "artifact_id": 16085634387,
+            "run_id": 47878504511,
+            "request_commit": "3be8c9df514f0a438762508b8500c3ead2b2b86c",
+            "zip_sha256": "44ccd07ca1ccce270d8876fe69f9a7bd58068894040cac706904db297bad6b8c",
+            "all_40_image_hashes_verified": true,
+            "manifest_identity_range_verified": true
+          },
+          "reviewed_utc": "2026-12-07T18:40:47.595Z"
+        },
+        {
+          "key": "399588:114-121:16085634387:visual-screen",
+          "range": [
+            114,
+            121
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "Actually opened legible paired images for all 30 newly screened facsimiles after verifying ZIP, signature, total, range and individual hashes; thematic paleography, not full transcription.",
+          "blank_images": [
+            117,
+            118,
+            119,
+            120
+          ],
+          "legibility": "Main text readable; personal names and abbreviations occasionally uncertain.",
+          "note": "Bando prohibiting contact or trade with foreign vessels approaching northern or southern ports, 28 June 1688, publication and certification through 116. 117–120 archive blank placeholders. 121 order concerning Andrés Cupido and sale of Jamaican merchandise. No explicit Cayman.",
+          "provenance": {
+            "artifact_id": 16085634387,
+            "run_id": 47878504511,
+            "request_commit": "3be8c9df514f0a438762508b8500c3ead2b2b86c",
+            "zip_sha256": "44ccd07ca1ccce270d8876fe69f9a7bd58068894040cac706904db297bad6b8c",
+            "all_40_image_hashes_verified": true,
+            "manifest_identity_range_verified": true
+          },
+          "reviewed_utc": "2026-12-07T18:40:47.595Z"
         }
       ],
       "status": "active_partial",
@@ -2319,7 +2434,7 @@
       ],
       "unexamined_ranges": [
         [
-          92,
+          122,
           180
         ]
       ],
@@ -2332,21 +2447,65 @@
     "399589": {
       "signature": "SANTO_DOMINGO,110,R.2,N.28",
       "catalogue_date": "1689-09-20",
-      "identity_status": "catalogue_reported",
+      "identity_status": "verified_viewer",
       "priority": {
         "components": {
           "chronology": 10,
           "source_type": 5,
-          "geography": 5,
+          "geography": 6,
           "entities": 0,
           "enclosures": 0
         },
-        "score": 20,
-        "basis": "Chronological proximity to reported early-1689 incidents; Cuban governors' correspondence. Actual subject and enclosures unknown."
+        "score": 21,
+        "basis": "Opening concerns militia muster and Havana plaza/waterfront enclosure; local fishermen and boat owners ordered to bring fill in their craft; no Cayman."
       },
-      "total_images": null,
-      "screening": [],
-      "status": "queued"
+      "total_images": 74,
+      "screening": [
+        {
+          "key": "399589:1-1:16085654655:visual-screen",
+          "range": [
+            1,
+            1
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "Individual original JPEG opened after verifying actual ZIP and manifest identity/range/count and image checksum.",
+          "legibility": "Main text legible, some abbreviated words uncertain.",
+          "note": "Governor describes militia musters, inadequate parade-ground area, extension of waterfront enclosure and instruction to owners of launches/canoes, fishermen and piragua owners to bring loads of stone or earth to fill space. Local Havana administration; no explicit Cayman.",
+          "provenance": {
+            "artifact_id": 16085654655,
+            "run_id": 47882142649,
+            "zip_sha256": "18a7d3631f9965b208974279038cb49e6eb72dc02503156eb66dd4017504ec89",
+            "image_sha256": "b40ba68e1f0f7160b44f56aa87fcbb19286449f9a74fc3462f102c96f4836d33",
+            "manifest_identity_range_verified": true
+          },
+          "reviewed_utc": "2026-12-07T18:40:47.595Z"
+        }
+      ],
+      "status": "completion_queued",
+      "catalogue_url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/399589",
+      "retrieved_ranges": [
+        {
+          "range": [
+            1,
+            1
+          ],
+          "artifact_id": 16085654655,
+          "run_id": 47882142649,
+          "hashes_verified": true
+        }
+      ],
+      "unexamined_ranges": [
+        [
+          2,
+          74
+        ]
+      ],
+      "completion_policy": {
+        "version": "V5",
+        "class": "priority_51_150",
+        "reason": "Verified 74-image total; priority complete after existing queue."
+      }
     }
   }
 }
