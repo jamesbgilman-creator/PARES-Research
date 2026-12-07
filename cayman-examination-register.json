@@ -1502,6 +1502,28 @@
             "manifest_identity_range_verified": true
           },
           "reviewed_utc": "2026-12-07T23:25:40.254Z"
+        },
+        {
+          "key": "399577:392-401:16115946450:visual-screen",
+          "range": [
+            392,
+            401
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "Actually opened five original-resolution paired views 392–401; verified actual ZIP digest, manifest identity/range/count, all 150 image hashes and decodability in this cycle.",
+          "blank_images": [],
+          "legibility": "Generally readable; inner margin clipped and some readings uncertain; thematic screening only.",
+          "note": "392–398 Pedro Rodríguez Lindo's defense challenges testimony of enslaved witnesses, invokes confession of Domingo Fernández, sale of Catalina, Antonio, Ana and child by Alexandro Thomas; disputes proof of clandestine introduction. 399–401 separate defense of his father Lorenzo Rodríguez Lindo as vessel owner, cites Canaries and May 1686 voyage, orders June 1687. No explicit Cayman.",
+          "provenance": {
+            "artifact_id": 16115946450,
+            "run_id": 47944316688,
+            "request_commit": "27ef651260314861efd68d509616b60f4478a6ee",
+            "zip_sha256": "383a39fddf5843028fae5c499c4dbcf8589560092674242f320aa78e80eb9ffa",
+            "all_150_image_hashes_verified": true,
+            "manifest_identity_range_verified": true
+          },
+          "reviewed_utc": "2026-12-07T23:52:35.571Z"
         }
       ],
       "status": "active_partial",
@@ -1605,11 +1627,21 @@
           "run_id": 47922068138,
           "zip_sha256": "239f73f2d08d533100f6d50fe7451833a4a97e327602927278c64ff352a99ba0",
           "hashes_verified": true
+        },
+        {
+          "range": [
+            392,
+            541
+          ],
+          "artifact_id": 16115946450,
+          "run_id": 47944316688,
+          "zip_sha256": "383a39fddf5843028fae5c499c4dbcf8589560092674242f320aa78e80eb9ffa",
+          "hashes_verified": true
         }
       ],
       "unexamined_ranges": [
         [
-          392,
+          402,
           688
         ]
       ],
