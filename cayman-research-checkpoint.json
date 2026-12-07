@@ -60,23 +60,30 @@
     }
   },
   "current": {
-    "record_id": "399589",
-    "signature": "SANTO_DOMINGO,110,R.2,N.28",
-    "status": "reviewed_complete",
-    "total_images": 74,
-    "next_commit": "446371a7dab75f227633b11455901a9fa2a0a139",
+    "record_id": "399577",
+    "signature": "SANTO_DOMINGO,110,R.2,N.16",
+    "status": "retrieval_requested",
+    "next_range": [
+      122,
+      271
+    ],
+    "total_images": 688,
+    "next_commit": "5d9a32f7120dee691d0a221bef34af4d572275f6",
     "reviewed": [
       1,
-      74
+      121
     ],
     "retrieved": [
       1,
-      74
+      121
     ],
-    "unexamined_ranges": [],
-    "priority_score": 21,
-    "last_run_id": 47907998009,
-    "last_artifact_id": 16100285772
+    "unexamined_ranges": [
+      [
+        122,
+        688
+      ]
+    ],
+    "priority_score": 61
   },
   "queue": [
     "399577"
@@ -236,10 +243,5 @@
       "reason": "Bounded reassessment; main proceedings Canary Islands–Baracoa–Havana and local sale deeds; incidental prize references, no direct Cayman. Remainder not examined.",
       "reactivated_utc": "2026-12-07T19:31:41.800Z"
     }
-  },
-  "lease": {
-    "owner": "manual",
-    "cycle_id": "manual-399589-2026-12-07T20:14:20.683Z",
-    "expires_utc": "2026-12-07T20:29:20.683Z"
   }
 }
