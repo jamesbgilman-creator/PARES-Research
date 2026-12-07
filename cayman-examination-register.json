@@ -631,11 +631,11 @@
         "components": {
           "chronology": 25,
           "source_type": 18,
-          "geography": 15,
+          "geography": 12,
           "entities": 0,
           "enclosures": 10
         },
-        "score": 68,
+        "score": 65,
         "basis": "Notice received 23 April 1689: three Dutch vessels and a French prize captured off Santo Domingo arrived at Matanzas, seeking water, wood, provisions and repairs. Governor sent Diego de Peñalver Angulo (reading of surname provisional) to prevent commerce. Vessels departed to leeward after burning a balandra; enclosed testimony expressly mentioned. No direct Cayman on image 1."
       },
       "total_images": 4,
@@ -808,12 +808,12 @@
         "components": {
           "chronology": 20,
           "source_type": 23,
-          "geography": 23,
+          "geography": 25,
           "entities": 0,
-          "enclosures": 8
+          "enclosures": 0
         },
-        "score": 74,
-        "basis": "Governor reports notice from justice of Trinidad: vessel from Cuba entered port; locally maintained piragua de guerra, search of vessel and goods, dispute involving privateering captain. Investigation ordered; Diego de Peñalver Angulo provisionally read as appointed official. Judicial context and southern Cuban geography justify follow-up; witness enclosures not independently established on opening. No direct Cayman on image 1."
+        "score": 68,
+        "basis": "Governor reports notice from justice of Trinidad: vessel from Cuba entered port; locally maintained piragua de guerra, search of vessel and goods, dispute involving privateering captain. Investigation ordered; Diego de Peñalver Angulo provisionally read as appointed official. Judicial context and southern Cuban geography justify follow-up; witness enclosures not independently established on opening. No direct Cayman on image 1. No separate supporting testimony has yet been identified; enclosure score zero."
       },
       "total_images": 36,
       "screening": [
