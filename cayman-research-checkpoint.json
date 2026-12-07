@@ -178,5 +178,10 @@
       "priority_score": 61,
       "reason": "Bounded reassessment; main proceedings Canary Islands–Baracoa–Havana and local sale deeds; incidental prize references, no direct Cayman. Remainder not examined."
     }
+  },
+  "lease": {
+    "owner": "manual",
+    "cycle_id": "manual-399583-2026-12-07T13:48:41.866Z",
+    "expires_utc": "2026-12-07T14:03:41.866Z"
   }
 }
