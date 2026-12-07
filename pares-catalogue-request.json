@@ -1,16 +1,13 @@
 {
   "signatures": [
-    "SANTO_DOMINGO,110,R.2,N.10",
-    "SANTO_DOMINGO,110,R.2,N.11",
-    "SANTO_DOMINGO,110,R.2,N.12",
-    "SANTO_DOMINGO,110,R.2,N.14"
+    "SANTO_DOMINGO,109",
+    "SANTO_DOMINGO,110"
   ],
+  "expand_parents": true,
   "verified_parent_ids": {
-    "SANTO_DOMINGO,110,R.2,N.10": "399571",
-    "SANTO_DOMINGO,110,R.2,N.11": "399572",
-    "SANTO_DOMINGO,110,R.2,N.12": "399573",
-    "SANTO_DOMINGO,110,R.2,N.14": "399575"
+    "SANTO_DOMINGO,109": "399478",
+    "SANTO_DOMINGO,110": "399561"
   },
-  "expand_parents": false,
-  "revision": 5
+  "revision": 6,
+  "purpose": "Recover remaining inventories; prioritize descriptions concerning captures, foreign vessels and fishing"
 }
