@@ -62,54 +62,46 @@
   "current": {
     "record_id": "399568",
     "signature": "SANTO_DOMINGO,110,R.1,N.7",
-    "status": "retrieval_requested",
-    "next_range": [
-      2,
-      74
-    ],
+    "status": "reviewed_complete",
     "total_images": 74,
     "next_commit": "dc35eabe24f38314530f7ea1d2e53e00470b4723",
     "reviewed": [
       1,
-      1
+      74
     ],
     "retrieved": [
       1,
-      1
+      74
     ],
-    "unexamined_ranges": [
-      [
-        2,
-        74
-      ]
-    ],
-    "priority_score": 35
+    "unexamined_ranges": [],
+    "priority_score": 35,
+    "last_run_id": 47904429807,
+    "last_artifact_id": 16099445069
   },
   "queue": [
-    "399568",
     "399589",
     "399577"
   ],
   "direct_cayman_found": false,
   "last_completed": {
-    "record_id": "399587",
-    "signature": "SANTO_DOMINGO,110,R.2,N.26",
+    "record_id": "399568",
+    "signature": "SANTO_DOMINGO,110,R.1,N.7",
     "status": "reviewed_complete",
-    "total_images": 4,
-    "next_commit": "98cdf758fbc82b4aeed12c87c373ec686c14009e",
+    "total_images": 74,
+    "next_commit": "dc35eabe24f38314530f7ea1d2e53e00470b4723",
     "reviewed": [
       1,
-      4
+      74
     ],
     "retrieved": [
       1,
-      4
+      74
     ],
     "unexamined_ranges": [],
     "priority_score": 35,
-    "last_run_id": 47898277558,
-    "last_artifact_id": 16096120093,
-    "observation": "Artillery recovered from wreck and defensive supply to Campeche; no explicit Cayman."
+    "last_run_id": 47904429807,
+    "last_artifact_id": 16099445069,
+    "observation": "Cathedral appointments and Inquisition revenues; no explicit Cayman; opening prior-reported."
   },
   "opening_screening_followups": {
     "399588-february-letter": {
@@ -121,22 +113,23 @@
     }
   },
   "progress_watchdog": {
-    "last_cycle_utc": "2026-12-07T19:46:35.674Z",
-    "last_cycle_id": "manual-399587-2026-12-07T19:45:11.308Z",
-    "last_cycle_new_screened": 3,
+    "last_cycle_utc": "2026-12-07T20:08:46.589Z",
+    "last_cycle_id": "manual-399568-2026-12-07T19:57:42.405Z",
+    "last_cycle_new_screened": 73,
     "consecutive_zero_review_cycles": 0,
-    "last_review_progress_utc": "2026-12-07T19:46:35.674Z",
+    "last_review_progress_utc": "2026-12-07T20:08:46.589Z",
     "last_blocker_stage": null,
     "last_blocker_summary": null,
     "last_alert_utc": null,
-    "stall_alerted": false
+    "stall_alerted": false,
+    "last_cycle_reconciled_prior_turn": 40,
+    "last_cycle_actual_new_screened_this_turn": 33
   },
   "deferred_manuscripts": {},
   "completion_policy": {
     "version": "V5",
     "updated_utc": "2026-12-07T14:02:46.148Z",
     "completion_queue": [
-      "399568",
       "399589",
       "399577"
     ],
@@ -147,11 +140,11 @@
     "unknown_count_records": [],
     "source_register_commit": "850acd4e16bf7a8a7073b7d0bc0b773d377bc5ea",
     "note": "Adoption snapshot only; recompute live coverage each cycle. Current retrieval unchanged; historical deferrals retained in register.",
-    "known_completion_remaining": 713,
+    "known_completion_remaining": 640,
     "mandatory_remaining": 0,
-    "priority_remaining": 146,
+    "priority_remaining": 73,
     "large_reserve_remaining": 0,
-    "last_reconciled_utc": "2026-12-07T19:46:35.674Z",
+    "last_reconciled_utc": "2026-12-07T20:08:46.589Z",
     "additional_completion_records": {
       "399586": {
         "new_outstanding_at_screening": 11
