@@ -1007,9 +1007,34 @@
             "manifest_identity_range_verified": true
           },
           "reviewed_utc": "2026-12-07T13:25:30.002Z"
+        },
+        {
+          "key": "399581:2-10:16069457802:visual-screen",
+          "range": [
+            2,
+            10
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "Opened actual original facsimiles in readable pairs and single image 10; separately rotated image 4. Verified ZIP digest, identity/range/total and all nine image SHA256 hashes.",
+          "blank_images": [
+            3,
+            10
+          ],
+          "legibility": "Main text readable, some abbreviations and name readings provisional.",
+          "note": "2 concludes governor's letter dated 18 May 1689. 3 archive blank placeholder. 4 docket summarizes jurisdiction dispute involving visitor Nicolás de Larraz (surname reading provisional) and prisoner Mateo de Londoño/Villela (name uncertain), held at Castillo de la Punta; explicitly transmits testimony concerning his release. 5–7 certified proceedings, petitions and orders concerning detention and release; 8–9 orders and notarial authentication, Havana May 1689. 10 archive blank placeholder. No explicit Cayman identified.",
+          "provenance": {
+            "artifact_id": 16069457802,
+            "run_id": 47842786469,
+            "request_commit": "d321cc0b1942e3713ee63293076c2e2efd0a1ef0",
+            "zip_sha256": "f984fccd3755e36fc4480bccf703d685a8e0e1c66e260628e47a18d303eb860b",
+            "all_9_image_hashes_verified": true,
+            "manifest_identity_range_verified": true
+          },
+          "reviewed_utc": "2026-12-07T15:33:28.722Z"
         }
       ],
-      "status": "completion_queued",
+      "status": "reviewed_complete",
       "catalogue_url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/399581",
       "retrieved_ranges": [
         {
@@ -1021,21 +1046,28 @@
           "run_id": 47783542040,
           "zip_sha256": "b14e1f86a7a961a69ae5f4d8c1ba4f5ae4450ff6c08b3bf7dec69c742eaace65",
           "hashes_verified": true
+        },
+        {
+          "range": [
+            2,
+            10
+          ],
+          "artifact_id": 16069457802,
+          "run_id": 47842786469,
+          "zip_sha256": "f984fccd3755e36fc4480bccf703d685a8e0e1c66e260628e47a18d303eb860b",
+          "hashes_verified": true
         }
       ],
-      "unexamined_ranges": [
-        [
-          2,
-          10
-        ]
-      ],
+      "unexamined_ranges": [],
       "completion_policy": {
         "version": "V5",
         "class": "mandatory_complete",
         "reactivated_utc": "2026-12-07T14:02:46.148Z",
         "previous_status": "deferred_opening_only",
         "reason": "User-authorized completion policy; prior opening-only deferral is not final exclusion."
-      }
+      },
+      "completion_class": "mandatory_1_50",
+      "completion_note": "All ten images screened, including two archive-designated blank placeholders; no explicit Cayman."
     },
     "399582": {
       "signature": "SANTO_DOMINGO,110,R.2,N.21",
@@ -1363,21 +1395,65 @@
     "399586": {
       "signature": "SANTO_DOMINGO,110,R.2,N.25",
       "catalogue_date": "1689-09-16",
-      "identity_status": "catalogue_reported",
+      "identity_status": "verified_viewer",
       "priority": {
         "components": {
-          "chronology": 10,
-          "source_type": 5,
-          "geography": 5,
+          "chronology": 20,
+          "source_type": 18,
+          "geography": 15,
           "entities": 0,
-          "enclosures": 0
+          "enclosures": 10
         },
-        "score": 20,
-        "basis": "Chronological proximity to reported early-1689 incidents; Cuban governors' correspondence. Actual subject and enclosures unknown."
+        "score": 63,
+        "basis": "Governor reports departure of two registered Canary Islands vessels in late 1688; one sought Matanzas Bay, the other grounded at Cayo Largo in the same channel; salvage and repairs, supporting testimony transmitted. Exact Cayo Largo identity unresolved; no explicit Cayman."
       },
-      "total_images": null,
-      "screening": [],
-      "status": "queued"
+      "total_images": 12,
+      "screening": [
+        {
+          "key": "399586:1-1:16071742655:visual-screen",
+          "range": [
+            1,
+            1
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "Actual original facsimile opened after verifying ZIP and individual image hash and manifest identity/range/count.",
+          "legibility": "Main text legible, month abbreviation and some words uncertain.",
+          "note": "Havana, 16 September 1689: two vessels registered from Canary Islands departed this port in late 1688 (month abbreviation uncertain). At mouth of channel wind drove one to Matanzas Bay unharmed; other grounded at place called Cayo Largo. Governor reports sending two craft to lighten cargo, refloat vessel, return it to port for repairs, and its subsequent departure. Supporting testimony transmitted. Cayo Largo is not identified with Cayman; geographic identification unresolved.",
+          "provenance": {
+            "artifact_id": 16071742655,
+            "run_id": 47845476777,
+            "zip_sha256": "37d33d5b15f6e6dba52328ba208c05baaefc3486536df516da224c784be39bcf",
+            "image_sha256": "f37cf93a3cebd871afbb4f86b593c208ed13c0666cf693bdf3fae014c900d22a",
+            "manifest_identity_range_verified": true
+          },
+          "reviewed_utc": "2026-12-07T15:33:28.722Z"
+        }
+      ],
+      "status": "completion_queued",
+      "catalogue_url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/399586",
+      "retrieved_ranges": [
+        {
+          "range": [
+            1,
+            1
+          ],
+          "artifact_id": 16071742655,
+          "run_id": 47845476777,
+          "hashes_verified": true
+        }
+      ],
+      "unexamined_ranges": [
+        [
+          2,
+          12
+        ]
+      ],
+      "completion_policy": {
+        "version": "V5",
+        "class": "mandatory_complete",
+        "reason": "Verified 12-image total; maritime incident and supporting testimony."
+      }
     },
     "399587": {
       "signature": "SANTO_DOMINGO,110,R.2,N.26",
