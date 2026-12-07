@@ -1328,6 +1328,81 @@
             "manifest_identity_range_verified": true
           },
           "reviewed_utc": "2026-12-07T21:16:47.942Z"
+        },
+        {
+          "key": "399577:296-308:16104121202:visual-screen",
+          "range": [
+            296,
+            308
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "Actual original paired views opened individually for all images 296–331; 296 separately rotated and 322 enlarged to inspect place-name. ZIP SHA256, manifest identity/range/count, every 60 image hashes and decodability verified in container this turn. Thematic visual screening, not diplomatic transcription.",
+          "blank_images": [
+            299,
+            300,
+            308
+          ],
+          "legibility": "Main text generally legible; abbreviations, inner margins and some names uncertain.",
+          "note": "296 rotated notification dated 5 February 1687; 297–298 Domingo Pinto petitions return of 54 containers of aguardiente, ten of wine and two half barrels of almonds (quantities provisional), release on surety and notifications; 301–305 asiento factor Felipe Bambelle requests searches and recognition of enslaved persons including an English woman named Isabel, and orders/examinations; 306–307 Luis de Armas declaration regarding purchase of Juan Antonio and sale to Sebastián Dávila, estate located fifty leagues away. 304 references prior owner Alexandro Thomas and an island name with uncertain reading. No explicit Cayman.",
+          "provenance": {
+            "artifact_id": 16104121202,
+            "run_id": 47917478518,
+            "request_commit": "8b8657b8919aaaded4da42e64284daefdc700855",
+            "zip_sha256": "ac90d1d74d49e31f8c1b78fcb150f2a19ec073a18f218c3b8a0a04c63646f1ce",
+            "all_60_image_hashes_verified": true,
+            "manifest_identity_range_verified": true
+          },
+          "reviewed_utc": "2026-12-07T21:21:42.175Z"
+        },
+        {
+          "key": "399577:309-319:16104121202:visual-screen",
+          "range": [
+            309,
+            319
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "Actual original paired views opened individually for all images 296–331; 296 separately rotated and 322 enlarged to inspect place-name. ZIP SHA256, manifest identity/range/count, every 60 image hashes and decodability verified in container this turn. Thematic visual screening, not diplomatic transcription.",
+          "blank_images": [
+            312
+          ],
+          "legibility": "Main text generally legible; abbreviations, inner margins and some names uncertain.",
+          "note": "309–311 power of attorney and sale documentation concerning Juan Antonio, Pedro de Quintana and Luis de Armas. 313–314 request and order to examine Pedro Rodríguez Lindo. 314–319 sworn confession begun 27 February 1687, Tenerife native aged 36 (reading probable), discusses San Juan Bautista y Nuestra Señora de Guadalupe arrival May 1686, pilot and master, alleged transport and sales; image 318 refers to Alexandro Thomas de León as 'uno de los capitanes de corso'. Lindo denies knowledge of illicit introduction and states purchases from Thomas; his assertions are contested by later fiscal allegations. No explicit Cayman.",
+          "provenance": {
+            "artifact_id": 16104121202,
+            "run_id": 47917478518,
+            "request_commit": "8b8657b8919aaaded4da42e64284daefdc700855",
+            "zip_sha256": "ac90d1d74d49e31f8c1b78fcb150f2a19ec073a18f218c3b8a0a04c63646f1ce",
+            "all_60_image_hashes_verified": true,
+            "manifest_identity_range_verified": true
+          },
+          "reviewed_utc": "2026-12-07T21:21:42.175Z"
+        },
+        {
+          "key": "399577:320-331:16104121202:visual-screen",
+          "range": [
+            320,
+            331
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "Actual original paired views opened individually for all images 296–331; 296 separately rotated and 322 enlarged to inspect place-name. ZIP SHA256, manifest identity/range/count, every 60 image hashes and decodability verified in container this turn. Thematic visual screening, not diplomatic transcription.",
+          "blank_images": [
+            320,
+            330
+          ],
+          "legibility": "Main text generally legible; abbreviations, inner margins and some names uncertain.",
+          "note": "321–325 Felipe Bambelle civil/criminal accusation, March 1687, against Pedro Rodríguez Lindo and other parties. Image 322 recapitulates alleged disembarkation at Baracoa, onward movement in Marcos Díaz's balandra to a port whose name appears to read Sibarima (uncertain), four leagues to windward, estate of Domingo Fernández and two canoes to town; a fiscal summary of prior testimony, not independent eyewitness evidence. Exact toponym unresolved and should not be identified as Cayman. 326–329 royal treasury officials' response, dispute over entitlement to seized persons and penalties; 331 further petition. No explicit Cayman.",
+          "provenance": {
+            "artifact_id": 16104121202,
+            "run_id": 47917478518,
+            "request_commit": "8b8657b8919aaaded4da42e64284daefdc700855",
+            "zip_sha256": "ac90d1d74d49e31f8c1b78fcb150f2a19ec073a18f218c3b8a0a04c63646f1ce",
+            "all_60_image_hashes_verified": true,
+            "manifest_identity_range_verified": true
+          },
+          "reviewed_utc": "2026-12-07T21:21:42.175Z"
         }
       ],
       "status": "active_partial",
@@ -1425,7 +1500,7 @@
       ],
       "unexamined_ranges": [
         [
-          296,
+          332,
           688
         ]
       ],
