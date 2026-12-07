@@ -60,18 +60,16 @@
     }
   },
   "current": {
-    "record_id": "399574",
-    "signature": "SANTO_DOMINGO,110,R.2,N.13",
-    "status": "retrieval_requested",
+    "record_id": "399576",
+    "signature": "SANTO_DOMINGO,110,R.2,N.15",
+    "status": "submission_pending",
     "next_range": [
       1,
       1
     ],
-    "next_commit": "3997d264ac3a26933bd3f05614f1c61702c2663e",
     "total_images": null
   },
   "queue": [
-    "399574",
     "399576",
     "399577",
     "399578",
@@ -88,35 +86,29 @@
   ],
   "direct_cayman_found": false,
   "last_completed": {
-    "record_id": "399579",
-    "signature": "SANTO_DOMINGO,110,R.2,N.18",
-    "total_images": 20,
+    "record_id": "399574",
+    "signature": "SANTO_DOMINGO,110,R.2,N.13",
+    "total_images": 4,
     "retrieved": [
       1,
-      20
+      1
     ],
     "reviewed": [
       1,
-      20
+      1
     ],
-    "run_id": 47736621118,
-    "artifact_id": 16023504062,
-    "commit": "a5ca9791577b9274f3dc61c533311cafae31964c",
+    "unexamined_ranges": [
+      [
+        2,
+        4
+      ]
+    ],
+    "run_id": 47742088983,
+    "artifact_id": 16026691026,
     "zip_sha256_verified": true,
     "image_sha256_verified": true,
-    "observation": "Military service and pay arrears of Antonio Montaña de Guzmán, plus separate Havana military recruitment petition. No direct Cayman reference identified.",
-    "screening_method": "visual thematic screening; not complete transcription",
-    "blank_images": [
-      2,
-      4,
-      7,
-      8,
-      9,
-      10,
-      11,
-      15
-    ],
-    "status": "reviewed_complete"
+    "status": "deferred_opening_only",
+    "observation": "Local Havana Morro garrison shuttle; no direct Cayman on opening image."
   },
   "lease": {
     "owner": "manual",
