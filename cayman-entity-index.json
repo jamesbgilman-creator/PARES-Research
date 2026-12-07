@@ -260,6 +260,12 @@
           "image": 41,
           "role": "Transfer port described by Juan",
           "basis": "firsthand declaration"
+        },
+        {
+          "record_id": "399577",
+          "image": 58,
+          "role": "Transfer port in Josepha's declaration",
+          "basis": "firsthand declaration"
         }
       ]
     },
@@ -282,6 +288,12 @@
           "image": 41,
           "role": "Patrón of balandra carrying Juan from Baracoa",
           "basis": "Juan's firsthand declaration"
+        },
+        {
+          "record_id": "399577",
+          "image": 58,
+          "role": "Patrón of balandra described by Josepha",
+          "basis": "firsthand declaration"
         }
       ]
     },
@@ -322,6 +334,40 @@
           "image": 41,
           "role": "Named in Juan's account of the ship that carried him to Baracoa",
           "basis": "firsthand declaration; title uncertain"
+        }
+      ]
+    },
+    {
+      "id": "person:399577-josepha",
+      "type": "person",
+      "label": "Josepha (enslaved deponent)",
+      "aliases": [],
+      "mentions": [
+        {
+          "record_id": "399577",
+          "image": 57,
+          "role": "Sworn deponent",
+          "basis": "original deposition"
+        },
+        {
+          "record_id": "399577",
+          "image": 58,
+          "role": "Describes transport on Pedro Lindo's ship to Baracoa and onward in Marcos Dias's balandra",
+          "basis": "firsthand declaration; reading provisional"
+        }
+      ]
+    },
+    {
+      "id": "person:399577-catharina",
+      "type": "person",
+      "label": "Catharina (enslaved deponent)",
+      "aliases": [],
+      "mentions": [
+        {
+          "record_id": "399577",
+          "image": 45,
+          "role": "Sworn deponent; reports travel from Veracruz and is challenged about Baracoa transfer",
+          "basis": "original deposition; conflicting accounts in images 45–47"
         }
       ]
     }
