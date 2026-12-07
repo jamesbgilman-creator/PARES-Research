@@ -1,6 +1,8 @@
 name: PARES manuscript retrieval
 
 on:
+  schedule:
+    - cron: '7,17,27,37,47,57 * * * *'
   push:
     branches:
       - main
@@ -31,6 +33,7 @@ on:
 
 permissions:
   contents: read
+  actions: read
 
 concurrency:
   group: pares-manuscript-retrieval
@@ -40,9 +43,15 @@ jobs:
   fetch:
     runs-on: ubuntu-latest
     timeout-minutes: 45
+    outputs:
+      record_id: ${{ steps.request.outputs.record_id }}
+      signature: ${{ steps.request.outputs.signature }}
+      adopted_id: ${{ steps.request.outputs.adopted_id }}
+      adopted_run: ${{ steps.request.outputs.adopted_run }}
+      artifact_id: ${{ steps.upload.outputs.artifact-id }}
     steps:
       - name: Checkout committed request
-        if: github.event_name == 'push'
+        if: github.event_name == 'push' || github.event_name == 'schedule'
         uses: actions/checkout@v4
         with:
           persist-credentials: false
@@ -54,6 +63,7 @@ jobs:
         id: request
         env:
           EVENT_NAME: ${{ github.event_name }}
+          GH_TOKEN: ${{ github.token }}
           MANUAL_RECORD: ${{ inputs.record_id }}
           MANUAL_SIGNATURE: ${{ inputs.signature }}
           MANUAL_FIRST: ${{ inputs.first_image }}
@@ -63,7 +73,78 @@ jobs:
           import json, os, re
           from pathlib import Path
 
-          if os.environ['EVENT_NAME'] == 'push':
+          def output(**values):
+              with open(os.environ['GITHUB_OUTPUT'], 'a', encoding='utf-8') as f:
+                  for k, v in values.items():
+                      f.write(f'{k}={v}\n')
+
+          if os.environ['EVENT_NAME'] == 'schedule':
+              from datetime import datetime, timezone
+              from urllib.request import Request, urlopen
+              from urllib.parse import urlencode
+              cp = json.loads(Path('cayman-research-checkpoint.json').read_text(encoding='utf-8'))
+              if cp.get('state') != 'ACTIVE' or cp.get('direct_cayman_found') is not False:
+                  print('Research not active; no scheduled retrieval.')
+                  sys_exit = __import__('sys').exit
+                  sys_exit(0)
+              current = str(cp.get('current',{}).get('record_id',''))
+              pending = str(json.loads(Path('pares-request.json').read_text())['record_id'])
+              known = {str(399561+n): f'SANTO_DOMINGO,110,R.2,N.{n}' for n in range(13,29)}
+              # Only explicitly verified IDs in the current public research queue.
+              queue = [str(x) for x in cp.get('queue',[])]
+              prior = cp.get('prior_reported_screening',{})
+              index_path = Path('pares-prefetch-index.json')
+              index = json.loads(index_path.read_text()) if index_path.exists() else {'entries':{}}
+              entries = index.get('entries',{})
+              base = 'https://api.github.com/repos/' + os.environ['GITHUB_REPOSITORY']
+              def api(suffix):
+                  req = Request(base+suffix, headers={'Authorization':'Bearer '+os.environ['GH_TOKEN'],
+                      'Accept':'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28'})
+                  with urlopen(req,timeout=30) as resp:
+                      return json.load(resp)
+              now = datetime.now(timezone.utc)
+              for rec in dict.fromkeys(queue):
+                  if rec not in known or rec in (current,pending) or rec in prior:
+                      continue
+                  prev = entries.get(rec,{})
+                  if prev.get('status') == 'success' and prev.get('artifact_id'):
+                      age=(now-datetime.fromisoformat(prev['recorded_utc'])).total_seconds()
+                      if age < 70*3600:
+                          continue
+                  if prev.get('status') == 'failed':
+                      age=(now-datetime.fromisoformat(prev['recorded_utc'])).total_seconds()
+                      if age < 3600 or prev.get('attempts',0)>=2:
+                          continue
+                  name=f'pares-{rec}-1-1'
+                  found=api('/actions/artifacts?'+urlencode({'name':name,'per_page':100})).get('artifacts',[])
+                  adopted=False
+                  cooling=False
+                  for art in found:
+                      if art.get('expired') or art.get('name') != name:
+                          continue
+                      run_id=art.get('workflow_run',{}).get('id')
+                      if not run_id:
+                          continue
+                      run=api(f'/actions/runs/{run_id}')
+                      if run.get('conclusion')=='success':
+                          output(record_id=rec,signature=known[rec],first_image=1,last_image=1,
+                                 adopted_id=art['id'],adopted_run=run_id,should_run='false')
+                          print('Existing successful opening-image artifact adopted:',rec,art['id'])
+                          adopted=True
+                          break
+                      created=datetime.fromisoformat(art['created_at'].replace('Z','+00:00'))
+                      if (now-created).total_seconds()<3600:
+                          cooling=True
+                  if adopted:
+                      __import__('sys').exit(0)
+                  if cooling:
+                      continue
+                  request=dict(record_id=rec,signature=known[rec],first_image=1,last_image=1)
+                  break
+              else:
+                  print('No eligible queued manuscript; no PARES request made.')
+                  __import__('sys').exit(0)
+          elif os.environ['EVENT_NAME'] == 'push':
               request = json.loads(Path('pares-request.json').read_text(encoding='utf-8'))
           else:
               request = dict(record_id=os.environ['MANUAL_RECORD'],
@@ -86,13 +167,16 @@ jobs:
           with open(os.environ['GITHUB_OUTPUT'], 'a', encoding='utf-8') as f:
               for key, value in dict(record_id=record,signature=signature,first_image=first,last_image=last).items():
                   f.write(f'{key}={value}\n')
+          output(should_run='true')
           print(f'Validated PARES request: {record}, {signature}, images {first}–{last}')
           PY
       - name: Install browser and image validator
+        if: steps.request.outputs.should_run == 'true'
         run: |
           python -m pip install --disable-pip-version-check playwright Pillow
           python -m playwright install --with-deps chromium
       - name: Retrieve original PARES facsimiles
+        if: steps.request.outputs.should_run == 'true'
         env:
           PARES_ID: ${{ steps.request.outputs.record_id }}
           PARES_SIGNATURE: ${{ steps.request.outputs.signature }}
@@ -307,10 +391,72 @@ jobs:
               run()
           PYTHON
       - name: Upload facsimiles and provenance manifest
-        if: always() && steps.request.outcome == 'success'
+        id: upload
+        if: always() && steps.request.outcome == 'success' && steps.request.outputs.should_run == 'true'
         uses: actions/upload-artifact@v4
         with:
           name: pares-${{ steps.request.outputs.record_id }}-${{ steps.request.outputs.first_image }}-${{ steps.request.outputs.last_image }}
           path: pares-output/
           if-no-files-found: warn
           retention-days: 3
+
+  index:
+    if: always() && github.event_name == 'schedule' && needs.fetch.outputs.record_id != ''
+    needs: fetch
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - name: Publish public prefetch provenance
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RECORD: ${{ needs.fetch.outputs.record_id }}
+          SIGNATURE: ${{ needs.fetch.outputs.signature }}
+          ARTIFACT: ${{ needs.fetch.outputs.artifact_id }}
+          ADOPTED_ID: ${{ needs.fetch.outputs.adopted_id }}
+          ADOPTED_RUN: ${{ needs.fetch.outputs.adopted_run }}
+          FETCH_RESULT: ${{ needs.fetch.result }}
+        run: |
+          python3 - <<'PY'
+          import base64,json,os,time
+          from datetime import datetime,timezone
+          from urllib.request import Request,urlopen
+          from urllib.error import HTTPError
+          base='https://api.github.com/repos/'+os.environ['GITHUB_REPOSITORY']+'/contents/pares-prefetch-index.json'
+          headers={'Authorization':'Bearer '+os.environ['GH_TOKEN'],'Accept':'application/vnd.github+json',
+                   'X-GitHub-Api-Version':'2022-11-28'}
+          def call(url,method='GET',payload=None):
+              data=json.dumps(payload).encode() if payload is not None else None
+              with urlopen(Request(url,data=data,headers=headers,method=method),timeout=30) as r:
+                  return json.load(r)
+          rec=os.environ['RECORD']
+          artifact=os.environ['ADOPTED_ID'] or os.environ['ARTIFACT']
+          run=os.environ['ADOPTED_RUN'] or os.environ['GITHUB_RUN_ID']
+          status='success' if artifact and (os.environ['ADOPTED_ID'] or os.environ['FETCH_RESULT']=='success') else 'failed'
+          for retry in range(3):
+              try:
+                  old=call(base+'?ref=main')
+                  doc=json.loads(base64.b64decode(old['content']))
+                  sha=old['sha']
+              except HTTPError as e:
+                  if e.code!=404: raise
+                  doc={'version':1,'entries':{}}
+                  sha=None
+              prior=doc['entries'].get(rec,{})
+              doc['entries'][rec]={'record_id':rec,'signature':os.environ['SIGNATURE'],
+                  'range':[1,1],'artifact_id':int(artifact) if artifact else None,'run_id':int(run),
+                  'status':status,'review_status':'not reviewed',
+                  'attempts':0 if status=='success' else int(prior.get('attempts',0))+1,
+                  'recorded_utc':datetime.now(timezone.utc).isoformat()}
+              payload={'message':'PARES scheduled prefetch metadata '+rec,'branch':'main',
+                  'content':base64.b64encode((json.dumps(doc,indent=2)+'\n').encode()).decode()}
+              if sha: payload['sha']=sha
+              try:
+                  call(base,'PUT',payload)
+                  print('Indexed public archive prefetch:',rec,status)
+                  break
+              except HTTPError as e:
+                  if e.code not in (409,422) or retry==2: raise
+                  time.sleep(2)
+          PY
