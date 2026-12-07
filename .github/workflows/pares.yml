@@ -92,6 +92,27 @@ jobs:
               known = {str(399561+n): f'SANTO_DOMINGO,110,R.2,N.{n}' for n in range(13,29)}
               # Only explicitly verified IDs in the current public research queue.
               queue = [str(x) for x in cp.get('queue',[])]
+              register_path = Path('cayman-examination-register.json')
+              register = json.loads(register_path.read_text()) if register_path.exists() else {'records':{}}
+              records = register.get('records',{})
+              limits = {'chronology':25,'source_type':25,'geography':25,'entities':15,'enclosures':10}
+              def priority(rec):
+                  p=records.get(rec,{}).get('priority',{})
+                  components=p.get('components',{})
+                  if not all(type(components.get(k)) is int and 0<=components[k]<=v for k,v in limits.items()):
+                      return 0
+                  return sum(components[k] for k in limits)
+              # Stable ranking: preserve checkpoint order on equal scores.
+              queue.sort(key=priority, reverse=True)
+              # Extend only through explicitly verified individual catalogue records.
+              for rec in queue:
+                  rr=records.get(rec,{})
+                  sig=rr.get('signature','')
+                  if (rec not in known and re.fullmatch(r'[0-9]{1,12}',rec)
+                      and rr.get('identity_status')=='verified_catalogue'
+                      and rr.get('catalogue_url')=='https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/'+rec
+                      and isinstance(sig,str) and re.fullmatch(r'[A-Za-z0-9_., -]{1,100}',sig)):
+                      known[rec]=sig
               prior = cp.get('prior_reported_screening',{})
               index_path = Path('pares-prefetch-index.json')
               index = json.loads(index_path.read_text()) if index_path.exists() else {'entries':{}}
@@ -105,6 +126,14 @@ jobs:
               now = datetime.now(timezone.utc)
               for rec in dict.fromkeys(queue):
                   if rec not in known or rec in (current,pending) or rec in prior:
+                      continue
+                  rr=records.get(rec,{})
+                  if rr.get('status') in ('deferred_opening_only','prior_reported_complete','reviewed_complete','discovery','blocked'):
+                      continue
+                  if any(isinstance(s.get('range'),list) and len(s['range'])==2
+                         and s['range'][0]<=1<=s['range'][1]
+                         and s.get('status') in ('screened','transcribed','prior_reported_screened')
+                         for s in rr.get('screening',[])):
                       continue
                   prev = entries.get(rec,{})
                   if prev.get('status') == 'success' and prev.get('artifact_id'):
