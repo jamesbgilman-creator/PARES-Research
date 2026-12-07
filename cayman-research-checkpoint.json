@@ -155,5 +155,10 @@
     "last_blocker_summary": null,
     "last_alert_utc": null,
     "stall_alerted": false
+  },
+  "lease": {
+    "owner": "manual",
+    "cycle_id": "manual-399577-2026-12-07T13:39:38.189Z",
+    "expires_utc": "2026-12-07T13:54:38.189Z"
   }
 }
