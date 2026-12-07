@@ -1,5 +1,8 @@
 # Cayman manuscript research — operating protocol V5
 
+## Temporary user-directed backlog-only mode (7 December 2026)
+While checkpoint `retrieval_policy.mode` is `backlog_only`, scheduled GitHub opening-image prefetch is suspended (cron removed from pares.yml). This overrides earlier cadence/prefetch instructions. Continue hourly and manual visual examination, use already available artifacts first, and submit explicit push retrievals only for outstanding ranges of the existing allowed completion records. Do not add new manuscript targets or launch new-target catalogue/retrieval jobs while catching up. Keep the large strategic reserve separate, preserve all evidence, and retain STOP_FOUND safeguards. Once the active completion queue is empty, report completion and await explicit user authorization before restoring the former six-per-hour cron; do not automatically restart prefetch. Existing unresolved leads remain recorded.
+
 ## Start here in any new ChatGPT conversation
 
 User command: **Continue search**.
