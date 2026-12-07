@@ -88,7 +88,8 @@
   "queue": [
     "399587",
     "399568",
-    "399589"
+    "399589",
+    "399577"
   ],
   "direct_cayman_found": false,
   "last_completed": {
@@ -131,40 +132,15 @@
     "last_alert_utc": null,
     "stall_alerted": false
   },
-  "deferred_manuscripts": {
-    "399577": {
-      "record_id": "399577",
-      "signature": "SANTO_DOMINGO,110,R.2,N.16",
-      "status": "deferred_partial",
-      "total_images": 688,
-      "next_commit": "1be8aca8d60fb9ecec928984b64c6553e96acea5",
-      "reviewed": [
-        1,
-        121
-      ],
-      "retrieved": [
-        1,
-        121
-      ],
-      "unexamined_ranges": [
-        [
-          122,
-          688
-        ]
-      ],
-      "last_run_id": 47746224988,
-      "last_artifact_id": 16028521286,
-      "priority_score": 61,
-      "reason": "Bounded reassessment; main proceedings Canary Islands–Baracoa–Havana and local sale deeds; incidental prize references, no direct Cayman. Remainder not examined."
-    }
-  },
+  "deferred_manuscripts": {},
   "completion_policy": {
     "version": "V5",
     "updated_utc": "2026-12-07T14:02:46.148Z",
     "completion_queue": [
       "399587",
       "399568",
-      "399589"
+      "399589",
+      "399577"
     ],
     "mandatory_remaining_at_adoption": 96,
     "priority_remaining_at_adoption": 73,
@@ -173,11 +149,11 @@
     "unknown_count_records": [],
     "source_register_commit": "850acd4e16bf7a8a7073b7d0bc0b773d377bc5ea",
     "note": "Adoption snapshot only; recompute live coverage each cycle. Current retrieval unchanged; historical deferrals retained in register.",
-    "known_completion_remaining": 149,
+    "known_completion_remaining": 716,
     "mandatory_remaining": 3,
     "priority_remaining": 146,
-    "large_reserve_remaining": 567,
-    "last_reconciled_utc": "2026-12-07T19:05:00.315Z",
+    "large_reserve_remaining": 0,
+    "last_reconciled_utc": "2026-12-07T19:31:41.800Z",
     "additional_completion_records": {
       "399586": {
         "new_outstanding_at_screening": 11
@@ -201,7 +177,11 @@
         "399568"
       ],
       "completed_utc": "2026-12-07T19:05:00.315Z"
-    }
+    },
+    "large_completion_remaining": 567,
+    "full_backlog_required": true,
+    "full_backlog_adoption_utc": "2026-12-07T19:31:41.800Z",
+    "full_backlog_remaining_at_adoption": 716
   },
   "pause_history": [
     {
@@ -229,18 +209,48 @@
     "scheduled_prefetch_enabled": false,
     "mode": "backlog_only",
     "paused_utc": "2026-12-07T19:15:17.330Z",
-    "reason": "User-directed pause of automated new-target retrieval until existing completion backlog is cleared.",
+    "reason": "User approved full backlog examination including the former 567-image large reserve.",
     "allowed_records": [
       "399587",
       "399568",
-      "399589"
+      "399589",
+      "399577"
     ],
-    "resume_condition": "Existing completion queue cleared; obtain explicit user instruction before resuming scheduled prefetch. Large strategic reserve remains separate.",
-    "previous_schedule": "7,17,27,37,47,57 * * * *"
+    "resume_condition": "All four existing backlog manuscripts fully screened, including 399577 images 122–688. Report completion and obtain explicit user authorization before restoring scheduled prefetch or adding new targets.",
+    "previous_schedule": "7,17,27,37,47,57 * * * *",
+    "full_backlog_required": true
   },
   "lease": {
     "owner": "manual",
     "cycle_id": "manual-backlog-policy-2026-12-07T19:31:41.800Z",
     "expires_utc": "2026-12-07T19:46:41.800Z"
+  },
+  "historical_deferrals": {
+    "399577": {
+      "record_id": "399577",
+      "signature": "SANTO_DOMINGO,110,R.2,N.16",
+      "status": "deferred_partial",
+      "total_images": 688,
+      "next_commit": "1be8aca8d60fb9ecec928984b64c6553e96acea5",
+      "reviewed": [
+        1,
+        121
+      ],
+      "retrieved": [
+        1,
+        121
+      ],
+      "unexamined_ranges": [
+        [
+          122,
+          688
+        ]
+      ],
+      "last_run_id": 47746224988,
+      "last_artifact_id": 16028521286,
+      "priority_score": 61,
+      "reason": "Bounded reassessment; main proceedings Canary Islands–Baracoa–Havana and local sale deeds; incidental prize references, no direct Cayman. Remainder not examined.",
+      "reactivated_utc": "2026-12-07T19:31:41.800Z"
+    }
   }
 }
