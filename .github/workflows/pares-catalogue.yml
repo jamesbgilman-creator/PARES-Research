@@ -66,6 +66,56 @@ jobs:
                               row['parent_body']=page.locator('body').inner_text()[:80000]
                               row['parent_links']=page.locator('a').evaluate_all('xs=>xs.map(x=>({text:x.innerText,href:x.getAttribute("href"),title:x.title,onclick:x.getAttribute("onclick")})).filter(x=>x.href||x.onclick)')
                               page.screenshot(path=str(out/f'parent_{i+1}.png'),full_page=True)
+                              children=list(dict.fromkeys(urljoin(page.url,l['href']) for l in row['parent_links'] if l.get('href') and re.search(r'/catalogo/contiene/[0-9]+
+                          else:
+                              row['parent_error']='Unique matching parent not verified'
+                  except Exception as e:
+                      row['error']=f'{type(e).__name__}: {e}'[:1200]
+                      try:
+                          page.screenshot(path=str(out/f'error_{i+1}.png'),full_page=True,timeout=10000)
+                      except Exception:
+                          pass
+                  results.append(row)
+                  (out/'catalogue.json').write_text(json.dumps(results,ensure_ascii=False,indent=2),encoding='utf-8')
+                  print(json.dumps(row,ensure_ascii=False),flush=True)
+                  time.sleep(2)
+              browser.close()
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: pares-catalogue-results
+          path: catalogue-output/
+          retention-days: 3
+,l['href'])))
+                              if len(children)==1 and urlparse(children[0]).hostname=='pares.cultura.gob.es':
+                                  response=page.goto(children[0],wait_until='domcontentloaded',timeout=60000)
+                                  if not response or not response.ok:
+                                      raise RuntimeError(f'Inventory HTTP {response.status if response else "no response"}')
+                                  page.wait_for_timeout(2500)
+                                  row['inventory_url']=page.url
+                                  row['inventory_pages']=[]
+                                  seen=set()
+                                  for pg in range(1,9):
+                                      body=page.locator('body').inner_text()
+                                      if body in seen:
+                                          break
+                                      seen.add(body)
+                                      links=page.locator('a[href]').evaluate_all('xs=>xs.map(x=>({text:x.innerText,href:x.href,context:x.closest("tr")?.innerText||x.parentElement?.innerText||"",title:x.title})).filter(x=>/catalogo\\/(description|show)\\/[0-9]+/.test(x.href))')
+                                      row['inventory_pages'].append({'page':pg,'url':page.url,'body':body[:90000],'links':links})
+                                      page.screenshot(path=str(out/f'inventory_{i+1}_{pg}.png'),full_page=True)
+                                      next_link=page.locator('a[rel="next"], a[title="Siguiente"], a[aria-label="Siguiente"]').first
+                                      if not next_link.count() or not next_link.is_visible():
+                                          break
+                                      try:
+                                          next_link.click(timeout=10000)
+                                          page.wait_for_timeout(2500)
+                                      except Exception as e:
+                                          row['pagination_error']=str(e)[:1000]
+                                          break
+                                  row['inventory_controls']=page.locator('a, select, button, input').evaluate_all('xs=>xs.map(x=>({tag:x.tagName,text:x.innerText||x.value||"",href:x.getAttribute("href"),title:x.title,id:x.id,name:x.name,onclick:x.getAttribute("onclick")})).filter(x=>x.href||x.onclick||x.tag==="SELECT")')
+                              else:
+                                  row['inventory_error']='Unique inventory link not verified'
                           else:
                               row['parent_error']='Unique matching parent not verified'
                   except Exception as e:
