@@ -1581,6 +1581,34 @@
             "manifest_identity_range_verified": true
           },
           "reviewed_utc": "2026-12-07T23:55:24.813Z"
+        },
+        {
+          "key": "399577:434-453:16115946450:visual-screen",
+          "range": [
+            434,
+            453
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "Actually opened ten paired original facsimile views 434–453; verified ZIP and original image hashes earlier in this cycle.",
+          "blank_images": [
+            438,
+            442,
+            444,
+            446,
+            450
+          ],
+          "legibility": "Generally readable; some names and abbreviations provisional; thematic screening, not diplomatic transcription.",
+          "note": "434–437 order declaring absent pilot Juan Pérez, Ignacio de Solarte and Baltasar Castellanos in default; notifications early July 1687. 439–441 formal accusations against crew, cites prior witness declarations and transport of enslaved people from Canary Islands, requests evidence and summons; 443–449 petitions, interrogatory orders and notices to parties, including Sebastián Cid for heirs of Alexandro Thomas. 451–453 July 1687 sworn ratifications by witnesses including Jerónimo Urbano (name provisional), Juanillo, Catalina, Andrés de la Cruz and Joseph (names provisional); confirm earlier statements rather than narrating independent new voyages. No explicit Cayman.",
+          "provenance": {
+            "artifact_id": 16115946450,
+            "run_id": 47944316688,
+            "request_commit": "27ef651260314861efd68d509616b60f4478a6ee",
+            "zip_sha256": "383a39fddf5843028fae5c499c4dbcf8589560092674242f320aa78e80eb9ffa",
+            "all_150_image_hashes_verified": true,
+            "manifest_identity_range_verified": true
+          },
+          "reviewed_utc": "2026-12-07T23:57:06.571Z"
         }
       ],
       "status": "active_partial",
@@ -1698,7 +1726,7 @@
       ],
       "unexamined_ranges": [
         [
-          434,
+          454,
           688
         ]
       ],
