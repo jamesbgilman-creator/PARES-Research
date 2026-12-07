@@ -62,31 +62,23 @@
   "current": {
     "record_id": "399584",
     "signature": "SANTO_DOMINGO,110,R.2,N.23",
-    "status": "retrieval_requested",
-    "next_range": [
-      2,
-      23
-    ],
+    "status": "reviewed_complete",
     "total_images": 23,
     "next_commit": "5d24db344e7dff2c132e209cb7539686a1da9196",
     "reviewed": [
       1,
-      1
+      23
     ],
     "retrieved": [
       1,
-      1
+      23
     ],
-    "unexamined_ranges": [
-      [
-        2,
-        23
-      ]
-    ],
-    "priority_score": 31
+    "unexamined_ranges": [],
+    "priority_score": 31,
+    "last_run_id": 47864787451,
+    "last_artifact_id": 16078419090
   },
   "queue": [
-    "399584",
     "399585",
     "399568",
     "399586",
@@ -96,35 +88,32 @@
   ],
   "direct_cayman_found": false,
   "last_completed": {
-    "record_id": "399571",
-    "signature": "SANTO_DOMINGO,110,R.2,N.10",
+    "record_id": "399584",
+    "signature": "SANTO_DOMINGO,110,R.2,N.23",
     "status": "reviewed_complete",
-    "next_range": [
-      2,
-      10
-    ],
-    "total_images": 10,
-    "next_commit": "d8c3993ce50da2b4ab03d04d38c866f05515174c",
+    "total_images": 23,
+    "next_commit": "5d24db344e7dff2c132e209cb7539686a1da9196",
     "reviewed": [
       1,
-      10
+      23
     ],
     "retrieved": [
       1,
-      10
+      23
     ],
     "unexamined_ranges": [],
-    "priority_score": 35,
-    "last_run_id": 47862378446,
-    "last_artifact_id": 16078392791
+    "priority_score": 31,
+    "last_run_id": 47864787451,
+    "last_artifact_id": 16078419090,
+    "observation": "French witness examination and naval recruitment dispute; no direct Cayman."
   },
   "opening_screening_followups": {},
   "progress_watchdog": {
-    "last_cycle_utc": "2026-12-07T16:18:18.234Z",
-    "last_cycle_id": "scheduled-399571-2026-12-07T16:17:28.485Z",
-    "last_cycle_new_screened": 9,
+    "last_cycle_utc": "2026-12-07T16:27:33.551Z",
+    "last_cycle_id": "manual-399584-2026-12-07T16:25:19.488Z",
+    "last_cycle_new_screened": 22,
     "consecutive_zero_review_cycles": 0,
-    "last_review_progress_utc": "2026-12-07T16:18:18.234Z",
+    "last_review_progress_utc": "2026-12-07T16:27:33.551Z",
     "last_blocker_stage": null,
     "last_blocker_summary": null,
     "last_alert_utc": null,
@@ -161,7 +150,6 @@
     "version": "V5",
     "updated_utc": "2026-12-07T14:02:46.148Z",
     "completion_queue": [
-      "399584",
       "399585",
       "399586",
       "399587",
@@ -177,11 +165,11 @@
     ],
     "source_register_commit": "850acd4e16bf7a8a7073b7d0bc0b773d377bc5ea",
     "note": "Adoption snapshot only; recompute live coverage each cycle. Current retrieval unchanged; historical deferrals retained in register.",
-    "known_completion_remaining": 120,
-    "mandatory_remaining": 47,
+    "known_completion_remaining": 98,
+    "mandatory_remaining": 25,
     "priority_remaining": 73,
     "large_reserve_remaining": 567,
-    "last_reconciled_utc": "2026-12-07T16:18:18.234Z",
+    "last_reconciled_utc": "2026-12-07T16:27:33.551Z",
     "additional_completion_records": {
       "399586": {
         "new_outstanding_at_screening": 11
