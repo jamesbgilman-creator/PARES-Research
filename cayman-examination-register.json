@@ -35,22 +35,146 @@
           "direct_cayman": "none_reported",
           "method": "historical checkpoint import; not independently revalidated in this setup",
           "note": "Ecclesiastical appointments; opening only."
+        },
+        {
+          "key": "399568:2-41:16099445069:visual-screen",
+          "range": [
+            2,
+            41
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "Actual preceding manual-turn paired visual examination and rotated dockets; original bytes and all hashes revalidated in this turn.",
+          "blank_images": [
+            3,
+            10,
+            11,
+            12,
+            15,
+            18,
+            19,
+            23,
+            24,
+            28,
+            31,
+            38,
+            39
+          ],
+          "legibility": "Main text generally readable; some names, abbreviations and dates provisional.",
+          "note": "Reconcile actual preceding manual-turn visual screening, previously reported but not committed: ecclesiastical correspondence of Santiago de Cuba, canonical appointments and vacancies, academic qualifications, revenues and Cartagena Inquisition, Council deliberations. Dockets 4,8,16,20 rotated in prior review. No explicit Cayman.",
+          "provenance": {
+            "artifact_id": 16099445069,
+            "run_id": 47904429807,
+            "request_commit": "dc35eabe24f38314530f7ea1d2e53e00470b4723",
+            "zip_sha256": "df9a60db9881733dc247a126fbcd773161e521fa3028c8a75c38c60a83f4c8ae",
+            "all_73_image_hashes_verified": true,
+            "manifest_identity_range_verified": true
+          },
+          "reviewed_utc": "2026-12-07T20:08:46.589Z"
+        },
+        {
+          "key": "399568:42-52:16099445069:visual-screen",
+          "range": [
+            42,
+            52
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "Actual legible paired facsimiles opened; 74 individually, dockets 48,52,56,60,68,74 rotated and read. ZIP, identity, range, all individual hashes and original extracted files verified.",
+          "blank_images": [
+            42,
+            43,
+            44,
+            47,
+            50,
+            51
+          ],
+          "legibility": "Main text generally readable; some names, abbreviations and dates provisional.",
+          "note": "45–46 cathedral chapter letter 26 January 1689, dispatch via Veracruz and allocation of canonry revenue to Cartagena; 48 rotated docket; 49 and 52 Juan de Balmaceda y Leiva's petition 12 March 1689 concerning eligibility for doctoral canonry. No explicit Cayman.",
+          "provenance": {
+            "artifact_id": 16099445069,
+            "run_id": 47904429807,
+            "request_commit": "dc35eabe24f38314530f7ea1d2e53e00470b4723",
+            "zip_sha256": "df9a60db9881733dc247a126fbcd773161e521fa3028c8a75c38c60a83f4c8ae",
+            "all_73_image_hashes_verified": true,
+            "manifest_identity_range_verified": true
+          },
+          "reviewed_utc": "2026-12-07T20:08:46.589Z"
+        },
+        {
+          "key": "399568:53-60:16099445069:visual-screen",
+          "range": [
+            53,
+            60
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "Actual legible paired facsimiles opened; 74 individually, dockets 48,52,56,60,68,74 rotated and read. ZIP, identity, range, all individual hashes and original extracted files verified.",
+          "blank_images": [
+            54,
+            55,
+            58,
+            59
+          ],
+          "legibility": "Main text generally readable; some names, abbreviations and dates provisional.",
+          "note": "53 and 56 cathedral chapter reports nomination of Roque de Castro Machado as sole applicant, June 1691; 57 bishop Diego's letter dated Havana 12 August 1691, edicts and examinations, 60 docket. No explicit Cayman.",
+          "provenance": {
+            "artifact_id": 16099445069,
+            "run_id": 47904429807,
+            "request_commit": "dc35eabe24f38314530f7ea1d2e53e00470b4723",
+            "zip_sha256": "df9a60db9881733dc247a126fbcd773161e521fa3028c8a75c38c60a83f4c8ae",
+            "all_73_image_hashes_verified": true,
+            "manifest_identity_range_verified": true
+          },
+          "reviewed_utc": "2026-12-07T20:08:46.589Z"
+        },
+        {
+          "key": "399568:61-74:16099445069:visual-screen",
+          "range": [
+            61,
+            74
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "Actual legible paired facsimiles opened; 74 individually, dockets 48,52,56,60,68,74 rotated and read. ZIP, identity, range, all individual hashes and original extracted files verified.",
+          "blank_images": [
+            73
+          ],
+          "legibility": "Main text generally readable; some names, abbreviations and dates provisional.",
+          "note": "61–67 Council review of appointments, prior royal orders, Cartagena Inquisition revenues, competing candidates; 68 docket Madrid 1 December 1692; 69–72 summary of governor Juan de Villalobos, bishop and chapter letters, candidate Roque de Castro Machado and precedents in Santo Domingo; marginal note 70 states Havana and Santiago de Cuba separated by 300 leagues; 74 rotated Council memorandum on ecclesiastical nominations. No explicit Cayman.",
+          "provenance": {
+            "artifact_id": 16099445069,
+            "run_id": 47904429807,
+            "request_commit": "dc35eabe24f38314530f7ea1d2e53e00470b4723",
+            "zip_sha256": "df9a60db9881733dc247a126fbcd773161e521fa3028c8a75c38c60a83f4c8ae",
+            "all_73_image_hashes_verified": true,
+            "manifest_identity_range_verified": true
+          },
+          "reviewed_utc": "2026-12-07T20:08:46.589Z"
         }
       ],
-      "status": "completion_queued",
-      "unexamined_ranges": [
-        [
-          2,
-          74
-        ]
-      ],
+      "status": "reviewed_complete",
+      "unexamined_ranges": [],
       "completion_policy": {
         "version": "V5",
         "class": "priority_complete",
         "reactivated_utc": "2026-12-07T14:02:46.148Z",
         "previous_status": "deferred_opening_only",
         "reason": "User-authorized completion policy; prior opening-only deferral is not final exclusion."
-      }
+      },
+      "retrieved_ranges": [
+        {
+          "range": [
+            2,
+            74
+          ],
+          "artifact_id": 16099445069,
+          "run_id": 47904429807,
+          "zip_sha256": "df9a60db9881733dc247a126fbcd773161e521fa3028c8a75c38c60a83f4c8ae",
+          "hashes_verified": true
+        }
+      ],
+      "completion_note": "74/74 accounted for: opening historical prior-reported screening, images 2–74 actual visual screening, 24 verified archive blank placeholders. Ecclesiastical administration; no explicit Cayman identified."
     },
     "399571": {
       "signature": "SANTO_DOMINGO,110,R.2,N.10",
