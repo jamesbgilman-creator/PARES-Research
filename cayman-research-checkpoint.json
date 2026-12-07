@@ -126,5 +126,10 @@
     "image_sha256_verified": true,
     "status": "deferred_opening_only",
     "observation": "Local jurisdictional dispute; no direct Cayman on opening image."
+  },
+  "lease": {
+    "owner": "manual",
+    "cycle_id": "manual-399577-batch-20261207T0347Z",
+    "expires_utc": "2026-12-07T04:02:14.406Z"
   }
 }
