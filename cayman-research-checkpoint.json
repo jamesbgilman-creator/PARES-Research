@@ -49,6 +49,14 @@
         1
       ],
       "deferred": true
+    },
+    "399579": {
+      "reviewed": [
+        1,
+        20
+      ],
+      "direct_cayman": false,
+      "method": "visual screening"
     }
   },
   "current": {
@@ -57,23 +65,30 @@
     "total_images": 20,
     "retrieved": [
       1,
-      1
+      20
     ],
     "reviewed": [
       1,
-      1
-    ],
-    "run_id": 47736280590,
-    "artifact_id": 16023559233,
-    "commit": "19568b8875bce799a869cceac986387c5e5ce429",
-    "zip_sha256_verified": true,
-    "image_sha256_verified": true,
-    "observation": "17 May 1689 Havana letter recommends Antonio Montaña, lieutenant governor of Torre de la Chorrera, referencing accompanying service memorial and certificates. No direct Cayman reference on opening image; enclosures may describe maritime service.",
-    "next_range": [
-      2,
       20
     ],
-    "next_commit": "a5ca9791577b9274f3dc61c533311cafae31964c"
+    "run_id": 47736621118,
+    "artifact_id": 16023504062,
+    "commit": "a5ca9791577b9274f3dc61c533311cafae31964c",
+    "zip_sha256_verified": true,
+    "image_sha256_verified": true,
+    "observation": "Military service and pay arrears of Antonio Montaña de Guzmán, plus separate Havana military recruitment petition. No direct Cayman reference identified.",
+    "screening_method": "visual thematic screening; not complete transcription",
+    "blank_images": [
+      2,
+      4,
+      7,
+      8,
+      9,
+      10,
+      11,
+      15
+    ],
+    "status": "reviewed_complete"
   },
   "queue": [
     "399574",
