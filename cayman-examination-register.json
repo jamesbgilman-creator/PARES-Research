@@ -1210,6 +1210,74 @@
             "error": "Viewer HTTP 502 before images 242–271"
           },
           "reviewed_utc": "2026-12-07T20:51:28.158Z"
+        },
+        {
+          "key": "399577:242-251:16103038825:visual-screen",
+          "range": [
+            242,
+            251
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "All 30 original images individually SHA-256 and decodability verified from manifest and ZIP digest, then actually opened in 15 full-resolution paired views.",
+          "blank_images": [],
+          "legibility": "Main text generally readable; some inner margins and names uncertain; thematic screening, not diplomatic transcription.",
+          "note": "Antonio's declaration (242–243) confirms Tenerife voyage with Lorenzo Lindo and local disembarkation. 244–247 Isabel's declaration, Havana 28 January 1687, describes arrival at Baracoa and transfer to a balandra with Marcos Díaz, landing by two canoes at night, subsequent estate/house placements. 248–251 Andrés Álvarez declaration concerning Juan Díaz and flour, embargo and release orders. No explicit Cayman.",
+          "provenance": {
+            "artifact_id": 16103038825,
+            "run_id": 47916268260,
+            "request_commit": "7571eb3ddeae5ba989508d0743bfad4a8ffdeee5",
+            "zip_sha256": "50de4a549e02dade759dab447a3a25e2f8534a5c124d3ce400963180b6878dfe",
+            "all_30_image_hashes_verified": true,
+            "manifest_identity_range_verified": true
+          },
+          "reviewed_utc": "2026-12-07T20:57:51.979Z"
+        },
+        {
+          "key": "399577:252-262:16103038825:visual-screen",
+          "range": [
+            252,
+            262
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "All 30 original images individually SHA-256 and decodability verified from manifest and ZIP digest, then actually opened in 15 full-resolution paired views.",
+          "blank_images": [
+            252
+          ],
+          "legibility": "Main text generally readable; some inner margins and names uncertain; thematic screening, not diplomatic transcription.",
+          "note": "Domingo Pinto petitions from prison; confession 30 January 1687 (256–259), Lisbon native, seaman, voyage from Canaries aboard ship associated with Pedro Rodríguez Lindo, illness at sea, arrival at Baracoa. He was questioned about transfer of enslaved passengers into a balandra and clandestine night landing; says he did not observe it because ill ashore. Mentions Miguel and Madeira connection, pilot Juan Pérez, local arrangements. 260–262 release on surety. No explicit Cayman.",
+          "provenance": {
+            "artifact_id": 16103038825,
+            "run_id": 47916268260,
+            "request_commit": "7571eb3ddeae5ba989508d0743bfad4a8ffdeee5",
+            "zip_sha256": "50de4a549e02dade759dab447a3a25e2f8534a5c124d3ce400963180b6878dfe",
+            "all_30_image_hashes_verified": true,
+            "manifest_identity_range_verified": true
+          },
+          "reviewed_utc": "2026-12-07T20:57:51.979Z"
+        },
+        {
+          "key": "399577:263-271:16103038825:visual-screen",
+          "range": [
+            263,
+            271
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "All 30 original images individually SHA-256 and decodability verified from manifest and ZIP digest, then actually opened in 15 full-resolution paired views.",
+          "blank_images": [],
+          "legibility": "Main text generally readable; some inner margins and names uncertain; thematic screening, not diplomatic transcription.",
+          "note": "31 January 1687 orders and statements of two enslaved men named Francisco from Isidro de Mayorga's estate; 264–266 confirm voyage aboard Pedro Rodríguez Lindo's vessel to Baracoa, refer to pilot Juan Pérez, Tenerife and prior owners. 267–271 petitions, Mayorga's deposition on purchase and sureties. No explicit Cayman.",
+          "provenance": {
+            "artifact_id": 16103038825,
+            "run_id": 47916268260,
+            "request_commit": "7571eb3ddeae5ba989508d0743bfad4a8ffdeee5",
+            "zip_sha256": "50de4a549e02dade759dab447a3a25e2f8534a5c124d3ce400963180b6878dfe",
+            "all_30_image_hashes_verified": true,
+            "manifest_identity_range_verified": true
+          },
+          "reviewed_utc": "2026-12-07T20:57:51.979Z"
         }
       ],
       "status": "active_partial",
@@ -1283,11 +1351,21 @@
             271
           ],
           "error": "Viewer HTTP 502"
+        },
+        {
+          "range": [
+            242,
+            271
+          ],
+          "artifact_id": 16103038825,
+          "run_id": 47916268260,
+          "zip_sha256": "50de4a549e02dade759dab447a3a25e2f8534a5c124d3ce400963180b6878dfe",
+          "hashes_verified": true
         }
       ],
       "unexamined_ranges": [
         [
-          242,
+          272,
           688
         ]
       ],
