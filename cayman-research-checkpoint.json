@@ -125,5 +125,10 @@
     "image_sha256_verified": true,
     "status": "deferred_opening_only",
     "observation": "Local Havana military supplies and fortifications; no direct Cayman on opening image."
+  },
+  "lease": {
+    "owner": "scheduled",
+    "cycle_id": "scheduled-399577-82",
+    "expires_utc": "2026-12-07T04:23:08.546Z"
   }
 }
