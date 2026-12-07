@@ -626,97 +626,297 @@
     "399580": {
       "signature": "SANTO_DOMINGO,110,R.2,N.19",
       "catalogue_date": "1689-05-18",
-      "identity_status": "catalogue_reported",
+      "identity_status": "verified_viewer",
       "priority": {
         "components": {
-          "chronology": 20,
-          "source_type": 5,
-          "geography": 5,
+          "chronology": 25,
+          "source_type": 18,
+          "geography": 15,
           "entities": 0,
-          "enclosures": 0
+          "enclosures": 10
         },
-        "score": 30,
-        "basis": "Chronological proximity to reported early-1689 incidents; Cuban governors' correspondence. Actual subject and enclosures unknown."
+        "score": 68,
+        "basis": "Notice received 23 April 1689: three Dutch vessels and a French prize captured off Santo Domingo arrived at Matanzas, seeking water, wood, provisions and repairs. Governor sent Diego de Peñalver Angulo (reading of surname provisional) to prevent commerce. Vessels departed to leeward after burning a balandra; enclosed testimony expressly mentioned. No direct Cayman on image 1."
       },
-      "total_images": null,
-      "screening": [],
-      "status": "queued"
+      "total_images": 4,
+      "screening": [
+        {
+          "key": "399580:1-1:16033905820:visual-screen",
+          "range": [
+            1,
+            1
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "Opened and visually read original image in current runtime; thematic screening, not diplomatic transcription",
+          "legibility": "Main text legible; some abbreviations, personal names and edge text uncertain",
+          "note": "Notice received 23 April 1689: three Dutch vessels and a French prize captured off Santo Domingo arrived at Matanzas, seeking water, wood, provisions and repairs. Governor sent Diego de Peñalver Angulo (reading of surname provisional) to prevent commerce. Vessels departed to leeward after burning a balandra; enclosed testimony expressly mentioned. No direct Cayman on image 1.",
+          "provenance": {
+            "run_id": 47759862111,
+            "artifact_id": 16033905820,
+            "zip_sha256": "06bffa4793fa9d06c3a95aee020233be0d58272b3e6189d68e9f1b91b8cab1f8",
+            "image_sha256": "3c438d700f14eace4acf383b72dbdcb1115c4ad481a01c9984b081c9ac66d9cb",
+            "manifest_identity_range_verified": true
+          },
+          "reviewed_utc": "2026-12-07T13:25:30.002Z"
+        }
+      ],
+      "status": "opening_screened_followup",
+      "catalogue_url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/399580",
+      "retrieved_ranges": [
+        {
+          "range": [
+            1,
+            1
+          ],
+          "artifact_id": 16033905820,
+          "run_id": 47759862111,
+          "zip_sha256": "06bffa4793fa9d06c3a95aee020233be0d58272b3e6189d68e9f1b91b8cab1f8",
+          "hashes_verified": true
+        }
+      ],
+      "unexamined_ranges": [
+        [
+          2,
+          4
+        ]
+      ]
     },
     "399581": {
       "signature": "SANTO_DOMINGO,110,R.2,N.20",
       "catalogue_date": "1689-05-18",
-      "identity_status": "catalogue_reported",
+      "identity_status": "verified_viewer",
       "priority": {
         "components": {
           "chronology": 20,
-          "source_type": 5,
-          "geography": 5,
+          "source_type": 8,
+          "geography": 4,
           "entities": 0,
-          "enclosures": 0
+          "enclosures": 5
         },
-        "score": 30,
-        "basis": "Chronological proximity to reported early-1689 incidents; Cuban governors' correspondence. Actual subject and enclosures unknown."
+        "score": 37,
+        "basis": "Visitor of Tierra Firme, Nicolás de Larraz y Molinet (name reading provisional), and detention/release of Mateo de Londa Villela (name uncertain) at Castillo de la Punta; dispute over visitor authority and governor's jurisdiction. Attached testimony mentioned; primarily local administration. No direct Cayman on image 1."
       },
-      "total_images": null,
-      "screening": [],
-      "status": "queued"
+      "total_images": 10,
+      "screening": [
+        {
+          "key": "399581:1-1:16043842373:visual-screen",
+          "range": [
+            1,
+            1
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "Opened and visually read original image in current runtime; thematic screening, not diplomatic transcription",
+          "legibility": "Main text legible; some abbreviations, personal names and edge text uncertain",
+          "note": "Visitor of Tierra Firme, Nicolás de Larraz y Molinet (name reading provisional), and detention/release of Mateo de Londa Villela (name uncertain) at Castillo de la Punta; dispute over visitor authority and governor's jurisdiction. Attached testimony mentioned; primarily local administration. No direct Cayman on image 1.",
+          "provenance": {
+            "run_id": 47783542040,
+            "artifact_id": 16043842373,
+            "zip_sha256": "b14e1f86a7a961a69ae5f4d8c1ba4f5ae4450ff6c08b3bf7dec69c742eaace65",
+            "image_sha256": "16d3c687ad59ec742648871e47be3b4ad2edc7a38fb03384f5cf5cacf5f91543",
+            "manifest_identity_range_verified": true
+          },
+          "reviewed_utc": "2026-12-07T13:25:30.002Z"
+        }
+      ],
+      "status": "deferred_opening_only",
+      "catalogue_url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/399581",
+      "retrieved_ranges": [
+        {
+          "range": [
+            1,
+            1
+          ],
+          "artifact_id": 16043842373,
+          "run_id": 47783542040,
+          "zip_sha256": "b14e1f86a7a961a69ae5f4d8c1ba4f5ae4450ff6c08b3bf7dec69c742eaace65",
+          "hashes_verified": true
+        }
+      ],
+      "unexamined_ranges": [
+        [
+          2,
+          10
+        ]
+      ]
     },
     "399582": {
       "signature": "SANTO_DOMINGO,110,R.2,N.21",
       "catalogue_date": "1689-05-18",
-      "identity_status": "catalogue_reported",
+      "identity_status": "verified_viewer",
       "priority": {
         "components": {
           "chronology": 20,
-          "source_type": 5,
+          "source_type": 8,
           "geography": 5,
           "entities": 0,
-          "enclosures": 0
+          "enclosures": 5
         },
-        "score": 30,
-        "basis": "Chronological proximity to reported early-1689 incidents; Cuban governors' correspondence. Actual subject and enclosures unknown."
+        "score": 38,
+        "basis": "Refers to 20 April letter; dispute involving procurator of Santo Domingo convent and five men recruited for royal squadron, debt and delays to departure. Attached judicial proceedings mentioned. No direct Cayman on image 1."
       },
-      "total_images": null,
-      "screening": [],
-      "status": "queued"
+      "total_images": 4,
+      "screening": [
+        {
+          "key": "399582:1-1:16049500452:visual-screen",
+          "range": [
+            1,
+            1
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "Opened and visually read original image in current runtime; thematic screening, not diplomatic transcription",
+          "legibility": "Main text legible; some abbreviations, personal names and edge text uncertain",
+          "note": "Refers to 20 April letter; dispute involving procurator of Santo Domingo convent and five men recruited for royal squadron, debt and delays to departure. Attached judicial proceedings mentioned. No direct Cayman on image 1.",
+          "provenance": {
+            "run_id": 47795413039,
+            "artifact_id": 16049500452,
+            "zip_sha256": "7b99a88ba393b492b98d5083910b2edf100ea1b104f95a1d33e4e4e17b9538d3",
+            "image_sha256": "2e077686291718663e1356eaea575b0221283d113a7e82111a306094bde3662a",
+            "manifest_identity_range_verified": true
+          },
+          "reviewed_utc": "2026-12-07T13:25:30.002Z"
+        }
+      ],
+      "status": "deferred_opening_only",
+      "catalogue_url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/399582",
+      "retrieved_ranges": [
+        {
+          "range": [
+            1,
+            1
+          ],
+          "artifact_id": 16049500452,
+          "run_id": 47795413039,
+          "zip_sha256": "7b99a88ba393b492b98d5083910b2edf100ea1b104f95a1d33e4e4e17b9538d3",
+          "hashes_verified": true
+        }
+      ],
+      "unexamined_ranges": [
+        [
+          2,
+          4
+        ]
+      ]
     },
     "399583": {
       "signature": "SANTO_DOMINGO,110,R.2,N.22",
       "catalogue_date": "1689-09-16/1693-10-29",
-      "identity_status": "catalogue_reported",
+      "identity_status": "verified_viewer",
       "priority": {
         "components": {
-          "chronology": 10,
-          "source_type": 5,
-          "geography": 5,
+          "chronology": 20,
+          "source_type": 23,
+          "geography": 23,
           "entities": 0,
-          "enclosures": 0
+          "enclosures": 8
         },
-        "score": 20,
-        "basis": "Chronological proximity to reported early-1689 incidents; Cuban governors' correspondence. Actual subject and enclosures unknown."
+        "score": 74,
+        "basis": "Governor reports notice from justice of Trinidad: vessel from Cuba entered port; locally maintained piragua de guerra, search of vessel and goods, dispute involving privateering captain. Investigation ordered; Diego de Peñalver Angulo provisionally read as appointed official. Judicial context and southern Cuban geography justify follow-up; witness enclosures not independently established on opening. No direct Cayman on image 1."
       },
-      "total_images": null,
-      "screening": [],
-      "status": "queued"
+      "total_images": 36,
+      "screening": [
+        {
+          "key": "399583:1-1:16053851624:visual-screen",
+          "range": [
+            1,
+            1
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "Opened and visually read original image in current runtime; thematic screening, not diplomatic transcription",
+          "legibility": "Main text legible; some abbreviations, personal names and edge text uncertain",
+          "note": "Governor reports notice from justice of Trinidad: vessel from Cuba entered port; locally maintained piragua de guerra, search of vessel and goods, dispute involving privateering captain. Investigation ordered; Diego de Peñalver Angulo provisionally read as appointed official. Judicial context and southern Cuban geography justify follow-up; witness enclosures not independently established on opening. No direct Cayman on image 1.",
+          "provenance": {
+            "run_id": 47807388113,
+            "artifact_id": 16053851624,
+            "zip_sha256": "5a34de1a0fd560ee1790fb943f0ee56c8cf5d6ae5f6ade34df78832d7fdd3bf8",
+            "image_sha256": "50d1f6a5cccd7e44fe7c019e97d73358f2804c7cf67583fd0eb5740b96563e4a",
+            "manifest_identity_range_verified": true
+          },
+          "reviewed_utc": "2026-12-07T13:25:30.002Z"
+        }
+      ],
+      "status": "opening_screened_followup",
+      "catalogue_url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/399583",
+      "retrieved_ranges": [
+        {
+          "range": [
+            1,
+            1
+          ],
+          "artifact_id": 16053851624,
+          "run_id": 47807388113,
+          "zip_sha256": "5a34de1a0fd560ee1790fb943f0ee56c8cf5d6ae5f6ade34df78832d7fdd3bf8",
+          "hashes_verified": true
+        }
+      ],
+      "unexamined_ranges": [
+        [
+          2,
+          36
+        ]
+      ]
     },
     "399584": {
       "signature": "SANTO_DOMINGO,110,R.2,N.23",
       "catalogue_date": "1689-09-16",
-      "identity_status": "catalogue_reported",
+      "identity_status": "verified_viewer",
       "priority": {
         "components": {
           "chronology": 10,
-          "source_type": 5,
-          "geography": 5,
+          "source_type": 10,
+          "geography": 6,
           "entities": 0,
-          "enclosures": 0
+          "enclosures": 5
         },
-        "score": 20,
-        "basis": "Chronological proximity to reported early-1689 incidents; Cuban governors' correspondence. Actual subject and enclosures unknown."
+        "score": 31,
+        "basis": "Royal squadron under Admiral Nicolás de Larraspuru (name uncertain); recruitment dispute with Francisco Manuel de Roa and Domingo Pérez de Silva, involving French sailor hidden by merchant Valeriano de Soto (readings provisional). Attached testimony cited; local personnel dispute. No direct Cayman on image 1."
       },
-      "total_images": null,
-      "screening": [],
-      "status": "queued"
+      "total_images": 23,
+      "screening": [
+        {
+          "key": "399584:1-1:16058327987:visual-screen",
+          "range": [
+            1,
+            1
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "Opened and visually read original image in current runtime; thematic screening, not diplomatic transcription",
+          "legibility": "Main text legible; some abbreviations, personal names and edge text uncertain",
+          "note": "Royal squadron under Admiral Nicolás de Larraspuru (name uncertain); recruitment dispute with Francisco Manuel de Roa and Domingo Pérez de Silva, involving French sailor hidden by merchant Valeriano de Soto (readings provisional). Attached testimony cited; local personnel dispute. No direct Cayman on image 1.",
+          "provenance": {
+            "run_id": 47816872334,
+            "artifact_id": 16058327987,
+            "zip_sha256": "4838ca2794a97dfdcd7870231a4ef003a2911bde96964e68455195558c75a632",
+            "image_sha256": "a5b385143250f720ce2875b081dc0192e719e2ec159cf6b78d5df329d97381fa",
+            "manifest_identity_range_verified": true
+          },
+          "reviewed_utc": "2026-12-07T13:25:30.002Z"
+        }
+      ],
+      "status": "deferred_opening_only",
+      "catalogue_url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/399584",
+      "retrieved_ranges": [
+        {
+          "range": [
+            1,
+            1
+          ],
+          "artifact_id": 16058327987,
+          "run_id": 47816872334,
+          "zip_sha256": "4838ca2794a97dfdcd7870231a4ef003a2911bde96964e68455195558c75a632",
+          "hashes_verified": true
+        }
+      ],
+      "unexamined_ranges": [
+        [
+          2,
+          23
+        ]
+      ]
     },
     "399585": {
       "signature": "SANTO_DOMINGO,110,R.2,N.24",
