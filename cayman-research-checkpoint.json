@@ -62,65 +62,63 @@
   "current": {
     "record_id": "399588",
     "signature": "SANTO_DOMINGO,110,R.2,N.27",
-    "status": "retrieval_requested",
+    "status": "reviewed_complete",
     "total_images": 180,
     "next_commit": "3623e27ff1ff406ea6dfc0139fdf426cbd7523cf",
     "reviewed": [
       1,
-      121
+      180
     ],
     "retrieved": [
       1,
-      121
-    ],
-    "unexamined_ranges": [
-      [
-        122,
-        180
-      ]
-    ],
-    "priority_score": 88,
-    "last_run_id": 47878504511,
-    "last_artifact_id": 16085634387,
-    "next_range": [
-      122,
       180
-    ]
+    ],
+    "unexamined_ranges": [],
+    "priority_score": 88,
+    "last_run_id": 47893567106,
+    "last_artifact_id": 16091529206
   },
   "queue": [
-    "399588",
     "399568",
     "399587",
     "399589"
   ],
   "direct_cayman_found": false,
   "last_completed": {
-    "record_id": "399586",
-    "signature": "SANTO_DOMINGO,110,R.2,N.25",
+    "record_id": "399588",
+    "signature": "SANTO_DOMINGO,110,R.2,N.27",
     "status": "reviewed_complete",
-    "total_images": 12,
-    "next_commit": "90d7e92794b15a8333372f93a6950e37814a757c",
+    "total_images": 180,
+    "next_commit": "3623e27ff1ff406ea6dfc0139fdf426cbd7523cf",
     "reviewed": [
       1,
-      12
+      180
     ],
     "retrieved": [
       1,
-      12
+      180
     ],
     "unexamined_ranges": [],
-    "priority_score": 63,
-    "last_run_id": 47869259346,
-    "last_artifact_id": 16082626612,
-    "observation": "Nuestra Señora del Rosario grounding and salvage orders; no explicit Cayman."
+    "priority_score": 88,
+    "last_run_id": 47893567106,
+    "last_artifact_id": 16091529206,
+    "observation": "Jamaica–Batabano–Havana voyage context and judicial proceedings; no explicit Cayman. Earlier 20 February 1689 original declarations remain target."
   },
-  "opening_screening_followups": {},
+  "opening_screening_followups": {
+    "399588-february-letter": {
+      "status": "unresolved_catalogue_target",
+      "date": "1689-02-20",
+      "author": "Governor Diego Antonio de Viana Hinojosa",
+      "basis": "399588 image 1 explicitly refers to earlier letter with declarations of Jamaica arrivals to southern Cuba; locate actual catalogue identity before requesting",
+      "priority": "high"
+    }
+  },
   "progress_watchdog": {
-    "last_cycle_utc": "2026-12-07T18:40:47.595Z",
-    "last_cycle_id": "manual-399588-2026-12-07T18:37:32.912Z",
-    "last_cycle_new_screened": 31,
+    "last_cycle_utc": "2026-12-07T19:05:00.315Z",
+    "last_cycle_id": "manual-399588-2026-12-07T18:59:22.683Z",
+    "last_cycle_new_screened": 59,
     "consecutive_zero_review_cycles": 0,
-    "last_review_progress_utc": "2026-12-07T18:40:47.595Z",
+    "last_review_progress_utc": "2026-12-07T19:05:00.315Z",
     "last_blocker_stage": null,
     "last_blocker_summary": null,
     "last_alert_utc": null,
@@ -157,7 +155,6 @@
     "version": "V5",
     "updated_utc": "2026-12-07T14:02:46.148Z",
     "completion_queue": [
-      "399588",
       "399587",
       "399568",
       "399589"
@@ -169,11 +166,11 @@
     "unknown_count_records": [],
     "source_register_commit": "850acd4e16bf7a8a7073b7d0bc0b773d377bc5ea",
     "note": "Adoption snapshot only; recompute live coverage each cycle. Current retrieval unchanged; historical deferrals retained in register.",
-    "known_completion_remaining": 208,
+    "known_completion_remaining": 149,
     "mandatory_remaining": 3,
     "priority_remaining": 146,
     "large_reserve_remaining": 567,
-    "last_reconciled_utc": "2026-12-07T18:40:47.595Z",
+    "last_reconciled_utc": "2026-12-07T19:05:00.315Z",
     "additional_completion_records": {
       "399586": {
         "new_outstanding_at_screening": 11
@@ -188,14 +185,15 @@
         "new_outstanding_at_screening": 73
       }
     },
-    "sequential_remaining": 59,
+    "sequential_remaining": 0,
     "priority_interrupt": {
       "record_id": "399588",
       "reason": "Explicit Jamaica to south Cuba declarations and Flemish vessel seizure; score 88; stronger lead than remaining completion records.",
       "resume_after": [
         "399587",
         "399568"
-      ]
+      ],
+      "completed_utc": "2026-12-07T19:05:00.315Z"
     }
   },
   "pause_history": [
