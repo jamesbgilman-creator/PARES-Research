@@ -1,13 +1,19 @@
 {
   "signatures": [
-    "SANTO_DOMINGO,109",
-    "SANTO_DOMINGO,110"
+    "SANTO_DOMINGO,110,R.2,N.13",
+    "SANTO_DOMINGO,110,R.2,N.15",
+    "SANTO_DOMINGO,110,R.2,N.16",
+    "SANTO_DOMINGO,110,R.2,N.17",
+    "SANTO_DOMINGO,110,R.2,N.18"
   ],
-  "expand_parents": true,
   "verified_parent_ids": {
-    "SANTO_DOMINGO,109": "399478",
-    "SANTO_DOMINGO,110": "399561"
+    "SANTO_DOMINGO,110,R.2,N.13": "399574",
+    "SANTO_DOMINGO,110,R.2,N.15": "399576",
+    "SANTO_DOMINGO,110,R.2,N.16": "399577",
+    "SANTO_DOMINGO,110,R.2,N.17": "399578",
+    "SANTO_DOMINGO,110,R.2,N.18": "399579"
   },
-  "revision": 6,
-  "purpose": "Recover remaining inventories; prioritize descriptions concerning captures, foreign vessels and fishing"
+  "expand_parents": false,
+  "revision": 7,
+  "purpose": "Inspect newly indexed April and May 1689 governor dispatches for maritime captures"
 }
