@@ -62,7 +62,7 @@
   "current": {
     "record_id": "399571",
     "signature": "SANTO_DOMINGO,110,R.2,N.10",
-    "status": "retrieval_requested",
+    "status": "reviewed_complete",
     "next_range": [
       2,
       10
@@ -71,22 +71,18 @@
     "next_commit": "d8c3993ce50da2b4ab03d04d38c866f05515174c",
     "reviewed": [
       1,
-      1
+      10
     ],
     "retrieved": [
       1,
-      1
+      10
     ],
-    "unexamined_ranges": [
-      [
-        2,
-        10
-      ]
-    ],
-    "priority_score": 35
+    "unexamined_ranges": [],
+    "priority_score": 35,
+    "last_run_id": 47862378446,
+    "last_artifact_id": 16078392791
   },
   "queue": [
-    "399571",
     "399584",
     "399585",
     "399568",
@@ -97,32 +93,35 @@
   ],
   "direct_cayman_found": false,
   "last_completed": {
-    "record_id": "399576",
-    "signature": "SANTO_DOMINGO,110,R.2,N.15",
+    "record_id": "399571",
+    "signature": "SANTO_DOMINGO,110,R.2,N.10",
     "status": "reviewed_complete",
-    "total_images": 4,
-    "next_commit": "9f7019946bf4108394b90b12ab803533cb0d16b5",
+    "next_range": [
+      2,
+      10
+    ],
+    "total_images": 10,
+    "next_commit": "d8c3993ce50da2b4ab03d04d38c866f05515174c",
     "reviewed": [
       1,
-      4
+      10
     ],
     "retrieved": [
       1,
-      4
+      10
     ],
     "unexamined_ranges": [],
     "priority_score": 35,
-    "last_run_id": 47860406487,
-    "last_artifact_id": 16076803631,
-    "observation": "Governor and council correspondence concerning Francisco Manuel de Roa; one blank; no direct Cayman."
+    "last_run_id": 47862378446,
+    "last_artifact_id": 16078392791
   },
   "opening_screening_followups": {},
   "progress_watchdog": {
-    "last_cycle_utc": "2026-12-07T16:06:37.501Z",
-    "last_cycle_id": "manual-399576-2026-12-07T16:05:03.746Z",
-    "last_cycle_new_screened": 3,
+    "last_cycle_utc": "2026-12-07T16:18:18.234Z",
+    "last_cycle_id": "scheduled-399571-2026-12-07T16:17:28.485Z",
+    "last_cycle_new_screened": 9,
     "consecutive_zero_review_cycles": 0,
-    "last_review_progress_utc": "2026-12-07T16:06:37.501Z",
+    "last_review_progress_utc": "2026-12-07T16:18:18.234Z",
     "last_blocker_stage": null,
     "last_blocker_summary": null,
     "last_alert_utc": null,
@@ -159,7 +158,6 @@
     "version": "V5",
     "updated_utc": "2026-12-07T14:02:46.148Z",
     "completion_queue": [
-      "399571",
       "399584",
       "399585",
       "399586",
@@ -176,11 +174,11 @@
     ],
     "source_register_commit": "850acd4e16bf7a8a7073b7d0bc0b773d377bc5ea",
     "note": "Adoption snapshot only; recompute live coverage each cycle. Current retrieval unchanged; historical deferrals retained in register.",
-    "known_completion_remaining": 129,
-    "mandatory_remaining": 56,
+    "known_completion_remaining": 120,
+    "mandatory_remaining": 47,
     "priority_remaining": 73,
     "large_reserve_remaining": 567,
-    "last_reconciled_utc": "2026-12-07T16:06:37.501Z",
+    "last_reconciled_utc": "2026-12-07T16:18:18.234Z",
     "additional_completion_records": {
       "399586": {
         "new_outstanding_at_screening": 11
