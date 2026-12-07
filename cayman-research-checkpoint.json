@@ -62,12 +62,13 @@
   "current": {
     "record_id": "399576",
     "signature": "SANTO_DOMINGO,110,R.2,N.15",
-    "status": "submission_pending",
+    "status": "retrieval_requested",
     "next_range": [
       1,
       1
     ],
-    "total_images": null
+    "total_images": null,
+    "next_commit": "5f1f3cda219a11e0c44cca406b1af08e2ed54206"
   },
   "queue": [
     "399576",
@@ -109,10 +110,5 @@
     "image_sha256_verified": true,
     "status": "deferred_opening_only",
     "observation": "Local Havana Morro garrison shuttle; no direct Cayman on opening image."
-  },
-  "lease": {
-    "owner": "manual",
-    "cycle_id": "manual-399574-20261207T0326Z",
-    "expires_utc": "2026-12-07T03:41:00Z"
   }
 }
