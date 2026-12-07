@@ -62,30 +62,34 @@
   "current": {
     "record_id": "399577",
     "signature": "SANTO_DOMINGO,110,R.2,N.16",
-    "status": "retrieval_requested",
+    "status": "retrieved_review_pending",
     "next_range": [
-      42,
+      62,
       81
     ],
     "total_images": 688,
     "next_commit": "3a2a6e91579d9d6220c79bea931d2ff3bdcd2424",
     "reviewed": [
       1,
-      41
+      61
     ],
     "retrieved": [
       1,
-      41
+      81
     ],
     "unexamined_ranges": [
       [
-        42,
+        62,
         688
       ]
     ],
-    "last_run_id": 47744454974,
-    "last_artifact_id": 16026629360,
-    "priority_score": 70
+    "last_run_id": 47745412566,
+    "last_artifact_id": 16027731713,
+    "priority_score": 70,
+    "next_review_range": [
+      62,
+      81
+    ]
   },
   "queue": [
     "399577",
@@ -125,10 +129,5 @@
     "image_sha256_verified": true,
     "status": "deferred_opening_only",
     "observation": "Local Havana military supplies and fortifications; no direct Cayman on opening image."
-  },
-  "lease": {
-    "owner": "manual",
-    "cycle_id": "manual-399577-review-42",
-    "expires_utc": "2026-12-07T04:09:59.010Z"
   }
 }
