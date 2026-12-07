@@ -314,6 +314,12 @@
           "image": 41,
           "role": "Describes his transport from Baracoa toward Havana, states origin in La Laguna, Canary Islands",
           "basis": "firsthand declaration"
+        },
+        {
+          "record_id": "399577",
+          "image": 70,
+          "role": "Further sworn examination about fellow passengers and whereabouts",
+          "basis": "original deposition"
         }
       ]
     },
@@ -334,6 +340,12 @@
           "image": 41,
           "role": "Named in Juan's account of the ship that carried him to Baracoa",
           "basis": "firsthand declaration; title uncertain"
+        },
+        {
+          "record_id": "399577",
+          "image": 64,
+          "role": "Ship mentioned in testimony about prior acquaintances and passage from Canary Islands",
+          "basis": "original deposition; witness knowledge partly reported"
         }
       ]
     },
@@ -354,6 +366,12 @@
           "image": 58,
           "role": "Describes transport on Pedro Lindo's ship to Baracoa and onward in Marcos Dias's balandra",
           "basis": "firsthand declaration; reading provisional"
+        },
+        {
+          "record_id": "399577",
+          "image": 71,
+          "role": "Further sworn examination identifying fellow passengers",
+          "basis": "original deposition"
         }
       ]
     },
