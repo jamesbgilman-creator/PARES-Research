@@ -62,9 +62,9 @@
   "current": {
     "record_id": "399588",
     "signature": "SANTO_DOMINGO,110,R.2,N.27",
-    "status": "reviewed_partial",
+    "status": "retrieval_requested",
     "total_images": 180,
-    "next_commit": "16cd3146782557ae3b53fd0882b9b51fe96bf03b",
+    "next_commit": "3be8c9df514f0a438762508b8500c3ead2b2b86c",
     "reviewed": [
       1,
       81
@@ -81,7 +81,11 @@
     ],
     "priority_score": 88,
     "last_run_id": 47873674700,
-    "last_artifact_id": 16082887903
+    "last_artifact_id": 16082887903,
+    "next_range": [
+      82,
+      121
+    ]
   },
   "queue": [
     "399588",
@@ -213,10 +217,5 @@
       "resumed_utc": "2026-12-07T17:21:37.562Z",
       "authorization": "Continue search"
     }
-  ],
-  "lease": {
-    "owner": "manual",
-    "cycle_id": "manual-399588-2026-12-07T17:21:37.562Z",
-    "expires_utc": "2026-12-07T17:36:37.562Z"
-  }
+  ]
 }
