@@ -185,5 +185,10 @@
         "new_outstanding_at_screening": 3
       }
     }
+  },
+  "lease": {
+    "owner": "manual",
+    "cycle_id": "manual-399585-2026-12-07T16:37:41.101Z",
+    "expires_utc": "2026-12-07T16:52:41.101Z"
   }
 }
