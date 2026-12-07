@@ -224,5 +224,18 @@
       "resumed_utc": "2026-12-07T17:21:37.562Z",
       "authorization": "Continue search"
     }
-  ]
+  ],
+  "retrieval_policy": {
+    "scheduled_prefetch_enabled": false,
+    "mode": "backlog_only",
+    "paused_utc": "2026-12-07T19:15:17.330Z",
+    "reason": "User-directed pause of automated new-target retrieval until existing completion backlog is cleared.",
+    "allowed_records": [
+      "399587",
+      "399568",
+      "399589"
+    ],
+    "resume_condition": "Existing completion queue cleared; obtain explicit user instruction before resuming scheduled prefetch. Large strategic reserve remains separate.",
+    "previous_schedule": "7,17,27,37,47,57 * * * *"
+  }
 }
