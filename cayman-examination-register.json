@@ -832,9 +832,117 @@
             "all_40_image_hashes_verified": true
           },
           "reviewed_utc": "2026-12-07T13:42:11.369Z"
+        },
+        {
+          "key": "399577:122-129:16099259765:visual-screen",
+          "range": [
+            122,
+            129
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "Actually opened every original paired facsimile at readable size; verified partial ZIP, actual manifest identity/range/total and all 80 retrieved image hashes.",
+          "blank_images": [],
+          "legibility": "Main text generally legible; inner margins obscured, personal names provisional.",
+          "note": "122–124 deposition Juan Barrio (reading provisional) about Juan Dagomé (reading provisional), enslaved man reportedly came from islands aboard Pedro Lindo's ship with others; 125–129 Havana 20 December 1686 orders to obtain records of ship arrival, confiscated estate of Alexandro Thomas, locate enslaved persons at estates, no explicit Cayman.",
+          "provenance": {
+            "artifact_id": 16099259765,
+            "run_id": 47910367254,
+            "request_commit": "5d9a32f7120dee691d0a221bef34af4d572275f6",
+            "zip_sha256": "727b5eb1a922626d0a82c84fd3951f79af2619c0b71e0d2fcd382083e132eff7",
+            "verified_retrieved_range": [
+              122,
+              201
+            ],
+            "requested_range": [
+              122,
+              271
+            ],
+            "all_80_retrieved_image_hashes_verified": true,
+            "manifest_identity_range_verified": true,
+            "retrieval_status": "partial",
+            "error": "Viewer HTTP 502 before images 202–271"
+          },
+          "reviewed_utc": "2026-12-07T20:29:20.563Z"
+        },
+        {
+          "key": "399577:130-141:16099259765:visual-screen",
+          "range": [
+            130,
+            141
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "Actually opened every original paired facsimile at readable size; verified partial ZIP, actual manifest identity/range/total and all 80 retrieved image hashes.",
+          "blank_images": [
+            130,
+            131,
+            132,
+            134,
+            136,
+            137,
+            138
+          ],
+          "legibility": "Main text generally legible; inner margins obscured, personal names provisional.",
+          "note": "133 certification of arrival of San Juan Bautista y Nuestra Señora de Guadalupe from Canary Islands, master Agustín de Roxas Martínez, May 18; 135 order concerning estate of Alexandro Thomas; 139–141 inventory, enslaved Andrea and child, Gabriel, Joseph and Sebastián, previous sales, December 1686.",
+          "provenance": {
+            "artifact_id": 16099259765,
+            "run_id": 47910367254,
+            "request_commit": "5d9a32f7120dee691d0a221bef34af4d572275f6",
+            "zip_sha256": "727b5eb1a922626d0a82c84fd3951f79af2619c0b71e0d2fcd382083e132eff7",
+            "verified_retrieved_range": [
+              122,
+              201
+            ],
+            "requested_range": [
+              122,
+              271
+            ],
+            "all_80_retrieved_image_hashes_verified": true,
+            "manifest_identity_range_verified": true,
+            "retrieval_status": "partial",
+            "error": "Viewer HTTP 502 before images 202–271"
+          },
+          "reviewed_utc": "2026-12-07T20:29:20.563Z"
+        },
+        {
+          "key": "399577:142-157:16099259765:visual-screen",
+          "range": [
+            142,
+            157
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "Actually opened every original paired facsimile at readable size; verified partial ZIP, actual manifest identity/range/total and all 80 retrieved image hashes.",
+          "blank_images": [
+            142,
+            149,
+            150
+          ],
+          "legibility": "Main text generally legible; inner margins obscured, personal names provisional.",
+          "note": "143–148 Pedro Rodríguez Lindo petition for release and sureties for appearance, December 1686; 151–154 Felipe Bambelle (name provisional), factor of asiento, requests notarial certifications and seizure orders for individuals brought from Canary Islands; 155–157 January 3, 1687 orders for records of sales since arrival 18 May 1686 and names of enslaved people, no explicit Cayman.",
+          "provenance": {
+            "artifact_id": 16099259765,
+            "run_id": 47910367254,
+            "request_commit": "5d9a32f7120dee691d0a221bef34af4d572275f6",
+            "zip_sha256": "727b5eb1a922626d0a82c84fd3951f79af2619c0b71e0d2fcd382083e132eff7",
+            "verified_retrieved_range": [
+              122,
+              201
+            ],
+            "requested_range": [
+              122,
+              271
+            ],
+            "all_80_retrieved_image_hashes_verified": true,
+            "manifest_identity_range_verified": true,
+            "retrieval_status": "partial",
+            "error": "Viewer HTTP 502 before images 202–271"
+          },
+          "reviewed_utc": "2026-12-07T20:29:20.563Z"
         }
       ],
-      "status": "completion_queued",
+      "status": "active_partial",
       "catalogue_url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/399577",
       "retrieved_ranges": [
         {
@@ -873,11 +981,27 @@
           "run_id": 47746224988,
           "hashes_verified": true,
           "zip_sha256": "7922b93624a02cf3a12c9e9213d9ae4adcd2932d1943134ce62058593f5a069a"
+        },
+        {
+          "range": [
+            122,
+            201
+          ],
+          "artifact_id": 16099259765,
+          "run_id": 47910367254,
+          "zip_sha256": "727b5eb1a922626d0a82c84fd3951f79af2619c0b71e0d2fcd382083e132eff7",
+          "hashes_verified": true,
+          "partial_retrieval": true,
+          "unattempted_range": [
+            202,
+            271
+          ],
+          "error": "Viewer HTTP 502"
         }
       ],
       "unexamined_ranges": [
         [
-          122,
+          158,
           688
         ]
       ],
