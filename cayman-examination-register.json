@@ -402,6 +402,28 @@
             "all_40_image_hashes_verified": true
           },
           "reviewed_utc": "2026-12-07T03:56:25.836Z"
+        },
+        {
+          "key": "399577:62-81:16027731713:visual-screen",
+          "range": [
+            62,
+            81
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "Visual thematic reading of all 20 facsimiles in paired views, not full diplomatic transcription",
+          "blank_images": [
+            76
+          ],
+          "legibility": "Generally readable; cropped or obscured inner margins and occasional ink show-through; some personal names uncertain.",
+          "note": "62–69 witness examinations on origins, identity, acquisition and sale of enslaved persons; 64–65 Joseph de Sosa (reading provisional) recalls acquaintances at La Laguna and Pedro Lindo's ship; 70–72 further examinations of Juan and Josepha about fellow passengers, their owners and local whereabouts. 73–75 orders and certification of searches at estates around Havana; 77–81 requests for notarial sale records and further enforcement to resolve conflicting identities. Image 72 mentions galleons bound for Spain, not evidence of Cayman contact. No direct Cayman reference identified. Current testimony increasingly local/fiscal rather than offshore itineraries; reassess after next bounded batch.",
+          "provenance": {
+            "artifact_id": 16027731713,
+            "run_id": 47745412566,
+            "zip_sha256": "997616151c367422240d75a94d42359c0e4cdf8dfa09fe985454ba9028a0023f",
+            "hashes_verified_in_prior_iteration": true
+          },
+          "reviewed_utc": "2026-12-07T04:00:26.959Z"
         }
       ],
       "status": "active_partial",
@@ -437,7 +459,7 @@
       ],
       "unexamined_ranges": [
         [
-          62,
+          82,
           688
         ]
       ]
