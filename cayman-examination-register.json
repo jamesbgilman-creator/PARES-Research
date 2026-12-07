@@ -300,21 +300,59 @@
     "399577": {
       "signature": "SANTO_DOMINGO,110,R.2,N.16",
       "catalogue_date": "1689-04-18",
-      "identity_status": "catalogue_reported",
+      "identity_status": "verified_viewer",
       "priority": {
         "components": {
           "chronology": 25,
-          "source_type": 5,
-          "geography": 5,
+          "source_type": 23,
+          "geography": 12,
           "entities": 0,
-          "enclosures": 0
+          "enclosures": 10
         },
-        "score": 35,
-        "basis": "Chronological proximity to reported early-1689 incidents; Cuban governors' correspondence. Actual subject and enclosures unknown."
+        "score": 70,
+        "basis": "Opening governor letter explicitly forwards original judicial proceedings on arrival of ship from Canary Islands and introduction of enslaved persons in Havana; potential firsthand voyage testimony not yet verified; no known Cayman route or previously established relevant entity."
       },
-      "total_images": null,
-      "screening": [],
-      "status": "queued"
+      "total_images": 688,
+      "screening": [
+        {
+          "key": "399577:1-1:16027356856:visual-screen",
+          "range": [
+            1,
+            1
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "visual reading of original opening letter; not complete diplomatic transcription",
+          "legibility": "Main text readable; personal name provisional.",
+          "note": "Havana, 18 April 1689: governor forwards original judicial proceedings concerning introduction of enslaved persons aboard San Juan Bautista y Nuestra Señora de Guadalupe, arriving from Canary Islands; ship master/administrator tentatively Agustín de Rojas Martínez. Proceedings warrant examination. No direct Cayman reference on opening page.",
+          "provenance": {
+            "run_id": 47744114287,
+            "artifact_id": 16027356856,
+            "zip_sha256": "0078a8730c54045456d56da41bd3b21fc6939b71938d7d8c3ab02e70d8523edb",
+            "image_sha256": "08ca4a82bae6d5c20a602b7d36aae63c93313cda89b51819f62620f0f4777dff"
+          },
+          "reviewed_utc": "2026-12-07T03:44:11.995Z"
+        }
+      ],
+      "status": "active_partial",
+      "catalogue_url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/399577",
+      "retrieved_ranges": [
+        {
+          "range": [
+            1,
+            1
+          ],
+          "artifact_id": 16027356856,
+          "run_id": 47744114287,
+          "hashes_verified": true
+        }
+      ],
+      "unexamined_ranges": [
+        [
+          2,
+          688
+        ]
+      ]
     },
     "399578": {
       "signature": "SANTO_DOMINGO,110,R.2,N.17",
