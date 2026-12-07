@@ -62,7 +62,7 @@
   "current": {
     "record_id": "399589",
     "signature": "SANTO_DOMINGO,110,R.2,N.28",
-    "status": "retrieval_requested",
+    "status": "retrieved_review_pending",
     "next_range": [
       2,
       74
@@ -71,19 +71,25 @@
     "next_commit": "446371a7dab75f227633b11455901a9fa2a0a139",
     "reviewed": [
       1,
-      1
+      41
     ],
     "retrieved": [
       1,
-      1
+      74
     ],
     "unexamined_ranges": [
       [
-        2,
+        42,
         74
       ]
     ],
-    "priority_score": 21
+    "priority_score": 21,
+    "next_review_range": [
+      42,
+      74
+    ],
+    "last_run_id": 47907998009,
+    "last_artifact_id": 16100285772
   },
   "queue": [
     "399589",
@@ -120,17 +126,17 @@
     }
   },
   "progress_watchdog": {
-    "last_cycle_utc": "2026-12-07T20:08:46.589Z",
-    "last_cycle_id": "manual-399568-2026-12-07T19:57:42.405Z",
-    "last_cycle_new_screened": 73,
+    "last_cycle_utc": "2026-12-07T20:17:53.804Z",
+    "last_cycle_id": "manual-399589-2026-12-07T20:14:20.683Z",
+    "last_cycle_new_screened": 40,
     "consecutive_zero_review_cycles": 0,
-    "last_review_progress_utc": "2026-12-07T20:08:46.589Z",
+    "last_review_progress_utc": "2026-12-07T20:17:53.804Z",
     "last_blocker_stage": null,
     "last_blocker_summary": null,
     "last_alert_utc": null,
     "stall_alerted": false,
-    "last_cycle_reconciled_prior_turn": 40,
-    "last_cycle_actual_new_screened_this_turn": 33
+    "last_cycle_reconciled_prior_turn": 0,
+    "last_cycle_actual_new_screened_this_turn": 40
   },
   "deferred_manuscripts": {},
   "completion_policy": {
@@ -147,11 +153,11 @@
     "unknown_count_records": [],
     "source_register_commit": "850acd4e16bf7a8a7073b7d0bc0b773d377bc5ea",
     "note": "Adoption snapshot only; recompute live coverage each cycle. Current retrieval unchanged; historical deferrals retained in register.",
-    "known_completion_remaining": 640,
+    "known_completion_remaining": 600,
     "mandatory_remaining": 0,
-    "priority_remaining": 73,
+    "priority_remaining": 33,
     "large_reserve_remaining": 0,
-    "last_reconciled_utc": "2026-12-07T20:08:46.589Z",
+    "last_reconciled_utc": "2026-12-07T20:17:53.804Z",
     "additional_completion_records": {
       "399586": {
         "new_outstanding_at_screening": 11
