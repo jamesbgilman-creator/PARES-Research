@@ -62,35 +62,24 @@
   "current": {
     "record_id": "399583",
     "signature": "SANTO_DOMINGO,110,R.2,N.22",
-    "status": "retrieval_requested",
-    "next_range": [
-      2,
-      36
-    ],
+    "status": "reviewed_complete",
     "total_images": 36,
     "next_commit": "d19ab8a586f5e68015aa59c23af61844ee63ae32",
     "reviewed": [
       1,
-      1
+      36
     ],
     "retrieved": [
       1,
-      1
+      36
     ],
-    "unexamined_ranges": [
-      [
-        2,
-        36
-      ]
-    ],
-    "last_run_id": 47807388113,
-    "last_artifact_id": 16053851624,
+    "unexamined_ranges": [],
+    "last_run_id": 47833603871,
+    "last_artifact_id": 16065173964,
     "priority_score": 68
   },
   "queue": [
-    "399583",
     "399580",
-    "399585",
     "399586",
     "399587",
     "399588",
@@ -98,29 +87,22 @@
   ],
   "direct_cayman_found": false,
   "last_completed": {
-    "record_id": "399578",
-    "signature": "SANTO_DOMINGO,110,R.2,N.17",
-    "total_images": 28,
+    "record_id": "399583",
+    "signature": "SANTO_DOMINGO,110,R.2,N.22",
+    "total_images": 36,
     "retrieved": [
       1,
-      1
+      36
     ],
     "reviewed": [
       1,
-      1
+      36
     ],
-    "unexamined_ranges": [
-      [
-        2,
-        28
-      ]
-    ],
-    "run_id": 47744523193,
-    "artifact_id": 16026379422,
-    "zip_sha256_verified": true,
-    "image_sha256_verified": true,
-    "status": "deferred_opening_only",
-    "observation": "Local Havana military supplies and fortifications; no direct Cayman on opening image."
+    "unexamined_ranges": [],
+    "run_id": 47833603871,
+    "artifact_id": 16065173964,
+    "status": "reviewed_complete",
+    "observation": "No direct Cayman identified; named captain and vessel in Trinidad incident; underlying investigation separate lead."
   },
   "opening_screening_followups": {
     "399580": {
@@ -130,23 +112,14 @@
       ],
       "priority_score": 65,
       "status": "opening_screened_followup"
-    },
-    "399583": {
-      "next_range": [
-        2,
-        36
-      ],
-      "priority_score": 68,
-      "status": "retrieval_requested",
-      "request_commit": "d19ab8a586f5e68015aa59c23af61844ee63ae32"
     }
   },
   "progress_watchdog": {
-    "last_cycle_utc": "2026-12-07T13:43:06.923Z",
-    "last_cycle_id": "manual-399577-2026-12-07T13:39:38.189Z",
-    "last_cycle_new_screened": 28,
+    "last_cycle_utc": "2026-12-07T13:55:13.476Z",
+    "last_cycle_id": "manual-399583-2026-12-07T13:48:41.866Z",
+    "last_cycle_new_screened": 36,
     "consecutive_zero_review_cycles": 0,
-    "last_review_progress_utc": "2026-12-07T13:43:06.923Z",
+    "last_review_progress_utc": "2026-12-07T13:55:13.476Z",
     "last_blocker_stage": null,
     "last_blocker_summary": null,
     "last_alert_utc": null,
