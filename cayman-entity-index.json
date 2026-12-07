@@ -266,6 +266,12 @@
           "image": 58,
           "role": "Transfer port in Josepha's declaration",
           "basis": "firsthand declaration"
+        },
+        {
+          "record_id": "399577",
+          "image": 99,
+          "role": "Transfer port from Canary Islands voyage described by Lucía",
+          "basis": "firsthand declaration"
         }
       ]
     },
@@ -474,6 +480,92 @@
           "image": 1,
           "role": "Site of reported detention",
           "basis": "governor's letter"
+        }
+      ]
+    },
+    {
+      "id": "person:399577-lucia-mina",
+      "type": "person",
+      "label": "Lucía Mina (enslaved deponent)",
+      "aliases": [],
+      "mentions": [
+        {
+          "record_id": "399577",
+          "image": 98,
+          "role": "Sworn deponent about purchase and transport",
+          "basis": "original declaration"
+        },
+        {
+          "record_id": "399577",
+          "image": 99,
+          "role": "Describes arrival from Canary Islands to Baracoa and transfer by balandra, with disembarkation and nighttime movement overland",
+          "basis": "firsthand declaration; some words uncertain"
+        },
+        {
+          "record_id": "399577",
+          "image": 101,
+          "role": "Further declaration concerning passage and fellow passengers",
+          "basis": "firsthand declaration"
+        },
+        {
+          "record_id": "399577",
+          "image": 116,
+          "role": "Named in sale deed",
+          "basis": "notarial record"
+        }
+      ]
+    },
+    {
+      "id": "person:399577-ana",
+      "type": "person",
+      "label": "Ana (enslaved deponent)",
+      "aliases": [],
+      "mentions": [
+        {
+          "record_id": "399577",
+          "image": 119,
+          "role": "Sworn deponent, describes passage from Canary Islands and other passengers",
+          "basis": "firsthand declaration"
+        },
+        {
+          "record_id": "399577",
+          "image": 120,
+          "role": "Further answers on other passengers and whereabouts",
+          "basis": "firsthand declaration"
+        }
+      ]
+    },
+    {
+      "id": "person:399577-alexandro-thomas-de-leon",
+      "type": "person",
+      "label": "Alexandro Thomas de León (reading provisional)",
+      "aliases": [],
+      "mentions": [
+        {
+          "record_id": "399577",
+          "image": 109,
+          "role": "Captain named in certified sale records and prize context",
+          "basis": "visual reading of notarial certification"
+        },
+        {
+          "record_id": "399577",
+          "image": 113,
+          "role": "Named in sale of persons taken as prizes",
+          "basis": "visual reading of notarial certification"
+        }
+      ]
+    },
+    {
+      "id": "place:san-juan-de-los-remedios",
+      "type": "place",
+      "label": "San Juan de los Remedios, Cuba",
+      "aliases": [],
+      "mentions": [
+        {
+          "record_id": "399577",
+          "image": 114,
+          "role": "Place associated with prize adjudication",
+          "basis": "notarial sale record; reading provisional"
         }
       ]
     }
