@@ -62,13 +62,13 @@
   "current": {
     "record_id": "399577",
     "signature": "SANTO_DOMINGO,110,R.2,N.16",
-    "status": "submission_pending",
+    "status": "retrieval_requested",
     "next_range": [
       2,
       41
     ],
     "total_images": 688,
-    "next_commit": "bb88a5d60f74fc2b9d5da30357f14b08f2ea8781",
+    "next_commit": "0d6ca104f126f5aff5c9b13a45fbd38bd641325f",
     "reviewed": [
       1,
       1
@@ -126,10 +126,5 @@
     "image_sha256_verified": true,
     "status": "deferred_opening_only",
     "observation": "Local jurisdictional dispute; no direct Cayman on opening image."
-  },
-  "lease": {
-    "owner": "manual",
-    "cycle_id": "manual-399577-20261207T0343Z",
-    "expires_utc": "2026-12-07T03:58:00Z"
   }
 }
