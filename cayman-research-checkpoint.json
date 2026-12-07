@@ -196,5 +196,10 @@
     "priority_remaining": 73,
     "large_reserve_remaining": 567,
     "last_reconciled_utc": "2026-12-07T14:08:25.939Z"
+  },
+  "lease": {
+    "owner": "manual",
+    "cycle_id": "manual-399574-2026-12-07T14:17:10.477Z",
+    "expires_utc": "2026-12-07T14:32:10.477Z"
   }
 }
