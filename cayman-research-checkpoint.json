@@ -62,13 +62,13 @@
   "current": {
     "record_id": "399577",
     "signature": "SANTO_DOMINGO,110,R.2,N.16",
-    "status": "reviewed_partial",
+    "status": "retrieval_requested",
     "next_range": [
-      122,
+      202,
       271
     ],
     "total_images": 688,
-    "next_commit": "5d9a32f7120dee691d0a221bef34af4d572275f6",
+    "next_commit": "9f331e69a29c4617230392c6b8b5a733e484612f",
     "reviewed": [
       1,
       201
@@ -261,10 +261,5 @@
       "reason": "Bounded reassessment; main proceedings Canary Islands–Baracoa–Havana and local sale deeds; incidental prize references, no direct Cayman. Remainder not examined.",
       "reactivated_utc": "2026-12-07T19:31:41.800Z"
     }
-  },
-  "lease": {
-    "owner": "manual",
-    "cycle_id": "manual-399577-2026-12-07T20:26:14.813Z",
-    "expires_utc": "2026-12-07T20:41:14.813Z"
   }
 }
