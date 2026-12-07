@@ -940,6 +940,175 @@
             "error": "Viewer HTTP 502 before images 202–271"
           },
           "reviewed_utc": "2026-12-07T20:29:20.563Z"
+        },
+        {
+          "key": "399577:158-168:16099259765:visual-screen",
+          "range": [
+            158,
+            168
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "Actually opened every paired original facsimile 158–201 at readable size; verified partial ZIP, identity/range/count and all 80 individual retrieved hashes in current turn.",
+          "blank_images": [
+            160,
+            168
+          ],
+          "legibility": "Main text readable, occasional inner-margin clipping and uncertain names; thematic screening, not complete transcription.",
+          "note": "Notifications, requests from asiento factor Felipe Bambelle (reading provisional), arrest order and illness/house detention of Diego Juan (reading provisional), January 1687, request for additional notarial certifications.",
+          "provenance": {
+            "artifact_id": 16099259765,
+            "run_id": 47910367254,
+            "request_commit": "5d9a32f7120dee691d0a221bef34af4d572275f6",
+            "zip_sha256": "727b5eb1a922626d0a82c84fd3951f79af2619c0b71e0d2fcd382083e132eff7",
+            "verified_retrieved_range": [
+              122,
+              201
+            ],
+            "requested_range": [
+              122,
+              271
+            ],
+            "all_80_retrieved_image_hashes_verified": true,
+            "manifest_identity_range_verified": true,
+            "retrieval_status": "partial",
+            "error": "Viewer HTTP 502 before images 202–271"
+          },
+          "reviewed_utc": "2026-12-07T20:32:41.206Z"
+        },
+        {
+          "key": "399577:169-178:16099259765:visual-screen",
+          "range": [
+            169,
+            178
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "Actually opened every paired original facsimile 158–201 at readable size; verified partial ZIP, identity/range/count and all 80 individual retrieved hashes in current turn.",
+          "blank_images": [
+            176
+          ],
+          "legibility": "Main text readable, occasional inner-margin clipping and uncertain names; thematic screening, not complete transcription.",
+          "note": "Notarial sales certifications for 1686. Image 170 sale by Domingo López de Salas to Juan Cipriano de las Casas of Juan described as criollo de Xamaica; image 171 sale by Marcos de Palacios (name reading provisional) of Joseph, said to have been brought from Jamaica, and a child Isabel born in Barbados. Exact count and personal names require targeted transcription. Further sale entries with Cartagena and other origins, no explicit Cayman.",
+          "provenance": {
+            "artifact_id": 16099259765,
+            "run_id": 47910367254,
+            "request_commit": "5d9a32f7120dee691d0a221bef34af4d572275f6",
+            "zip_sha256": "727b5eb1a922626d0a82c84fd3951f79af2619c0b71e0d2fcd382083e132eff7",
+            "verified_retrieved_range": [
+              122,
+              201
+            ],
+            "requested_range": [
+              122,
+              271
+            ],
+            "all_80_retrieved_image_hashes_verified": true,
+            "manifest_identity_range_verified": true,
+            "retrieval_status": "partial",
+            "error": "Viewer HTTP 502 before images 202–271"
+          },
+          "reviewed_utc": "2026-12-07T20:32:41.206Z"
+        },
+        {
+          "key": "399577:179-188:16099259765:visual-screen",
+          "range": [
+            179,
+            188
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "Actually opened every paired original facsimile 158–201 at readable size; verified partial ZIP, identity/range/count and all 80 individual retrieved hashes in current turn.",
+          "blank_images": [
+            179,
+            180,
+            184
+          ],
+          "legibility": "Main text readable, occasional inner-margin clipping and uncertain names; thematic screening, not complete transcription.",
+          "note": "Further notarial certifications of sales, including persons originating in or associated with Portugal, La Gomera, Cartagena, and galleon passengers. Local transactions, not evidence of a Cayman voyage.",
+          "provenance": {
+            "artifact_id": 16099259765,
+            "run_id": 47910367254,
+            "request_commit": "5d9a32f7120dee691d0a221bef34af4d572275f6",
+            "zip_sha256": "727b5eb1a922626d0a82c84fd3951f79af2619c0b71e0d2fcd382083e132eff7",
+            "verified_retrieved_range": [
+              122,
+              201
+            ],
+            "requested_range": [
+              122,
+              271
+            ],
+            "all_80_retrieved_image_hashes_verified": true,
+            "manifest_identity_range_verified": true,
+            "retrieval_status": "partial",
+            "error": "Viewer HTTP 502 before images 202–271"
+          },
+          "reviewed_utc": "2026-12-07T20:32:41.206Z"
+        },
+        {
+          "key": "399577:189-196:16099259765:visual-screen",
+          "range": [
+            189,
+            196
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "Actually opened every paired original facsimile 158–201 at readable size; verified partial ZIP, identity/range/count and all 80 individual retrieved hashes in current turn.",
+          "blank_images": [],
+          "legibility": "Main text readable, occasional inner-margin clipping and uncertain names; thematic screening, not complete transcription.",
+          "note": "21 January 1687 order and sworn deposition of Miguel, who describes voyage from Tenerife aboard Pedro Lindo's vessel to Baracoa, then transfer in balandra under Marcos Díaz and canoe near Havana; lists other enslaved people and their whereabouts. Mentions French vessel at the islands in account of earlier purchase; place/names require targeted transcription. No explicit Cayman.",
+          "provenance": {
+            "artifact_id": 16099259765,
+            "run_id": 47910367254,
+            "request_commit": "5d9a32f7120dee691d0a221bef34af4d572275f6",
+            "zip_sha256": "727b5eb1a922626d0a82c84fd3951f79af2619c0b71e0d2fcd382083e132eff7",
+            "verified_retrieved_range": [
+              122,
+              201
+            ],
+            "requested_range": [
+              122,
+              271
+            ],
+            "all_80_retrieved_image_hashes_verified": true,
+            "manifest_identity_range_verified": true,
+            "retrieval_status": "partial",
+            "error": "Viewer HTTP 502 before images 202–271"
+          },
+          "reviewed_utc": "2026-12-07T20:32:41.206Z"
+        },
+        {
+          "key": "399577:197-201:16099259765:visual-screen",
+          "range": [
+            197,
+            201
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "Actually opened every paired original facsimile 158–201 at readable size; verified partial ZIP, identity/range/count and all 80 individual retrieved hashes in current turn.",
+          "blank_images": [],
+          "legibility": "Main text readable, occasional inner-margin clipping and uncertain names; thematic screening, not complete transcription.",
+          "note": "Orders and searches of houses and inventory of aguardiente and other goods, January 1687; order to locate Juan potentially embarked for Tierra Firme, no explicit Cayman.",
+          "provenance": {
+            "artifact_id": 16099259765,
+            "run_id": 47910367254,
+            "request_commit": "5d9a32f7120dee691d0a221bef34af4d572275f6",
+            "zip_sha256": "727b5eb1a922626d0a82c84fd3951f79af2619c0b71e0d2fcd382083e132eff7",
+            "verified_retrieved_range": [
+              122,
+              201
+            ],
+            "requested_range": [
+              122,
+              271
+            ],
+            "all_80_retrieved_image_hashes_verified": true,
+            "manifest_identity_range_verified": true,
+            "retrieval_status": "partial",
+            "error": "Viewer HTTP 502 before images 202–271"
+          },
+          "reviewed_utc": "2026-12-07T20:32:41.206Z"
         }
       ],
       "status": "active_partial",
@@ -1001,7 +1170,7 @@
       ],
       "unexamined_ranges": [
         [
-          158,
+          202,
           688
         ]
       ],
