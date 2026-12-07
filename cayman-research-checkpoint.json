@@ -62,43 +62,9 @@
   "current": {
     "record_id": "399586",
     "signature": "SANTO_DOMINGO,110,R.2,N.25",
-    "status": "retrieval_requested",
-    "next_range": [
-      2,
-      12
-    ],
-    "total_images": 12,
-    "next_commit": "90d7e92794b15a8333372f93a6950e37814a757c",
-    "reviewed": [
-      1,
-      1
-    ],
-    "retrieved": [
-      1,
-      1
-    ],
-    "unexamined_ranges": [
-      [
-        2,
-        12
-      ]
-    ],
-    "priority_score": 63
-  },
-  "queue": [
-    "399586",
-    "399568",
-    "399587",
-    "399588",
-    "399589"
-  ],
-  "direct_cayman_found": false,
-  "last_completed": {
-    "record_id": "399585",
-    "signature": "SANTO_DOMINGO,110,R.2,N.24",
     "status": "reviewed_complete",
     "total_images": 12,
-    "next_commit": "c08f3cbce8d4d9d6e8191eda409b4937d6d75ecd",
+    "next_commit": "90d7e92794b15a8333372f93a6950e37814a757c",
     "reviewed": [
       1,
       12
@@ -108,18 +74,44 @@
       12
     ],
     "unexamined_ranges": [],
-    "priority_score": 24,
-    "last_run_id": 47866802542,
-    "last_artifact_id": 16080253283,
-    "observation": "Protected woodland inspection Morro–Cojímar; one blank; no direct Cayman."
+    "priority_score": 63,
+    "last_run_id": 47869259346,
+    "last_artifact_id": 16082626612
+  },
+  "queue": [
+    "399568",
+    "399587",
+    "399588",
+    "399589"
+  ],
+  "direct_cayman_found": false,
+  "last_completed": {
+    "record_id": "399586",
+    "signature": "SANTO_DOMINGO,110,R.2,N.25",
+    "status": "reviewed_complete",
+    "total_images": 12,
+    "next_commit": "90d7e92794b15a8333372f93a6950e37814a757c",
+    "reviewed": [
+      1,
+      12
+    ],
+    "retrieved": [
+      1,
+      12
+    ],
+    "unexamined_ranges": [],
+    "priority_score": 63,
+    "last_run_id": 47869259346,
+    "last_artifact_id": 16082626612,
+    "observation": "Nuestra Señora del Rosario grounding and salvage orders; no explicit Cayman."
   },
   "opening_screening_followups": {},
   "progress_watchdog": {
-    "last_cycle_utc": "2026-12-07T16:39:38.081Z",
-    "last_cycle_id": "manual-399585-2026-12-07T16:37:41.101Z",
-    "last_cycle_new_screened": 11,
+    "last_cycle_utc": "2026-12-07T16:55:03.307Z",
+    "last_cycle_id": "manual-399586-2026-12-07T16:52:23.097Z",
+    "last_cycle_new_screened": 12,
     "consecutive_zero_review_cycles": 0,
-    "last_review_progress_utc": "2026-12-07T16:39:38.081Z",
+    "last_review_progress_utc": "2026-12-07T16:55:03.307Z",
     "last_blocker_stage": null,
     "last_blocker_summary": null,
     "last_alert_utc": null,
@@ -156,7 +148,7 @@
     "version": "V5",
     "updated_utc": "2026-12-07T14:02:46.148Z",
     "completion_queue": [
-      "399586",
+      "399588",
       "399587",
       "399568"
     ],
@@ -165,23 +157,34 @@
     "known_completion_remaining_at_adoption": 169,
     "large_reserve_remaining_at_adoption": 567,
     "unknown_count_records": [
-      "399588",
       "399589"
     ],
     "source_register_commit": "850acd4e16bf7a8a7073b7d0bc0b773d377bc5ea",
     "note": "Adoption snapshot only; recompute live coverage each cycle. Current retrieval unchanged; historical deferrals retained in register.",
-    "known_completion_remaining": 87,
-    "mandatory_remaining": 14,
+    "known_completion_remaining": 255,
+    "mandatory_remaining": 3,
     "priority_remaining": 73,
     "large_reserve_remaining": 567,
-    "last_reconciled_utc": "2026-12-07T16:39:38.081Z",
+    "last_reconciled_utc": "2026-12-07T16:55:03.307Z",
     "additional_completion_records": {
       "399586": {
         "new_outstanding_at_screening": 11
       },
       "399587": {
         "new_outstanding_at_screening": 3
+      },
+      "399588": {
+        "new_outstanding_at_screening": 179
       }
+    },
+    "sequential_remaining": 179,
+    "priority_interrupt": {
+      "record_id": "399588",
+      "reason": "Explicit Jamaica to south Cuba declarations and Flemish vessel seizure; score 88; stronger lead than remaining completion records.",
+      "resume_after": [
+        "399587",
+        "399568"
+      ]
     }
   },
   "lease": {
