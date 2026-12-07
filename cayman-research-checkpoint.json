@@ -60,6 +60,34 @@
     }
   },
   "current": {
+    "record_id": "399574",
+    "signature": "SANTO_DOMINGO,110,R.2,N.13",
+    "status": "retrieval_requested",
+    "next_range": [
+      1,
+      1
+    ],
+    "next_commit": "3997d264ac3a26933bd3f05614f1c61702c2663e",
+    "total_images": null
+  },
+  "queue": [
+    "399574",
+    "399576",
+    "399577",
+    "399578",
+    "399580",
+    "399581",
+    "399582",
+    "399583",
+    "399584",
+    "399585",
+    "399586",
+    "399587",
+    "399588",
+    "399589"
+  ],
+  "direct_cayman_found": false,
+  "last_completed": {
     "record_id": "399579",
     "signature": "SANTO_DOMINGO,110,R.2,N.18",
     "total_images": 20,
@@ -89,27 +117,5 @@
       15
     ],
     "status": "reviewed_complete"
-  },
-  "queue": [
-    "399574",
-    "399576",
-    "399577",
-    "399578",
-    "399580",
-    "399581",
-    "399582",
-    "399583",
-    "399584",
-    "399585",
-    "399586",
-    "399587",
-    "399588",
-    "399589"
-  ],
-  "direct_cayman_found": false,
-  "lease": {
-    "owner": "manual",
-    "cycle_id": "manual-399579-review-2026-12-07T03:20:38.632Z",
-    "expires_utc": "2026-12-07T03:35:38.632Z"
   }
 }
