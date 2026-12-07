@@ -721,9 +721,60 @@
             "manifest_identity_range_verified": true
           },
           "reviewed_utc": "2026-12-07T14:24:13.044Z"
+        },
+        {
+          "key": "399578:18-23:16068348601:visual-screen",
+          "range": [
+            18,
+            23
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "Actual original facsimiles opened in readable pairs; images 24 and 28 separately rotated; thematic paleographic screening, not full diplomatic transcription.",
+          "blank_images": [
+            19,
+            20,
+            22,
+            23
+          ],
+          "legibility": "Main text readable; marginal annotations and some personal names uncertain.",
+          "note": "18 concludes signed inventory certification and authentication, Havana; 19–20 and 22–23 archive-designated blank placeholders; 21 letter of Morro castellano Andrés de Muribe (surname provisional), dated 19 February 1689, requests mortars and bombs for defense.",
+          "provenance": {
+            "artifact_id": 16068348601,
+            "run_id": 47840388670,
+            "request_commit": "ae9a616d878abf2a2228ba9d338f3202c62fed49",
+            "zip_sha256": "ffa1d95a62ae146aa2f413fdc4a5011c356a06a8af6bab1df8749ddcda0716e3",
+            "all_27_image_hashes_verified": true,
+            "manifest_identity_range_verified": true
+          },
+          "reviewed_utc": "2026-12-07T14:25:29.919Z"
+        },
+        {
+          "key": "399578:24-28:16068348601:visual-screen",
+          "range": [
+            24,
+            28
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "Actual original facsimiles opened in readable pairs; images 24 and 28 separately rotated; thematic paleographic screening, not full diplomatic transcription.",
+          "blank_images": [
+            27
+          ],
+          "legibility": "Main text readable; marginal annotations and some personal names uncertain.",
+          "note": "24 rotated docket summarizes Morro castellano's request; 25–26 Marqués de la Granja (title reading probable), Madrid 22 October 1689, responds to Havana's defense needs and powder shortage, recommends supply from New Spain; 27 archive blank placeholder; 28 rotated docket summarizes the same correspondence. No direct Cayman identified.",
+          "provenance": {
+            "artifact_id": 16068348601,
+            "run_id": 47840388670,
+            "request_commit": "ae9a616d878abf2a2228ba9d338f3202c62fed49",
+            "zip_sha256": "ffa1d95a62ae146aa2f413fdc4a5011c356a06a8af6bab1df8749ddcda0716e3",
+            "all_27_image_hashes_verified": true,
+            "manifest_identity_range_verified": true
+          },
+          "reviewed_utc": "2026-12-07T14:25:29.919Z"
         }
       ],
-      "status": "active_partial",
+      "status": "reviewed_complete",
       "catalogue_url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/399578",
       "retrieved_ranges": [
         {
@@ -746,19 +797,16 @@
           "hashes_verified": true
         }
       ],
-      "unexamined_ranges": [
-        [
-          18,
-          28
-        ]
-      ],
+      "unexamined_ranges": [],
       "completion_policy": {
         "version": "V5",
         "class": "mandatory_complete",
         "reactivated_utc": "2026-12-07T14:02:46.148Z",
         "previous_status": "deferred_opening_only",
         "reason": "User-authorized completion policy; prior opening-only deferral is not final exclusion."
-      }
+      },
+      "completion_class": "mandatory_1_50",
+      "completion_note": "All 28 images screened including six archive-designated blank placeholders (3,19,20,22,23,27); administrative military inventories and Havana defense correspondence. No direct Cayman identified; no claim of full diplomatic transcription."
     },
     "399579": {
       "signature": "SANTO_DOMINGO,110,R.2,N.18",
