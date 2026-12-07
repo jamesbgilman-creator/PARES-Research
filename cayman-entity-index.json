@@ -52,13 +52,27 @@
       "id": "person:antonio-montana",
       "type": "person",
       "label": "Antonio Montaña",
-      "aliases": [],
+      "aliases": [
+        "Antonio Montaña de Guzmán"
+      ],
       "mentions": [
         {
           "record_id": "399579",
           "image": 1,
           "role": "Lieutenant governor of Torre de la Chorrera",
           "basis": "prior automated screening; verify against original"
+        },
+        {
+          "record_id": "399579",
+          "image": 3,
+          "role": "Petitioner; lieutenant governor of Torre de la Chorrera; claims 54 years, one month and 23 days of service",
+          "basis": "visual manuscript examination"
+        },
+        {
+          "record_id": "399579",
+          "image": 5,
+          "role": "Military service certification",
+          "basis": "visual manuscript examination"
         }
       ]
     },
@@ -102,6 +116,26 @@
           "record_id": "399579",
           "image": 1,
           "basis": "prior automated screening; verify against original"
+        }
+      ]
+    },
+    {
+      "id": "organization:armada-de-barlovento",
+      "type": "organization",
+      "label": "Armada de Barlovento",
+      "aliases": [],
+      "mentions": [
+        {
+          "record_id": "399579",
+          "image": 17,
+          "role": "Referenced in petition concerning military service",
+          "basis": "visual manuscript examination"
+        },
+        {
+          "record_id": "399579",
+          "image": 20,
+          "role": "Referenced in summary of military petition",
+          "basis": "visual manuscript examination"
         }
       ]
     }
