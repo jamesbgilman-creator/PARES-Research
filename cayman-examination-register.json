@@ -1524,6 +1524,34 @@
             "manifest_identity_range_verified": true
           },
           "reviewed_utc": "2026-12-07T23:52:35.571Z"
+        },
+        {
+          "key": "399577:402-413:16115946450:visual-screen",
+          "range": [
+            402,
+            413
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "Actually opened six paired original facsimile views 402–413 after ZIP and image hash verification earlier in same cycle.",
+          "blank_images": [
+            402,
+            404,
+            407,
+            408,
+            413
+          ],
+          "legibility": "Generally readable, some bleed-through, names provisional; thematic screening.",
+          "note": "403–406 petitions, edict and publication June 1687 summoning Juan Pérez, pilot of Nuestra Señora de Guadalupe y San Juan Bautista, and crew; 409–410 Sebastián Cid (surname provisional), defender of minor heirs of deceased Alexandro Thomas de León, argues good-faith purchases, cites earlier witness declarations and disputed sales. 411–412 power of attorney in Havana June 1687, several defendants in the proceedings. No explicit Cayman.",
+          "provenance": {
+            "artifact_id": 16115946450,
+            "run_id": 47944316688,
+            "request_commit": "27ef651260314861efd68d509616b60f4478a6ee",
+            "zip_sha256": "383a39fddf5843028fae5c499c4dbcf8589560092674242f320aa78e80eb9ffa",
+            "all_150_image_hashes_verified": true,
+            "manifest_identity_range_verified": true
+          },
+          "reviewed_utc": "2026-12-07T23:53:38.536Z"
         }
       ],
       "status": "active_partial",
@@ -1641,7 +1669,7 @@
       ],
       "unexamined_ranges": [
         [
-          402,
+          414,
           688
         ]
       ],
