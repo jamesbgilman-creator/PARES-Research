@@ -36,12 +36,12 @@
         1,
         1
       ],
-      "artifact_id": 16037966279,
-      "run_id": 47769079056,
-      "status": "failed",
+      "artifact_id": 16043842373,
+      "run_id": 47783542040,
+      "status": "success",
       "review_status": "not reviewed",
-      "attempts": 1,
-      "recorded_utc": "2026-12-07T07:07:30.199948+00:00"
+      "attempts": 0,
+      "recorded_utc": "2026-12-07T08:47:36.800379+00:00"
     }
   }
 }
