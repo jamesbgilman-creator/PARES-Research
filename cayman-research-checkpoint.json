@@ -128,7 +128,7 @@
   },
   "lease": {
     "owner": "scheduled",
-    "cycle_id": "scheduled-399577-82-retry",
-    "expires_utc": "2026-12-07T06:00:26.355Z"
+    "cycle_id": "scheduled-82-review-3",
+    "expires_utc": "2026-12-07T07:06:54.139Z"
   }
 }
