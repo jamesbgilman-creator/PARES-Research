@@ -166,6 +166,20 @@
           "role": "Destination of local garrison shuttle boat"
         }
       ]
+    },
+    {
+      "id": "person:399576-military-auditor",
+      "type": "person",
+      "label": "Francisco Manuel de Roa (provisional reading)",
+      "aliases": [],
+      "mentions": [
+        {
+          "record_id": "399576",
+          "image": 1,
+          "role": "Military auditor and lieutenant general, subject of governor's complaint",
+          "basis": "visual manuscript examination; name and expanded title provisional"
+        }
+      ]
     }
   ],
   "relations": [
