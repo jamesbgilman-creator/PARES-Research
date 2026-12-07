@@ -1,0 +1,142 @@
+{
+  "schema_version": 1,
+  "description": "Public source entity index only; private interpretations and discoveries remain in private evidence library. Mentions do not prove direct Cayman contact. Never merge persons or places on spelling similarity alone.",
+  "entities": [
+    {
+      "id": "person:diego-antonio-de-viana-hinojosa",
+      "type": "person",
+      "label": "Diego Antonio de Viana Hinojosa",
+      "aliases": [],
+      "mentions": [
+        {
+          "record_id": "399571",
+          "locator": "catalogue scope and content",
+          "role": "Governor of Havana, letter author",
+          "basis": "prior catalogue retrieval"
+        },
+        {
+          "record_id": "399572",
+          "locator": "catalogue scope and content",
+          "role": "letter author",
+          "basis": "prior catalogue retrieval"
+        },
+        {
+          "record_id": "399573",
+          "locator": "catalogue scope and content",
+          "role": "letter author",
+          "basis": "prior catalogue retrieval"
+        },
+        {
+          "record_id": "399575",
+          "locator": "catalogue scope and content",
+          "role": "letter author",
+          "basis": "prior catalogue retrieval"
+        }
+      ]
+    },
+    {
+      "id": "person:rafael-virusti",
+      "type": "person",
+      "label": "Rafael Virusti",
+      "aliases": [],
+      "mentions": [
+        {
+          "record_id": "399571",
+          "locator": "catalogue scope and content",
+          "role": "deceased husband of petitioner",
+          "basis": "prior catalogue retrieval"
+        }
+      ]
+    },
+    {
+      "id": "person:antonio-montana",
+      "type": "person",
+      "label": "Antonio Montaña",
+      "aliases": [],
+      "mentions": [
+        {
+          "record_id": "399579",
+          "image": 1,
+          "role": "Lieutenant governor of Torre de la Chorrera",
+          "basis": "prior automated screening; verify against original"
+        }
+      ]
+    },
+    {
+      "id": "place:havana",
+      "type": "place",
+      "label": "Havana",
+      "aliases": [
+        "Habana"
+      ],
+      "mentions": [
+        {
+          "record_id": "399571",
+          "locator": "catalogue creation place",
+          "basis": "prior catalogue retrieval"
+        },
+        {
+          "record_id": "399572",
+          "locator": "catalogue creation place",
+          "basis": "prior catalogue retrieval"
+        },
+        {
+          "record_id": "399573",
+          "locator": "catalogue creation place",
+          "basis": "prior catalogue retrieval"
+        },
+        {
+          "record_id": "399575",
+          "locator": "catalogue creation place",
+          "basis": "prior catalogue retrieval"
+        }
+      ]
+    },
+    {
+      "id": "place:torre-de-la-chorrera",
+      "type": "place",
+      "label": "Torre de la Chorrera",
+      "aliases": [],
+      "mentions": [
+        {
+          "record_id": "399579",
+          "image": 1,
+          "basis": "prior automated screening; verify against original"
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "subject": "person:antonio-montana",
+      "predicate": "reported lieutenant governor of",
+      "object": "place:torre-de-la-chorrera",
+      "evidence": {
+        "record_id": "399579",
+        "image": 1,
+        "basis": "prior automated screening"
+      }
+    }
+  ],
+  "search_vocabulary": {
+    "place_variants": [
+      "Caimán",
+      "Caimanes",
+      "Caymán",
+      "Cayman",
+      "Cajamanos",
+      "Caymanes",
+      "Cajemanos"
+    ],
+    "activities": [
+      "tortugas",
+      "pesca",
+      "aguada",
+      "sal",
+      "carena",
+      "presas",
+      "corsarios"
+    ],
+    "warning": "Search variants are leads, not verified aliases for a particular island or encounter."
+  }
+}
