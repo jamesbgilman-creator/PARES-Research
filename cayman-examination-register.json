@@ -1,0 +1,489 @@
+{
+  "schema_version": 1,
+  "description": "Public archive metadata only. Heuristic ranking, not calibrated probability. Prior reported screening is not a fresh verification. Never equate retrieved with reviewed.",
+  "rubric": {
+    "chronology": 25,
+    "source_type": 25,
+    "geography": 25,
+    "entities": 15,
+    "enclosures": 10
+  },
+  "records": {
+    "399568": {
+      "signature": "SANTO_DOMINGO,110,R.1,N.7",
+      "catalogue_date": "1689-03-13/1692-12-01",
+      "identity_status": "prior_reported",
+      "priority": {
+        "components": {
+          "chronology": 25,
+          "source_type": 5,
+          "geography": 5,
+          "entities": 0,
+          "enclosures": 0
+        },
+        "score": 35,
+        "basis": "Ecclesiastical appointments; opening only."
+      },
+      "total_images": 74,
+      "screening": [
+        {
+          "range": [
+            1,
+            1
+          ],
+          "status": "prior_reported_screened",
+          "direct_cayman": "none_reported",
+          "method": "historical checkpoint import; not independently revalidated in this setup",
+          "note": "Ecclesiastical appointments; opening only."
+        }
+      ],
+      "status": "deferred_opening_only",
+      "unexamined_ranges": [
+        [
+          2,
+          74
+        ]
+      ]
+    },
+    "399571": {
+      "signature": "SANTO_DOMINGO,110,R.2,N.10",
+      "catalogue_date": "1689-02-20",
+      "identity_status": "prior_reported",
+      "priority": {
+        "components": {
+          "chronology": 25,
+          "source_type": 5,
+          "geography": 5,
+          "entities": 0,
+          "enclosures": 0
+        },
+        "score": 35,
+        "basis": "Widow's petition; opening only."
+      },
+      "total_images": 10,
+      "screening": [
+        {
+          "range": [
+            1,
+            1
+          ],
+          "status": "prior_reported_screened",
+          "direct_cayman": "none_reported",
+          "method": "historical checkpoint import; not independently revalidated in this setup",
+          "note": "Widow's petition; opening only."
+        }
+      ],
+      "status": "deferred_opening_only",
+      "unexamined_ranges": [
+        [
+          2,
+          10
+        ]
+      ]
+    },
+    "399572": {
+      "signature": "SANTO_DOMINGO,110,R.2,N.11",
+      "catalogue_date": "1689-04-18",
+      "identity_status": "prior_reported",
+      "priority": {
+        "components": {
+          "chronology": 25,
+          "source_type": 5,
+          "geography": 5,
+          "entities": 0,
+          "enclosures": 0
+        },
+        "score": 35,
+        "basis": "Judicial dispute; opening only."
+      },
+      "total_images": 4,
+      "screening": [
+        {
+          "range": [
+            1,
+            1
+          ],
+          "status": "prior_reported_screened",
+          "direct_cayman": "none_reported",
+          "method": "historical checkpoint import; not independently revalidated in this setup",
+          "note": "Judicial dispute; opening only."
+        }
+      ],
+      "status": "deferred_opening_only",
+      "unexamined_ranges": [
+        [
+          2,
+          4
+        ]
+      ]
+    },
+    "399573": {
+      "signature": "SANTO_DOMINGO,110,R.2,N.12",
+      "catalogue_date": "1689-04-18",
+      "identity_status": "prior_reported",
+      "priority": {
+        "components": {
+          "chronology": 25,
+          "source_type": 5,
+          "geography": 10,
+          "entities": 0,
+          "enclosures": 0
+        },
+        "score": 40,
+        "basis": "Harbour security and foreign trade; prior report noted no direct Cayman reference."
+      },
+      "total_images": 44,
+      "screening": [
+        {
+          "range": [
+            1,
+            44
+          ],
+          "status": "prior_reported_screened",
+          "direct_cayman": "none_reported",
+          "method": "historical checkpoint import; not independently revalidated in this setup",
+          "note": "Harbour security and foreign trade; prior report noted no direct Cayman reference."
+        }
+      ],
+      "status": "prior_reported_complete"
+    },
+    "399574": {
+      "signature": "SANTO_DOMINGO,110,R.2,N.13",
+      "catalogue_date": "1689-04-18",
+      "identity_status": "catalogue_reported",
+      "priority": {
+        "components": {
+          "chronology": 25,
+          "source_type": 5,
+          "geography": 5,
+          "entities": 0,
+          "enclosures": 0
+        },
+        "score": 35,
+        "basis": "Chronological proximity to reported early-1689 incidents; Cuban governors' correspondence. Actual subject and enclosures unknown."
+      },
+      "total_images": null,
+      "screening": [],
+      "status": "queued"
+    },
+    "399575": {
+      "signature": "SANTO_DOMINGO,110,R.2,N.14",
+      "catalogue_date": "1689-04-18",
+      "identity_status": "prior_reported",
+      "priority": {
+        "components": {
+          "chronology": 25,
+          "source_type": 5,
+          "geography": 5,
+          "entities": 0,
+          "enclosures": 0
+        },
+        "score": 35,
+        "basis": "Ecclesiastical administration; opening only."
+      },
+      "total_images": 4,
+      "screening": [
+        {
+          "range": [
+            1,
+            1
+          ],
+          "status": "prior_reported_screened",
+          "direct_cayman": "none_reported",
+          "method": "historical checkpoint import; not independently revalidated in this setup",
+          "note": "Ecclesiastical administration; opening only."
+        }
+      ],
+      "status": "deferred_opening_only",
+      "unexamined_ranges": [
+        [
+          2,
+          4
+        ]
+      ]
+    },
+    "399576": {
+      "signature": "SANTO_DOMINGO,110,R.2,N.15",
+      "catalogue_date": "1689-04-18",
+      "identity_status": "catalogue_reported",
+      "priority": {
+        "components": {
+          "chronology": 25,
+          "source_type": 5,
+          "geography": 5,
+          "entities": 0,
+          "enclosures": 0
+        },
+        "score": 35,
+        "basis": "Chronological proximity to reported early-1689 incidents; Cuban governors' correspondence. Actual subject and enclosures unknown."
+      },
+      "total_images": null,
+      "screening": [],
+      "status": "queued"
+    },
+    "399577": {
+      "signature": "SANTO_DOMINGO,110,R.2,N.16",
+      "catalogue_date": "1689-04-18",
+      "identity_status": "catalogue_reported",
+      "priority": {
+        "components": {
+          "chronology": 25,
+          "source_type": 5,
+          "geography": 5,
+          "entities": 0,
+          "enclosures": 0
+        },
+        "score": 35,
+        "basis": "Chronological proximity to reported early-1689 incidents; Cuban governors' correspondence. Actual subject and enclosures unknown."
+      },
+      "total_images": null,
+      "screening": [],
+      "status": "queued"
+    },
+    "399578": {
+      "signature": "SANTO_DOMINGO,110,R.2,N.17",
+      "catalogue_date": "1689-04-18",
+      "identity_status": "catalogue_reported",
+      "priority": {
+        "components": {
+          "chronology": 25,
+          "source_type": 5,
+          "geography": 5,
+          "entities": 0,
+          "enclosures": 0
+        },
+        "score": 35,
+        "basis": "Chronological proximity to reported early-1689 incidents; Cuban governors' correspondence. Actual subject and enclosures unknown."
+      },
+      "total_images": null,
+      "screening": [],
+      "status": "queued"
+    },
+    "399579": {
+      "signature": "SANTO_DOMINGO,110,R.2,N.18",
+      "catalogue_date": "1689-05-17/1690-07-06",
+      "identity_status": "prior_reported",
+      "priority": {
+        "components": {
+          "chronology": 20,
+          "source_type": 10,
+          "geography": 10,
+          "entities": 0,
+          "enclosures": 10
+        },
+        "score": 50,
+        "basis": "Opening letter recommends Antonio Montaña of Torre de la Chorrera; supporting memorial and certificates reported."
+      },
+      "total_images": 20,
+      "screening": [
+        {
+          "range": [
+            1,
+            1
+          ],
+          "status": "prior_reported_screened",
+          "direct_cayman": "none_reported",
+          "method": "historical checkpoint import; not independently revalidated in this setup",
+          "note": "Opening letter recommends Antonio Montaña of Torre de la Chorrera; supporting memorial and certificates reported."
+        }
+      ],
+      "status": "active",
+      "unexamined_ranges": [
+        [
+          2,
+          20
+        ]
+      ]
+    },
+    "399580": {
+      "signature": "SANTO_DOMINGO,110,R.2,N.19",
+      "catalogue_date": "1689-05-18",
+      "identity_status": "catalogue_reported",
+      "priority": {
+        "components": {
+          "chronology": 20,
+          "source_type": 5,
+          "geography": 5,
+          "entities": 0,
+          "enclosures": 0
+        },
+        "score": 30,
+        "basis": "Chronological proximity to reported early-1689 incidents; Cuban governors' correspondence. Actual subject and enclosures unknown."
+      },
+      "total_images": null,
+      "screening": [],
+      "status": "queued"
+    },
+    "399581": {
+      "signature": "SANTO_DOMINGO,110,R.2,N.20",
+      "catalogue_date": "1689-05-18",
+      "identity_status": "catalogue_reported",
+      "priority": {
+        "components": {
+          "chronology": 20,
+          "source_type": 5,
+          "geography": 5,
+          "entities": 0,
+          "enclosures": 0
+        },
+        "score": 30,
+        "basis": "Chronological proximity to reported early-1689 incidents; Cuban governors' correspondence. Actual subject and enclosures unknown."
+      },
+      "total_images": null,
+      "screening": [],
+      "status": "queued"
+    },
+    "399582": {
+      "signature": "SANTO_DOMINGO,110,R.2,N.21",
+      "catalogue_date": "1689-05-18",
+      "identity_status": "catalogue_reported",
+      "priority": {
+        "components": {
+          "chronology": 20,
+          "source_type": 5,
+          "geography": 5,
+          "entities": 0,
+          "enclosures": 0
+        },
+        "score": 30,
+        "basis": "Chronological proximity to reported early-1689 incidents; Cuban governors' correspondence. Actual subject and enclosures unknown."
+      },
+      "total_images": null,
+      "screening": [],
+      "status": "queued"
+    },
+    "399583": {
+      "signature": "SANTO_DOMINGO,110,R.2,N.22",
+      "catalogue_date": "1689-09-16/1693-10-29",
+      "identity_status": "catalogue_reported",
+      "priority": {
+        "components": {
+          "chronology": 10,
+          "source_type": 5,
+          "geography": 5,
+          "entities": 0,
+          "enclosures": 0
+        },
+        "score": 20,
+        "basis": "Chronological proximity to reported early-1689 incidents; Cuban governors' correspondence. Actual subject and enclosures unknown."
+      },
+      "total_images": null,
+      "screening": [],
+      "status": "queued"
+    },
+    "399584": {
+      "signature": "SANTO_DOMINGO,110,R.2,N.23",
+      "catalogue_date": "1689-09-16",
+      "identity_status": "catalogue_reported",
+      "priority": {
+        "components": {
+          "chronology": 10,
+          "source_type": 5,
+          "geography": 5,
+          "entities": 0,
+          "enclosures": 0
+        },
+        "score": 20,
+        "basis": "Chronological proximity to reported early-1689 incidents; Cuban governors' correspondence. Actual subject and enclosures unknown."
+      },
+      "total_images": null,
+      "screening": [],
+      "status": "queued"
+    },
+    "399585": {
+      "signature": "SANTO_DOMINGO,110,R.2,N.24",
+      "catalogue_date": "1689-09-16",
+      "identity_status": "catalogue_reported",
+      "priority": {
+        "components": {
+          "chronology": 10,
+          "source_type": 5,
+          "geography": 5,
+          "entities": 0,
+          "enclosures": 0
+        },
+        "score": 20,
+        "basis": "Chronological proximity to reported early-1689 incidents; Cuban governors' correspondence. Actual subject and enclosures unknown."
+      },
+      "total_images": null,
+      "screening": [],
+      "status": "queued"
+    },
+    "399586": {
+      "signature": "SANTO_DOMINGO,110,R.2,N.25",
+      "catalogue_date": "1689-09-16",
+      "identity_status": "catalogue_reported",
+      "priority": {
+        "components": {
+          "chronology": 10,
+          "source_type": 5,
+          "geography": 5,
+          "entities": 0,
+          "enclosures": 0
+        },
+        "score": 20,
+        "basis": "Chronological proximity to reported early-1689 incidents; Cuban governors' correspondence. Actual subject and enclosures unknown."
+      },
+      "total_images": null,
+      "screening": [],
+      "status": "queued"
+    },
+    "399587": {
+      "signature": "SANTO_DOMINGO,110,R.2,N.26",
+      "catalogue_date": "1689-09-16",
+      "identity_status": "catalogue_reported",
+      "priority": {
+        "components": {
+          "chronology": 10,
+          "source_type": 5,
+          "geography": 5,
+          "entities": 0,
+          "enclosures": 0
+        },
+        "score": 20,
+        "basis": "Chronological proximity to reported early-1689 incidents; Cuban governors' correspondence. Actual subject and enclosures unknown."
+      },
+      "total_images": null,
+      "screening": [],
+      "status": "queued"
+    },
+    "399588": {
+      "signature": "SANTO_DOMINGO,110,R.2,N.27",
+      "catalogue_date": "1689-09-16",
+      "identity_status": "catalogue_reported",
+      "priority": {
+        "components": {
+          "chronology": 10,
+          "source_type": 5,
+          "geography": 5,
+          "entities": 0,
+          "enclosures": 0
+        },
+        "score": 20,
+        "basis": "Chronological proximity to reported early-1689 incidents; Cuban governors' correspondence. Actual subject and enclosures unknown."
+      },
+      "total_images": null,
+      "screening": [],
+      "status": "queued"
+    },
+    "399589": {
+      "signature": "SANTO_DOMINGO,110,R.2,N.28",
+      "catalogue_date": "1689-09-20",
+      "identity_status": "catalogue_reported",
+      "priority": {
+        "components": {
+          "chronology": 10,
+          "source_type": 5,
+          "geography": 5,
+          "entities": 0,
+          "enclosures": 0
+        },
+        "score": 20,
+        "basis": "Chronological proximity to reported early-1689 incidents; Cuban governors' correspondence. Actual subject and enclosures unknown."
+      },
+      "total_images": null,
+      "screening": [],
+      "status": "queued"
+    }
+  }
+}
