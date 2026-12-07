@@ -1552,6 +1552,35 @@
             "manifest_identity_range_verified": true
           },
           "reviewed_utc": "2026-12-07T23:53:38.536Z"
+        },
+        {
+          "key": "399577:414-433:16115946450:visual-screen",
+          "range": [
+            414,
+            433
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "Actually opened ten paired original facsimile views 414–433 after verified ZIP extraction in same cycle.",
+          "blank_images": [
+            414,
+            419,
+            420,
+            427,
+            428,
+            430
+          ],
+          "legibility": "Generally readable; some bleed-through, margin clipping and uncertain names; thematic screening.",
+          "note": "415–418 petitions and second summons to Juan Pérez, Baltasar Castellanos (contramaestre) and Ignacio de Solarte (name provisional), issued 25 June 1687. 421–422 defense petition on behalf of deceased Juan de la Guerra and his estate. 423–426 further summons and third edict for vessel personnel dated 30 June 1687. 429–433 petition for default and argument by asiento factor Juan de Alzarraguito (surname provisional), responding to defense of Captain Alexandro Thomas de León's heirs and Jerónimo Lorenzo; alleges concealed purchases and refers to prior testimony, not an independent voyage narrative. No explicit Cayman.",
+          "provenance": {
+            "artifact_id": 16115946450,
+            "run_id": 47944316688,
+            "request_commit": "27ef651260314861efd68d509616b60f4478a6ee",
+            "zip_sha256": "383a39fddf5843028fae5c499c4dbcf8589560092674242f320aa78e80eb9ffa",
+            "all_150_image_hashes_verified": true,
+            "manifest_identity_range_verified": true
+          },
+          "reviewed_utc": "2026-12-07T23:55:24.813Z"
         }
       ],
       "status": "active_partial",
@@ -1669,7 +1698,7 @@
       ],
       "unexamined_ranges": [
         [
-          414,
+          434,
           688
         ]
       ],
