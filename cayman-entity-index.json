@@ -408,6 +408,12 @@
           "image": 1,
           "role": "Reported arrival location of Dutch vessels and captured French ship; governor informed 23 April 1689",
           "basis": "governor's report, not eyewitness account"
+        },
+        {
+          "record_id": "399586",
+          "image": 1,
+          "role": "Reported refuge of the other departing ship after adverse wind",
+          "basis": "Governor's report"
         }
       ]
     },
@@ -671,6 +677,34 @@
           "image": 1,
           "role": "Officials and residents involved in woodland inspection",
           "basis": "Governor's letter"
+        }
+      ]
+    },
+    {
+      "id": "place:399586-cayo-largo",
+      "type": "place",
+      "label": "Cayo Largo (location unresolved)",
+      "aliases": [],
+      "mentions": [
+        {
+          "record_id": "399586",
+          "image": 1,
+          "role": "Reported grounding location of unnamed vessel departing Havana in late 1688",
+          "basis": "Governor's report dated 16 September 1689; no identification with Cayman or modern Cayo Largo established"
+        }
+      ]
+    },
+    {
+      "id": "vessel:399586-unnamed-grounded-ship",
+      "type": "vessel",
+      "label": "Unnamed Canary Islands registered ship grounded at Cayo Largo",
+      "aliases": [],
+      "mentions": [
+        {
+          "record_id": "399586",
+          "image": 1,
+          "role": "One of two registered vessels departing Havana; grounded, refloated, repaired, and departed again",
+          "basis": "Governor's report"
         }
       ]
     }
