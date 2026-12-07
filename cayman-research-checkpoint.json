@@ -110,5 +110,10 @@
     "image_sha256_verified": true,
     "status": "deferred_opening_only",
     "observation": "Local Havana Morro garrison shuttle; no direct Cayman on opening image."
+  },
+  "lease": {
+    "owner": "manual",
+    "cycle_id": "manual-399576-20261207T0340Z",
+    "expires_utc": "2026-12-07T03:55:00Z"
   }
 }
