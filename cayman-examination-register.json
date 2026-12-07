@@ -78,22 +78,54 @@
           "direct_cayman": "none_reported",
           "method": "historical checkpoint import; not independently revalidated in this setup",
           "note": "Widow's petition; opening only."
+        },
+        {
+          "key": "399571:2-10:16078392791:visual-screen",
+          "range": [
+            2,
+            10
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "Visual inspection of four text images 4–7, image 4 rotated; image 2 visually confirmed archive blank placeholder, identical SHA256 for 3 and 8–10. All nine image hashes and ZIP digest verified against manifest/artifact.",
+          "blank_images": [
+            2,
+            3,
+            8,
+            9,
+            10
+          ],
+          "legibility": "Main text legible; some marginal annotations and names uncertain.",
+          "note": "4 council docket concerning widow Petronila Quaresma and Rafael de Urruti (surname reading probable), military pension and son entering religion; 5 baptism certificate for Joseph, 6 notarial authentication, 7 widow petition for relief and son's military post. No explicit Cayman identified. Image 1 prior reported only.",
+          "provenance": {
+            "artifact_id": 16078392791,
+            "run_id": 47862378446,
+            "zip_sha256": "9b974afc6ecc0a7674b04f3ea4d3bff7d089fdd0518a186d6a18a852bf2a8fb8",
+            "manifest_identity_range_verified": true
+          },
+          "reviewed_utc": "2026-12-07T16:18:18.234Z"
         }
       ],
-      "status": "completion_queued",
-      "unexamined_ranges": [
-        [
-          2,
-          10
-        ]
-      ],
+      "status": "reviewed_complete",
+      "unexamined_ranges": [],
       "completion_policy": {
         "version": "V5",
         "class": "mandatory_complete",
         "reactivated_utc": "2026-12-07T14:02:46.148Z",
         "previous_status": "deferred_opening_only",
         "reason": "User-authorized completion policy; prior opening-only deferral is not final exclusion."
-      }
+      },
+      "retrieved_ranges": [
+        {
+          "range": [
+            2,
+            10
+          ],
+          "artifact_id": 16078392791,
+          "run_id": 47862378446,
+          "hashes_verified": true
+        }
+      ]
     },
     "399572": {
       "signature": "SANTO_DOMINGO,110,R.2,N.11",
