@@ -568,6 +568,111 @@
           "basis": "notarial sale record; reading provisional"
         }
       ]
+    },
+    {
+      "id": "person:399583-juan-nicolas",
+      "type": "person",
+      "label": "Juan Nicolás",
+      "aliases": [],
+      "candidate_aliases": [
+        "Juan Nicolao (identity not established)"
+      ],
+      "mentions": [
+        {
+          "record_id": "399583",
+          "image": 17,
+          "role": "Captain of galeota de corso El Cachimbo, reportedly took possession of a vessel on Trinidad coast",
+          "basis": "Governor's commission summarizing reported incident; not eyewitness testimony"
+        },
+        {
+          "record_id": "399583",
+          "image": 29,
+          "role": "Privateering captain involved in Trinidad incident",
+          "basis": "Diego de Peñalver Angulo's letter summarizing prior reports"
+        }
+      ]
+    },
+    {
+      "id": "vessel:399583-el-cachimbo",
+      "type": "vessel",
+      "label": "El Cachimbo",
+      "aliases": [],
+      "mentions": [
+        {
+          "record_id": "399583",
+          "image": 17,
+          "role": "Galeota de corso on Trinidad coast",
+          "basis": "Governor's commission"
+        }
+      ]
+    },
+    {
+      "id": "person:399583-andres-francisco",
+      "type": "person",
+      "label": "Andrés Francisco (reading provisional)",
+      "aliases": [],
+      "mentions": [
+        {
+          "record_id": "399583",
+          "image": 17,
+          "role": "Lieutenant of galeota reporting alcalde's actions from Sancti Spíritus",
+          "basis": "Governor's commission; name reading provisional"
+        },
+        {
+          "record_id": "399583",
+          "image": 29,
+          "role": "Author of referenced letter",
+          "basis": "Peñalver Angulo letter, name provisional"
+        }
+      ]
+    },
+    {
+      "id": "person:diego-de-penalver-angulo",
+      "type": "person",
+      "label": "Diego de Peñalver Angulo",
+      "aliases": [],
+      "mentions": [
+        {
+          "record_id": "399583",
+          "image": 19,
+          "role": "Royal treasury official appointed visitor",
+          "basis": "Governor's commission"
+        },
+        {
+          "record_id": "399583",
+          "image": 29,
+          "role": "Author of letter dated 25 July 1689",
+          "basis": "Original letter, continued image 31"
+        }
+      ]
+    },
+    {
+      "id": "place:cojimar-cuba",
+      "type": "place",
+      "label": "Cojímar, Cuba",
+      "aliases": [],
+      "mentions": [
+        {
+          "record_id": "399585",
+          "image": 1,
+          "role": "Castle and boundary of reserved woodland",
+          "basis": "Governor's letter"
+        }
+      ]
+    },
+    {
+      "id": "place:guanabacoa-cuba",
+      "type": "place",
+      "label": "Guanabacoa, Cuba",
+      "aliases": [],
+      "mentions": [
+        {
+          "record_id": "399585",
+          "image": 1,
+          "role": "Officials and residents involved in woodland inspection",
+          "basis": "Governor's letter"
+        }
+      ]
     }
   ],
   "relations": [
@@ -609,6 +714,16 @@
         "record_id": "399577",
         "image": 41,
         "basis": "firsthand declaration of Juan"
+      }
+    },
+    {
+      "subject": "person:399583-juan-nicolas",
+      "predicate": "named captain of",
+      "object": "vessel:399583-el-cachimbo",
+      "evidence": {
+        "record_id": "399583",
+        "image": 17,
+        "basis": "Governor's commission, 18 July 1689, summarizing reported incident"
       }
     }
   ],
