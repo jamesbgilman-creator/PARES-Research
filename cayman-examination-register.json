@@ -150,21 +150,59 @@
     "399574": {
       "signature": "SANTO_DOMINGO,110,R.2,N.13",
       "catalogue_date": "1689-04-18",
-      "identity_status": "catalogue_reported",
+      "identity_status": "verified_viewer",
       "priority": {
         "components": {
           "chronology": 25,
           "source_type": 5,
           "geography": 5,
           "entities": 0,
-          "enclosures": 0
+          "enclosures": 10
         },
-        "score": 35,
-        "basis": "Chronological proximity to reported early-1689 incidents; Cuban governors' correspondence. Actual subject and enclosures unknown."
+        "score": 45,
+        "basis": "Havana governor letter about the local Morro garrison shuttle boat, operating costs and enclosed testimony; no documented Cayman route."
       },
-      "total_images": null,
-      "screening": [],
-      "status": "queued"
+      "total_images": 4,
+      "screening": [
+        {
+          "key": "399574:1-1:16026691026:visual-screen",
+          "range": [
+            1,
+            1
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "visual reading of original opening letter",
+          "legibility": "Good; some abbreviations",
+          "note": "Governor's letter, Havana 18 April 1689, concerns the lancha transporting infantry across the harbor to Castillo del Morro, crew including arraez and four slaves or forced laborers, annual cost 638 pesos and potential lease of operations. Refers to enclosed testimony. No direct Cayman reference on opening image.",
+          "provenance": {
+            "run_id": 47742088983,
+            "artifact_id": 16026691026,
+            "zip_sha256": "6e98878f638c32328805e1a6c7cb6fed05d1ae260eea3806527f26641e819804",
+            "image_sha256": "6466cb35596ec2fbc7d5ff69aabc5579a700b19c2804aeafd1199ed2d23de39c"
+          },
+          "reviewed_utc": "2026-12-07T03:28:00Z"
+        }
+      ],
+      "status": "deferred_opening_only",
+      "catalogue_url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/399574",
+      "retrieved_ranges": [
+        {
+          "range": [
+            1,
+            1
+          ],
+          "artifact_id": 16026691026,
+          "run_id": 47742088983,
+          "hashes_verified": true
+        }
+      ],
+      "unexamined_ranges": [
+        [
+          2,
+          4
+        ]
+      ]
     },
     "399575": {
       "signature": "SANTO_DOMINGO,110,R.2,N.14",
