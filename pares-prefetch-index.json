@@ -140,6 +140,20 @@
       "review_status": "not reviewed",
       "attempts": 0,
       "recorded_utc": "2026-12-07T16:46:23.680709+00:00"
+    },
+    "399589": {
+      "record_id": "399589",
+      "signature": "SANTO_DOMINGO,110,R.2,N.28",
+      "range": [
+        1,
+        1
+      ],
+      "artifact_id": 16085654655,
+      "run_id": 47882142649,
+      "status": "success",
+      "review_status": "not reviewed",
+      "attempts": 0,
+      "recorded_utc": "2026-12-07T17:45:13.367499+00:00"
     }
   }
 }
