@@ -62,32 +62,23 @@
   "current": {
     "record_id": "399574",
     "signature": "SANTO_DOMINGO,110,R.2,N.13",
-    "status": "retrieval_requested",
-    "next_range": [
-      2,
-      4
-    ],
+    "status": "reviewed_complete",
     "total_images": 4,
     "next_commit": "d7c15f0cf2d0628916fa22fe192c2a74d0af1f0b",
     "reviewed": [
       1,
-      1
+      4
     ],
     "retrieved": [
       1,
-      1
+      4
     ],
-    "unexamined_ranges": [
-      [
-        2,
-        4
-      ]
-    ],
+    "unexamined_ranges": [],
     "priority_score": 45,
-    "active_run_id": 47838387274
+    "last_run_id": 47838387274,
+    "last_artifact_id": 16068501502
   },
   "queue": [
-    "399574",
     "399578",
     "399582",
     "399581",
@@ -105,11 +96,11 @@
   ],
   "direct_cayman_found": false,
   "last_completed": {
-    "record_id": "399580",
-    "signature": "SANTO_DOMINGO,110,R.2,N.19",
+    "record_id": "399574",
+    "signature": "SANTO_DOMINGO,110,R.2,N.13",
     "status": "reviewed_complete",
     "total_images": 4,
-    "next_commit": "554268033f0a93a83379fddaffde638c2a865d7a",
+    "next_commit": "d7c15f0cf2d0628916fa22fe192c2a74d0af1f0b",
     "reviewed": [
       1,
       4
@@ -119,18 +110,18 @@
       4
     ],
     "unexamined_ranges": [],
-    "last_run_id": 47835896577,
-    "last_artifact_id": 16066148228,
-    "priority_score": 65,
-    "observation": "All four images screened; separate testimony referenced, no explicit Cayman."
+    "priority_score": 45,
+    "last_run_id": 47838387274,
+    "last_artifact_id": 16068501502,
+    "observation": "Local Morro infantry transport launch maintenance and proposed lease; two blank placeholders; no direct Cayman."
   },
   "opening_screening_followups": {},
   "progress_watchdog": {
-    "last_cycle_utc": "2026-12-07T14:08:46.074Z",
-    "last_cycle_id": "manual-v5-backlog-2026-12-07T14:06:47.990Z",
+    "last_cycle_utc": "2026-12-07T14:18:33.977Z",
+    "last_cycle_id": "manual-399574-2026-12-07T14:17:10.477Z",
     "last_cycle_new_screened": 3,
     "consecutive_zero_review_cycles": 0,
-    "last_review_progress_utc": "2026-12-07T14:08:46.074Z",
+    "last_review_progress_utc": "2026-12-07T14:18:33.977Z",
     "last_blocker_stage": null,
     "last_blocker_summary": null,
     "last_alert_utc": null,
@@ -167,7 +158,6 @@
     "version": "V5",
     "updated_utc": "2026-12-07T14:02:46.148Z",
     "completion_queue": [
-      "399574",
       "399578",
       "399582",
       "399581",
@@ -191,11 +181,11 @@
     ],
     "source_register_commit": "850acd4e16bf7a8a7073b7d0bc0b773d377bc5ea",
     "note": "Adoption snapshot only; recompute live coverage each cycle. Current retrieval unchanged; historical deferrals retained in register.",
-    "known_completion_remaining": 166,
-    "mandatory_remaining": 93,
+    "known_completion_remaining": 163,
+    "mandatory_remaining": 90,
     "priority_remaining": 73,
     "large_reserve_remaining": 567,
-    "last_reconciled_utc": "2026-12-07T14:08:25.939Z"
+    "last_reconciled_utc": "2026-12-07T14:18:33.977Z"
   },
   "lease": {
     "owner": "manual",
