@@ -31,7 +31,9 @@ jobs:
           from urllib.parse import urlencode, urljoin, urlparse
           from playwright.sync_api import sync_playwright
           base='https://pares.cultura.gob.es/ParesBusquedas20/catalogo/'
-          requests=json.loads(Path('pares-catalogue-request.json').read_text(encoding='utf-8'))['signatures']
+          config=json.loads(Path('pares-catalogue-request.json').read_text(encoding='utf-8'))
+          requests=config['signatures']
+          expand_parents=config.get('expand_parents',False)
           assert isinstance(requests,list) and 1<=len(requests)<=5
           out=Path('catalogue-output')
           out.mkdir(exist_ok=True)
@@ -53,6 +55,19 @@ jobs:
                       row['links']=page.locator('a[href]').evaluate_all('xs=>xs.map(x=>({text:x.innerText,href:x.href,context:x.closest("tr")?.innerText||x.parentElement?.innerText||""})).filter(x=>/catalogo\\/(description|show)\\/[0-9]+/.test(x.href))')
                       row['status']='search_response_received'
                       page.screenshot(path=str(out/f'search_{i+1}.png'),full_page=True)
+                      if expand_parents:
+                          parents=list(dict.fromkeys(link['href'] for link in row['links'] if '/catalogo/description/' in link['href'] and sig in link['context']))
+                          if len(parents)==1 and urlparse(parents[0]).hostname=='pares.cultura.gob.es':
+                              response=page.goto(parents[0],wait_until='domcontentloaded',timeout=60000)
+                              if not response or not response.ok:
+                                  raise RuntimeError(f'Parent HTTP {response.status if response else "no response"}')
+                              page.wait_for_timeout(2500)
+                              row['parent_url']=page.url
+                              row['parent_body']=page.locator('body').inner_text()[:80000]
+                              row['parent_links']=page.locator('a').evaluate_all('xs=>xs.map(x=>({text:x.innerText,href:x.getAttribute("href"),title:x.title,onclick:x.getAttribute("onclick")})).filter(x=>x.href||x.onclick)')
+                              page.screenshot(path=str(out/f'parent_{i+1}.png'),full_page=True)
+                          else:
+                              row['parent_error']='Unique matching parent not verified'
                   except Exception as e:
                       row['error']=f'{type(e).__name__}: {e}'[:1200]
                       try:
