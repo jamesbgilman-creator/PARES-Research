@@ -304,13 +304,13 @@
       "priority": {
         "components": {
           "chronology": 25,
-          "source_type": 23,
-          "geography": 12,
+          "source_type": 18,
+          "geography": 8,
           "entities": 0,
           "enclosures": 10
         },
-        "score": 70,
-        "basis": "Opening governor letter explicitly forwards original judicial proceedings on arrival of ship from Canary Islands and introduction of enslaved persons in Havana; potential firsthand voyage testimony not yet verified; no known Cayman route or previously established relevant entity."
+        "score": 61,
+        "basis": "121 opening and subsequent judicial images screened in ledger; main proceedings and voyage testimony focus on Canary Islands–Baracoa–Havana, later local sale deeds with incidental prize references, no direct Cayman; defer remaining 122–688 in favor of targeted southern Cuban privateering proceedings. Not excluded."
       },
       "total_images": 688,
       "screening": [
@@ -469,9 +469,31 @@
             "all_40_image_hashes_verified": true
           },
           "reviewed_utc": "2026-12-07T13:41:00.360Z"
+        },
+        {
+          "key": "399577:106-121:16028521286:visual-screen",
+          "range": [
+            106,
+            121
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "Opened eight readable paired views derived from verified original facsimiles, thematic screening rather than full transcription",
+          "blank_images": [
+            108
+          ],
+          "legibility": "Generally legible; obscured inner margins, crossed-out text on 106, some place and personal names provisional",
+          "note": "106–107 continuation of surety/order and request for notarial records; 109–118 certification of sale deeds for enslaved persons and transactions in Havana, including Captain Alexandro Thomas de León (name reading provisional), prizes associated with a piragua, coast of Yguarey (spelling uncertain), and San Juan de los Remedios. 116–117 records sale of Lucía by Pedro Rodríguez Lindo to Joseph Milan. 119–121 examination of Ana (Canary Islands passage; other passengers), and order to locate Juan. No explicit Cayman identified. Prize-related references merit later targeted recheck if relevant independent evidence arises; remainder is not excluded.",
+          "provenance": {
+            "artifact_id": 16028521286,
+            "run_id": 47746224988,
+            "zip_sha256": "7922b93624a02cf3a12c9e9213d9ae4adcd2932d1943134ce62058593f5a069a",
+            "all_40_image_hashes_verified": true
+          },
+          "reviewed_utc": "2026-12-07T13:42:11.369Z"
         }
       ],
-      "status": "active_partial",
+      "status": "deferred_partial",
       "catalogue_url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/399577",
       "retrieved_ranges": [
         {
@@ -514,7 +536,7 @@
       ],
       "unexamined_ranges": [
         [
-          106,
+          122,
           688
         ]
       ]
