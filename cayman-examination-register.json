@@ -332,6 +332,30 @@
             "image_sha256": "08ca4a82bae6d5c20a602b7d36aae63c93313cda89b51819f62620f0f4777dff"
           },
           "reviewed_utc": "2026-12-07T03:44:11.995Z"
+        },
+        {
+          "key": "399577:2-15:16026629360:visual-screen",
+          "range": [
+            2,
+            15
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "Visual thematic examination of individual original images, rotated dockets 4 and 8; not complete transcription",
+          "blank_images": [
+            2,
+            6,
+            7
+          ],
+          "legibility": "Generally readable; abbreviations and some uncertain readings.",
+          "note": "Royal resolution dated 28 November 1693; governor correspondence and dockets confirm Agustín de Roxas Martínez as master and administrator. Image 9 summarizes witness evidence of transport from Baracoa by balandra and a ten-day stay at a port near Havana; images 10–12 investigate individuals, sales and coastal transport; 13–15 competing confiscation claims and proceedings. No direct Cayman identified. Images 16–41 retrieved but not screened.",
+          "provenance": {
+            "artifact_id": 16026629360,
+            "run_id": 47744454974,
+            "zip_sha256": "27e23ce9cb0eed475ebc8a950431cbf60d771676cfb0c5ff380cdc00f6842250",
+            "all_40_image_hashes_verified": true
+          },
+          "reviewed_utc": "2026-12-07T03:49:32.492Z"
         }
       ],
       "status": "active_partial",
@@ -345,11 +369,20 @@
           "artifact_id": 16027356856,
           "run_id": 47744114287,
           "hashes_verified": true
+        },
+        {
+          "range": [
+            2,
+            41
+          ],
+          "artifact_id": 16026629360,
+          "run_id": 47744454974,
+          "hashes_verified": true
         }
       ],
       "unexamined_ranges": [
         [
-          2,
+          16,
           688
         ]
       ]
@@ -357,21 +390,58 @@
     "399578": {
       "signature": "SANTO_DOMINGO,110,R.2,N.17",
       "catalogue_date": "1689-04-18",
-      "identity_status": "catalogue_reported",
+      "identity_status": "verified_viewer",
       "priority": {
         "components": {
           "chronology": 25,
           "source_type": 5,
           "geography": 5,
           "entities": 0,
-          "enclosures": 0
+          "enclosures": 10
         },
-        "score": 35,
-        "basis": "Chronological proximity to reported early-1689 incidents; Cuban governors' correspondence. Actual subject and enclosures unknown."
+        "score": 45,
+        "basis": "Governor transmits artillery, weapons and munitions inventories; local Havana defense and shortages; no demonstrated Cayman connection."
       },
-      "total_images": null,
-      "screening": [],
-      "status": "queued"
+      "total_images": 28,
+      "screening": [
+        {
+          "key": "399578:1-1:16026379422:visual-screen",
+          "range": [
+            1,
+            1
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "Visual thematic reading of original opening",
+          "note": "Governor transmits artillery, armaments and ammunition returns and describes powder shortage and Havana Morro defensive requirements. No direct Cayman reference.",
+          "provenance": {
+            "artifact_id": 16026379422,
+            "run_id": 47744523193,
+            "zip_sha256": "14cd035dfdad287baf947015a5c83ed0f1fbcabcabe8d7def996426a72b8298e",
+            "image_sha256": "16bc8c4ea3b996b9c89dfb401f52347db9e32c416767a97eb991517712db6f17"
+          },
+          "reviewed_utc": "2026-12-07T03:49:32.492Z"
+        }
+      ],
+      "status": "deferred_opening_only",
+      "catalogue_url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/399578",
+      "retrieved_ranges": [
+        {
+          "range": [
+            1,
+            1
+          ],
+          "artifact_id": 16026379422,
+          "run_id": 47744523193,
+          "hashes_verified": true
+        }
+      ],
+      "unexamined_ranges": [
+        [
+          2,
+          28
+        ]
+      ]
     },
     "399579": {
       "signature": "SANTO_DOMINGO,110,R.2,N.18",
