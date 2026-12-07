@@ -37,13 +37,20 @@
           "note": "Ecclesiastical appointments; opening only."
         }
       ],
-      "status": "deferred_opening_only",
+      "status": "completion_queued",
       "unexamined_ranges": [
         [
           2,
           74
         ]
-      ]
+      ],
+      "completion_policy": {
+        "version": "V5",
+        "class": "priority_complete",
+        "reactivated_utc": "2026-12-07T14:02:46.148Z",
+        "previous_status": "deferred_opening_only",
+        "reason": "User-authorized completion policy; prior opening-only deferral is not final exclusion."
+      }
     },
     "399571": {
       "signature": "SANTO_DOMINGO,110,R.2,N.10",
@@ -73,13 +80,20 @@
           "note": "Widow's petition; opening only."
         }
       ],
-      "status": "deferred_opening_only",
+      "status": "completion_queued",
       "unexamined_ranges": [
         [
           2,
           10
         ]
-      ]
+      ],
+      "completion_policy": {
+        "version": "V5",
+        "class": "mandatory_complete",
+        "reactivated_utc": "2026-12-07T14:02:46.148Z",
+        "previous_status": "deferred_opening_only",
+        "reason": "User-authorized completion policy; prior opening-only deferral is not final exclusion."
+      }
     },
     "399572": {
       "signature": "SANTO_DOMINGO,110,R.2,N.11",
@@ -109,13 +123,20 @@
           "note": "Judicial dispute; opening only."
         }
       ],
-      "status": "deferred_opening_only",
+      "status": "completion_queued",
       "unexamined_ranges": [
         [
           2,
           4
         ]
-      ]
+      ],
+      "completion_policy": {
+        "version": "V5",
+        "class": "mandatory_complete",
+        "reactivated_utc": "2026-12-07T14:02:46.148Z",
+        "previous_status": "deferred_opening_only",
+        "reason": "User-authorized completion policy; prior opening-only deferral is not final exclusion."
+      }
     },
     "399573": {
       "signature": "SANTO_DOMINGO,110,R.2,N.12",
@@ -184,7 +205,7 @@
           "reviewed_utc": "2026-12-07T03:28:00Z"
         }
       ],
-      "status": "deferred_opening_only",
+      "status": "completion_queued",
       "catalogue_url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/399574",
       "retrieved_ranges": [
         {
@@ -202,7 +223,14 @@
           2,
           4
         ]
-      ]
+      ],
+      "completion_policy": {
+        "version": "V5",
+        "class": "mandatory_complete",
+        "reactivated_utc": "2026-12-07T14:02:46.148Z",
+        "previous_status": "deferred_opening_only",
+        "reason": "User-authorized completion policy; prior opening-only deferral is not final exclusion."
+      }
     },
     "399575": {
       "signature": "SANTO_DOMINGO,110,R.2,N.14",
@@ -232,13 +260,20 @@
           "note": "Ecclesiastical administration; opening only."
         }
       ],
-      "status": "deferred_opening_only",
+      "status": "completion_queued",
       "unexamined_ranges": [
         [
           2,
           4
         ]
-      ]
+      ],
+      "completion_policy": {
+        "version": "V5",
+        "class": "mandatory_complete",
+        "reactivated_utc": "2026-12-07T14:02:46.148Z",
+        "previous_status": "deferred_opening_only",
+        "reason": "User-authorized completion policy; prior opening-only deferral is not final exclusion."
+      }
     },
     "399576": {
       "signature": "SANTO_DOMINGO,110,R.2,N.15",
@@ -277,7 +312,7 @@
           "reviewed_utc": "2026-12-07T03:41:06.270Z"
         }
       ],
-      "status": "deferred_opening_only",
+      "status": "completion_queued",
       "catalogue_url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/399576",
       "retrieved_ranges": [
         {
@@ -295,7 +330,14 @@
           2,
           4
         ]
-      ]
+      ],
+      "completion_policy": {
+        "version": "V5",
+        "class": "mandatory_complete",
+        "reactivated_utc": "2026-12-07T14:02:46.148Z",
+        "previous_status": "deferred_opening_only",
+        "reason": "User-authorized completion policy; prior opening-only deferral is not final exclusion."
+      }
     },
     "399577": {
       "signature": "SANTO_DOMINGO,110,R.2,N.16",
@@ -577,7 +619,7 @@
           "reviewed_utc": "2026-12-07T03:49:32.492Z"
         }
       ],
-      "status": "deferred_opening_only",
+      "status": "completion_queued",
       "catalogue_url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/399578",
       "retrieved_ranges": [
         {
@@ -595,7 +637,14 @@
           2,
           28
         ]
-      ]
+      ],
+      "completion_policy": {
+        "version": "V5",
+        "class": "mandatory_complete",
+        "reactivated_utc": "2026-12-07T14:02:46.148Z",
+        "previous_status": "deferred_opening_only",
+        "reason": "User-authorized completion policy; prior opening-only deferral is not final exclusion."
+      }
     },
     "399579": {
       "signature": "SANTO_DOMINGO,110,R.2,N.18",
@@ -766,7 +815,7 @@
           "reviewed_utc": "2026-12-07T13:25:30.002Z"
         }
       ],
-      "status": "deferred_opening_only",
+      "status": "completion_queued",
       "catalogue_url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/399581",
       "retrieved_ranges": [
         {
@@ -785,7 +834,14 @@
           2,
           10
         ]
-      ]
+      ],
+      "completion_policy": {
+        "version": "V5",
+        "class": "mandatory_complete",
+        "reactivated_utc": "2026-12-07T14:02:46.148Z",
+        "previous_status": "deferred_opening_only",
+        "reason": "User-authorized completion policy; prior opening-only deferral is not final exclusion."
+      }
     },
     "399582": {
       "signature": "SANTO_DOMINGO,110,R.2,N.21",
@@ -825,7 +881,7 @@
           "reviewed_utc": "2026-12-07T13:25:30.002Z"
         }
       ],
-      "status": "deferred_opening_only",
+      "status": "completion_queued",
       "catalogue_url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/399582",
       "retrieved_ranges": [
         {
@@ -844,7 +900,14 @@
           2,
           4
         ]
-      ]
+      ],
+      "completion_policy": {
+        "version": "V5",
+        "class": "mandatory_complete",
+        "reactivated_utc": "2026-12-07T14:02:46.148Z",
+        "previous_status": "deferred_opening_only",
+        "reason": "User-authorized completion policy; prior opening-only deferral is not final exclusion."
+      }
     },
     "399583": {
       "signature": "SANTO_DOMINGO,110,R.2,N.22",
@@ -975,7 +1038,7 @@
           "reviewed_utc": "2026-12-07T13:25:30.002Z"
         }
       ],
-      "status": "deferred_opening_only",
+      "status": "completion_queued",
       "catalogue_url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/399584",
       "retrieved_ranges": [
         {
@@ -994,7 +1057,14 @@
           2,
           23
         ]
-      ]
+      ],
+      "completion_policy": {
+        "version": "V5",
+        "class": "mandatory_complete",
+        "reactivated_utc": "2026-12-07T14:02:46.148Z",
+        "previous_status": "deferred_opening_only",
+        "reason": "User-authorized completion policy; prior opening-only deferral is not final exclusion."
+      }
     },
     "399585": {
       "signature": "SANTO_DOMINGO,110,R.2,N.24",
@@ -1034,7 +1104,7 @@
           "reviewed_utc": "2026-12-07T13:54:10.975Z"
         }
       ],
-      "status": "deferred_opening_only",
+      "status": "completion_queued",
       "catalogue_url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/399585",
       "retrieved_ranges": [
         {
@@ -1052,7 +1122,14 @@
           2,
           12
         ]
-      ]
+      ],
+      "completion_policy": {
+        "version": "V5",
+        "class": "mandatory_complete",
+        "reactivated_utc": "2026-12-07T14:02:46.148Z",
+        "previous_status": "deferred_opening_only",
+        "reason": "User-authorized completion policy; prior opening-only deferral is not final exclusion."
+      }
     },
     "399586": {
       "signature": "SANTO_DOMINGO,110,R.2,N.25",
