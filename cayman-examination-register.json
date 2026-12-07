@@ -1428,6 +1428,30 @@
             "manifest_identity_range_verified": true
           },
           "reviewed_utc": "2026-12-07T23:21:59.972Z"
+        },
+        {
+          "key": "399577:348-367:16105414540:visual-screen",
+          "range": [
+            348,
+            367
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "Actually opened paired original facsimiles 348–367, with 351–352 rotated to upright orientation. Recovered ZIP and all individual hashes verified earlier in this same cycle.",
+          "blank_images": [
+            348
+          ],
+          "legibility": "Generally readable, some inner-margin clipping and uncertain names; thematic screening only.",
+          "note": "349–350 petitions/notifications concerning failure of Pedro Rodríguez Lindo to respond; 351–356 jail subsistence petition and sworn statements of Juan de Ponte and Juan (12 May 1687), and Miguel Jerónimo jailer. 357–360 Pedro Rodríguez Lindo's legal defense for himself and father Lorenzo, contests allegations and witness credibility. 361–367 asiento factor's response, May 1687, repeats testimony of Domingo Fernández, explicitly puerto de Jaruco (363), mentions Alexandro Thomas and alleged privateering transactions (365), Canary vessel and confiscation. This is legal argument summarizing earlier testimony, not an independent voyage account. No explicit Cayman.",
+          "provenance": {
+            "artifact_id": 16105414540,
+            "run_id": 47922068138,
+            "request_commit": "3881bbfdf8c58b46527476724d866ded6cbef1fc",
+            "zip_sha256": "239f73f2d08d533100f6d50fe7451833a4a97e327602927278c64ff352a99ba0",
+            "all_60_image_hashes_verified": true,
+            "manifest_identity_range_verified": true
+          },
+          "reviewed_utc": "2026-12-07T23:24:03.273Z"
         }
       ],
       "status": "active_partial",
@@ -1535,7 +1559,7 @@
       ],
       "unexamined_ranges": [
         [
-          348,
+          368,
           688
         ]
       ],
