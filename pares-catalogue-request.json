@@ -1,8 +1,7 @@
 {
   "signatures": [
     "SANTO_DOMINGO,108",
-    "SANTO_DOMINGO,109",
-    "SANTO_DOMINGO,110",
-    "SANTO_DOMINGO,111"
-  ]
+    "SANTO_DOMINGO,110"
+  ],
+  "expand_parents": true
 }
