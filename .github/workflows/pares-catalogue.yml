@@ -40,7 +40,7 @@ jobs:
               browser=p.chromium.launch(headless=True)
               page=browser.new_page(viewport={'width':1440,'height':1000})
               for i,sig in enumerate(requests):
-                  assert isinstance(sig,str) and re.fullmatch(r'[A-Za-z0-9., -]{1,100}',sig)
+                  assert isinstance(sig,str) and re.fullmatch(r'[A-Za-z0-9_., -]{1,100}',sig)
                   url=base+'find?'+urlencode({'signatura':sig,'signaturaCompleta':'S'})
                   row={'signature':sig,'search_url':url,'status':'unverified'}
                   try:
