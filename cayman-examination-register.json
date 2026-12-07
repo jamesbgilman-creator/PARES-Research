@@ -424,6 +424,27 @@
             "hashes_verified_in_prior_iteration": true
           },
           "reviewed_utc": "2026-12-07T04:00:26.959Z"
+        },
+        {
+          "key": "399577:82-93:16028521286:visual-screen",
+          "range": [
+            82,
+            93
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "Visual thematic screening of paired original facsimiles; not diplomatic transcription",
+          "blank_images": [
+            82
+          ],
+          "legibility": "Readable main text, some inner margins obscured",
+          "note": "83–90 December 1686 local witness testimony and searches for Juan Galan and other individuals, including Miguel Jeronimo, Alonso Vazquez and Hernando de Herrera; 91–93 petition and deposit obligation concerning Josepha and prison orders. No direct Cayman identified.",
+          "provenance": {
+            "artifact_id": 16028521286,
+            "run_id": 47746224988,
+            "all_40_image_hashes_verified": true
+          },
+          "reviewed_utc": "2026-12-07T06:52:40.225Z"
         }
       ],
       "status": "active_partial",
@@ -455,11 +476,21 @@
           "artifact_id": 16027731713,
           "run_id": 47745412566,
           "hashes_verified": true
+        },
+        {
+          "range": [
+            82,
+            121
+          ],
+          "artifact_id": 16028521286,
+          "run_id": 47746224988,
+          "hashes_verified": true,
+          "zip_sha256": "7922b93624a02cf3a12c9e9213d9ae4adcd2932d1943134ce62058593f5a069a"
         }
       ],
       "unexamined_ranges": [
         [
-          82,
+          94,
           688
         ]
       ]
