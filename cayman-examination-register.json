@@ -710,7 +710,7 @@
           "reviewed_utc": "2026-12-07T13:42:11.369Z"
         }
       ],
-      "status": "deferred_partial",
+      "status": "completion_queued",
       "catalogue_url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/399577",
       "retrieved_ranges": [
         {
@@ -756,7 +756,14 @@
           122,
           688
         ]
-      ]
+      ],
+      "completion_policy": {
+        "version": "V5",
+        "class": "mandatory_full_large",
+        "reactivated_utc": "2026-12-07T19:31:41.800Z",
+        "previous_status": "deferred_partial",
+        "reason": "User explicitly approved complete examination of the 567 remaining images after the three existing backlog records; no further size-based deferral during backlog-only mode."
+      }
     },
     "399578": {
       "signature": "SANTO_DOMINGO,110,R.2,N.17",
