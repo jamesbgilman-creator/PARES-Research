@@ -62,16 +62,16 @@
   "current": {
     "record_id": "399577",
     "signature": "SANTO_DOMINGO,110,R.2,N.16",
-    "status": "retrieved_review_pending",
+    "status": "submission_pending",
     "next_range": [
-      62,
-      81
+      82,
+      121
     ],
     "total_images": 688,
     "next_commit": "3a2a6e91579d9d6220c79bea931d2ff3bdcd2424",
     "reviewed": [
       1,
-      61
+      81
     ],
     "retrieved": [
       1,
@@ -79,17 +79,13 @@
     ],
     "unexamined_ranges": [
       [
-        62,
+        82,
         688
       ]
     ],
     "last_run_id": 47745412566,
     "last_artifact_id": 16027731713,
-    "priority_score": 70,
-    "next_review_range": [
-      62,
-      81
-    ]
+    "priority_score": 70
   },
   "queue": [
     "399577",
