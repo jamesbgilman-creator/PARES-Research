@@ -40,12 +40,13 @@ jobs:
               browser=p.chromium.launch(headless=True)
               page=browser.new_page(viewport={'width':1440,'height':1000})
               for i,sig in enumerate(requests):
-                  assert isinstance(sig,str) and re.fullmatch(r'[A-Z0-9., -]{1,100}',sig)
+                  assert isinstance(sig,str) and re.fullmatch(r'[A-Za-z0-9., -]{1,100}',sig)
                   url=base+'find?'+urlencode({'signatura':sig,'signaturaCompleta':'S'})
                   row={'signature':sig,'search_url':url,'status':'unverified'}
                   try:
                       response=page.goto(url,wait_until='domcontentloaded',timeout=60000)
-                      assert response and response.ok
+                      if not response or not response.ok:
+                          raise RuntimeError(f'HTTP {response.status if response else "no response"}')
                       assert urlparse(page.url).hostname=='pares.cultura.gob.es'
                       page.wait_for_timeout(2500)
                       row['body']=page.locator('body').inner_text()[:50000]
@@ -53,7 +54,11 @@ jobs:
                       row['status']='search_response_received'
                       page.screenshot(path=str(out/f'search_{i+1}.png'),full_page=True)
                   except Exception as e:
-                      row['error']=str(e)[:1200]
+                      row['error']=f'{type(e).__name__}: {e}'[:1200]
+                      try:
+                          page.screenshot(path=str(out/f'error_{i+1}.png'),full_page=True,timeout=10000)
+                      except Exception:
+                          pass
                   results.append(row)
                   (out/'catalogue.json').write_text(json.dumps(results,ensure_ascii=False,indent=2),encoding='utf-8')
                   print(json.dumps(row,ensure_ascii=False),flush=True)
