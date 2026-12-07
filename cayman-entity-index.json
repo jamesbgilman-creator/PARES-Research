@@ -248,6 +248,80 @@
           "image": 9,
           "role": "Departure port in summarized witness evidence of transport by balandra",
           "basis": "visual examination of judicial summary"
+        },
+        {
+          "record_id": "399577",
+          "image": 39,
+          "role": "Reported transfer port to balandra",
+          "basis": "witness declaration; partly hearsay"
+        },
+        {
+          "record_id": "399577",
+          "image": 41,
+          "role": "Transfer port described by Juan",
+          "basis": "firsthand declaration"
+        }
+      ]
+    },
+    {
+      "id": "person:399577-marcos-dias",
+      "type": "person",
+      "label": "Marcos Dias",
+      "aliases": [
+        "Marcos Díaz"
+      ],
+      "mentions": [
+        {
+          "record_id": "399577",
+          "image": 39,
+          "role": "Named in witness declaration as operator of balandra",
+          "basis": "visual manuscript reading; reported testimony"
+        },
+        {
+          "record_id": "399577",
+          "image": 41,
+          "role": "Patrón of balandra carrying Juan from Baracoa",
+          "basis": "Juan's firsthand declaration"
+        }
+      ]
+    },
+    {
+      "id": "person:399577-juan",
+      "type": "person",
+      "label": "Juan (enslaved deponent)",
+      "aliases": [],
+      "mentions": [
+        {
+          "record_id": "399577",
+          "image": 40,
+          "role": "Sworn deponent",
+          "basis": "original deposition"
+        },
+        {
+          "record_id": "399577",
+          "image": 41,
+          "role": "Describes his transport from Baracoa toward Havana, states origin in La Laguna, Canary Islands",
+          "basis": "firsthand declaration"
+        }
+      ]
+    },
+    {
+      "id": "person:399577-pedro-lindo",
+      "type": "person",
+      "label": "Pedro Lindo",
+      "aliases": [],
+      "mentions": [
+        {
+          "record_id": "399577",
+          "image": 38,
+          "role": "Named in reported account of Juan's purchase and voyage",
+          "basis": "witness testimony, partly hearsay"
+        },
+        {
+          "record_id": "399577",
+          "image": 41,
+          "role": "Named in Juan's account of the ship that carried him to Baracoa",
+          "basis": "firsthand declaration; title uncertain"
         }
       ]
     }
@@ -281,6 +355,16 @@
         "record_id": "399577",
         "image": 1,
         "basis": "original governor letter"
+      }
+    },
+    {
+      "subject": "person:399577-marcos-dias",
+      "predicate": "reported patron of balandra departing",
+      "object": "place:baracoa",
+      "evidence": {
+        "record_id": "399577",
+        "image": 41,
+        "basis": "firsthand declaration of Juan"
       }
     }
   ],
