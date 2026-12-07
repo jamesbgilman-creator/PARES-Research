@@ -89,6 +89,17 @@
   },
   "queue": [
     "399580",
+    "399574",
+    "399578",
+    "399582",
+    "399581",
+    "399572",
+    "399575",
+    "399576",
+    "399571",
+    "399584",
+    "399585",
+    "399568",
     "399586",
     "399587",
     "399588",
@@ -162,9 +173,34 @@
       "reason": "Bounded reassessment; main proceedings Canary Islands–Baracoa–Havana and local sale deeds; incidental prize references, no direct Cayman. Remainder not examined."
     }
   },
-  "lease": {
-    "owner": "manual",
-    "cycle_id": "manual-v5-backlog-2026-12-07T14:02:25.735Z",
-    "expires_utc": "2026-12-07T14:17:25.735Z"
+  "completion_policy": {
+    "version": "V5",
+    "updated_utc": "2026-12-07T14:02:46.148Z",
+    "completion_queue": [
+      "399580",
+      "399574",
+      "399578",
+      "399582",
+      "399581",
+      "399572",
+      "399575",
+      "399576",
+      "399571",
+      "399584",
+      "399585",
+      "399568"
+    ],
+    "mandatory_remaining_at_adoption": 96,
+    "priority_remaining_at_adoption": 73,
+    "known_completion_remaining_at_adoption": 169,
+    "large_reserve_remaining_at_adoption": 567,
+    "unknown_count_records": [
+      "399586",
+      "399587",
+      "399588",
+      "399589"
+    ],
+    "source_register_commit": "850acd4e16bf7a8a7073b7d0bc0b773d377bc5ea",
+    "note": "Adoption snapshot only; recompute live coverage each cycle. Current retrieval unchanged; historical deferrals retained in register."
   }
 }
