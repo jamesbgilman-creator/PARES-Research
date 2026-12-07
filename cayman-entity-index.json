@@ -180,6 +180,52 @@
           "basis": "visual manuscript examination; name and expanded title provisional"
         }
       ]
+    },
+    {
+      "id": "vessel:399577-san-juan-bautista-guadalupe",
+      "type": "vessel",
+      "label": "San Juan Bautista y Nuestra Señora de Guadalupe",
+      "aliases": [
+        "San Juan Baptista y Nuestra Señora de Guadalupe"
+      ],
+      "mentions": [
+        {
+          "record_id": "399577",
+          "image": 1,
+          "role": "Vessel named in proceedings on arrival in Havana with enslaved persons",
+          "basis": "original governor letter"
+        }
+      ]
+    },
+    {
+      "id": "person:399577-master",
+      "type": "person",
+      "label": "Agustín de Rojas Martínez (provisional reading)",
+      "aliases": [],
+      "mentions": [
+        {
+          "record_id": "399577",
+          "image": 1,
+          "role": "Master and administrator, tentative reading",
+          "basis": "visual manuscript examination"
+        }
+      ]
+    },
+    {
+      "id": "place:canary-islands",
+      "type": "place",
+      "label": "Canary Islands",
+      "aliases": [
+        "Islas de Canaria"
+      ],
+      "mentions": [
+        {
+          "record_id": "399577",
+          "image": 1,
+          "role": "Reported departure region of vessel",
+          "basis": "original governor letter"
+        }
+      ]
     }
   ],
   "relations": [
@@ -191,6 +237,26 @@
         "record_id": "399579",
         "image": 1,
         "basis": "prior automated screening"
+      }
+    },
+    {
+      "subject": "vessel:399577-san-juan-bautista-guadalupe",
+      "predicate": "reported arrival from",
+      "object": "place:canary-islands",
+      "evidence": {
+        "record_id": "399577",
+        "image": 1,
+        "basis": "original governor letter"
+      }
+    },
+    {
+      "subject": "vessel:399577-san-juan-bautista-guadalupe",
+      "predicate": "reported arrival at",
+      "object": "place:havana",
+      "evidence": {
+        "record_id": "399577",
+        "image": 1,
+        "basis": "original governor letter"
       }
     }
   ],
