@@ -445,6 +445,30 @@
             "all_40_image_hashes_verified": true
           },
           "reviewed_utc": "2026-12-07T06:52:40.225Z"
+        },
+        {
+          "key": "399577:94-105:16028521286:visual-screen",
+          "range": [
+            94,
+            105
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "Opened six readable paired views of actual original facsimiles after validating ZIP and all 40 image hashes; thematic visual examination",
+          "blank_images": [
+            102,
+            103,
+            104
+          ],
+          "legibility": "Main text readable; inner binding obscures some line ends; personal names and some words provisional",
+          "note": "94–97 local orders and declaration of Joseph Milan concerning purchase of Lucía Mina with child and local custody; 98–101 Lucía's examinations, including revised testimony of voyage from Canary Islands to Baracoa, transfer by balandra, disembarkation before reaching Havana and nighttime movement overland, names of fellow passengers. 105 surety concerning Lucía. No direct Cayman reference identified. No new route through Cayman established.",
+          "provenance": {
+            "artifact_id": 16028521286,
+            "run_id": 47746224988,
+            "zip_sha256": "7922b93624a02cf3a12c9e9213d9ae4adcd2932d1943134ce62058593f5a069a",
+            "all_40_image_hashes_verified": true
+          },
+          "reviewed_utc": "2026-12-07T13:41:00.360Z"
         }
       ],
       "status": "active_partial",
@@ -490,7 +514,7 @@
       ],
       "unexamined_ranges": [
         [
-          94,
+          106,
           688
         ]
       ]
