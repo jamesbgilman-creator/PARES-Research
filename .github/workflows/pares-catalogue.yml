@@ -66,28 +66,7 @@ jobs:
                               row['parent_body']=page.locator('body').inner_text()[:80000]
                               row['parent_links']=page.locator('a').evaluate_all('xs=>xs.map(x=>({text:x.innerText,href:x.getAttribute("href"),title:x.title,onclick:x.getAttribute("onclick")})).filter(x=>x.href||x.onclick)')
                               page.screenshot(path=str(out/f'parent_{i+1}.png'),full_page=True)
-                              children=list(dict.fromkeys(urljoin(page.url,l['href']) for l in row['parent_links'] if l.get('href') and re.search(r'/catalogo/contiene/[0-9]+
-                          else:
-                              row['parent_error']='Unique matching parent not verified'
-                  except Exception as e:
-                      row['error']=f'{type(e).__name__}: {e}'[:1200]
-                      try:
-                          page.screenshot(path=str(out/f'error_{i+1}.png'),full_page=True,timeout=10000)
-                      except Exception:
-                          pass
-                  results.append(row)
-                  (out/'catalogue.json').write_text(json.dumps(results,ensure_ascii=False,indent=2),encoding='utf-8')
-                  print(json.dumps(row,ensure_ascii=False),flush=True)
-                  time.sleep(2)
-              browser.close()
-          PY
-      - uses: actions/upload-artifact@v4
-        if: always()
-        with:
-          name: pares-catalogue-results
-          path: catalogue-output/
-          retention-days: 3
-,l['href'])))
+                              children=list(dict.fromkeys(urljoin(page.url,l['href']) for l in row['parent_links'] if l.get('href') and re.search(r'/catalogo/contiene/[0-9]+$',l['href'])))
                               if len(children)==1 and urlparse(children[0]).hostname=='pares.cultura.gob.es':
                                   response=page.goto(children[0],wait_until='domcontentloaded',timeout=60000)
                                   if not response or not response.ok:
