@@ -152,7 +152,7 @@
       "identity_status": "verified_viewer",
       "catalogue_url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/399558",
       "total_images": 52,
-      "status": "active_partial",
+      "status": "reviewed_complete",
       "priority": {
         "components": {
           "chronology": 23,
@@ -186,6 +186,41 @@
             "manifest_identity_range_verified": true
           },
           "reviewed_utc": "2026-12-08T02:20:13.290Z"
+        },
+        {
+          "key": "399558:2-52:16127348995:visual-screen",
+          "range": [
+            2,
+            52
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "Opened all non-placeholder original scans in paired views, rotated dockets 16,20,24; 11 archive blank placeholders established by visual inspection and identical SHA256. Verified ZIP and all 51 individual image SHA256s, byte lengths and dimensions against manifest.",
+          "blank_images": [
+            12,
+            13,
+            14,
+            15,
+            18,
+            19,
+            23,
+            49,
+            50,
+            51,
+            52
+          ],
+          "legibility": "Main text legible, some bleed-through and damage to docket 16, names and dates subject to precise transcription.",
+          "note": "2 fiscal conclusion; 3–11 letter from Thomas Pizarro Cortés dated 12 October 1687, cites royal cédula 14 June 1686, investigation of Gil Correoso Catalán and Joseph García concerning trade with foreigners of Jamaica and other islands, Santiago de Cuba, Bayamo and Puerto del Príncipe; separate proceedings in those locations explicitly referenced, opposition by Álvaro Romero; 16 docket, 17 Gil Correoso letter 6 September 1687 (day provisional), 20 docket, 21–22 Gil Correoso letter 6 September 1687 (day provisional), reports English/French identity of vessels not established; mentions balandra at place read Furagua (uncertain), ten leagues to windward of port, and Pizarro's arrival December 1686 with two vessels, one Dutch; 24 docket. 25–27 judicial order 6 May 1687: foreign craft anchoring beneath Castillo de la Estrella; Spanish vessels on Cartagena/Portobelo trade calling at Jamaica on return, trading cloth and enslaved people, unloading before Santiago bay; English balandra in April with Don Manuel Merino (reading probable), former resident, described as alzado; port examination order to Francisco Rubalcaba and Álvaro Romero de Venegas. 28–38 orders and certifications on jurisdiction, detention of Francisco de Torres and Rubalcaba, Cartagena vessel of master Bartolomé del Castillo entered Santiago 14 May 1687. 39–41 sworn declaration of Francisco Rubalcaba 21 May 1687, local port admission and imprisonment, age 30. 42–47 June orders and sworn statements of Sebastián Lunguengue (surname provisional), enslaved mine worker, and Alonso de Vargas, about threats and obstruction of inquiry by Álvaro Romero; local matters. 48 certification of copies 29 October 1687. No explicit Cayman or Nicolao reference identified; no direct voyage testimony placing anyone at Cayman. Separate general and local judicial investigations referenced; source-derived follow-up names and dates preserved.",
+          "provenance": {
+            "artifact_id": 16127348995,
+            "run_id": 47970012205,
+            "request_commit": "9f1ecb2c93c8ab45092aa0eb1220f707b49de6e6",
+            "zip_sha256": "154c7f33529777c106eda18272b90baa178fea64540c3415961d5fe63d633e83",
+            "manifest_identity_range_verified": true,
+            "all_51_image_hashes_verified": true,
+            "hashes_verified": true
+          },
+          "reviewed_utc": "2026-12-08T02:27:29.034Z"
         }
       ],
       "retrieved_ranges": [
@@ -198,14 +233,19 @@
           "run_id": 47969610942,
           "zip_sha256": "20221ea85fca11eda7eaa58e2ada1634c290279830158c96fd5febc701f460f1",
           "hashes_verified": true
+        },
+        {
+          "range": [
+            2,
+            52
+          ],
+          "artifact_id": 16127348995,
+          "run_id": 47970012205,
+          "zip_sha256": "154c7f33529777c106eda18272b90baa178fea64540c3415961d5fe63d633e83",
+          "hashes_verified": true
         }
       ],
-      "unexamined_ranges": [
-        [
-          2,
-          52
-        ]
-      ],
+      "unexamined_ranges": [],
       "catalogue_provenance": {
         "artifact_id": 16127815527,
         "run_id": 47968689576,
@@ -216,8 +256,10 @@
       "completion_policy": {
         "version": "V5",
         "class": "priority_51_150",
-        "reason": "Verified 52-image manuscript; prioritize full examination."
-      }
+        "reason": "Verified 52-image manuscript; prioritize full examination.",
+        "completed_utc": "2026-12-08T02:27:29.034Z"
+      },
+      "completion_note": "52/52 screened; 11 archive blank placeholders. No explicit Cayman or Nicolao. Separate investigations at Santiago, Bayamo and Puerto Príncipe and Manuel Merino English balandra lead preserved. Thematic screening, not full diplomatic transcription."
     },
     "399568": {
       "signature": "SANTO_DOMINGO,110,R.1,N.7",
