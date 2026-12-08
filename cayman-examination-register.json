@@ -281,6 +281,31 @@
             "hashes_verified": true
           },
           "reviewed_utc": "2026-12-08T20:47:21.505Z"
+        },
+        {
+          "range": [
+            200,
+            211
+          ],
+          "status": "screened",
+          "verification_status": "fresh_visual_screening",
+          "direct_cayman": "none_identified",
+          "method": "Opened six paired original-derived facsimile views, verified ZIP and 150 original image hashes and dimensions. Thematic visual screening, not diplomatic transcription.",
+          "blank_images": [
+            203,
+            206,
+            210
+          ],
+          "note": "200–201 continue relation citing a captured traveller's declaration (cf. 189): vessel explicitly named Nuestra Señora del Populo, a fragata; capture on voyage from Cartagena to Puerto del Principe and removal to Jamaica, where complainants sought restitution from governor. Seizure locality and Jamaican port spellings unresolved; no Cayman named. French forces at Tortuga also discussed. 202–204 closing/docket; 205 council forwarding note Madrid 12 June 1668, Bishop of Nicaragua and defense; 207 July 1668 order; 208–211 Mencos correspondence and docket dated 30 May 1668 on enemy threats to Nicaragua/Costa Rica, citing bishop's letter and Juan de Salinas, San Juan defenses. Preserve original declaration and Havana forwarding letter as unresolved source-led lead.",
+          "provenance": {
+            "artifact_id": 16178598530,
+            "run_id": 48084212285,
+            "zip_sha256": "3a9016ceca70aa2eba67f24c3ef1583390ced791753177579a6b367935c69e3e",
+            "manifest_identity_range_verified": true,
+            "all_150_image_hashes_verified": true,
+            "hashes_verified": true
+          },
+          "reviewed_utc": "2026-12-08T20:50:12.498Z"
         }
       ],
       "retrieved_ranges": [
@@ -316,7 +341,7 @@
           1
         ],
         [
-          200,
+          212,
           813
         ]
       ],
