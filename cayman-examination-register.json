@@ -1916,6 +1916,52 @@
             "manifest_identity_range_verified": true
           },
           "reviewed_utc": "2026-12-08T00:35:42.704Z"
+        },
+        {
+          "key": "399577:602-629:16117364245:visual-screen",
+          "range": [
+            602,
+            629
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "Opened seven original four-page views of all scans 602–629; same verified recovered artifact.",
+          "blank_images": [],
+          "legibility": "Generally readable, with dense legal text, fading and provisional readings; thematic screening, not full transcription.",
+          "note": "602–606 continuation and certification of Miguel's testimony, names of transported persons and local estates, including reference to a French vessel as earlier source of Miguel (reading provisional). 607–614 Domingo Pinto and Juan de Alzarraguito (surname provisional) petitions and legal arguments in Miguel's freedom case, August 1687. 615–622 copies and authentication of royal regulations on asiento, permissions, importation, penalties, jurisdiction and treatment of enslaved persons. 623–629 September 1687 notices, petitions, treasury officials' response regarding Miguel and prior confiscation proceedings. No explicit Cayman.",
+          "provenance": {
+            "artifact_id": 16117364245,
+            "run_id": 47950625908,
+            "request_commit": "bb8081c77b972a628ca94312a775102b24225f1a",
+            "zip_sha256": "037cc22aae451cdb8cc809d7306d75c4ad1a648f02506e18d21becbd2e6821a9",
+            "requested_range": [
+              542,
+              688
+            ],
+            "verified_retrieved_ranges": [
+              [
+                543,
+                545
+              ],
+              [
+                547,
+                650
+              ],
+              [
+                653,
+                688
+              ]
+            ],
+            "missing_images": [
+              542,
+              546,
+              651,
+              652
+            ],
+            "all_143_retrieved_hashes_verified": true,
+            "manifest_identity_range_verified": true
+          },
+          "reviewed_utc": "2026-12-08T00:36:54.055Z"
         }
       ],
       "status": "active_partial",
@@ -2092,7 +2138,7 @@
           546
         ],
         [
-          602,
+          630,
           688
         ]
       ],
