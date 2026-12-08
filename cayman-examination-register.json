@@ -767,6 +767,34 @@
             "hashes_verified": true
           },
           "reviewed_utc": "2026-12-08T23:51:44.969Z"
+        },
+        {
+          "range": [
+            648,
+            671
+          ],
+          "status": "screened",
+          "verification_status": "fresh_visual_screening",
+          "direct_cayman": "none_additional_identified",
+          "method": "Opened twelve paired full-page original-derived views from validated ZIP.",
+          "blank_images": [
+            671
+          ],
+          "note": "648–651 fiscal review March 1671 and junta resolution, repeats Havana and Santiago de Cuba fleet reports, certification. 652 docket. 653–656 bishop-president letter Guatemala 15 Mar 1671 concerning Granada and Chagres, significant ink stains/damaged edges. 657–664 letter of Diego Ximénez de Luna (provisional spelling) on captivity following August 1670 Granada raid, captives, ransom, San Bernardo islands (659), river/castle and local settlements. Not Cayman. 665–668 Juan López de la Flor and Matías Fernández de los Ríos correspondence Jan–Feb 1671 concerning Chagres and Panama, certification. 669–670 Conde de Lemos correspondence Lima 1 Aug 1670, assistance for defense of Costa Rica, copy certification. No additional explicit Cayman identified; several obscured portions limit negative conclusion.",
+          "provenance": {
+            "range": [
+              602,
+              751
+            ],
+            "artifact_id": 16227386255,
+            "run_id": 48181511713,
+            "request_commit": "4f8c6b2d13c03432b948f8c1e4118dd7e649ed73",
+            "zip_sha256": "bbafa89080c6fc215154c912424611c2c78c62cdeb17cba94b0fe83ca66b2ef2",
+            "manifest_identity_range_verified": true,
+            "all_150_image_hashes_verified": true,
+            "hashes_verified": true
+          },
+          "reviewed_utc": "2026-12-08T23:54:13.422Z"
         }
       ],
       "retrieved_ranges": [
@@ -841,7 +869,7 @@
           1
         ],
         [
-          648,
+          672,
           813
         ]
       ],
