@@ -718,6 +718,30 @@
             "hashes_verified": true
           },
           "reviewed_utc": "2026-12-08T22:55:15.603Z"
+        },
+        {
+          "range": [
+            602,
+            623
+          ],
+          "status": "screened",
+          "verification_status": "fresh_visual_screening",
+          "direct_cayman": "none_additional_identified",
+          "method": "Opened eleven paired full-page original-derived views; verified ZIP SHA256, all 150 original image hashes, dimensions and decode.",
+          "blank_images": [
+            607
+          ],
+          "note": "602–606 fiscal consultation Mexico 25 Feb 1671 and junta of 26 Feb, defense of Campeche, Havana, Florida, Costa Rica and Nicaragua; certification 6 Mar 1671. 608 docket; 609–616 N.11az letter from president of Guatemala to viceroy and copies of Francisco de Valdés correspondence and declarations concerning August 1670 Granada raid; 611–613 Domingo de Alvarado examination, León, 27 Aug 1670. 616–623 Antonio de Le... [name provisional] and Francisco de Valdés reports concerning Granada and San Juan, ransom demands, prisoners, supplies, movements to Punta Gorda. Image 620 repeats gathering at Isla Fuerte off Cartagena, not Cayman (cf. 534). No additional explicit Cayman identified. Some damaged edges and ink show-through; thematic screening, not full diplomatic transcription.",
+          "provenance": {
+            "artifact_id": 16227386255,
+            "run_id": 48181511713,
+            "request_commit": "4f8c6b2d13c03432b948f8c1e4118dd7e649ed73",
+            "zip_sha256": "bbafa89080c6fc215154c912424611c2c78c62cdeb17cba94b0fe83ca66b2ef2",
+            "manifest_identity_range_verified": true,
+            "all_150_image_hashes_verified": true,
+            "hashes_verified": true
+          },
+          "reviewed_utc": "2026-12-08T23:49:23.184Z"
         }
       ],
       "retrieved_ranges": [
@@ -771,6 +795,19 @@
           "manifest_identity_range_verified": true,
           "all_150_image_hashes_verified": true,
           "hashes_verified": true
+        },
+        {
+          "range": [
+            602,
+            751
+          ],
+          "artifact_id": 16227386255,
+          "run_id": 48181511713,
+          "request_commit": "4f8c6b2d13c03432b948f8c1e4118dd7e649ed73",
+          "zip_sha256": "bbafa89080c6fc215154c912424611c2c78c62cdeb17cba94b0fe83ca66b2ef2",
+          "manifest_identity_range_verified": true,
+          "all_150_image_hashes_verified": true,
+          "hashes_verified": true
         }
       ],
       "unexamined_ranges": [
@@ -779,7 +816,7 @@
           1
         ],
         [
-          602,
+          624,
           813
         ]
       ],
