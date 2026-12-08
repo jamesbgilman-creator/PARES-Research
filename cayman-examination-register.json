@@ -1864,6 +1864,58 @@
             "manifest_identity_range_verified": true
           },
           "reviewed_utc": "2026-12-08T00:20:01.940Z"
+        },
+        {
+          "key": "399577:582-601:16117364245:visual-screen",
+          "range": [
+            582,
+            601
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "Verified actual recovered ZIP and all 143 hashes; visually opened five four-page views of original scans 582–601.",
+          "blank_images": [
+            582,
+            585,
+            586,
+            588,
+            594
+          ],
+          "legibility": "Generally legible in grouped views; some faded text, names and margins uncertain; thematic screening.",
+          "note": "583–584 fines and cost allocation. 587 opening of Miguel, described as Portuguese, petition for freedom; 589–593 petition and notifications of August 1687. 595–598 copied royal cédula and authentication on illegal importation and treatment of enslaved persons. 599–601 renewed examination of Miguel, Havana August 1687: departure from Tenerife, ship associated with Lindo, arrival Baracoa and transfer in Marcos Díaz's balandra and canoe, names of other transported persons including Juan Dagome (reading provisional). No explicit Cayman.",
+          "provenance": {
+            "artifact_id": 16117364245,
+            "run_id": 47950625908,
+            "request_commit": "bb8081c77b972a628ca94312a775102b24225f1a",
+            "zip_sha256": "037cc22aae451cdb8cc809d7306d75c4ad1a648f02506e18d21becbd2e6821a9",
+            "requested_range": [
+              542,
+              688
+            ],
+            "verified_retrieved_ranges": [
+              [
+                543,
+                545
+              ],
+              [
+                547,
+                650
+              ],
+              [
+                653,
+                688
+              ]
+            ],
+            "missing_images": [
+              542,
+              546,
+              651,
+              652
+            ],
+            "all_143_retrieved_hashes_verified": true,
+            "manifest_identity_range_verified": true
+          },
+          "reviewed_utc": "2026-12-08T00:35:42.704Z"
         }
       ],
       "status": "active_partial",
@@ -2040,7 +2092,7 @@
           546
         ],
         [
-          582,
+          602,
           688
         ]
       ],
