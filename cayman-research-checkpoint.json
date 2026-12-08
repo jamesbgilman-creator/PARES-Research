@@ -62,13 +62,13 @@
   "current": {
     "record_id": "399144",
     "signature": "SANTO_DOMINGO,104,R.4,N.29",
-    "status": "active_partial",
+    "status": "retrieval_requested",
     "next_range": [
       2,
       20
     ],
     "total_images": 20,
-    "next_commit": "00ea46a55307da55da9a0ead94c33db1b75e2ef9",
+    "next_commit": "ef51fbc6471b51aaaf3410ed98f35f29c21a7563",
     "reviewed": [
       1,
       1
@@ -84,7 +84,6 @@
       ]
     ],
     "priority_score": 89,
-    "last_run_id": 47964627389,
     "reviewed_ranges": [
       [
         1,
