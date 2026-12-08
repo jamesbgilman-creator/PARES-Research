@@ -514,5 +514,10 @@
       "artifact_sha256": "08172cd6cd246a173b92a44908bc527625ea6b9ce191cf440e1655c72af23fb8",
       "resolved_utc": "2026-12-08T01:35:12.335Z"
     }
-  ]
+  ],
+  "lease": {
+    "owner": "manual",
+    "cycle_id": "manual-review-399144-2026-12-08T01:46:51.002Z",
+    "expires_utc": "2026-12-08T02:01:51.002Z"
+  }
 }
