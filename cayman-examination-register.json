@@ -357,6 +357,26 @@
             "hashes_verified": true
           },
           "reviewed_utc": "2026-12-08T20:57:23.320Z"
+        },
+        {
+          "range": [
+            260,
+            283
+          ],
+          "status": "screened",
+          "verification_status": "fresh_visual_screening",
+          "direct_cayman": "none_identified",
+          "method": "Opened twelve paired full-page original-derived facsimile views from revalidated GitHub ZIP. Thematic visual screening.",
+          "note": "260–265 further testimony by Alonso de Contreras and Pedro Vásquez, vessel from Havana toward Honduras captured, coast of Bacalar and cayo de Alacrán (reading provisional), San Juan River and Coba's alleged participation. 266–270 appointment of defense counsel and interpreter. 271–277 Coba's confession, Granada 9 Oct 1668: native of Campeche barrio Campechuelo, over 30, fisherman in his homeland; seized by French while fishing and taken to Tortuga with Francisco, held by Frenchman Ambrosio, later rowed canoes; Maracaibo, Tortuga, island of Mosquitos and Punta Gorda where English and French vessels gathered (276). 278–283 French prisoner Esteban (surname reading uncertain) declaration 11 Oct 1668: sailed from Tortuga with seven vessels and numerous canoes; captain names at 279 require diplomatic re-reading; Honduras, San Pedro de Ulúa, cayo de Alacrán (reading provisional), Gulf, captured Havana frigate, Cabo Gracias a Dios rendezvous with eleven English vessels and conference concerning Portobelo and San Juan (282); Punta Gorda proposed rendezvous, subsequent San Juan River provisioning including manatee meat (283). Testimony continues. No explicit Cayman reference identified. Preserve firsthand French fleet itinerary and named captains as contextual evidence; not a confirmed Cayman connection.",
+          "provenance": {
+            "artifact_id": 16178598530,
+            "run_id": 48084212285,
+            "zip_sha256": "3a9016ceca70aa2eba67f24c3ef1583390ced791753177579a6b367935c69e3e",
+            "manifest_identity_range_verified": true,
+            "all_150_image_hashes_verified": true,
+            "hashes_verified": true
+          },
+          "reviewed_utc": "2026-12-08T20:59:31.892Z"
         }
       ],
       "retrieved_ranges": [
@@ -392,7 +412,7 @@
           1
         ],
         [
-          260,
+          284,
           813
         ]
       ],
