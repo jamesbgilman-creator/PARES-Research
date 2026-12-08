@@ -1,7 +1,8 @@
 name: PARES manuscript retrieval
 
 on:
-  # Scheduled opening-image prefetch paused while the examination backlog is cleared.
+  schedule:
+    - cron: '7,17,27,37,47,57 * * * *'
   push:
     branches:
       - main
@@ -82,13 +83,13 @@ jobs:
               from urllib.request import Request, urlopen
               from urllib.parse import urlencode
               cp = json.loads(Path('cayman-research-checkpoint.json').read_text(encoding='utf-8'))
-              if cp.get('state') != 'ACTIVE' or cp.get('direct_cayman_found') is not False:
+              if cp.get('state') != 'ACTIVE' or cp.get('direct_cayman_found') is not False or cp.get('retrieval_policy',{}).get('scheduled_prefetch_enabled') is not True:
                   print('Research not active; no scheduled retrieval.')
                   sys_exit = __import__('sys').exit
                   sys_exit(0)
-              current = str(cp.get('current',{}).get('record_id',''))
+              current = str((cp.get('current') or {}).get('record_id',''))
               pending = str(json.loads(Path('pares-request.json').read_text())['record_id'])
-              known = {str(399561+n): f'SANTO_DOMINGO,110,R.2,N.{n}' for n in range(13,29)}
+              known = {}
               # Only explicitly verified IDs in the current public research queue.
               queue = [str(x) for x in cp.get('queue',[])]
               register_path = Path('cayman-examination-register.json')
@@ -108,7 +109,7 @@ jobs:
                   rr=records.get(rec,{})
                   sig=rr.get('signature','')
                   if (rec not in known and re.fullmatch(r'[0-9]{1,12}',rec)
-                      and rr.get('identity_status')=='verified_catalogue'
+                      and rr.get('identity_status') in ('verified_catalogue','verified_viewer')
                       and rr.get('catalogue_url')=='https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/'+rec
                       and isinstance(sig,str) and re.fullmatch(r'[A-Za-z0-9_., -]{1,100}',sig)):
                       known[rec]=sig
