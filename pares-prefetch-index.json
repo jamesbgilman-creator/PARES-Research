@@ -155,5 +155,21 @@
       "attempts": 0,
       "recorded_utc": "2026-12-07T17:45:13.367499+00:00"
     }
+  },
+  "range_entries": {
+    "347734:152-301": {
+      "record_id": "347734",
+      "signature": "GUATEMALA,22,R.1,N.11",
+      "range": [
+        152,
+        301
+      ],
+      "artifact_id": 16178598530,
+      "run_id": 48084212285,
+      "status": "success",
+      "review_status": "not reviewed",
+      "attempts": 0,
+      "recorded_utc": "2026-12-08T14:46:29.649925+00:00"
+    }
   }
 }
