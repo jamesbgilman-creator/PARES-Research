@@ -345,12 +345,13 @@
       "signature": null,
       "date": "1669–1670 (inferred from Delgado tenure)",
       "basis": "AGI MEXICO,48,R.1,N.39, PARES 362709, image 74 / f.36v, examination 20 August 1672 explicitly refers to earlier examination before Don Frutos and English surgeon Luis Ricardo. Previously reviewed source, no repeat full retrieval. Seek earlier judicial record or duplicate in Delgado-era correspondence and residencias. Search Juan Ygnacio, Luis Ricardo, Luis Richardo. Delgado tenure narrows date; no exact date/location established.",
-      "status": "catalogue_lookup_requested",
+      "status": "catalogue_resolution_pending",
       "record_id": null,
       "total_images": null,
       "identity_verified": false,
       "novelty_check": "pending",
-      "source_locator": "362709 image 74; see also images 71–75; distinguish report images 246–252 from sworn testimony."
+      "source_locator": "362709 image 74; see also images 71–75; distinguish report images 246–252 from sworn testimony.",
+      "catalogue_note": "Revision 16 confirms Delgado residencia 85754 (6 pieces), Aldana proceedings 85744 (microfilmed) and related 85751/85752 not digitized. Exact earlier Ignacio examination unresolved."
     },
     {
       "target_id": "escobedo-1672",
@@ -521,7 +522,7 @@
       "parent_catalogue_id": "86431",
       "record_id": null,
       "identity_verified": false,
-      "status": "parent_verified_no_digital_link",
+      "status": "catalogue_lookup_requested",
       "novelty_check": "no_prior_review_found_in_available_context",
       "basis": "Laprise p.11 n.58 precise source citation; PARES parent catalogue verified as Cartagena litigation, including Portobelo events. Exact piece and digital availability unresolved.",
       "published_source_url": "https://diable-volant.github.io/flibuste/blog/GdF2021-roc-le-bresilien.pdf",
@@ -536,7 +537,7 @@
       "priority_score": 90,
       "signature": "GUATEMALA,22,R.1,N.11AY",
       "date": "1670-10-28",
-      "status": "parent_verified_exact_unit_unresolved",
+      "status": "catalogue_lookup_requested",
       "record_id": null,
       "identity_verified": false,
       "novelty_check": "pending",
@@ -672,12 +673,15 @@
       "priority_score": 92,
       "signature": "ESCRIBANIA,319B",
       "date": "1672–1675",
-      "status": "catalogue_lookup_requested",
+      "status": "parent_verified_not_digitized",
       "record_id": null,
       "identity_verified": false,
       "novelty_check": "pending",
       "basis": "Published citation identifies Delgado's own residencia. Check catalogue and underlying witness material for earlier examination, not assumed to contain it.",
-      "published_source_url": "https://ciesas.repositorioinstitucional.mx/jspui/bitstream/1015/455/1/TE%20B.O.%202017%20Juan%20Pablo%20Bolio%20Ortiz.pdf#page=186"
+      "published_source_url": "https://ciesas.repositorioinstitucional.mx/jspui/bitstream/1015/455/1/TE%20B.O.%202017%20Juan%20Pablo%20Bolio%20Ortiz.pdf#page=186",
+      "parent_catalogue_id": "85754",
+      "parent_catalogue_url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/85754",
+      "catalogue_note": "Six pieces, Delgado residency investigated by Juan de Arechaga, concluded 1675. PARES search explicitly non-digitized. No Ignacio link verified."
     }
   ],
   "target_queue_policy": {
@@ -695,20 +699,20 @@
   },
   "catalogue_resolution": {
     "status": "requested",
-    "request_commit": "0b430dc0d7bd5d7be4236b016983fc42a99216c8",
-    "revision": 16,
+    "request_commit": "e9bdb38ff7a2020df2c599e24c8386d845a1979e",
+    "revision": 17,
     "signatures": [
-      "ESCRIBANIA,319B",
-      "ESCRIBANIA,315A",
-      "ESCRIBANIA,318A",
-      "ESCRIBANIA,318B",
-      "ESCRIBANIA,1191"
+      "ESCRIBANIA,577A",
+      "ESCRIBANIA,577A,N.1",
+      "GUATEMALA,22",
+      "GUATEMALA,22,R.1,N.11",
+      "GUATEMALA,22,R.1,N.11AY"
     ],
     "target_ids": [
-      "juan-ignacio",
-      "delgado-residencia-1672"
+      "gallardina-prisoners",
+      "gallardina-salazar-1670"
     ],
-    "submitted_utc": "2026-12-08T03:14:28.728Z"
+    "submitted_utc": "2026-12-08T03:18:10.549Z"
   },
   "catalogue_history": [
     {
@@ -883,6 +887,28 @@
       "artifact_sha256": "10b1b2b8816eb43c370169a15e5541d918e02a7a2f5900b39e144d944f4587f4",
       "resolved_utc": "2026-12-08T03:14:22.419Z",
       "note": "ZIP hash verified and catalogue.json inspected. GUATEMALA,22 parent 347723 (1666–1670, search lists nondigitized parent); SANTA_FE,43 parent 388951 (1656–1672); both parent expansions failed HTTP502. Exact GUATEMALA N.11AY/N.11 and ESCRIBANIA,577A also HTTP502; no exact match, no inference of absent enclosures."
+    },
+    {
+      "status": "resolved_partial",
+      "request_commit": "0b430dc0d7bd5d7be4236b016983fc42a99216c8",
+      "revision": 16,
+      "signatures": [
+        "ESCRIBANIA,319B",
+        "ESCRIBANIA,315A",
+        "ESCRIBANIA,318A",
+        "ESCRIBANIA,318B",
+        "ESCRIBANIA,1191"
+      ],
+      "target_ids": [
+        "juan-ignacio",
+        "delgado-residencia-1672"
+      ],
+      "submitted_utc": "2026-12-08T03:14:28.728Z",
+      "run_id": 47977238337,
+      "artifact_id": 16130853124,
+      "artifact_sha256": "a2626c4e1853650bffa3fd5002352081e298df67fd7ec4f42ba93a3d3a3dd3b1",
+      "resolved_utc": "2026-12-08T03:18:04.549Z",
+      "note": "ZIP SHA256 verified; actual catalogue.json inspected. 319B 85754 Delgado residencia, 6 pieces, 1672–1675, not digitized; 315A 85744 Aldana residencia by Delgado, 8 pieces, microfilmado, not digitized; 318A 85751 21 pieces, 318B 85752 135 pieces, primarily episcopal/governor visits, not digitized. 1191 87427 describes summary judgments; no Ignacio examination established. No manuscript screened."
     }
   ],
   "research_focus": {
@@ -897,10 +923,5 @@
     },
     "note": "User approved prioritization; heuristic, not a quota. Preserve previous leads and completion rules; only public archival locators in GitHub, no private index or dossiers uploaded.",
     "updated_utc": "2026-12-08T03:14:22.419Z"
-  },
-  "lease": {
-    "owner": "manual",
-    "cycle_id": "manual-gallardina-retry-2026-12-08T03:18:04.549Z",
-    "expires_utc": "2026-12-08T03:33:04.549Z"
   }
 }
