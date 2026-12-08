@@ -1,12 +1,11 @@
 {
   "signatures": [
-    "PANAMA,24",
-    "ESCRIBANIA,319A",
-    "INDIFERENTE,2578",
-    "SANTO_DOMINGO,110,R.2"
+    "SANTO_DOMINGO,110",
+    "SANTO_DOMINGO,109",
+    "SANTO_DOMINGO,108"
   ],
   "verified_parent_ids": {},
   "expand_parents": true,
-  "revision": 10,
-  "purpose": "Resolve parent context for Francisco Jaime, Escobedo judicial review, English spy declaration, and cited February 1689 Havana governor dispatch. Verify exact identities; no assumed numeric IDs."
+  "revision": 11,
+  "purpose": "Locate the explicitly referenced 20 February 1689 Viana Hinojosa dispatch and associated declarations from Jamaica to southern Cuba (PARES 399588 image 1); identify related Nicolao, El Cachimbo and Matanzas capture proceedings by descriptions, dates and names, not inferred IDs."
 }
