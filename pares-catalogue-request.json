@@ -1,11 +1,16 @@
 {
   "signatures": [
-    "SANTO_DOMINGO,110",
-    "SANTO_DOMINGO,109",
-    "SANTO_DOMINGO,108"
+    "ESCRIBANIA,S.5",
+    "ESCRIBANIA,48B",
+    "ESCRIBANIA,49A",
+    "ESCRIBANIA,49B",
+    "ESCRIBANIA,50A"
   ],
-  "verified_parent_ids": {},
+  "verified_parent_ids": {
+    "ESCRIBANIA,S.5": "85055",
+    "ESCRIBANIA,48B": "85086"
+  },
   "expand_parents": true,
-  "revision": 11,
-  "purpose": "Locate the explicitly referenced 20 February 1689 Viana Hinojosa dispatch and associated declarations from Jamaica to southern Cuba (PARES 399588 image 1); identify related Nicolao, El Cachimbo and Matanzas capture proceedings by descriptions, dates and names, not inferred IDs."
+  "revision": 12,
+  "purpose": "Identify 1686–1689 maritime prize and confiscation litigation in Havana judicial series, focusing on Juan Nicolao/Nicolas, Arthur Burham and El Cachimbo; examine catalogue descriptions, do not assume identity or digitization."
 }
