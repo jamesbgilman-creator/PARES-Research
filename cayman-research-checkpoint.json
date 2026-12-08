@@ -60,7 +60,9 @@
     }
   },
   "current": null,
-  "queue": [],
+  "queue": [
+    "381456"
+  ],
   "direct_cayman_found": false,
   "last_completed": {
     "record_id": "399558",
@@ -126,7 +128,9 @@
     "priority_remaining_at_adoption": 73,
     "known_completion_remaining_at_adoption": 169,
     "large_reserve_remaining_at_adoption": 567,
-    "unknown_count_records": [],
+    "unknown_count_records": [
+      "381456"
+    ],
     "source_register_commit": "850acd4e16bf7a8a7073b7d0bc0b773d377bc5ea",
     "note": "Adoption snapshot only; recompute live coverage each cycle. Current retrieval unchanged; historical deferrals retained in register.",
     "known_completion_remaining": 0,
@@ -501,12 +505,14 @@
       "priority_score": 95,
       "signature": "PANAMA,24,R.1,N.8A",
       "date": "1668",
-      "record_id": null,
-      "identity_verified": false,
-      "status": "catalogue_lookup_requested",
-      "novelty_check": "no_prior_review_found_in_available_context",
+      "record_id": "381456",
+      "identity_verified": true,
+      "status": "verified_parent_queued",
+      "novelty_check": "prior_attempt_failed_no_screening",
       "basis": "Laprise p.11 n.58 exact citation to testimony concerning vessel captured by French at Portete, connected to later Roc/Reyning brigantine; direct Cayman not established.",
-      "published_source_url": "https://diable-volant.github.io/flibuste/blog/GdF2021-roc-le-bresilien.pdf"
+      "published_source_url": "https://diable-volant.github.io/flibuste/blog/GdF2021-roc-le-bresilien.pdf",
+      "verified_signature": "PANAMA,24,R.1,N.8",
+      "catalogue_note": "Parent N.8 verified in revision 10 inventory, 30 October 1668, with direct viewer link. Exact N.8A enclosure inclusion not yet confirmed."
     },
     {
       "target_id": "gallardina-prisoners",
