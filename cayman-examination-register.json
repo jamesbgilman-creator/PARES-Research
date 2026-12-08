@@ -550,6 +550,27 @@
             "hashes_verified": true
           },
           "reviewed_utc": "2026-12-08T21:46:45.183Z"
+        },
+        {
+          "range": [
+            452,
+            475
+          ],
+          "status": "screened",
+          "verification_status": "fresh_visual_screening",
+          "direct_cayman": "none_additional_identified",
+          "method": "Actually opened twelve paired full-page original-derived views; ZIP digest and all 150 original manifest hashes and dimensions verified.",
+          "note": "452–455 closing witness examination and appointment of defense counsel/interpreter. 456–464 Coba confession 9 Oct 1668, Campechuelo, fisherman captured and taken to Tortuga, Juan Gallardo, Maracaibo, Mosquitos island and Punta Gorda (462); denial of voluntary service. 464–474 Esteban de Metre [surname provisional] declaration, 11 Oct 1668, seven vessels from Tortuga, named captains at 466, San Pedro de Ulúa, Cayo de Abraham (provisional reading), careening, Gulf and Havana prizes, English fleet of eleven vessels at Cabo Gracias a Dios (468–469), Punta Gorda and San Juan; 470 meat and maize, manatee meat, 471–473 captures, Coba and Gallardo and Windward Island settlements. 474–475 criminal procedural order. Duplicate N.11aj, not independent corroboration. No additional explicit Cayman identified.",
+          "provenance": {
+            "artifact_id": 16223260251,
+            "run_id": 48169103617,
+            "request_commit": "9e92fea04a1d2afce3e2019018be7b4d4f9eba38",
+            "zip_sha256": "5c63a8021c065d65503eabd79ce010b3b888ab4b7ae2b3bf79a8b00d7e27de3b",
+            "manifest_identity_range_verified": true,
+            "all_150_image_hashes_verified": true,
+            "hashes_verified": true
+          },
+          "reviewed_utc": "2026-12-08T22:41:15.264Z"
         }
       ],
       "retrieved_ranges": [
@@ -590,6 +611,19 @@
           "manifest_identity_range_verified": true,
           "all_150_image_hashes_verified": true,
           "hashes_verified": true
+        },
+        {
+          "range": [
+            452,
+            601
+          ],
+          "artifact_id": 16223260251,
+          "run_id": 48169103617,
+          "request_commit": "9e92fea04a1d2afce3e2019018be7b4d4f9eba38",
+          "zip_sha256": "5c63a8021c065d65503eabd79ce010b3b888ab4b7ae2b3bf79a8b00d7e27de3b",
+          "manifest_identity_range_verified": true,
+          "all_150_image_hashes_verified": true,
+          "hashes_verified": true
         }
       ],
       "unexamined_ranges": [
@@ -598,7 +632,7 @@
           1
         ],
         [
-          452,
+          476,
           813
         ]
       ],
