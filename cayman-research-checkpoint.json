@@ -574,5 +574,10 @@
       "resolved_utc": "2026-12-08T02:17:17.956Z",
       "note": "Verified full digitized child inventories: SD110 73, SD109 82, SD108 65. Sole SD110 item dated 20 Feb 1689 is previously completed 399571, unrelated widow petition. Exact referenced declarations not identified; no assumed identity. SD109 named illicit commerce proceedings 399558 identified as distinct candidate."
     }
-  ]
+  ],
+  "lease": {
+    "owner": "manual",
+    "cycle_id": "manual-review-399558-2026-12-08T02:19:33.425Z",
+    "expires_utc": "2026-12-08T02:34:33.425Z"
+  }
 }
