@@ -599,6 +599,36 @@
             "hashes_verified": true
           },
           "reviewed_utc": "2026-12-08T22:43:07.915Z"
+        },
+        {
+          "range": [
+            500,
+            523
+          ],
+          "status": "screened",
+          "verification_status": "fresh_visual_screening",
+          "direct_cayman": "none_additional_identified",
+          "method": "Actually opened twelve paired full-page original-derived views from validated ZIP.",
+          "blank_images": [
+            504,
+            507,
+            510
+          ],
+          "note": "500–501 continuation of port and fort inspection, settlement, provisions, suitable vessels and fortifications; damaged margins and bleed-through limit individual readings. 502–505 Sebastián Álvarez Alfonso letter of 28 February 1669 on defense funding and Granada fortification, with docket. 506 note that papers concerning Nicaragua invasions are held by Andrés Miguel de Arregui (surname provisional). 508–511 Audiencia letter of 9 September 1670 reporting renewed August incursion into Granada, seizure of vessels and prisoners, ransom demand. 512–515 president's letter of 7 September 1670 on defense of San Juan and Granada, additional attack on 26 August. 516–520 Francisco de Valdés correspondence and Domingo de Alvarado's declaration 27 August 1670, attack and ransom demand, reports of captured castle, vessels and prisoners. 520–523 further official correspondence on troop mobilization and defense; Portobelo reference as comparison. No additional direct Cayman identified.",
+          "provenance": {
+            "range": [
+              452,
+              601
+            ],
+            "artifact_id": 16223260251,
+            "run_id": 48169103617,
+            "request_commit": "9e92fea04a1d2afce3e2019018be7b4d4f9eba38",
+            "zip_sha256": "5c63a8021c065d65503eabd79ce010b3b888ab4b7ae2b3bf79a8b00d7e27de3b",
+            "manifest_identity_range_verified": true,
+            "all_150_image_hashes_verified": true,
+            "hashes_verified": true
+          },
+          "reviewed_utc": "2026-12-08T22:45:36.528Z"
         }
       ],
       "retrieved_ranges": [
@@ -660,7 +690,7 @@
           1
         ],
         [
-          500,
+          524,
           813
         ]
       ],
