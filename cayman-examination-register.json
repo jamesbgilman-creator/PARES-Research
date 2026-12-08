@@ -2061,6 +2061,59 @@
             "manifest_identity_range_verified": true
           },
           "reviewed_utc": "2026-12-08T00:38:15.238Z"
+        },
+        {
+          "key": "399577:664-688:16117364245:visual-screen",
+          "range": [
+            664,
+            688
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "Actually opened six four-page original facsimile views and final single-page view covering 664–688; ZIP and all 143 image hashes verified earlier in this cycle.",
+          "blank_images": [
+            665,
+            666,
+            670,
+            676,
+            680,
+            682
+          ],
+          "legibility": "Generally readable surviving text; significant physical paper loss on final images 687–688, with missing text not reconstructible from these scans. No claim of complete transcription.",
+          "note": "664–679 petitions, orders, sales and sureties concerning confiscated persons and Lindo's financial liability, June–September 1688. 681–684 governor orders to compile/send authenticated proceedings, November–December 1688. 685–687 royal cédula recapitulates clandestine transportation from Canary Islands aboard the San Juan Bautista y Nuestra Señora de Guadalupe and subsequent confiscation, appeal and crown orders. 688 concluding certifications; physical damage to 687–688 limits coverage to surviving text. No explicit Cayman in surviving examined text.",
+          "provenance": {
+            "artifact_id": 16117364245,
+            "run_id": 47950625908,
+            "request_commit": "bb8081c77b972a628ca94312a775102b24225f1a",
+            "zip_sha256": "037cc22aae451cdb8cc809d7306d75c4ad1a648f02506e18d21becbd2e6821a9",
+            "requested_range": [
+              542,
+              688
+            ],
+            "verified_retrieved_ranges": [
+              [
+                543,
+                545
+              ],
+              [
+                547,
+                650
+              ],
+              [
+                653,
+                688
+              ]
+            ],
+            "missing_images": [
+              542,
+              546,
+              651,
+              652
+            ],
+            "all_143_retrieved_hashes_verified": true,
+            "manifest_identity_range_verified": true
+          },
+          "reviewed_utc": "2026-12-08T00:39:36.594Z"
         }
       ],
       "status": "active_partial",
@@ -2239,10 +2292,6 @@
         [
           651,
           652
-        ],
-        [
-          664,
-          688
         ]
       ],
       "completion_policy": {
@@ -2251,7 +2300,16 @@
         "reactivated_utc": "2026-12-07T19:31:41.800Z",
         "previous_status": "deferred_partial",
         "reason": "User explicitly approved complete examination of the 567 remaining images after the three existing backlog records; no further size-based deferral during backlog-only mode."
-      }
+      },
+      "physical_damage_notes": [
+        {
+          "range": [
+            687,
+            688
+          ],
+          "note": "Original paper loss and torn margins; surviving text visually screened, missing text cannot be assessed from existing original facsimile."
+        }
+      ]
     },
     "399578": {
       "signature": "SANTO_DOMINGO,110,R.2,N.17",
