@@ -795,6 +795,31 @@
             "hashes_verified": true
           },
           "reviewed_utc": "2026-12-08T23:54:13.422Z"
+        },
+        {
+          "range": [
+            672,
+            695
+          ],
+          "status": "screened",
+          "verification_status": "fresh_visual_screening",
+          "direct_cayman": "none_additional_identified",
+          "method": "Opened twelve paired full-page original-derived views from validated ZIP.",
+          "note": "672 docket; 673–683 N.11bf (stamp reading provisional), fiscal Juan Baptista de Urquiola Elorriaga petition and commission to investigate loss of San Carlos fort and expenditure on Granada defenses, appointment of Jacinto Roldán de la Cueva, Guatemala December 1670 and certification Feb 1671. 684 docket; 685–693 N.11bg (stamp provisional), Granada 12 Sept 1670 proceedings under Antonio Fermín de Ávila and Francisco de Valdés, deposition of Manuel de Espinal (age 27; spelling provisional), San Carlos fort loss, prisoners and escape from Isla de Zapotes in Lake Nicaragua, not Cayman. 693–695 Juan Xavier [surname provisional] soldier's examination, continues. No additional explicit Cayman identified.",
+          "provenance": {
+            "range": [
+              602,
+              751
+            ],
+            "artifact_id": 16227386255,
+            "run_id": 48181511713,
+            "request_commit": "4f8c6b2d13c03432b948f8c1e4118dd7e649ed73",
+            "zip_sha256": "bbafa89080c6fc215154c912424611c2c78c62cdeb17cba94b0fe83ca66b2ef2",
+            "manifest_identity_range_verified": true,
+            "all_150_image_hashes_verified": true,
+            "hashes_verified": true
+          },
+          "reviewed_utc": "2026-12-08T23:57:15.710Z"
         }
       ],
       "retrieved_ranges": [
@@ -869,7 +894,7 @@
           1
         ],
         [
-          672,
+          696,
           813
         ]
       ],
