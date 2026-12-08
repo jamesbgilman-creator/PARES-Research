@@ -332,6 +332,31 @@
             "hashes_verified": true
           },
           "reviewed_utc": "2026-12-08T20:55:31.232Z"
+        },
+        {
+          "range": [
+            236,
+            259
+          ],
+          "status": "screened",
+          "verification_status": "fresh_visual_screening",
+          "direct_cayman": "none_identified",
+          "method": "Opened twelve paired full-page original-derived facsimile views from revalidated GitHub ZIP. Thematic visual screening.",
+          "blank_images": [
+            240,
+            244,
+            247
+          ],
+          "note": "236–241 duplicate Portobelo report, dated 9 Aug 1668, copy certified Guatemala 26 Oct. 242–245 Sebastián Álvarez Alfonso letter 30 Jan 1669, reports three French prisoners and their judicial examinations after 2 Sep 1668 encounter in San Juan river; sending prisoners and papers via Panama toward Spain. 246 docket N.11v, testimony of proceedings against Nicolás de Coba (also written Covo), Indigenous Campeche pilot accused of guiding enemy into Granada lagoon, with declarations of three French prisoners. 248–251 proceedings Granada 7–8 Oct 1668 under Antonio Fermín de Ávila and local alcaldes, accusations of piracy and assisting French raiders. 252–253 French prisoner testimony, acquaintance with Coba on Tortuga about 18 months, association with Juan Gallardo, earlier French raid on Granada, no Cayman named. 254–256 second French witness Pedro (surname uncertain), Coba at Tortuga with Juan Gallardo and Francisco of Yucatán, expedition to Maracaibo and Gibraltar, participation in San Juan attack. 257–259 testimony of Lázaro Vásquez, formerly captive, names Coba and Juan Gallardo and Francisco of Campeche, capture of vessel in gulf on route toward Honduras, French raiders' San Juan expedition. Declaration continues. No explicit Cayman reference identified; personal name readings provisional except clearly repeated names.",
+          "provenance": {
+            "artifact_id": 16178598530,
+            "run_id": 48084212285,
+            "zip_sha256": "3a9016ceca70aa2eba67f24c3ef1583390ced791753177579a6b367935c69e3e",
+            "manifest_identity_range_verified": true,
+            "all_150_image_hashes_verified": true,
+            "hashes_verified": true
+          },
+          "reviewed_utc": "2026-12-08T20:57:23.320Z"
         }
       ],
       "retrieved_ranges": [
@@ -367,7 +392,7 @@
           1
         ],
         [
-          236,
+          260,
           813
         ]
       ],
