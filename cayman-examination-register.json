@@ -16,7 +16,7 @@
       "catalogue_url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/347734",
       "identity_status": "verified_viewer",
       "total_images": 813,
-      "status": "active_partial",
+      "status": "discovery",
       "priority": {
         "components": {
           "chronology": 25,
@@ -493,6 +493,34 @@
             "hashes_verified": true
           },
           "reviewed_utc": "2026-12-08T21:24:15.605Z"
+        },
+        {
+          "range": [
+            398,
+            421
+          ],
+          "status": "screened",
+          "verification_status": "fresh_visual_screening",
+          "direct_cayman": "confirmed",
+          "blank_images": [
+            404
+          ],
+          "method": "Opened twelve paired full-page original-derived views; re-examined original-resolution key images 406, 407, 408, 420.",
+          "note": "398–405 March 1669 correspondence and dockets; 406–421 contextual declaration, subunit N.11ah. Direct archival reference verified at image 407. Original evidence privately preserved; novelty provisional. Screening paused at discovery.",
+          "provenance": {
+            "range": [
+              302,
+              451
+            ],
+            "artifact_id": 16216051008,
+            "run_id": 48160627256,
+            "request_commit": "5d664401981f52b768ab1543097b5fb0a9760e93",
+            "zip_sha256": "bd399b7d4a415a60d16bc076df78d7aa56713a59a0fdb48ac03d8eaf0c322aa2",
+            "manifest_identity_range_verified": true,
+            "all_150_image_hashes_verified": true,
+            "hashes_verified": true
+          },
+          "reviewed_utc": "2026-12-08T21:32:40.251Z"
         }
       ],
       "retrieved_ranges": [
@@ -541,7 +569,7 @@
           1
         ],
         [
-          398,
+          422,
           813
         ]
       ],
