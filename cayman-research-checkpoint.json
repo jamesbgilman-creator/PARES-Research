@@ -62,31 +62,64 @@
   "current": {
     "record_id": "347734",
     "signature": "GUATEMALA,22,R.1,N.11",
-    "status": "retrieval_requested",
+    "status": "active_partial",
     "next_range": [
-      2,
+      64,
       151
     ],
     "total_images": 813,
     "next_commit": "5309d59c453dc5db14642a5218139fa3b1f48fc0",
-    "reviewed": [],
-    "retrieved": [],
+    "reviewed": [
+      2,
+      63
+    ],
+    "retrieved": [
+      2,
+      151
+    ],
     "unexamined_ranges": [
       [
         1,
+        1
+      ],
+      [
+        64,
         813
       ]
     ],
     "priority_score": 90,
-    "last_artifact_id": 16131097116,
+    "last_artifact_id": 16132305157,
     "blocked_ranges": [
       [
         1,
         1
       ]
     ],
-    "retrieved_ranges": [],
-    "reviewed_ranges": []
+    "retrieved_ranges": [
+      [
+        2,
+        151
+      ]
+    ],
+    "reviewed_ranges": [
+      [
+        2,
+        63
+      ]
+    ],
+    "last_run_id": 47978397822,
+    "prior_reported_reconciled_ranges": [
+      [
+        2,
+        49
+      ]
+    ],
+    "fresh_reviewed_ranges": [
+      [
+        50,
+        63
+      ]
+    ]
   },
   "queue": [
     "347734"
@@ -135,17 +168,17 @@
     }
   },
   "progress_watchdog": {
-    "last_cycle_utc": "2026-12-08T03:22:54.695Z",
-    "last_cycle_id": "manual-347734-diagnostic-2026-12-08T03:22:54.695Z",
-    "last_cycle_new_screened": 0,
-    "consecutive_zero_review_cycles": 1,
-    "last_review_progress_utc": "2026-12-08T03:01:08.976Z",
-    "last_blocker_stage": "opening_image_validation",
-    "last_blocker_summary": "Image 1 is a 756×304 docket; original rejected, diagnostic reviewed for orientation only. Continue 2–151 and preserve 1 outstanding.",
+    "last_cycle_utc": "2026-12-08T04:10:59.630Z",
+    "last_cycle_id": "manual-347734-reconcile-2026-12-08T04:09:28.329Z",
+    "last_cycle_new_screened": 14,
+    "consecutive_zero_review_cycles": 0,
+    "last_review_progress_utc": "2026-12-08T04:10:59.630Z",
+    "last_blocker_stage": null,
+    "last_blocker_summary": null,
     "last_alert_utc": null,
     "stall_alerted": false,
-    "last_cycle_reconciled_prior_turn": 0,
-    "last_cycle_actual_new_screened_this_turn": 0
+    "last_cycle_reconciled_prior_turn": 48,
+    "last_cycle_actual_new_screened_this_turn": 14
   },
   "deferred_manuscripts": {},
   "completion_policy": {
@@ -161,11 +194,11 @@
     "unknown_count_records": [],
     "source_register_commit": "850acd4e16bf7a8a7073b7d0bc0b773d377bc5ea",
     "note": "Adoption snapshot only; recompute live coverage each cycle. Current retrieval unchanged; historical deferrals retained in register.",
-    "known_completion_remaining": 813,
+    "known_completion_remaining": 751,
     "mandatory_remaining": 0,
     "priority_remaining": 0,
     "large_reserve_remaining": 0,
-    "last_reconciled_utc": "2026-12-08T03:22:54.695Z",
+    "last_reconciled_utc": "2026-12-08T04:10:59.630Z",
     "additional_completion_records": {
       "399586": {
         "new_outstanding_at_screening": 11
@@ -190,7 +223,7 @@
       ],
       "completed_utc": "2026-12-07T19:05:00.315Z"
     },
-    "large_completion_remaining": 813,
+    "large_completion_remaining": 751,
     "full_backlog_required": true,
     "full_backlog_adoption_utc": "2026-12-07T19:31:41.800Z",
     "full_backlog_remaining_at_adoption": 716,
@@ -716,6 +749,30 @@
       "parent_catalogue_id": "85754",
       "parent_catalogue_url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/85754",
       "catalogue_note": "Six pieces, Delgado residency investigated by Juan de Arechaga, concluded 1675. PARES search explicitly non-digitized. No Ignacio link verified."
+    },
+    {
+      "target_id": "cartago-english-prisoners-1666",
+      "title": "Two English prisoners captured during Mansfelt retreat",
+      "priority_score": 93,
+      "signature": null,
+      "date": "1666-05",
+      "status": "catalogue_resolution_pending",
+      "record_id": null,
+      "identity_verified": false,
+      "novelty_check": "pending",
+      "basis": "PARES 347734 images 57–58, Juan López de la Flor letter 12 May 1666, expressly cites declarations of two prisoners and states two English prisoners held in Cartago. Locate actual declarations in same expediente or independent copies; Cayman not established."
+    },
+    {
+      "target_id": "cartagena-fourteen-vessels-1666",
+      "title": "English witness declaration concerning fourteen vessels from Jamaica",
+      "priority_score": 91,
+      "signature": null,
+      "date": "1666-05",
+      "status": "catalogue_resolution_pending",
+      "record_id": null,
+      "identity_verified": false,
+      "novelty_check": "pending",
+      "basis": "PARES 347734 image 61, Junta summary of 30 May letter: Englishman ashore at Cartagena declared fourteen vessels departed Jamaica; Cartagena governor transmitted news to Panama president and testimony to Mencos. Find original declaration or duplicate; Cayman not established."
     }
   ],
   "target_queue_policy": {
@@ -984,10 +1041,5 @@
     },
     "note": "User approved prioritization; heuristic, not a quota. Preserve previous leads and completion rules; only public archival locators in GitHub, no private index or dossiers uploaded.",
     "updated_utc": "2026-12-08T03:14:22.419Z"
-  },
-  "lease": {
-    "owner": "manual",
-    "cycle_id": "manual-347734-reconcile-2026-12-08T04:09:28.329Z",
-    "expires_utc": "2026-12-08T04:24:28.329Z"
   }
 }
