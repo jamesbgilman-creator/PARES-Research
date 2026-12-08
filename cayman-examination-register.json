@@ -472,6 +472,27 @@
             "hashes_verified": true
           },
           "reviewed_utc": "2026-12-08T21:22:30.867Z"
+        },
+        {
+          "range": [
+            374,
+            397
+          ],
+          "status": "screened",
+          "verification_status": "fresh_visual_screening",
+          "direct_cayman": "none_identified",
+          "method": "Opened twelve paired full-page original-derived facsimile views.",
+          "note": "374 finishes Alberto de Recondo testimony. 375–379 Jorge Quinette (surname provisional), Flemish native, testimony 7 Dec 1668: previously seized off Puerto del Príncipe on Havana coast in San Marcos by Captain Mauricio (reading provisional), taken to Jamaica, escaped by canoe to Tortuga; French general Francisco de Olona arrived from Maracaibo; Juan Gallardo, Honduras and San Juan expedition, cays and colonies in Windward Islands. 379–384 Francisco Pérez, Sanlúcar native, 10 Dec 1668; repeated San Francisco de Asís capture, general explicitly written Francisco de Olona (380), Cayo de Abraham, Roatán, Cabo Gracias a Dios and English fleet; San Juan expedition, Sabanas and Campeche indigenous settlements. 384–390 Juan Antonio of Málaga, 11 Dec 1668, substantially parallel itinerary and Coba/Gallardo references; 390–392 attempted testimony of Miguel, language barrier; Coba recognizes Jorge but not other men. 393–397 ratifications Guatemala 14 Jan 1669 and certification. Francisco de Olona reading clarifies provisional 'Dona' in 367; probable L'Olonnais identification, no explicit Cayman. Retain Jorge's separate capture itinerary and captain name for possible follow-up.",
+          "provenance": {
+            "artifact_id": 16216051008,
+            "run_id": 48160627256,
+            "request_commit": "5d664401981f52b768ab1543097b5fb0a9760e93",
+            "zip_sha256": "bd399b7d4a415a60d16bc076df78d7aa56713a59a0fdb48ac03d8eaf0c322aa2",
+            "manifest_identity_range_verified": true,
+            "all_150_image_hashes_verified": true,
+            "hashes_verified": true
+          },
+          "reviewed_utc": "2026-12-08T21:24:15.605Z"
         }
       ],
       "retrieved_ranges": [
@@ -520,7 +541,7 @@
           1
         ],
         [
-          374,
+          398,
           813
         ]
       ],
