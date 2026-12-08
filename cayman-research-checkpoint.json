@@ -437,5 +437,10 @@
       "delgado-1670"
     ],
     "submitted_utc": "2026-12-08T01:30:22.345Z"
+  },
+  "lease": {
+    "owner": "scheduled",
+    "cycle_id": "v6-catalogue-2026-12-08T01:31:46.352Z",
+    "expires_utc": "2026-12-08T01:46:46.352Z"
   }
 }
