@@ -64,14 +64,14 @@
     "signature": "GUATEMALA,22,R.1,N.11",
     "status": "active_partial",
     "next_range": [
-      200,
+      212,
       301
     ],
     "total_images": 813,
     "next_commit": "5309d59c453dc5db14642a5218139fa3b1f48fc0",
     "reviewed": [
       2,
-      199
+      211
     ],
     "retrieved": [
       2,
@@ -83,7 +83,7 @@
         1
       ],
       [
-        200,
+        212,
         813
       ]
     ],
@@ -104,7 +104,7 @@
     "reviewed_ranges": [
       [
         2,
-        199
+        211
       ]
     ],
     "last_run_id": 48084212285,
@@ -117,7 +117,7 @@
     "fresh_reviewed_ranges": [
       [
         50,
-        199
+        211
       ]
     ]
   },
@@ -234,11 +234,11 @@
     "unknown_count_records": [],
     "source_register_commit": "850acd4e16bf7a8a7073b7d0bc0b773d377bc5ea",
     "note": "Adoption snapshot only; recompute live coverage each cycle. Current retrieval unchanged; historical deferrals retained in register.",
-    "known_completion_remaining": 615,
+    "known_completion_remaining": 603,
     "mandatory_remaining": 0,
     "priority_remaining": 0,
     "large_reserve_remaining": 0,
-    "last_reconciled_utc": "2026-12-08T20:47:21.505Z",
+    "last_reconciled_utc": "2026-12-08T20:50:12.498Z",
     "additional_completion_records": {
       "399586": {
         "new_outstanding_at_screening": 11
@@ -263,7 +263,7 @@
       ],
       "completed_utc": "2026-12-07T19:05:00.315Z"
     },
-    "large_completion_remaining": 615,
+    "large_completion_remaining": 603,
     "full_backlog_required": true,
     "full_backlog_adoption_utc": "2026-12-07T19:31:41.800Z",
     "full_backlog_remaining_at_adoption": 716,
@@ -473,6 +473,19 @@
       "parent_catalogue_id": "85753",
       "parent_catalogue_url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/85753",
       "catalogue_note": "Residencia by Juan de Arechaga of Fernando Francisco de Escobedo, 1672, concluded 1675; 3 piezas; no digitized record or child inventory link."
+    },
+    {
+      "target_id": "populo-capture-1666",
+      "priority_score": 90,
+      "title": "Nuestra Señora del Pópulo capture declaration — Cartagena–Puerto Príncipe–Jamaica",
+      "signature": null,
+      "date": "1666-09-12",
+      "basis": "PARES 347734 GUATEMALA,22,R.1,N.11 images 189,200–201: relation citing letter of Pedro de Carvajal y Cobos, president Santo Domingo, 12 September 1666 (cover correspondence date, not established event date), and Havana governor's forwarding of a captive's declaration. Fragata Nuestra Señora del Populo named; voyage Cartagena to Puerto del Principe, vessel taken to Jamaica. Locate original declaration and covering letters; seizure locality and Jamaican port readings unresolved. No direct Cayman evidence; novelty and identity not yet verified.",
+      "status": "unresolved_catalogue_target",
+      "record_id": null,
+      "total_images": null,
+      "identity_verified": false,
+      "novelty_check": "pending"
     },
     {
       "target_id": "spanish-prisoners-1666",
