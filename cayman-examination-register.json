@@ -571,6 +571,34 @@
             "hashes_verified": true
           },
           "reviewed_utc": "2026-12-08T22:41:15.264Z"
+        },
+        {
+          "range": [
+            476,
+            499
+          ],
+          "status": "screened",
+          "verification_status": "fresh_visual_screening",
+          "direct_cayman": "none_additional_identified",
+          "method": "Actually opened twelve paired full-page original-derived views from validated ZIP. Thematic visual screening.",
+          "blank_images": [
+            492
+          ],
+          "note": "476–479 defense petition by Nicolás de Estrada: Coba taken by force while fishing, imprisoned at Tortuga, argument against voluntary piracy; court orders. 480–485 ratifications of Juan de Lebacoy (provisional), Pedro, Lázaro Vásquez, Pedro Vásquez and Alonso de Contreras in Granada October 1668. 486–491 proceedings transferred to Guatemala Audiencia, orders Nov/Dec 1668 and certification March 1669. 493 rotated docket of three prisoner declarations. 494–497 Sebastián Álvarez Alfonso correspondence Guatemala 30 March 1669, distribution of firearms to Granada, Honduras and other towns; rotated endorsement. 498–499 new report subunit N.11al (provisional), inspection of port Santo Tomás de Castilla and fort San Felipe, conditions of anchorage and terrain. No additional direct Cayman identified.",
+          "provenance": {
+            "range": [
+              452,
+              601
+            ],
+            "artifact_id": 16223260251,
+            "run_id": 48169103617,
+            "request_commit": "9e92fea04a1d2afce3e2019018be7b4d4f9eba38",
+            "zip_sha256": "5c63a8021c065d65503eabd79ce010b3b888ab4b7ae2b3bf79a8b00d7e27de3b",
+            "manifest_identity_range_verified": true,
+            "all_150_image_hashes_verified": true,
+            "hashes_verified": true
+          },
+          "reviewed_utc": "2026-12-08T22:43:07.915Z"
         }
       ],
       "retrieved_ranges": [
@@ -632,7 +660,7 @@
           1
         ],
         [
-          476,
+          500,
           813
         ]
       ],
