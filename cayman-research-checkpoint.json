@@ -62,7 +62,7 @@
   "current": {
     "record_id": "399577",
     "signature": "SANTO_DOMINGO,110,R.2,N.16",
-    "status": "retrieved_review_pending",
+    "status": "reviewed_partial",
     "next_range": [
       542,
       688
@@ -89,10 +89,6 @@
       [
         651,
         652
-      ],
-      [
-        664,
-        688
       ]
     ],
     "priority_score": 61,
@@ -113,7 +109,7 @@
       ],
       [
         653,
-        663
+        688
       ]
     ],
     "retrieved_ranges": [
@@ -133,10 +129,6 @@
         653,
         688
       ]
-    ],
-    "next_review_range": [
-      664,
-      688
     ],
     "partial_retrieval": {
       "requested_range": [
@@ -201,17 +193,17 @@
     }
   },
   "progress_watchdog": {
-    "last_cycle_utc": "2026-12-08T00:38:15.238Z",
+    "last_cycle_utc": "2026-12-08T00:39:36.594Z",
     "last_cycle_id": "manual-recovery-399577-2026-12-08T00:33:58.889Z",
-    "last_cycle_new_screened": 80,
+    "last_cycle_new_screened": 105,
     "consecutive_zero_review_cycles": 0,
-    "last_review_progress_utc": "2026-12-08T00:38:15.238Z",
+    "last_review_progress_utc": "2026-12-08T00:39:36.594Z",
     "last_blocker_stage": "partial_retrieval",
-    "last_blocker_summary": "Missing images 542,546,651,652; 143 verified recovered; continue available scans.",
+    "last_blocker_summary": "All 143 available final scans screened; only four HTTP 503 retrieval gaps 542,546,651–652 remain.",
     "last_alert_utc": null,
     "stall_alerted": false,
     "last_cycle_reconciled_prior_turn": 0,
-    "last_cycle_actual_new_screened_this_turn": 80
+    "last_cycle_actual_new_screened_this_turn": 105
   },
   "deferred_manuscripts": {},
   "completion_policy": {
@@ -227,11 +219,11 @@
     "unknown_count_records": [],
     "source_register_commit": "850acd4e16bf7a8a7073b7d0bc0b773d377bc5ea",
     "note": "Adoption snapshot only; recompute live coverage each cycle. Current retrieval unchanged; historical deferrals retained in register.",
-    "known_completion_remaining": 29,
+    "known_completion_remaining": 4,
     "mandatory_remaining": 0,
     "priority_remaining": 0,
     "large_reserve_remaining": 0,
-    "last_reconciled_utc": "2026-12-08T00:38:15.238Z",
+    "last_reconciled_utc": "2026-12-08T00:39:36.594Z",
     "additional_completion_records": {
       "399586": {
         "new_outstanding_at_screening": 11
@@ -256,7 +248,7 @@
       ],
       "completed_utc": "2026-12-07T19:05:00.315Z"
     },
-    "large_completion_remaining": 29,
+    "large_completion_remaining": 4,
     "full_backlog_required": true,
     "full_backlog_adoption_utc": "2026-12-07T19:31:41.800Z",
     "full_backlog_remaining_at_adoption": 716
