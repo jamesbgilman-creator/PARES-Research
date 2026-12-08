@@ -519,5 +519,10 @@
       "artifact_sha256": "94d35aa12f9300528219f8e0a897db24d6cdeacdcdf1d9b879f4e7897ebccaac",
       "resolved_utc": "2026-12-08T01:48:16.887Z"
     }
-  ]
+  ],
+  "lease": {
+    "owner": "manual",
+    "cycle_id": "manual-batabano-2026-12-08T02:10:42.933Z",
+    "expires_utc": "2026-12-08T02:25:42.933Z"
+  }
 }
