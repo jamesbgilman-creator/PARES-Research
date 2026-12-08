@@ -253,11 +253,6 @@
       "reactivated_utc": "2026-12-07T19:31:41.800Z"
     }
   },
-  "lease": {
-    "owner": "manual",
-    "cycle_id": "manual-new-targets-2026-12-08T01:28:57.038Z",
-    "expires_utc": "2026-12-08T01:43:57.038Z"
-  },
   "target_queue": [
     {
       "target_id": "carreno-1669",
@@ -266,7 +261,7 @@
       "signature": "MEXICO,559",
       "date": "1669-12-29",
       "basis": "Locate exact unit and former signature 61-4-22; preceding judicial order, covering letter, additional prisoner declarations. Published reference, existing copy previously obtained; no duplicate review. PARES 20884 is a related-provenance map, not the target manuscript.",
-      "status": "catalogue_resolution_pending",
+      "status": "catalogue_lookup_requested",
       "record_id": null,
       "total_images": null,
       "identity_verified": false,
@@ -279,7 +274,7 @@
       "signature": "MEXICO,1006",
       "date": "1670-01-08",
       "basis": "Resolve precise unit/folio and covering dispatches on Roc shipwreck and associates; published citation to verify.",
-      "status": "catalogue_resolution_pending",
+      "status": "catalogue_lookup_requested",
       "record_id": null,
       "total_images": null,
       "identity_verified": false,
@@ -428,5 +423,19 @@
       "other_corroboration": 5
     },
     "effort_is_quota": false
+  },
+  "catalogue_resolution": {
+    "status": "requested",
+    "request_commit": "a5466f21c1693a0ec3ecc3b5cc214b1aa954641d",
+    "revision": 8,
+    "signatures": [
+      "MEXICO,559",
+      "MEXICO,1006"
+    ],
+    "target_ids": [
+      "carreno-1669",
+      "delgado-1670"
+    ],
+    "submitted_utc": "2026-12-08T01:30:22.345Z"
   }
 }
