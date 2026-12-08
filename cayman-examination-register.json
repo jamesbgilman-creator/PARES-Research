@@ -742,6 +742,31 @@
             "hashes_verified": true
           },
           "reviewed_utc": "2026-12-08T23:49:23.184Z"
+        },
+        {
+          "range": [
+            624,
+            647
+          ],
+          "status": "screened",
+          "verification_status": "fresh_visual_screening",
+          "direct_cayman": "none_additional_identified",
+          "method": "Opened twelve paired full-page original-derived views from validated ZIP.",
+          "note": "624–635 continuation of N.11az, certifications, president letter Sept 1670 and Juan López de la Flor fiscal/opinion on defenses, Granada, Portobelo and Panama; no Cayman. 636 docket; 637–639 N.11ba, Havana governor Francisco Rodríguez de Ledesma letter dated 4 Feb 1671 on reports of 36 sails at Cabo de Tiburón, alleged Jamaica fleet, possible objectives; encloses Havana inquiry. 640–642 Havana 15 Dec 1670 testimony by Francisco Galecio and Juan Vicente (names provisional), reports six English vessels at Río de la Hacha, ransom of maize and meat intended for Jamaica. 643–645 sworn testimony Juan Cabrera Real, native of Tenerife, age 45, and Manuel Jorge de la Peña, age 35: sailed from Cartagena in July 1670 aboard frigate Nuestra Señora de Guadalupe, San Francisco y San Diego, alias la Gallardina; north coast of Jamaica; return near Punta de Morán (reading provisional), capture of French balandra, reports of 24-vessel armada intended for strong place in Indies. 646–647 Santiago de Cuba declaration before Andrés de Magaña, 20 Dec 1670, witness Francisco de Sabes [provisional surname], age 34, reports prior English seizure near Orinoco and sighting 36 sails Cabo Tiburón 17 Dec. No additional direct Cayman identified. Names and precise itinerary require diplomatic transcription.",
+          "provenance": {
+            "range": [
+              602,
+              751
+            ],
+            "artifact_id": 16227386255,
+            "run_id": 48181511713,
+            "request_commit": "4f8c6b2d13c03432b948f8c1e4118dd7e649ed73",
+            "zip_sha256": "bbafa89080c6fc215154c912424611c2c78c62cdeb17cba94b0fe83ca66b2ef2",
+            "manifest_identity_range_verified": true,
+            "all_150_image_hashes_verified": true,
+            "hashes_verified": true
+          },
+          "reviewed_utc": "2026-12-08T23:51:44.969Z"
         }
       ],
       "retrieved_ranges": [
@@ -816,7 +841,7 @@
           1
         ],
         [
-          624,
+          648,
           813
         ]
       ],
