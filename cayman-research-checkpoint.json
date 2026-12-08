@@ -87,7 +87,11 @@
         546
       ],
       [
-        630,
+        651,
+        652
+      ],
+      [
+        664,
         688
       ]
     ],
@@ -105,7 +109,11 @@
       ],
       [
         547,
-        629
+        650
+      ],
+      [
+        653,
+        663
       ]
     ],
     "retrieved_ranges": [
@@ -127,8 +135,8 @@
       ]
     ],
     "next_review_range": [
-      630,
-      650
+      664,
+      688
     ],
     "partial_retrieval": {
       "requested_range": [
@@ -193,17 +201,17 @@
     }
   },
   "progress_watchdog": {
-    "last_cycle_utc": "2026-12-08T00:36:54.055Z",
+    "last_cycle_utc": "2026-12-08T00:38:15.238Z",
     "last_cycle_id": "manual-recovery-399577-2026-12-08T00:33:58.889Z",
-    "last_cycle_new_screened": 48,
+    "last_cycle_new_screened": 80,
     "consecutive_zero_review_cycles": 0,
-    "last_review_progress_utc": "2026-12-08T00:36:54.055Z",
+    "last_review_progress_utc": "2026-12-08T00:38:15.238Z",
     "last_blocker_stage": "partial_retrieval",
     "last_blocker_summary": "Missing images 542,546,651,652; 143 verified recovered; continue available scans.",
     "last_alert_utc": null,
     "stall_alerted": false,
     "last_cycle_reconciled_prior_turn": 0,
-    "last_cycle_actual_new_screened_this_turn": 48
+    "last_cycle_actual_new_screened_this_turn": 80
   },
   "deferred_manuscripts": {},
   "completion_policy": {
@@ -219,11 +227,11 @@
     "unknown_count_records": [],
     "source_register_commit": "850acd4e16bf7a8a7073b7d0bc0b773d377bc5ea",
     "note": "Adoption snapshot only; recompute live coverage each cycle. Current retrieval unchanged; historical deferrals retained in register.",
-    "known_completion_remaining": 61,
+    "known_completion_remaining": 29,
     "mandatory_remaining": 0,
     "priority_remaining": 0,
     "large_reserve_remaining": 0,
-    "last_reconciled_utc": "2026-12-08T00:36:54.055Z",
+    "last_reconciled_utc": "2026-12-08T00:38:15.238Z",
     "additional_completion_records": {
       "399586": {
         "new_outstanding_at_screening": 11
@@ -248,7 +256,7 @@
       ],
       "completed_utc": "2026-12-07T19:05:00.315Z"
     },
-    "large_completion_remaining": 61,
+    "large_completion_remaining": 29,
     "full_backlog_required": true,
     "full_backlog_adoption_utc": "2026-12-07T19:31:41.800Z",
     "full_backlog_remaining_at_adoption": 716
