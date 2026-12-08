@@ -270,7 +270,7 @@
       "signature": null,
       "date": "1689-02-20",
       "basis": "Explicit earlier dispatch of Diego Antonio de Viana Hinojosa in PARES 399588 image 1; search Gregorio de Hoyos y Montoya, Manuela del Campo, Jamaica and Batabano; obtain voyage declarations rather than repeated local-sale testimony.",
-      "status": "catalogue_resolution_pending",
+      "status": "catalogue_lookup_requested",
       "record_id": null,
       "total_images": null,
       "identity_verified": false,
@@ -464,6 +464,20 @@
       "novelty_check": "pending",
       "basis": "399558 image 26, judicial order dated 6 May 1687 refers to English balandra arriving in April with former resident Don Manuel Merino (reading probable), described as alzado. Locate independent voyage or capture proceedings; no Cayman connection established.",
       "source_locator": "PARES 399558 images 25–27"
+    },
+    {
+      "target_id": "montes-oca-batabano-1688",
+      "priority_score": 80,
+      "title": "Batabano confiscation proceedings, Gaspar Montes de Oca and Pedro de Arango",
+      "signature": "ESCRIBANIA,49A; ESCRIBANIA,49B",
+      "date": "1688–1697",
+      "status": "parent_verified_not_digitized",
+      "record_id": null,
+      "identity_verified": false,
+      "parent_catalogue_id": "85087",
+      "related_parent_catalogue_id": "85088",
+      "basis": "Verified catalogue descriptions in revision 12; 2 pieces in 49A, 1 in 49B; fiscal litigation over seizure of enslaved persons introduced at Batabano. Distinct from known 1689 Jamaica declarations unless evidence establishes a relationship. Possible regional voyage testimony, no confirmed Nicolao/Cayman reference.",
+      "novelty_check": "pending"
     }
   ],
   "target_queue_policy": {
@@ -481,20 +495,21 @@
   },
   "catalogue_resolution": {
     "status": "requested",
-    "request_commit": "1d03f51982741560357fc450d7e2cd1a0af1c7ad",
-    "revision": 12,
+    "request_commit": "aa5819a7e486b2b3bb2a5bbc8ea0c92369f4ab27",
+    "revision": 13,
     "signatures": [
-      "ESCRIBANIA,S.5",
-      "ESCRIBANIA,48B",
-      "ESCRIBANIA,49A",
-      "ESCRIBANIA,49B",
-      "ESCRIBANIA,50A"
+      "ESCRIBANIA,50A",
+      "ESCRIBANIA,50B",
+      "ESCRIBANIA,50C",
+      "ESCRIBANIA,51A",
+      "ESCRIBANIA,51B"
     ],
     "target_ids": [
       "nicolao-fishermen",
-      "cachimbo-1689"
+      "cachimbo-1689",
+      "batabano-1689"
     ],
-    "submitted_utc": "2026-12-08T02:36:58.742Z"
+    "submitted_utc": "2026-12-08T02:40:18.861Z"
   },
   "catalogue_history": [
     {
@@ -579,11 +594,28 @@
       "artifact_sha256": "bb64e3e05d64e7603a238731257409666dd26d5dadf32db1fcded984f6fa1216",
       "resolved_utc": "2026-12-08T02:17:17.956Z",
       "note": "Verified full digitized child inventories: SD110 73, SD109 82, SD108 65. Sole SD110 item dated 20 Feb 1689 is previously completed 399571, unrelated widow petition. Exact referenced declarations not identified; no assumed identity. SD109 named illicit commerce proceedings 399558 identified as distinct candidate."
+    },
+    {
+      "status": "resolved_partial",
+      "request_commit": "1d03f51982741560357fc450d7e2cd1a0af1c7ad",
+      "revision": 12,
+      "signatures": [
+        "ESCRIBANIA,S.5",
+        "ESCRIBANIA,48B",
+        "ESCRIBANIA,49A",
+        "ESCRIBANIA,49B",
+        "ESCRIBANIA,50A"
+      ],
+      "target_ids": [
+        "nicolao-fishermen",
+        "cachimbo-1689"
+      ],
+      "submitted_utc": "2026-12-08T02:36:58.742Z",
+      "run_id": 47972261171,
+      "artifact_id": 16127344874,
+      "artifact_sha256": "354e3353381ff98b8a14120ff462d279f65080ca70420be34c41a5aff4eaee85",
+      "resolved_utc": "2026-12-08T02:40:15.963Z",
+      "note": "Verified ZIP hash and inspected catalogue.json. S.5 full inventory 85 units. 48B scope 1684–1688 no identified Nicolao case. 49A and 49B nondigitized, describe same 1688 Batabano seizure of enslaved persons, fiscal vs Gaspar Montes de Oca and Pedro de Arango, concluded 1697, 3 pieces across 2 legajos; no Nicolao/Cayman link. 50A exact search failed, but inventory row verifies 85089; 50B 85090, 50C 85091, 51A 85092 (all 1689), 51B 85093 (1690)."
     }
-  ],
-  "lease": {
-    "owner": "manual",
-    "cycle_id": "manual-nicolao-rev12-2026-12-08T02:40:11.528Z",
-    "expires_utc": "2026-12-08T02:55:11.528Z"
-  }
+  ]
 }
