@@ -64,14 +64,14 @@
     "signature": "GUATEMALA,22,R.1,N.11",
     "status": "active_partial",
     "next_range": [
-      64,
+      84,
       151
     ],
     "total_images": 813,
     "next_commit": "5309d59c453dc5db14642a5218139fa3b1f48fc0",
     "reviewed": [
       2,
-      63
+      83
     ],
     "retrieved": [
       2,
@@ -83,7 +83,7 @@
         1
       ],
       [
-        64,
+        84,
         813
       ]
     ],
@@ -104,7 +104,7 @@
     "reviewed_ranges": [
       [
         2,
-        63
+        83
       ]
     ],
     "last_run_id": 47978397822,
@@ -117,7 +117,7 @@
     "fresh_reviewed_ranges": [
       [
         50,
-        63
+        83
       ]
     ]
   },
@@ -168,17 +168,17 @@
     }
   },
   "progress_watchdog": {
-    "last_cycle_utc": "2026-12-08T04:10:59.630Z",
-    "last_cycle_id": "manual-347734-reconcile-2026-12-08T04:09:28.329Z",
-    "last_cycle_new_screened": 14,
+    "last_cycle_utc": "2026-12-08T04:14:39.602Z",
+    "last_cycle_id": "manual-347734-64-2026-12-08T04:13:07.875Z",
+    "last_cycle_new_screened": 20,
     "consecutive_zero_review_cycles": 0,
-    "last_review_progress_utc": "2026-12-08T04:10:59.630Z",
+    "last_review_progress_utc": "2026-12-08T04:14:39.602Z",
     "last_blocker_stage": null,
     "last_blocker_summary": null,
     "last_alert_utc": null,
     "stall_alerted": false,
-    "last_cycle_reconciled_prior_turn": 48,
-    "last_cycle_actual_new_screened_this_turn": 14
+    "last_cycle_reconciled_prior_turn": 0,
+    "last_cycle_actual_new_screened_this_turn": 20
   },
   "deferred_manuscripts": {},
   "completion_policy": {
@@ -194,11 +194,11 @@
     "unknown_count_records": [],
     "source_register_commit": "850acd4e16bf7a8a7073b7d0bc0b773d377bc5ea",
     "note": "Adoption snapshot only; recompute live coverage each cycle. Current retrieval unchanged; historical deferrals retained in register.",
-    "known_completion_remaining": 751,
+    "known_completion_remaining": 731,
     "mandatory_remaining": 0,
     "priority_remaining": 0,
     "large_reserve_remaining": 0,
-    "last_reconciled_utc": "2026-12-08T04:10:59.630Z",
+    "last_reconciled_utc": "2026-12-08T04:14:39.602Z",
     "additional_completion_records": {
       "399586": {
         "new_outstanding_at_screening": 11
@@ -223,7 +223,7 @@
       ],
       "completed_utc": "2026-12-07T19:05:00.315Z"
     },
-    "large_completion_remaining": 751,
+    "large_completion_remaining": 731,
     "full_backlog_required": true,
     "full_backlog_adoption_utc": "2026-12-07T19:31:41.800Z",
     "full_backlog_remaining_at_adoption": 716,
@@ -1041,10 +1041,5 @@
     },
     "note": "User approved prioritization; heuristic, not a quota. Preserve previous leads and completion rules; only public archival locators in GitHub, no private index or dossiers uploaded.",
     "updated_utc": "2026-12-08T03:14:22.419Z"
-  },
-  "lease": {
-    "owner": "manual",
-    "cycle_id": "manual-347734-64-2026-12-08T04:13:07.875Z",
-    "expires_utc": "2026-12-08T04:28:07.875Z"
   }
 }
