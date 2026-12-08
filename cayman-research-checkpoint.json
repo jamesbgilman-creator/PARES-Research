@@ -468,5 +468,10 @@
       "artifact_id": 16122974413,
       "artifact_sha256": "aeb93adf84212bec8dd7ecbb5ed019a502b2f552d6f073ef7af8921bc2b02e79"
     }
-  ]
+  ],
+  "lease": {
+    "owner": "manual",
+    "cycle_id": "manual-catalogue-rev9-2026-12-08T01:34:43.942Z",
+    "expires_utc": "2026-12-08T01:49:43.942Z"
+  }
 }
