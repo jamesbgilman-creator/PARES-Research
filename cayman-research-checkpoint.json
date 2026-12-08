@@ -340,16 +340,17 @@
     },
     {
       "target_id": "juan-ignacio",
-      "priority_score": 91,
+      "priority_score": 97,
       "title": "Juan Ignacio earlier examination",
       "signature": null,
-      "date": "1668–1670",
-      "basis": "Locate prior examination before Frutos Delgado; compare later references and distinguish independent testimony from copies.",
-      "status": "catalogue_resolution_pending",
+      "date": "1669–1670 (inferred from Delgado tenure)",
+      "basis": "AGI MEXICO,48,R.1,N.39, PARES 362709, image 74 / f.36v, examination 20 August 1672 explicitly refers to earlier examination before Don Frutos and English surgeon Luis Ricardo. Previously reviewed source, no repeat full retrieval. Seek earlier judicial record or duplicate in Delgado-era correspondence and residencias. Search Juan Ygnacio, Luis Ricardo, Luis Richardo. Delgado tenure narrows date; no exact date/location established.",
+      "status": "catalogue_lookup_requested",
       "record_id": null,
       "total_images": null,
       "identity_verified": false,
-      "novelty_check": "pending"
+      "novelty_check": "pending",
+      "source_locator": "362709 image 74; see also images 71–75; distinguish report images 246–252 from sworn testimony."
     },
     {
       "target_id": "escobedo-1672",
@@ -520,11 +521,11 @@
       "parent_catalogue_id": "86431",
       "record_id": null,
       "identity_verified": false,
-      "status": "catalogue_lookup_requested",
+      "status": "parent_verified_no_digital_link",
       "novelty_check": "no_prior_review_found_in_available_context",
       "basis": "Laprise p.11 n.58 precise source citation; PARES parent catalogue verified as Cartagena litigation, including Portobelo events. Exact piece and digital availability unresolved.",
       "published_source_url": "https://diable-volant.github.io/flibuste/blog/GdF2021-roc-le-bresilien.pdf",
-      "catalogue_note": "Official indexed PARES description recovered despite revision 14 HTTP 502: ESCRIBANIA,577A (86431), 1668–1670. First listed case is Bracamonte's 1668 Portobelo proceedings, covering capitulations and Figueroa Barrantes's defense/relief preparations, transmitted to the Crown, five pieces. This strongly corroborates Laprise's N.1 pieza 5 citation but does not identify the Gallardina testimony as a separate digital unit. No digitization verified. Seek precise piece reproduction or independent duplicate in Panama 50,72,81 or Bracamonte residencia ESCRIBANIA,462A (published secondary source leads only). Portete N.8A now screened in full; Gallardina depositions are the next source-specific comparison to test vessel identity and nationality discrepancy. Laprise, Nouvelles perspectives pour l'étude d'Exquemelin, p.7 n.42 independently repeats exact citation and places Champagne's capture in August 1668. Published title names coast guard flagship capture at Barú. Later recapture corroborated by n.43. No accessible scans or proof of Cayman passage.",
+      "catalogue_note": "Official indexed PARES description recovered despite revision 14 HTTP 502: ESCRIBANIA,577A (86431), 1668–1670. First listed case is Bracamonte's 1668 Portobelo proceedings, covering capitulations and Figueroa Barrantes's defense/relief preparations, transmitted to the Crown, five pieces. This strongly corroborates Laprise's N.1 pieza 5 citation but does not identify the Gallardina testimony as a separate digital unit. No digitization verified. Seek precise piece reproduction or independent duplicate in Panama 50,72,81 or Bracamonte residencia ESCRIBANIA,462A (published secondary source leads only). Portete N.8A now screened in full; Gallardina depositions are the next source-specific comparison to test vessel identity and nationality discrepancy. Laprise, Nouvelles perspectives pour l'étude d'Exquemelin, p.7 n.42 independently repeats exact citation and places Champagne's capture in August 1668. Published title names coast guard flagship capture at Barú. Later recapture corroborated by n.43. No accessible scans or proof of Cayman passage. Revision 15 retry HTTP502.",
       "catalogue_status": "parent_description_verified_exact_piece_unresolved",
       "catalogue_url": "https://pares.mcu.es/ParesBusquedas20/catalogo/description/86431",
       "additional_published_source_url": "https://www.academia.edu/113708587/Nouvelles_perspectives_pour_l%C3%A9tude_dExquemelin"
@@ -535,12 +536,148 @@
       "priority_score": 90,
       "signature": "GUATEMALA,22,R.1,N.11AY",
       "date": "1670-10-28",
-      "status": "catalogue_lookup_requested",
+      "status": "parent_verified_exact_unit_unresolved",
       "record_id": null,
       "identity_verified": false,
       "novelty_check": "pending",
       "basis": "Laprise, Nouvelles perspectives pour l'étude d'Exquemelin p.7 n.43, letter to governor of Santa Marta from Boquerón; cited for later capture at Rio de la Hacha by Edward Collier's detachment. Separate chronological event, not substitute for 1668 Barú prisoner examinations. No established Cayman reference.",
-      "published_source_url": "https://www.academia.edu/113708587/Nouvelles_perspectives_pour_l%C3%A9tude_dExquemelin"
+      "published_source_url": "https://www.academia.edu/113708587/Nouvelles_perspectives_pour_l%C3%A9tude_dExquemelin",
+      "parent_catalogue_id": "347723",
+      "catalogue_note": "GUATEMALA,22 1666–1670 verified from search result; parent expansion and exact signature queries returned 502. Digital availability of exact enclosure unverified."
+    },
+    {
+      "target_id": "juan-zon-fleet",
+      "title": "Juan Zon and eight-vessel fleet division",
+      "priority_score": 98,
+      "signature": "MEXICO,559",
+      "date": "1669–1670",
+      "status": "catalogue_resolution_pending",
+      "record_id": null,
+      "identity_verified": false,
+      "novelty_check": "pending",
+      "basis": "Locate separate original statements, covering dispatches and copies connected to MEXICO,559 ff.6r–10v; distinguish retrospective evidence and chronological discrepancies."
+    },
+    {
+      "target_id": "jones-reyning-yhallahs",
+      "title": "Morgan Jones, Reyning and Yhallahs after recall meeting",
+      "priority_score": 97,
+      "signature": null,
+      "date": "1671–1672",
+      "status": "catalogue_resolution_pending",
+      "record_id": null,
+      "identity_verified": false,
+      "novelty_check": "pending",
+      "basis": "Follow original recall reply and related dispatches, voyages and independent testimonies. Check TNA CO 1/29/36(i), CO 1/28/32 and BL Add MS 12424 against prior acquisitions; no paid orders."
+    },
+    {
+      "target_id": "ary-hutchinson-attacks",
+      "title": "Captain Ary and Spanish attacks on Cayman",
+      "priority_score": 96,
+      "signature": "CO 1/25",
+      "date": "1669–1670",
+      "status": "catalogue_resolution_pending",
+      "record_id": null,
+      "identity_verified": false,
+      "novelty_check": "pending",
+      "basis": "Trace separate reports and command identities from CO 1/25 f.151, CSP 280.I and 310.I–II; do not merge Ary with unnamed governor."
+    },
+    {
+      "target_id": "boc-guliett",
+      "title": "Juan Boc and Roberto Guliett independent testimony",
+      "priority_score": 95,
+      "signature": "MEXICO,559; MEXICO,48,R.1,N.39",
+      "date": "1669–1672",
+      "status": "catalogue_resolution_pending",
+      "record_id": null,
+      "identity_verified": false,
+      "novelty_check": "pending",
+      "basis": "Find other sworn statements, vessel names and captains; distinguish Dutch and English identities rather than merge legless mariners."
+    },
+    {
+      "target_id": "bran-dabsin-gaf",
+      "title": "Bran, Dabsín and Gaf independent voyage records",
+      "priority_score": 95,
+      "signature": "MEXICO,559",
+      "date": "1669–1670",
+      "status": "catalogue_resolution_pending",
+      "record_id": null,
+      "identity_verified": false,
+      "novelty_check": "pending",
+      "basis": "Follow names and spelling variants from original depositions; search related Spanish, English and French records; no inferred identity accepted."
+    },
+    {
+      "target_id": "pixon-settlement",
+      "title": "Jean Pixon related settlement testimony",
+      "priority_score": 94,
+      "signature": "INDIFERENTE,2542",
+      "date": "1670",
+      "status": "catalogue_resolution_pending",
+      "record_id": null,
+      "identity_verified": false,
+      "novelty_check": "pending",
+      "basis": "Seek additional related examinations or copies beyond previously reviewed ff.10r–15v; check prior coverage before retrieval."
+    },
+    {
+      "target_id": "morris-lilly",
+      "title": "John Morris and Lilly, lost vessel and recruited crew",
+      "priority_score": 93,
+      "signature": null,
+      "date": "1671–1672",
+      "status": "catalogue_resolution_pending",
+      "record_id": null,
+      "identity_verified": false,
+      "novelty_check": "pending",
+      "basis": "Find independent prize, naval and colonial records naming lost vessel or recruits; prior Beeston material not counted as new."
+    },
+    {
+      "target_id": "griffing-casten",
+      "title": "Griffing and Casten independent vessel and voyage records",
+      "priority_score": 92,
+      "signature": null,
+      "date": "1668–1669",
+      "status": "catalogue_resolution_pending",
+      "record_id": null,
+      "identity_verified": false,
+      "novelty_check": "pending",
+      "basis": "Seek independent vessel records and contemporary testimony to corroborate Dutch narrative; dates approximate."
+    },
+    {
+      "target_id": "hermon-douglas-sprague",
+      "title": "Hermon, Douglas and Sprague vessel identification",
+      "priority_score": 90,
+      "signature": "Massachusetts Archives 60",
+      "date": "1664–1665",
+      "status": "catalogue_resolution_pending",
+      "record_id": null,
+      "identity_verified": false,
+      "novelty_check": "pending",
+      "basis": "Follow depositions 60:223,225,229,231–232 and related Blue Dove legal proceedings; avoid duplicate known depositions."
+    },
+    {
+      "target_id": "ricardo-inquisition",
+      "title": "Luis Ricardo English surgeon, inquisitorial testimony",
+      "priority_score": 89,
+      "signature": "AGN (Mexico), Inquisición, vol.621, exp.1, f.2",
+      "date": "1672-03-16",
+      "status": "catalogue_resolution_pending",
+      "record_id": null,
+      "identity_verified": false,
+      "novelty_check": "pending",
+      "basis": "Public scholarly citations to Francisco Xavier del Valle deposition and English surgeon Luis Ricardo in Mérida, independently matching name, occupation and place in 362709 image 74. Check original witness information and related examinations; no proof Ricardo visited Cayman.",
+      "published_source_url": "https://revistaantropica.uady.mx/public/documentos/numCompletos/007_7_antropica_2018.pdf#page=92"
+    },
+    {
+      "target_id": "delgado-residencia-1672",
+      "title": "Frutos Delgado judicial review",
+      "priority_score": 92,
+      "signature": "ESCRIBANIA,319B",
+      "date": "1672–1675",
+      "status": "catalogue_lookup_requested",
+      "record_id": null,
+      "identity_verified": false,
+      "novelty_check": "pending",
+      "basis": "Published citation identifies Delgado's own residencia. Check catalogue and underlying witness material for earlier examination, not assumed to contain it.",
+      "published_source_url": "https://ciesas.repositorioinstitucional.mx/jspui/bitstream/1015/455/1/TE%20B.O.%202017%20Juan%20Pablo%20Bolio%20Ortiz.pdf#page=186"
     }
   ],
   "target_queue_policy": {
@@ -558,20 +695,20 @@
   },
   "catalogue_resolution": {
     "status": "requested",
-    "request_commit": "759b6cba4039ee04d78d6d8d5db972110e744f15",
-    "revision": 15,
+    "request_commit": "0b430dc0d7bd5d7be4236b016983fc42a99216c8",
+    "revision": 16,
     "signatures": [
-      "GUATEMALA,22,R.1,N.11AY",
-      "GUATEMALA,22,R.1,N.11",
-      "GUATEMALA,22",
-      "ESCRIBANIA,577A",
-      "SANTA_FE,43"
+      "ESCRIBANIA,319B",
+      "ESCRIBANIA,315A",
+      "ESCRIBANIA,318A",
+      "ESCRIBANIA,318B",
+      "ESCRIBANIA,1191"
     ],
     "target_ids": [
-      "gallardina-prisoners",
-      "gallardina-salazar-1670"
+      "juan-ignacio",
+      "delgado-residencia-1672"
     ],
-    "submitted_utc": "2026-12-08T03:03:30.111Z"
+    "submitted_utc": "2026-12-08T03:14:28.728Z"
   },
   "catalogue_history": [
     {
@@ -724,11 +861,41 @@
       "artifact_sha256": "1f3af0b9550361910e35b095630800586790c333ffa313e4eaafbbb26cbec987",
       "resolved_utc": "2026-12-08T02:53:02.768Z",
       "note": "Actual catalogue.json and SHA256 verified. N.8 exact parent description explicitly confirms N.8A, dated 15 October 1668; place discrepancy Suerre/Coclé/Matina. ESCRIBANIA 577A and N.1 HTTP502; INDIFERENTE 2578 HTTP503; unresolved, no negative inference."
+    },
+    {
+      "status": "resolved_partial",
+      "request_commit": "759b6cba4039ee04d78d6d8d5db972110e744f15",
+      "revision": 15,
+      "signatures": [
+        "GUATEMALA,22,R.1,N.11AY",
+        "GUATEMALA,22,R.1,N.11",
+        "GUATEMALA,22",
+        "ESCRIBANIA,577A",
+        "SANTA_FE,43"
+      ],
+      "target_ids": [
+        "gallardina-prisoners",
+        "gallardina-salazar-1670"
+      ],
+      "submitted_utc": "2026-12-08T03:03:30.111Z",
+      "run_id": 47975765937,
+      "artifact_id": 16129189761,
+      "artifact_sha256": "10b1b2b8816eb43c370169a15e5541d918e02a7a2f5900b39e144d944f4587f4",
+      "resolved_utc": "2026-12-08T03:14:22.419Z",
+      "note": "ZIP hash verified and catalogue.json inspected. GUATEMALA,22 parent 347723 (1666–1670, search lists nondigitized parent); SANTA_FE,43 parent 388951 (1656–1672); both parent expansions failed HTTP502. Exact GUATEMALA N.11AY/N.11 and ESCRIBANIA,577A also HTTP502; no exact match, no inference of absent enclosures."
     }
   ],
-  "lease": {
-    "owner": "manual",
-    "cycle_id": "manual-ignacio-index-2026-12-08T03:14:22.419Z",
-    "expires_utc": "2026-12-08T03:29:22.419Z"
+  "research_focus": {
+    "mode": "known_cayman_contact_source_led",
+    "period": "1664–1674 priority within 1520–1720 overall scope",
+    "priority_heuristic": {
+      "roc_reyning_yhallahs": 35,
+      "fleet_captains": 25,
+      "turtle_fisheries_settlements": 20,
+      "spanish_attacks_ary": 15,
+      "other": 5
+    },
+    "note": "User approved prioritization; heuristic, not a quota. Preserve previous leads and completion rules; only public archival locators in GitHub, no private index or dossiers uploaded.",
+    "updated_utc": "2026-12-08T03:14:22.419Z"
   }
 }
