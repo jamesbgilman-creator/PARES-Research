@@ -62,13 +62,13 @@
   "current": {
     "record_id": "347734",
     "signature": "GUATEMALA,22,R.1,N.11",
-    "status": "active_partial",
+    "status": "retrieval_requested",
     "next_range": [
       2,
       151
     ],
     "total_images": 813,
-    "next_commit": "b5e80fadd838ccbbbf95415b98aa49679f17c57f",
+    "next_commit": "5309d59c453dc5db14642a5218139fa3b1f48fc0",
     "reviewed": [],
     "retrieved": [],
     "unexamined_ranges": [
@@ -78,7 +78,6 @@
       ]
     ],
     "priority_score": 90,
-    "last_run_id": 47978091196,
     "last_artifact_id": 16131097116,
     "blocked_ranges": [
       [
@@ -985,10 +984,5 @@
     },
     "note": "User approved prioritization; heuristic, not a quota. Preserve previous leads and completion rules; only public archival locators in GitHub, no private index or dossiers uploaded.",
     "updated_utc": "2026-12-08T03:14:22.419Z"
-  },
-  "lease": {
-    "owner": "manual",
-    "cycle_id": "manual-347734-diagnostic-2026-12-08T03:22:54.695Z",
-    "expires_utc": "2026-12-08T03:37:54.695Z"
   }
 }
