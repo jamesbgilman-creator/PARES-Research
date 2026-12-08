@@ -1,5 +1,5 @@
 {
-  "state": "ACTIVE",
+  "state": "STOP_FOUND",
   "catalogue_coverage": {
     "108": [
       62,
@@ -62,7 +62,7 @@
   "current": {
     "record_id": "347734",
     "signature": "GUATEMALA,22,R.1,N.11",
-    "status": "active_partial",
+    "status": "discovery",
     "next_range": [
       398,
       451
@@ -124,7 +124,7 @@
   "queue": [
     "347734"
   ],
-  "direct_cayman_found": false,
+  "direct_cayman_found": true,
   "last_completed": {
     "record_id": "381456",
     "signature": "PANAMA,24,R.1,N.8",
@@ -1095,5 +1095,15 @@
     "note": "User approved prioritization; heuristic, not a quota. Preserve previous leads and completion rules; only public archival locators in GitHub, no private index or dossiers uploaded.",
     "updated_utc": "2026-12-08T03:14:22.419Z"
   },
-  "lease": null
+  "lease": null,
+  "discovery": {
+    "record_id": "347734",
+    "signature": "GUATEMALA,22,R.1,N.11",
+    "image": 407,
+    "artifact_id": 16216051008,
+    "run_id": 48160627256,
+    "utc": "2026-12-08T21:27:00.962Z",
+    "status": "direct_reference_verified_novelty_pending",
+    "note": "Direct reference visually confirmed. Private evidence preservation and novelty check required before resumption."
+  }
 }
