@@ -1,15 +1,16 @@
 {
   "signatures": [
-    "ESCRIBANIA,319B",
-    "ESCRIBANIA,315A",
-    "ESCRIBANIA,318A",
-    "ESCRIBANIA,318B",
-    "ESCRIBANIA,1191"
+    "ESCRIBANIA,577A",
+    "ESCRIBANIA,577A,N.1",
+    "GUATEMALA,22",
+    "GUATEMALA,22,R.1,N.11",
+    "GUATEMALA,22,R.1,N.11AY"
   ],
   "verified_parent_ids": {
-    "ESCRIBANIA,1191": "87427"
+    "ESCRIBANIA,577A": "86431",
+    "GUATEMALA,22": "347723"
   },
   "expand_parents": true,
-  "revision": 16,
-  "purpose": "Locate Delgado's 1672–1675 residencia and 1669–1670 proceedings against Rodrigo Flores de Aldana, and corresponding Council judgment. Seek original Juan Ignacio examination via source-specific 362709 image 74 lead; exact internal unit and digitization remain unverified. Do not assume a match."
+  "revision": 17,
+  "purpose": "User specifically requests retry of Gallardina catalogue after prior HTTP502. Resolve exact ESCRIBANIA,577A,N.1,pieza 5 Barú prisoner testimony and separate Salazar Betancur 28 October 1670 letter GUATEMALA,22,R.1,N.11AY; use verified direct parent descriptions and inventories, distinguish confirmed digital unit from non-digitized or unavailable parent."
 }
