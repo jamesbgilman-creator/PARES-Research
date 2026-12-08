@@ -62,7 +62,7 @@
   "current": {
     "record_id": "399577",
     "signature": "SANTO_DOMINGO,110,R.2,N.16",
-    "status": "retrieval_requested",
+    "status": "reviewed_partial",
     "next_range": [
       546,
       546
@@ -71,32 +71,24 @@
     "next_commit": "fc015a9b2341bec91ccd0acb13481d36dd929604",
     "reviewed": [
       1,
-      545
+      650
     ],
     "retrieved": [
       1,
-      545
+      650
     ],
     "unexamined_ranges": [
-      [
-        546,
-        546
-      ],
       [
         651,
         652
       ]
     ],
     "priority_score": 61,
-    "last_run_id": 47955769135,
-    "last_artifact_id": 16119644991,
+    "last_run_id": 47957350664,
+    "last_artifact_id": 16121257214,
     "reviewed_ranges": [
       [
         1,
-        545
-      ],
-      [
-        547,
         650
       ],
       [
@@ -107,10 +99,6 @@
     "retrieved_ranges": [
       [
         1,
-        545
-      ],
-      [
-        547,
         650
       ],
       [
@@ -138,7 +126,6 @@
         ]
       ],
       "missing_images": [
-        546,
         651,
         652
       ],
@@ -180,13 +167,13 @@
     }
   },
   "progress_watchdog": {
-    "last_cycle_utc": "2026-12-08T00:50:09.996Z",
-    "last_cycle_id": "manual-final-2026-12-08T00:49:11.933Z",
+    "last_cycle_utc": "2026-12-08T00:56:56.790Z",
+    "last_cycle_id": "manual-final-2026-12-08T00:55:35.624Z",
     "last_cycle_new_screened": 1,
     "consecutive_zero_review_cycles": 0,
-    "last_review_progress_utc": "2026-12-08T00:50:09.996Z",
+    "last_review_progress_utc": "2026-12-08T00:56:56.790Z",
     "last_blocker_stage": "partial_retrieval",
-    "last_blocker_summary": "Recovered 542 verified blank. Three scans still missing.",
+    "last_blocker_summary": "Recovered 546 visually examined. Two scans remain missing.",
     "last_alert_utc": null,
     "stall_alerted": false,
     "last_cycle_reconciled_prior_turn": 0,
@@ -206,11 +193,11 @@
     "unknown_count_records": [],
     "source_register_commit": "850acd4e16bf7a8a7073b7d0bc0b773d377bc5ea",
     "note": "Adoption snapshot only; recompute live coverage each cycle. Current retrieval unchanged; historical deferrals retained in register.",
-    "known_completion_remaining": 3,
+    "known_completion_remaining": 2,
     "mandatory_remaining": 0,
     "priority_remaining": 0,
     "large_reserve_remaining": 0,
-    "last_reconciled_utc": "2026-12-08T00:50:09.996Z",
+    "last_reconciled_utc": "2026-12-08T00:56:56.790Z",
     "additional_completion_records": {
       "399586": {
         "new_outstanding_at_screening": 11
@@ -235,7 +222,7 @@
       ],
       "completed_utc": "2026-12-07T19:05:00.315Z"
     },
-    "large_completion_remaining": 3,
+    "large_completion_remaining": 2,
     "full_backlog_required": true,
     "full_backlog_adoption_utc": "2026-12-07T19:31:41.800Z",
     "full_backlog_remaining_at_adoption": 716
