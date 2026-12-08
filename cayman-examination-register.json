@@ -149,10 +149,10 @@
       "signature": "SANTO_DOMINGO,109,R.4,N.80",
       "catalogue_title": "Expediente sobre comercio ilícito",
       "catalogue_date": "1687-10-12/1688-09-06",
-      "identity_status": "verified_catalogue",
+      "identity_status": "verified_viewer",
       "catalogue_url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/399558",
-      "total_images": null,
-      "status": "queued_opening",
+      "total_images": 52,
+      "status": "active_partial",
       "priority": {
         "components": {
           "chronology": 23,
@@ -164,15 +164,59 @@
         "score": 73,
         "basis": "Named illicit-commerce proceedings in the relevant Cuba governor correspondence, 1687–1688, plausible source of maritime seizure and route testimony; no verified Nicolao or Cayman connection. More specific source type than generic dispatches. No previous screening identified in available register; novelty provisional."
       },
-      "screening": [],
-      "retrieved_ranges": [],
-      "unexamined_ranges": [],
+      "screening": [
+        {
+          "key": "399558:1-1:16126683303:visual-screen",
+          "range": [
+            1,
+            1
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "Opened original 832x1182 facsimile after verifying ZIP SHA256, manifest identity/range, individual SHA256, byte length and decoder dimensions.",
+          "legibility": "Main text generally legible; names and abbreviated dates require transcription.",
+          "note": "Fiscal's review of judicial proceedings concerning illicit commerce, foreign vessels (navios extranjeros), local official jurisdiction, and mines of Santiago del Prado; proposes action involving Alvaro Romero (reading provisional). Marginal/end date 1688. No explicit Cayman or Nicolao identified on image 1. Subsequent evidence and vessel details remain to be screened.",
+          "provenance": {
+            "artifact_id": 16126683303,
+            "run_id": 47969610942,
+            "request_commit": "2a8dbfee511e7df9314cbfe35a71ada28372c9a1",
+            "zip_sha256": "20221ea85fca11eda7eaa58e2ada1634c290279830158c96fd5febc701f460f1",
+            "image_sha256": "bbc1149c6a72f4e51f494e6d09cfec6ec5245256b186b699cf1f880cb251b4da",
+            "hashes_verified": true,
+            "manifest_identity_range_verified": true
+          },
+          "reviewed_utc": "2026-12-08T02:20:13.290Z"
+        }
+      ],
+      "retrieved_ranges": [
+        {
+          "range": [
+            1,
+            1
+          ],
+          "artifact_id": 16126683303,
+          "run_id": 47969610942,
+          "zip_sha256": "20221ea85fca11eda7eaa58e2ada1634c290279830158c96fd5febc701f460f1",
+          "hashes_verified": true
+        }
+      ],
+      "unexamined_ranges": [
+        [
+          2,
+          52
+        ]
+      ],
       "catalogue_provenance": {
         "artifact_id": 16127815527,
         "run_id": 47968689576,
         "request_commit": "6180dcca035954a5368e07011245fd6f103ca69b",
         "zip_sha256": "bb64e3e05d64e7603a238731257409666dd26d5dadf32db1fcded984f6fa1216",
         "inventory_parent_id": "399478"
+      },
+      "completion_policy": {
+        "version": "V5",
+        "class": "priority_51_150",
+        "reason": "Verified 52-image manuscript; prioritize full examination."
       }
     },
     "399568": {
