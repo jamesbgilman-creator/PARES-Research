@@ -659,6 +659,40 @@
             "hashes_verified": true
           },
           "reviewed_utc": "2026-12-08T22:47:58.528Z"
+        },
+        {
+          "range": [
+            548,
+            571
+          ],
+          "status": "screened",
+          "verification_status": "fresh_visual_screening",
+          "direct_cayman": "none_additional_identified",
+          "method": "Actually opened twelve paired full-page original-derived views from validated ZIP.",
+          "blank_images": [
+            549,
+            553,
+            556,
+            560,
+            563,
+            565,
+            568
+          ],
+          "note": "548–550 Council consultation conclusion and docket. 551–554 Juan López de la Flor letter, Cartago 12 Sept 1670, Granada attack and defense of Costa Rica, with endorsement. 555–557 Audiencia letter 23 Sept 1670, release of Spaniards and seizure of other captives, docket. 558–559 Juan Pérez de Guadamar (reading provisional), Granada 28 Aug 1670, copy certified Cartago Sept 1670, reports attack and ransom, Punta Gorda. 561–564 Sebastián Álvarez Alfonso on San Juan river defenses and vessels, Aug 1670, docket. 566–569 viceroy's letter Mexico 25 March 1671, reports on Santa Marta, Caracas, Nicaragua, enemy fleets and Cuban reports of vessels near Cabo de Tiburón; archive endorsement. 570–571 begins subunit with archival stamp N.11ay (read provisionally), bishop-president's letter to viceroy about new hostilities, letters of Juan López de la Flor and Panama, Havana shipmaster account, Florida vessel, Granada defense; continue enclosure inspection. No additional direct Cayman identified.",
+          "provenance": {
+            "range": [
+              452,
+              601
+            ],
+            "artifact_id": 16223260251,
+            "run_id": 48169103617,
+            "request_commit": "9e92fea04a1d2afce3e2019018be7b4d4f9eba38",
+            "zip_sha256": "5c63a8021c065d65503eabd79ce010b3b888ab4b7ae2b3bf79a8b00d7e27de3b",
+            "manifest_identity_range_verified": true,
+            "all_150_image_hashes_verified": true,
+            "hashes_verified": true
+          },
+          "reviewed_utc": "2026-12-08T22:51:12.138Z"
         }
       ],
       "retrieved_ranges": [
@@ -720,7 +754,7 @@
           1
         ],
         [
-          548,
+          572,
           813
         ]
       ],
