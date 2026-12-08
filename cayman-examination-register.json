@@ -95,6 +95,26 @@
             "hashes_verified": true
           },
           "reviewed_utc": "2026-12-08T04:14:39.602Z"
+        },
+        {
+          "range": [
+            84,
+            89
+          ],
+          "status": "screened",
+          "verification_status": "fresh_visual_screening",
+          "direct_cayman": "none_identified",
+          "blank_images": [
+            88
+          ],
+          "method": "Opened six individual facsimiles from existing ZIP with verified archive digest.",
+          "note": "84–85 bishop elect of Nicaragua letter closing, Granada 27 July 1666, soldiers' pay and provisions; docket. 86–87 Pedro de Ocon y Trillo, Granada 11 August 1666, manpower and defense against pirate incursions, references Costa Rica and river; 88 archive blank placeholder; 89 docket. No explicit Cayman identified.",
+          "provenance": {
+            "artifact_id": 16132305157,
+            "run_id": 47978397822,
+            "zip_sha256": "4012760823e7d085d32c3f98ef5164033705cbe151ce84e07b5d4e94f0cad211"
+          },
+          "reviewed_utc": "2026-12-08T06:15:28.963Z"
         }
       ],
       "retrieved_ranges": [
@@ -118,7 +138,7 @@
           1
         ],
         [
-          84,
+          90,
           813
         ]
       ],
