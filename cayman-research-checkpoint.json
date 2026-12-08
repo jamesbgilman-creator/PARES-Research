@@ -270,7 +270,7 @@
       "signature": null,
       "date": "1689-02-20",
       "basis": "Explicit earlier dispatch of Diego Antonio de Viana Hinojosa in PARES 399588 image 1; search Gregorio de Hoyos y Montoya, Manuela del Campo, Jamaica and Batabano; obtain voyage declarations rather than repeated local-sale testimony.",
-      "status": "catalogue_resolution_pending",
+      "status": "catalogue_lookup_requested",
       "record_id": null,
       "total_images": null,
       "identity_verified": false,
@@ -284,7 +284,7 @@
       "signature": null,
       "date": "1686–1689",
       "basis": "Locate original capture proceedings and fishermen's declarations; search Nicolao/Nicolas, tortugas, pescadores ingleses, cayos, and governor dispatches; verify dates and identity against sources.",
-      "status": "catalogue_resolution_pending",
+      "status": "catalogue_lookup_requested",
       "record_id": null,
       "total_images": null,
       "identity_verified": false,
@@ -314,7 +314,7 @@
       "signature": null,
       "date": "1689-07",
       "basis": "PARES 399583 images 17, 29–32: captain Juan Nicolas, Trinidad, Diego de Penalver Angulo and lieutenant Andres Francisco (provisional); locate underlying proceedings and related letters; identity with Nicolao unconfirmed.",
-      "status": "catalogue_resolution_pending",
+      "status": "catalogue_lookup_requested",
       "record_id": null,
       "total_images": null,
       "identity_verified": false,
@@ -402,7 +402,7 @@
       "signature": null,
       "date": "1689-04–05",
       "basis": "PARES 399580 image 4 explicitly refers to transmitted autos; locate separate testimony of arrival at Matanzas, repairs, departure to leeward and routes; not direct Cayman evidence yet.",
-      "status": "catalogue_resolution_pending",
+      "status": "catalogue_lookup_requested",
       "record_id": null,
       "total_images": null,
       "identity_verified": false,
@@ -436,26 +436,21 @@
     "effort_is_quota": false
   },
   "catalogue_resolution": {
-    "status": "resolved_partial",
-    "request_commit": "522227884b1bd80baa9dbcd9735021a2d53ce037",
-    "revision": 10,
+    "status": "requested",
+    "request_commit": "6180dcca035954a5368e07011245fd6f103ca69b",
+    "revision": 11,
     "signatures": [
-      "PANAMA,24",
-      "ESCRIBANIA,319A",
-      "INDIFERENTE,2578",
-      "SANTO_DOMINGO,110,R.2"
+      "SANTO_DOMINGO,110",
+      "SANTO_DOMINGO,109",
+      "SANTO_DOMINGO,108"
     ],
     "target_ids": [
-      "jaime-1669",
-      "escobedo-1672",
-      "english-spy",
-      "batabano-1689"
+      "batabano-1689",
+      "nicolao-fishermen",
+      "cachimbo-1689",
+      "matanzas-1689"
     ],
-    "submitted_utc": "2026-12-08T01:41:32.498Z",
-    "run_id": 47964680578,
-    "artifact_id": 16126030039,
-    "artifact_sha256": "94d35aa12f9300528219f8e0a897db24d6cdeacdcdf1d9b879f4e7897ebccaac",
-    "resolved_utc": "2026-12-08T01:48:16.887Z"
+    "submitted_utc": "2026-12-08T02:10:48.488Z"
   },
   "catalogue_history": [
     {
@@ -519,10 +514,5 @@
       "artifact_sha256": "94d35aa12f9300528219f8e0a897db24d6cdeacdcdf1d9b879f4e7897ebccaac",
       "resolved_utc": "2026-12-08T01:48:16.887Z"
     }
-  ],
-  "lease": {
-    "owner": "manual",
-    "cycle_id": "manual-batabano-2026-12-08T02:10:42.933Z",
-    "expires_utc": "2026-12-08T02:25:42.933Z"
-  }
+  ]
 }
