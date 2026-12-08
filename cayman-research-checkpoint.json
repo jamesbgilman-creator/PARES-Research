@@ -270,12 +270,12 @@
       "signature": null,
       "date": "1689-02-20",
       "basis": "Explicit earlier dispatch of Diego Antonio de Viana Hinojosa in PARES 399588 image 1; search Gregorio de Hoyos y Montoya, Manuela del Campo, Jamaica and Batabano; obtain voyage declarations rather than repeated local-sale testimony.",
-      "status": "catalogue_lookup_requested",
+      "status": "catalogue_resolution_pending",
       "record_id": null,
       "total_images": null,
       "identity_verified": false,
       "novelty_check": "pending",
-      "catalogue_note": "Full SD110 inventory verified: sole 20 Feb 1689 record 399571 is unrelated widow petition, 10/10 previously screened. Search duplicate dispatches/enclosures in other series; exact identity unresolved."
+      "catalogue_note": "ESCRIBANIA 50A–51B descriptions inspected; no exact match. 51A contains distinct Batabanó port abandonment case. Prioritize source-specific citations, alternate copies and English diplomatic correspondence; no direct digital target identified."
     },
     {
       "target_id": "nicolao-fishermen",
@@ -284,12 +284,12 @@
       "signature": null,
       "date": "1686–1689",
       "basis": "Locate original capture proceedings and fishermen's declarations; search Nicolao/Nicolas, tortugas, pescadores ingleses, cayos, and governor dispatches; verify dates and identity against sources.",
-      "status": "catalogue_lookup_requested",
+      "status": "catalogue_resolution_pending",
       "record_id": null,
       "total_images": null,
       "identity_verified": false,
       "novelty_check": "pending",
-      "catalogue_note": "Benerson Little (23 Jan 2023) names Arthur Burham and four captures but does not attach specific primary shelfmarks to these claims; bibliography includes García del Pino, El corso en Cuba (2001), and Castillo Meléndez, La defensa de la isla de Cuba (1986). Search Havana judicial litigation series ESCRIBANIA,S.5 (85055) and chronological units, plus English colonial correspondence; no identity or Cayman presence established.",
+      "catalogue_note": "ESCRIBANIA 50A–51B descriptions inspected; no exact match. 51A contains distinct Batabanó port abandonment case. Prioritize source-specific citations, alternate copies and English diplomatic correspondence; no direct digital target identified.",
       "published_source_url": "https://benersonlittle.com/2023/01/23/a-corsican-vendetta-against-the-pirates-of-the-caribbean/"
     },
     {
@@ -316,12 +316,12 @@
       "signature": null,
       "date": "1689-07",
       "basis": "PARES 399583 images 17, 29–32: captain Juan Nicolas, Trinidad, Diego de Penalver Angulo and lieutenant Andres Francisco (provisional); locate underlying proceedings and related letters; identity with Nicolao unconfirmed.",
-      "status": "catalogue_lookup_requested",
+      "status": "catalogue_resolution_pending",
       "record_id": null,
       "total_images": null,
       "identity_verified": false,
       "novelty_check": "pending",
-      "catalogue_note": "SD108–110 inventories recovered; generic descriptions do not establish exact capture proceedings. Pursue source-specific citations and related named judicial records."
+      "catalogue_note": "ESCRIBANIA 50A–51B descriptions inspected; no exact match. 51A contains distinct Batabanó port abandonment case. Prioritize source-specific citations, alternate copies and English diplomatic correspondence; no direct digital target identified."
     },
     {
       "target_id": "roc-cartagena-1669",
@@ -478,6 +478,20 @@
       "related_parent_catalogue_id": "85088",
       "basis": "Verified catalogue descriptions in revision 12; 2 pieces in 49A, 1 in 49B; fiscal litigation over seizure of enslaved persons introduced at Batabano. Distinct from known 1689 Jamaica declarations unless evidence establishes a relationship. Possible regional voyage testimony, no confirmed Nicolao/Cayman reference.",
       "novelty_check": "pending"
+    },
+    {
+      "target_id": "tome-rodriguez-batabano-1689",
+      "priority_score": 85,
+      "title": "Tomé Rodríguez abandonment of Batabanó port",
+      "signature": "ESCRIBANIA,51A",
+      "date": "1689–1699",
+      "status": "parent_verified_no_digital_link",
+      "parent_catalogue_id": "85092",
+      "parent_catalogue_url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/85092",
+      "record_id": null,
+      "identity_verified": false,
+      "novelty_check": "pending",
+      "basis": "Catalogue revision 13 explicitly describes two pieces of fiscal proceedings against Tomé Rodríguez, captain of company stationed at Batabanó, for abandoning the port; concluded 1699. Potential context for local maritime incidents; no link to Nicolao or Cayman established."
     }
   ],
   "target_queue_policy": {
@@ -494,7 +508,7 @@
     "effort_is_quota": false
   },
   "catalogue_resolution": {
-    "status": "requested",
+    "status": "resolved_partial",
     "request_commit": "aa5819a7e486b2b3bb2a5bbc8ea0c92369f4ab27",
     "revision": 13,
     "signatures": [
@@ -509,7 +523,12 @@
       "cachimbo-1689",
       "batabano-1689"
     ],
-    "submitted_utc": "2026-12-08T02:40:18.861Z"
+    "submitted_utc": "2026-12-08T02:40:18.861Z",
+    "run_id": 47972712024,
+    "artifact_id": 16128802961,
+    "artifact_sha256": "1864a1e02cc5e7fbf64db8109dc757365187164ea0e79a6607a02b0e5753cc5b",
+    "resolved_utc": "2026-12-08T02:45:56.669Z",
+    "note": "Actual catalogue.json inspected, ZIP SHA256 verified. 50A–B: Rosario y Señor San José wreck and confiscation; 50C: Pitiguao invasion and customs; 51A: Tomé Rodríguez abandonment of Batabanó port (1689, two pieces, concluded 1699), Curaçao shipping and separate foreign commerce; 51B: customs litigation. None explicitly names Nicolao; no direct image or inventory links in these descriptions. No manuscript screening."
   },
   "catalogue_history": [
     {
@@ -616,6 +635,29 @@
       "artifact_sha256": "354e3353381ff98b8a14120ff462d279f65080ca70420be34c41a5aff4eaee85",
       "resolved_utc": "2026-12-08T02:40:15.963Z",
       "note": "Verified ZIP hash and inspected catalogue.json. S.5 full inventory 85 units. 48B scope 1684–1688 no identified Nicolao case. 49A and 49B nondigitized, describe same 1688 Batabano seizure of enslaved persons, fiscal vs Gaspar Montes de Oca and Pedro de Arango, concluded 1697, 3 pieces across 2 legajos; no Nicolao/Cayman link. 50A exact search failed, but inventory row verifies 85089; 50B 85090, 50C 85091, 51A 85092 (all 1689), 51B 85093 (1690)."
+    },
+    {
+      "status": "resolved_partial",
+      "request_commit": "aa5819a7e486b2b3bb2a5bbc8ea0c92369f4ab27",
+      "revision": 13,
+      "signatures": [
+        "ESCRIBANIA,50A",
+        "ESCRIBANIA,50B",
+        "ESCRIBANIA,50C",
+        "ESCRIBANIA,51A",
+        "ESCRIBANIA,51B"
+      ],
+      "target_ids": [
+        "nicolao-fishermen",
+        "cachimbo-1689",
+        "batabano-1689"
+      ],
+      "submitted_utc": "2026-12-08T02:40:18.861Z",
+      "run_id": 47972712024,
+      "artifact_id": 16128802961,
+      "artifact_sha256": "1864a1e02cc5e7fbf64db8109dc757365187164ea0e79a6607a02b0e5753cc5b",
+      "resolved_utc": "2026-12-08T02:45:56.669Z",
+      "note": "Actual catalogue.json inspected, ZIP SHA256 verified. 50A–B: Rosario y Señor San José wreck and confiscation; 50C: Pitiguao invasion and customs; 51A: Tomé Rodríguez abandonment of Batabanó port (1689, two pieces, concluded 1699), Curaçao shipping and separate foreign commerce; 51B: customs litigation. None explicitly names Nicolao; no direct image or inventory links in these descriptions. No manuscript screening."
     }
   ]
 }
