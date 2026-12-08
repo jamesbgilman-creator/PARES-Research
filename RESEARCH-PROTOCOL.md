@@ -1,5 +1,9 @@
 # Cayman manuscript research — operating protocol V8
 
+## V8.1 — Execution reliability (approved 8 December 2026)
+
+The first action of each manual or scheduled research cycle must be an actual GitHub fetch of cayman-research-checkpoint.json on main, not a status-only response. Fetch cayman-examination-register.json and pares-review-packet-index.json using these exact paths. Check actual UTC and STOP_FOUND/PAUSED before acquiring the guarded lease. If a connector call fails, record its exact error and retry once where safe; rediscover the appropriate action if missing. Never claim a tool attempt that did not occur. Follow V8 for packet download, verification, actual visual examination, incremental guarded commits and cleanup. Use 24-page logical groups where readable; 120 unique visually examined pages per hour is an aspirational benchmark, not a cap, quota or guaranteed runtime. Continue across groups and packets until a genuine stopping condition. If no packet is ready, advance eligible retrieval or catalogue work under existing safeguards. Record measured diagnostics and exact failure stage; do not substitute a status report for execution. Preserve all V8/V7 and permanent safeguards, existing schedule and workflow cadence. Acceptance test: consume readable outstanding images 96–151 of record 347734 (or the live remaining subset), reconcile coverage, persist diagnostics and release own lease; report actual results only. This instruction does not itself establish that scheduled connector invocation or independent watchdog operation is fixed.
+
 ## V8 — GitHub-prepared review packets (approved 8 December 2026)
 
 V8 supersedes V7 preparation steps and opening-only prefetch for verified current records. Existing completion, lease, source-led research, STOP_FOUND/PAUSED, privacy, evidence and watchdog safeguards remain binding. Read this section first; use historical provisions only as needed. Do not run a duplicate task or use paid services.
