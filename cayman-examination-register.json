@@ -28,11 +28,72 @@
         "score": 90,
         "basis": "Exact digitized parent N.11 of Laprise citation N.11AY (Salazar Betancur letter, 28 October 1670). Official catalogue describes expediente on English hostilities, with reports from Audiencia, viceroy and governors. Enclosure inclusion and Cayman connection not established. No prior screening found in current register or returned Library search results; novelty provisional."
       },
-      "screening": [],
-      "retrieved_ranges": [],
+      "screening": [
+        {
+          "range": [
+            2,
+            49
+          ],
+          "status": "screened",
+          "verification_status": "prior_reported_screening_reconciled",
+          "direct_cayman": "none_reported",
+          "method": "Interrupted previous turn reported visual screening via paired views 2–49; paired files exist, artifact independently hash-verified this turn. Not newly visually revalidated in this turn.",
+          "note": "Prior reports: 1666 correspondence, Jamaica fleet of fourteen vessels, deposition via Cartagena and Panama, Matina, Turrialba, Mansfelt and prisoner-examination references. Specific details subject to original revalidation; do not count as new current-turn screening.",
+          "provenance": {
+            "artifact_id": 16132305157,
+            "run_id": 47978397822,
+            "request_commit": "5309d59c453dc5db14642a5218139fa3b1f48fc0",
+            "zip_sha256": "4012760823e7d085d32c3f98ef5164033705cbe151ce84e07b5d4e94f0cad211",
+            "manifest_identity_range_verified": true,
+            "all_150_image_hashes_verified": true,
+            "hashes_verified": true
+          },
+          "reconciled_utc": "2026-12-08T04:10:59.630Z"
+        },
+        {
+          "range": [
+            50,
+            63
+          ],
+          "status": "screened",
+          "verification_status": "fresh_visual_screening",
+          "direct_cayman": "none_identified",
+          "method": "Actually opened paired image files 50–51, 52–53, 54–55, 56–57, 58–59, 60–61 and 62–63; thematic reading of original facsimiles, not full transcription.",
+          "note": "50–53 Costa Rica defense, enemy retreat, Matina/Talamanca and military provisions; 54–55 letter closing and docket, Juan López de la Flor, Cartago 2 May 1666; 56–59 further letter Cartago 12 May 1666, image 57 cites declarations of two enemy prisoners, postscript image 58 explicitly states two English prisoners taken in retreat are held in city and asks what to do with them. 60–63 Council/Junta summary of letters: image 61 an Englishman came ashore at Cartagena and declared fourteen vessels left Jamaica; governor forwarded declaration to president of Panama, who sent testimony to Martín Carlos de Mencos. Image 62 names Colonel Mansfelt (spelling as written), Turrialba and reported total 38 vessels. No explicit Cayman identified; original declarations are separate follow-up targets.",
+          "provenance": {
+            "artifact_id": 16132305157,
+            "run_id": 47978397822,
+            "request_commit": "5309d59c453dc5db14642a5218139fa3b1f48fc0",
+            "zip_sha256": "4012760823e7d085d32c3f98ef5164033705cbe151ce84e07b5d4e94f0cad211",
+            "manifest_identity_range_verified": true,
+            "all_150_image_hashes_verified": true,
+            "hashes_verified": true
+          },
+          "reviewed_utc": "2026-12-08T04:10:59.630Z"
+        }
+      ],
+      "retrieved_ranges": [
+        {
+          "range": [
+            2,
+            151
+          ],
+          "artifact_id": 16132305157,
+          "run_id": 47978397822,
+          "request_commit": "5309d59c453dc5db14642a5218139fa3b1f48fc0",
+          "zip_sha256": "4012760823e7d085d32c3f98ef5164033705cbe151ce84e07b5d4e94f0cad211",
+          "manifest_identity_range_verified": true,
+          "all_150_image_hashes_verified": true,
+          "hashes_verified": true
+        }
+      ],
       "unexamined_ranges": [
         [
           1,
+          1
+        ],
+        [
+          64,
           813
         ]
       ],
