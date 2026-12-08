@@ -14,9 +14,9 @@
       "catalogue_title": "CARTAS DE AUDIENCIA",
       "catalogue_date": "1666-05-30/1671-10-19",
       "catalogue_url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/347734",
-      "identity_status": "verified_catalogue",
-      "total_images": null,
-      "status": "queued_opening",
+      "identity_status": "verified_viewer",
+      "total_images": 813,
+      "status": "active_partial",
       "priority": {
         "components": {
           "chronology": 25,
@@ -30,7 +30,12 @@
       },
       "screening": [],
       "retrieved_ranges": [],
-      "unexamined_ranges": [],
+      "unexamined_ranges": [
+        [
+          1,
+          813
+        ]
+      ],
       "catalogue_provenance": {
         "artifact_id": 16130014337,
         "run_id": 47977736095,
@@ -38,7 +43,27 @@
         "inventory_parent_id": "347723",
         "zip_sha256": "2ae42ed460afbfaa41bb3839af5842eb49601914ca5e40afa0c2d1b59a005da8",
         "note": "Actual catalogue.json inspected; exact N.11 search result, matching viewer link, parent description explicitly Digitalizado."
-      }
+      },
+      "completion_policy": {
+        "version": "V5",
+        "class": "large_strategic",
+        "reason": "813-image composite expediente; start sequential bounded screening for N.11AY, no deferral solely by size."
+      },
+      "retrieval_failures": [
+        {
+          "range": [
+            1,
+            1
+          ],
+          "run_id": 47978091196,
+          "artifact_id": 16131097116,
+          "zip_sha256": "2b663471dea60cbec91b839b1505736ce7d8257d123e7072ec686d771e734d27",
+          "hash_verified": true,
+          "error": "Not a full-size facsimile: JPEG (756, 304)",
+          "note": "Actual archive contains diagnostic.png and manifest.json, no original JPEG. Diagnostic visibly shows complete small docket with matching signature and text '1667 a 1671 ... lo sucedido en aquella provincia con los cosarios Ingleses'. Manifest reports 813 images. Docket read for orientation only; image 1 remains outstanding for validated original recovery. No Cayman reference in label.",
+          "utc": "2026-12-08T03:22:54.695Z"
+        }
+      ]
     },
     "381456": {
       "signature": "PANAMA,24,R.1,N.8",
