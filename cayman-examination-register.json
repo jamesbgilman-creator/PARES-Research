@@ -2114,6 +2114,31 @@
             "manifest_identity_range_verified": true
           },
           "reviewed_utc": "2026-12-08T00:39:36.594Z"
+        },
+        {
+          "key": "399577:542-542:16119644991:visual-screen",
+          "range": [
+            542,
+            542
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "Opened verified original 900x1339 JPEG after actual ZIP, manifest, image SHA256 and decoder checks.",
+          "blank_images": [
+            542
+          ],
+          "legibility": "Archive-marked blank.",
+          "note": "Image 542 displays only the official PARES 'Imagen en blanco' placeholder. No manuscript text or Cayman evidence.",
+          "provenance": {
+            "artifact_id": 16119644991,
+            "run_id": 47955769135,
+            "request_commit": "c6f66acefe3acd6c172e0df581422a4c736f110b",
+            "zip_sha256": "c5f8bdf30ae5eaabc177e9e99418d64ae8084b3230b8a61db23a7928ed914d84",
+            "image_sha256": "4ec5417960c1a5bc6b1040b93402400a6b9535229e0a20f74704a33cfa7d3b2f",
+            "manifest_identity_range_verified": true,
+            "hashes_verified": true
+          },
+          "reviewed_utc": "2026-12-08T00:50:09.996Z"
         }
       ],
       "status": "active_partial",
@@ -2278,13 +2303,19 @@
             651,
             652
           ]
+        },
+        {
+          "range": [
+            542,
+            542
+          ],
+          "artifact_id": 16119644991,
+          "run_id": 47955769135,
+          "zip_sha256": "c5f8bdf30ae5eaabc177e9e99418d64ae8084b3230b8a61db23a7928ed914d84",
+          "hashes_verified": true
         }
       ],
       "unexamined_ranges": [
-        [
-          542,
-          542
-        ],
         [
           546,
           546
