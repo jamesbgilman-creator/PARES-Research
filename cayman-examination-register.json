@@ -70,6 +70,31 @@
             "hashes_verified": true
           },
           "reviewed_utc": "2026-12-08T04:10:59.630Z"
+        },
+        {
+          "range": [
+            64,
+            83
+          ],
+          "status": "screened",
+          "verification_status": "fresh_visual_screening",
+          "direct_cayman": "none_identified",
+          "method": "Opened paired facsimiles 64–83 from ZIP; verified ZIP SHA256 against artifact metadata. Thematic visual screening, not diplomatic transcription.",
+          "blank_images": [
+            66,
+            70,
+            72,
+            76,
+            80
+          ],
+          "note": "64–65 Junta recommendations for defense, Armada de Barlovento, viceroys and Panama, dated 25 September 1666; 67 docket. 68–69 referral of Havana/Cuba and Nicaragua/Costa Rica hostility correspondence, Madrid 12 October 1666. 71–77 Mencos correspondence, 3 September 1666, N.11h and i, including original letters from bishop of Nicaragua and Pedro de Ocon y Trillo, dispatch by Domingo de Vida[?] (surname uncertain). 78–81 N.11j, bishop's Granada letter 10 August 1666 concerning defense and Juan de Salinas; 82–83 N.11k, threat of English possession of Santa Catalina and reconnaissance of mouth of Rio San Juan, concern for Granada and defense. Letter continues. No explicit Cayman identified; exact Salazar enclosure not yet located.",
+          "provenance": {
+            "artifact_id": 16132305157,
+            "run_id": 47978397822,
+            "zip_sha256": "4012760823e7d085d32c3f98ef5164033705cbe151ce84e07b5d4e94f0cad211",
+            "hashes_verified": true
+          },
+          "reviewed_utc": "2026-12-08T04:14:39.602Z"
         }
       ],
       "retrieved_ranges": [
@@ -93,7 +118,7 @@
           1
         ],
         [
-          64,
+          84,
           813
         ]
       ],
