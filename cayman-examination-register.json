@@ -1962,6 +1962,105 @@
             "manifest_identity_range_verified": true
           },
           "reviewed_utc": "2026-12-08T00:36:54.055Z"
+        },
+        {
+          "key": "399577:630-650:16117364245:visual-screen",
+          "range": [
+            630,
+            650
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "Actually opened original four-page views covering all indicated scans; excluded missing 651–652. Verified recovered ZIP and all 143 hashes earlier in this cycle.",
+          "blank_images": [
+            632
+          ],
+          "legibility": "Main text generally legible; damaged corners, fading, abbreviations and uncertain names; thematic screening.",
+          "note": "630–638 October 1687 notices and arguments by Martín de Sotomayor, Domingo Pinto, Pedro de Araujo and the asiento factor in Miguel's freedom case. 639–642 certification/publication of royal cédula. 643–646 ruling in Miguel's case (October 1687) and notifications; declares him free and deals with costs and prior detention, exact terms require transcription. 647–650 petitions and November order for testimony of the ruling. No explicit Cayman.",
+          "provenance": {
+            "artifact_id": 16117364245,
+            "run_id": 47950625908,
+            "request_commit": "bb8081c77b972a628ca94312a775102b24225f1a",
+            "zip_sha256": "037cc22aae451cdb8cc809d7306d75c4ad1a648f02506e18d21becbd2e6821a9",
+            "requested_range": [
+              542,
+              688
+            ],
+            "verified_retrieved_ranges": [
+              [
+                543,
+                545
+              ],
+              [
+                547,
+                650
+              ],
+              [
+                653,
+                688
+              ]
+            ],
+            "missing_images": [
+              542,
+              546,
+              651,
+              652
+            ],
+            "all_143_retrieved_hashes_verified": true,
+            "manifest_identity_range_verified": true
+          },
+          "reviewed_utc": "2026-12-08T00:38:15.238Z"
+        },
+        {
+          "key": "399577:653-663:16117364245:visual-screen",
+          "range": [
+            653,
+            663
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "Actually opened original four-page views covering all indicated scans; excluded missing 651–652. Verified recovered ZIP and all 143 hashes earlier in this cycle.",
+          "blank_images": [
+            653,
+            654,
+            657,
+            658
+          ],
+          "legibility": "Main text generally legible; damaged corners, fading, abbreviations and uncertain names; thematic screening.",
+          "note": "655–656 Pedro Rodríguez Lindo's June 1688 petition concerning confiscated enslaved persons and payment obligations; 659–663 subsequent petitions, certifications and sworn statements on disputed sales, prices, ownership and enforcement. No explicit Cayman.",
+          "provenance": {
+            "artifact_id": 16117364245,
+            "run_id": 47950625908,
+            "request_commit": "bb8081c77b972a628ca94312a775102b24225f1a",
+            "zip_sha256": "037cc22aae451cdb8cc809d7306d75c4ad1a648f02506e18d21becbd2e6821a9",
+            "requested_range": [
+              542,
+              688
+            ],
+            "verified_retrieved_ranges": [
+              [
+                543,
+                545
+              ],
+              [
+                547,
+                650
+              ],
+              [
+                653,
+                688
+              ]
+            ],
+            "missing_images": [
+              542,
+              546,
+              651,
+              652
+            ],
+            "all_143_retrieved_hashes_verified": true,
+            "manifest_identity_range_verified": true
+          },
+          "reviewed_utc": "2026-12-08T00:38:15.238Z"
         }
       ],
       "status": "active_partial",
@@ -2138,7 +2237,11 @@
           546
         ],
         [
-          630,
+          651,
+          652
+        ],
+        [
+          664,
           688
         ]
       ],
