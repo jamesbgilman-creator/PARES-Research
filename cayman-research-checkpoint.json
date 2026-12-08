@@ -60,7 +60,9 @@
     }
   },
   "current": null,
-  "queue": [],
+  "queue": [
+    "399558"
+  ],
   "direct_cayman_found": false,
   "last_completed": {
     "record_id": "399144",
@@ -126,7 +128,9 @@
     "priority_remaining_at_adoption": 73,
     "known_completion_remaining_at_adoption": 169,
     "large_reserve_remaining_at_adoption": 567,
-    "unknown_count_records": [],
+    "unknown_count_records": [
+      "399558"
+    ],
     "source_register_commit": "850acd4e16bf7a8a7073b7d0bc0b773d377bc5ea",
     "note": "Adoption snapshot only; recompute live coverage each cycle. Current retrieval unchanged; historical deferrals retained in register.",
     "known_completion_remaining": 0,
@@ -270,12 +274,12 @@
       "signature": null,
       "date": "1689-02-20",
       "basis": "Explicit earlier dispatch of Diego Antonio de Viana Hinojosa in PARES 399588 image 1; search Gregorio de Hoyos y Montoya, Manuela del Campo, Jamaica and Batabano; obtain voyage declarations rather than repeated local-sale testimony.",
-      "status": "catalogue_lookup_requested",
+      "status": "catalogue_resolution_pending",
       "record_id": null,
       "total_images": null,
       "identity_verified": false,
       "novelty_check": "pending",
-      "catalogue_note": "Exact query SANTO_DOMINGO,110,R.2 yielded no results. Search legajo parent SANTO_DOMINGO,110, February 1689 individual dispatches and duplicate correspondence."
+      "catalogue_note": "Full SD110 inventory verified: sole 20 Feb 1689 record 399571 is unrelated widow petition, 10/10 previously screened. Search duplicate dispatches/enclosures in other series; exact identity unresolved."
     },
     {
       "target_id": "nicolao-fishermen",
@@ -284,11 +288,12 @@
       "signature": null,
       "date": "1686–1689",
       "basis": "Locate original capture proceedings and fishermen's declarations; search Nicolao/Nicolas, tortugas, pescadores ingleses, cayos, and governor dispatches; verify dates and identity against sources.",
-      "status": "catalogue_lookup_requested",
+      "status": "catalogue_resolution_pending",
       "record_id": null,
       "total_images": null,
       "identity_verified": false,
-      "novelty_check": "pending"
+      "novelty_check": "pending",
+      "catalogue_note": "SD108–110 inventories recovered; generic descriptions do not establish exact capture proceedings. Pursue source-specific citations and related named judicial records."
     },
     {
       "target_id": "jaime-1669",
@@ -314,11 +319,12 @@
       "signature": null,
       "date": "1689-07",
       "basis": "PARES 399583 images 17, 29–32: captain Juan Nicolas, Trinidad, Diego de Penalver Angulo and lieutenant Andres Francisco (provisional); locate underlying proceedings and related letters; identity with Nicolao unconfirmed.",
-      "status": "catalogue_lookup_requested",
+      "status": "catalogue_resolution_pending",
       "record_id": null,
       "total_images": null,
       "identity_verified": false,
-      "novelty_check": "pending"
+      "novelty_check": "pending",
+      "catalogue_note": "SD108–110 inventories recovered; generic descriptions do not establish exact capture proceedings. Pursue source-specific citations and related named judicial records."
     },
     {
       "target_id": "roc-cartagena-1669",
@@ -402,11 +408,12 @@
       "signature": null,
       "date": "1689-04–05",
       "basis": "PARES 399580 image 4 explicitly refers to transmitted autos; locate separate testimony of arrival at Matanzas, repairs, departure to leeward and routes; not direct Cayman evidence yet.",
-      "status": "catalogue_lookup_requested",
+      "status": "catalogue_resolution_pending",
       "record_id": null,
       "total_images": null,
       "identity_verified": false,
-      "novelty_check": "pending"
+      "novelty_check": "pending",
+      "catalogue_note": "SD108–110 inventories recovered; generic descriptions do not establish exact capture proceedings. Pursue source-specific citations and related named judicial records."
     },
     {
       "target_id": "roque-1666-depositions",
@@ -420,6 +427,18 @@
       "basis": "Actual visual screening of images 17–18 suggests captain Roque in Jamaica context. Transcribe images 8–19 precisely, verify identity and routes and compare prior dossiers before pursuing related originals. Existing images already screened; no duplicate retrieval unless necessary for transcription.",
       "novelty_check": "pending",
       "source_locator": "PARES 399144 images 5,8–19; particularly 17–18"
+    },
+    {
+      "target_id": "illicit-commerce-1687-88",
+      "priority_score": 73,
+      "title": "Cuban illicit commerce proceedings, 1687–1688",
+      "signature": "SANTO_DOMINGO,109,R.4,N.80",
+      "record_id": "399558",
+      "date": "1687-10-12/1688-09-06",
+      "identity_verified": true,
+      "status": "verified_catalogue_queued",
+      "novelty_check": "no_prior_examination_found_in_available_register_and_research_context",
+      "basis": "Distinct named judicial case in recovered SD109 inventory; investigate maritime routes and testimony as possible context for southern Cuba seizures; no direct Nicolao or Cayman link established."
     }
   ],
   "target_queue_policy": {
@@ -436,7 +455,7 @@
     "effort_is_quota": false
   },
   "catalogue_resolution": {
-    "status": "requested",
+    "status": "resolved_partial",
     "request_commit": "6180dcca035954a5368e07011245fd6f103ca69b",
     "revision": 11,
     "signatures": [
@@ -450,7 +469,12 @@
       "cachimbo-1689",
       "matanzas-1689"
     ],
-    "submitted_utc": "2026-12-08T02:10:48.488Z"
+    "submitted_utc": "2026-12-08T02:10:48.488Z",
+    "run_id": 47968689576,
+    "artifact_id": 16127815527,
+    "artifact_sha256": "bb64e3e05d64e7603a238731257409666dd26d5dadf32db1fcded984f6fa1216",
+    "resolved_utc": "2026-12-08T02:17:17.956Z",
+    "note": "Verified full digitized child inventories: SD110 73, SD109 82, SD108 65. Sole SD110 item dated 20 Feb 1689 is previously completed 399571, unrelated widow petition. Exact referenced declarations not identified; no assumed identity. SD109 named illicit commerce proceedings 399558 identified as distinct candidate."
   },
   "catalogue_history": [
     {
@@ -513,6 +537,28 @@
       "artifact_id": 16126030039,
       "artifact_sha256": "94d35aa12f9300528219f8e0a897db24d6cdeacdcdf1d9b879f4e7897ebccaac",
       "resolved_utc": "2026-12-08T01:48:16.887Z"
+    },
+    {
+      "status": "resolved_partial",
+      "request_commit": "6180dcca035954a5368e07011245fd6f103ca69b",
+      "revision": 11,
+      "signatures": [
+        "SANTO_DOMINGO,110",
+        "SANTO_DOMINGO,109",
+        "SANTO_DOMINGO,108"
+      ],
+      "target_ids": [
+        "batabano-1689",
+        "nicolao-fishermen",
+        "cachimbo-1689",
+        "matanzas-1689"
+      ],
+      "submitted_utc": "2026-12-08T02:10:48.488Z",
+      "run_id": 47968689576,
+      "artifact_id": 16127815527,
+      "artifact_sha256": "bb64e3e05d64e7603a238731257409666dd26d5dadf32db1fcded984f6fa1216",
+      "resolved_utc": "2026-12-08T02:17:17.956Z",
+      "note": "Verified full digitized child inventories: SD110 73, SD109 82, SD108 65. Sole SD110 item dated 20 Feb 1689 is previously completed 399571, unrelated widow petition. Exact referenced declarations not identified; no assumed identity. SD109 named illicit commerce proceedings 399558 identified as distinct candidate."
     }
   ],
   "lease": {
