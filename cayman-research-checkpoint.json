@@ -59,7 +59,21 @@
       "method": "visual screening"
     }
   },
-  "current": null,
+  "current": {
+    "record_id": "381456",
+    "signature": "PANAMA,24,R.1,N.8",
+    "status": "retrieval_requested",
+    "next_range": [
+      1,
+      1
+    ],
+    "total_images": null,
+    "next_commit": "e4d9d683b3f499602bb48180f4fb62ce291c33bd",
+    "reviewed": [],
+    "retrieved": [],
+    "unexamined_ranges": [],
+    "priority_score": 95
+  },
   "queue": [
     "381456"
   ],
@@ -689,10 +703,5 @@
       "resolved_utc": "2026-12-08T02:45:56.669Z",
       "note": "Actual catalogue.json inspected, ZIP SHA256 verified. 50A–B: Rosario y Señor San José wreck and confiscation; 50C: Pitiguao invasion and customs; 51A: Tomé Rodríguez abandonment of Batabanó port (1689, two pieces, concluded 1699), Curaçao shipping and separate foreign commerce; 51B: customs litigation. None explicitly names Nicolao; no direct image or inventory links in these descriptions. No manuscript screening."
     }
-  ],
-  "lease": {
-    "owner": "manual",
-    "cycle_id": "manual-portete-381456-2026-12-08T02:49:30.136Z",
-    "expires_utc": "2026-12-08T03:04:30.136Z"
-  }
+  ]
 }
