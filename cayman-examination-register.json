@@ -424,6 +424,30 @@
             "hashes_verified": true
           },
           "reviewed_utc": "2026-12-08T21:19:33.650Z"
+        },
+        {
+          "range": [
+            326,
+            349
+          ],
+          "status": "screened",
+          "verification_status": "fresh_visual_screening",
+          "direct_cayman": "none_identified",
+          "method": "Opened twelve paired full-page original-derived views and separately rotated docket 327.",
+          "blank_images": [
+            326
+          ],
+          "note": "327 docket of president's 28 Feb 1669 letter; 328 begins original Juan de Medina Coto report of San Juan River encounter in September 1668, subunit N.11ac. 329–335 Spanish river patrol personnel, vessel construction, provisioning and river geography. 336–345 account of encounter with French raiders and subsequent river reconnaissance; 341–342 rescued Pedro Vásquez, Galician sailor of Honduras ship. 346–349 Punta Gorda and San Juan coast, additional Spanish captives from Honduras vessel; 348 reports French general left Tortuga with 600 men, captured register ship at Santo Tomás and Havana frigate, and was previously at Maracaibo as lieutenant of the general. References to underlying prisoner declarations. No explicit Cayman identified.",
+          "provenance": {
+            "artifact_id": 16216051008,
+            "run_id": 48160627256,
+            "request_commit": "5d664401981f52b768ab1543097b5fb0a9760e93",
+            "zip_sha256": "bd399b7d4a415a60d16bc076df78d7aa56713a59a0fdb48ac03d8eaf0c322aa2",
+            "manifest_identity_range_verified": true,
+            "all_150_image_hashes_verified": true,
+            "hashes_verified": true
+          },
+          "reviewed_utc": "2026-12-08T21:20:45.979Z"
         }
       ],
       "retrieved_ranges": [
@@ -472,7 +496,7 @@
           1
         ],
         [
-          326,
+          350,
           813
         ]
       ],
