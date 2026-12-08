@@ -261,11 +261,15 @@
       "signature": "MEXICO,559",
       "date": "1669-12-29",
       "basis": "Locate exact unit and former signature 61-4-22; preceding judicial order, covering letter, additional prisoner declarations. Published reference, existing copy previously obtained; no duplicate review. PARES 20884 is a related-provenance map, not the target manuscript.",
-      "status": "catalogue_lookup_requested",
+      "status": "parent_verified_not_digitized",
       "record_id": null,
       "total_images": null,
       "identity_verified": false,
-      "novelty_check": "pending"
+      "novelty_check": "pending",
+      "parent_catalogue_id": "370112",
+      "parent_catalogue_url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/370112",
+      "former_signature": "61-4-22",
+      "catalogue_note": "1591–1680; no child inventory link; exact testimony position unresolved."
     },
     {
       "target_id": "delgado-1670",
@@ -274,11 +278,15 @@
       "signature": "MEXICO,1006",
       "date": "1670-01-08",
       "basis": "Resolve precise unit/folio and covering dispatches on Roc shipwreck and associates; published citation to verify.",
-      "status": "catalogue_lookup_requested",
+      "status": "parent_verified_not_digitized",
       "record_id": null,
       "total_images": null,
       "identity_verified": false,
-      "novelty_check": "pending"
+      "novelty_check": "pending",
+      "parent_catalogue_id": "370566",
+      "parent_catalogue_url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/370566",
+      "former_signature": "63-4-17",
+      "catalogue_note": "1656–1719; catalogue explicitly states microfilmado; no child inventory link; exact letter unresolved."
     },
     {
       "target_id": "batabano-1689",
@@ -425,7 +433,7 @@
     "effort_is_quota": false
   },
   "catalogue_resolution": {
-    "status": "requested",
+    "status": "resolved_parent_only",
     "request_commit": "a5466f21c1693a0ec3ecc3b5cc214b1aa954641d",
     "revision": 8,
     "signatures": [
@@ -436,7 +444,10 @@
       "carreno-1669",
       "delgado-1670"
     ],
-    "submitted_utc": "2026-12-08T01:30:22.345Z"
+    "submitted_utc": "2026-12-08T01:30:22.345Z",
+    "run_id": 47963107435,
+    "artifact_id": 16122974413,
+    "artifact_sha256": "aeb93adf84212bec8dd7ecbb5ed019a502b2f552d6f073ef7af8921bc2b02e79"
   },
   "lease": {
     "owner": "scheduled",
