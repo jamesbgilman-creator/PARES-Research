@@ -1,5 +1,5 @@
 {
-  "state": "STOP_FOUND",
+  "state": "ACTIVE",
   "catalogue_coverage": {
     "108": [
       62,
@@ -62,7 +62,7 @@
   "current": {
     "record_id": "347734",
     "signature": "GUATEMALA,22,R.1,N.11",
-    "status": "discovery",
+    "status": "active_partial",
     "next_range": [
       422,
       451
@@ -124,7 +124,7 @@
   "queue": [
     "347734"
   ],
-  "direct_cayman_found": true,
+  "direct_cayman_found": false,
   "last_completed": {
     "record_id": "381456",
     "signature": "PANAMA,24,R.1,N.8",
@@ -1096,15 +1096,19 @@
     "updated_utc": "2026-12-08T03:14:22.419Z"
   },
   "lease": null,
-  "discovery": {
-    "record_id": "347734",
-    "signature": "GUATEMALA,22,R.1,N.11",
-    "image": 407,
-    "artifact_id": 16216051008,
-    "run_id": 48160627256,
-    "utc": "2026-12-08T21:27:00.962Z",
-    "status": "direct_reference_verified_evidence_preserved_novelty_pending",
-    "note": "Direct reference visually confirmed; original ZIP and key facsimiles privately preserved. Independent corroboration and novelty remain provisional."
-  },
-  "last_reconciled_utc": "2026-12-08T21:32:40.251Z"
+  "last_reconciled_utc": "2026-12-08T21:32:40.251Z",
+  "completed_discoveries": [
+    {
+      "record_id": "347734",
+      "signature": "GUATEMALA,22,R.1,N.11",
+      "image": 407,
+      "artifact_id": 16216051008,
+      "run_id": 48160627256,
+      "utc": "2026-12-08T21:27:00.962Z",
+      "status": "direct_reference_verified_evidence_preserved_novelty_pending",
+      "note": "Direct reference visually confirmed; original ZIP and key facsimiles privately preserved. Independent corroboration and novelty remain provisional.",
+      "resumed_utc": "2026-12-08T21:44:09.005Z",
+      "resume_authorization": "User explicitly requested full remaining manuscript review before diplomatic transcription."
+    }
+  ]
 }
