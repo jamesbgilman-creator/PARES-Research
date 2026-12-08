@@ -49,6 +49,8 @@ jobs:
       adopted_id: ${{ steps.request.outputs.adopted_id }}
       adopted_run: ${{ steps.request.outputs.adopted_run }}
       artifact_id: ${{ steps.upload.outputs.artifact-id }}
+      first_image: ${{ steps.request.outputs.first_image }}
+      last_image: ${{ steps.request.outputs.last_image }}
     steps:
       - name: Checkout committed request
         if: github.event_name == 'push' || github.event_name == 'schedule'
@@ -124,6 +126,61 @@ jobs:
                   with urlopen(req,timeout=30) as resp:
                       return json.load(resp)
               now = datetime.now(timezone.utc)
+              # V8: keep one subsequent raw batch ahead of the immutable ready packet.
+              # Do not advance past that batch until ChatGPT consumes the ready packet.
+              cur=cp.get('current') or {}
+              if current:
+                  rr=records.get(current,{})
+                  total=rr.get('total_images')
+                  if (current not in known or not isinstance(total,int) or total<1
+                      or cur.get('status')=='retrieval_requested'):
+                      print('Current record unresolved or explicit retrieval pending; no scheduled request.')
+                      __import__('sys').exit(0)
+                  try:
+                      pointer=api('/contents/pares-review-packet-index.json?ref=main')
+                      ready=json.loads(__import__('base64').b64decode(pointer['content'])).get('ready',{})
+                  except Exception as exc:
+                      print('No ready V8 packet pointer:',str(exc)[:250])
+                      __import__('sys').exit(0)
+                  outstanding={n for a,b in rr.get('unexamined_ranges',[]) for n in range(a,b+1)}
+                  blocked={n for a,b in cur.get('blocked_ranges',[]) for n in range(a,b+1)}
+                  outstanding-=blocked
+                  pages=set(ready.get('page_numbers',[]))
+                  if str(ready.get('record_id'))!=current or ready.get('signature')!=known[current] or not (pages & outstanding):
+                      print('Waiting for next ready packet; no lookahead retrieval.')
+                      __import__('sys').exit(0)
+                  meta=api('/actions/artifacts/'+str(ready['artifact_id']))
+                  if meta.get('expired') or (meta.get('digest') or '').removeprefix('sha256:')!=ready.get('zip_sha256'):
+                      print('Ready artifact expired or mismatched; packet recovery takes precedence.')
+                      __import__('sys').exit(0)
+                  later=sorted(n for n in outstanding if n>max(pages))
+                  if not later:
+                      print('No subsequent pages required.')
+                      __import__('sys').exit(0)
+                  first=later[0]
+                  last=first
+                  while last+1 in outstanding and last-first+1<150 and last<total:
+                      last+=1
+                  # Any live raw artifact intersecting this lookahead is assembled by the packet builder
+                  # before another archive request. Partial raw artifacts are consumed before gap recovery.
+                  for page_no in range(1,6):
+                      arts=api('/actions/artifacts?'+urlencode({'per_page':100,'page':page_no})).get('artifacts',[])
+                      for art in arts:
+                          match=re.fullmatch(r'pares-'+re.escape(current)+r'-(\d+)-(\d+)',art['name'])
+                          if not match or art.get('expired'): continue
+                          a,b=map(int,match.groups())
+                          if a<=last and b>=first:
+                              print('Existing raw lookahead artifact:',art['id'],a,b)
+                              __import__('sys').exit(0)
+                      if len(arts)<100: break
+                  key=f'{current}:{first}-{last}'
+                  prev=index.get('range_entries',{}).get(key,{})
+                  if prev.get('status')=='failed' and (prev.get('attempts',0)>=2 or (now-datetime.fromisoformat(prev['recorded_utc'])).total_seconds()<3600):
+                      print('Lookahead retrieval in failure backoff.')
+                      __import__('sys').exit(0)
+                  output(record_id=current,signature=known[current],first_image=first,last_image=last,should_run='true')
+                  print('V8 lookahead retrieval:',current,first,last)
+                  __import__('sys').exit(0)
               for rec in dict.fromkeys(queue):
                   if rec not in known or rec in (current,pending) or rec in prior:
                       continue
@@ -446,6 +503,8 @@ jobs:
           ADOPTED_ID: ${{ needs.fetch.outputs.adopted_id }}
           ADOPTED_RUN: ${{ needs.fetch.outputs.adopted_run }}
           FETCH_RESULT: ${{ needs.fetch.result }}
+          FIRST: ${{ needs.fetch.outputs.first_image }}
+          LAST: ${{ needs.fetch.outputs.last_image }}
         run: |
           python3 - <<'PY'
           import base64,json,os,time
@@ -472,9 +531,12 @@ jobs:
                   if e.code!=404: raise
                   doc={'version':1,'entries':{}}
                   sha=None
-              prior=doc['entries'].get(rec,{})
-              doc['entries'][rec]={'record_id':rec,'signature':os.environ['SIGNATURE'],
-                  'range':[1,1],'artifact_id':int(artifact) if artifact else None,'run_id':int(run),
+              first,last=int(os.environ['FIRST']),int(os.environ['LAST'])
+              store=doc.setdefault('entries',{}) if (first,last)==(1,1) else doc.setdefault('range_entries',{})
+              key=rec if (first,last)==(1,1) else f'{rec}:{first}-{last}'
+              prior=store.get(key,{})
+              store[key]={'record_id':rec,'signature':os.environ['SIGNATURE'],
+                  'range':[first,last],'artifact_id':int(artifact) if artifact else None,'run_id':int(run),
                   'status':status,'review_status':'not reviewed',
                   'attempts':0 if status=='success' else int(prior.get('attempts',0))+1,
                   'recorded_utc':datetime.now(timezone.utc).isoformat()}
