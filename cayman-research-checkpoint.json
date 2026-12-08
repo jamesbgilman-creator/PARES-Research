@@ -62,18 +62,42 @@
   "current": {
     "record_id": "399144",
     "signature": "SANTO_DOMINGO,104,R.4,N.29",
-    "status": "retrieval_requested",
+    "status": "active_partial",
     "next_range": [
+      2,
+      20
+    ],
+    "total_images": 20,
+    "next_commit": "00ea46a55307da55da9a0ead94c33db1b75e2ef9",
+    "reviewed": [
       1,
       1
     ],
-    "total_images": null,
-    "next_commit": "00ea46a55307da55da9a0ead94c33db1b75e2ef9",
-    "reviewed": [],
-    "retrieved": [],
-    "unexamined_ranges": [],
+    "retrieved": [
+      1,
+      1
+    ],
+    "unexamined_ranges": [
+      [
+        2,
+        20
+      ]
+    ],
     "priority_score": 89,
-    "last_run_id": 47964627389
+    "last_run_id": 47964627389,
+    "reviewed_ranges": [
+      [
+        1,
+        1
+      ]
+    ],
+    "retrieved_ranges": [
+      [
+        1,
+        1
+      ]
+    ],
+    "last_artifact_id": 16125656885
   },
   "queue": [
     "399144"
@@ -147,37 +171,37 @@
     }
   },
   "progress_watchdog": {
-    "last_cycle_utc": "2026-12-08T01:32:15.827Z",
-    "last_cycle_id": "v6-catalogue-2026-12-08T01:31:46.352Z",
-    "last_cycle_new_screened": 0,
+    "last_cycle_utc": "2026-12-08T01:48:16.887Z",
+    "last_cycle_id": "manual-review-399144-2026-12-08T01:46:51.002Z",
+    "last_cycle_new_screened": 1,
     "consecutive_zero_review_cycles": 0,
-    "last_review_progress_utc": "2026-12-08T01:06:51.974Z",
-    "last_blocker_stage": "catalogue_digitization",
-    "last_blocker_summary": "First two parent legajos verified not digitized; no eligible unexamined scans. Next cited signatures submitted; no reviewable backlog.",
+    "last_review_progress_utc": "2026-12-08T01:48:16.887Z",
+    "last_blocker_stage": null,
+    "last_blocker_summary": null,
     "last_alert_utc": null,
     "stall_alerted": false,
     "last_cycle_reconciled_prior_turn": 0,
-    "last_cycle_actual_new_screened_this_turn": 0
+    "last_cycle_actual_new_screened_this_turn": 1
   },
   "deferred_manuscripts": {},
   "completion_policy": {
     "version": "V5",
     "updated_utc": "2026-12-07T14:02:46.148Z",
-    "completion_queue": [],
+    "completion_queue": [
+      "399144"
+    ],
     "mandatory_remaining_at_adoption": 96,
     "priority_remaining_at_adoption": 73,
     "known_completion_remaining_at_adoption": 169,
     "large_reserve_remaining_at_adoption": 567,
-    "unknown_count_records": [
-      "399144"
-    ],
+    "unknown_count_records": [],
     "source_register_commit": "850acd4e16bf7a8a7073b7d0bc0b773d377bc5ea",
     "note": "Adoption snapshot only; recompute live coverage each cycle. Current retrieval unchanged; historical deferrals retained in register.",
-    "known_completion_remaining": 0,
-    "mandatory_remaining": 0,
+    "known_completion_remaining": 19,
+    "mandatory_remaining": 19,
     "priority_remaining": 0,
     "large_reserve_remaining": 0,
-    "last_reconciled_utc": "2026-12-08T01:06:51.974Z",
+    "last_reconciled_utc": "2026-12-08T01:48:16.887Z",
     "additional_completion_records": {
       "399586": {
         "new_outstanding_at_screening": 11
@@ -314,11 +338,12 @@
       "signature": null,
       "date": "1689-02-20",
       "basis": "Explicit earlier dispatch of Diego Antonio de Viana Hinojosa in PARES 399588 image 1; search Gregorio de Hoyos y Montoya, Manuela del Campo, Jamaica and Batabano; obtain voyage declarations rather than repeated local-sale testimony.",
-      "status": "catalogue_lookup_requested",
+      "status": "catalogue_resolution_pending",
       "record_id": null,
       "total_images": null,
       "identity_verified": false,
-      "novelty_check": "pending"
+      "novelty_check": "pending",
+      "catalogue_note": "Exact query SANTO_DOMINGO,110,R.2 yielded no results. Search legajo parent SANTO_DOMINGO,110, February 1689 individual dispatches and duplicate correspondence."
     },
     {
       "target_id": "nicolao-fishermen",
@@ -340,12 +365,15 @@
       "signature": "PANAMA,24,R.1,N.18A",
       "date": "1669-05-10",
       "basis": "Published citation candidate, folios 5r–6v; search parent PANAMA,24,R.1,N.18 if suffix not independently indexed; verify document and voyage chronology.",
-      "status": "catalogue_lookup_requested",
+      "status": "parent_verified_citation_mismatch",
       "record_id": null,
       "total_images": null,
       "identity_verified": false,
       "novelty_check": "pending",
-      "catalogue_note": "Exact searches N.18A and N.18 yielded no records; investigate parent legajo and alternative indexing."
+      "catalogue_note": "Parent inventory 57 digitized children; N.18 appears only as R.2,N.18, dated 31 August 1669, not cited R.1,N.18A. Check previous review and original citation before requesting; no identity claim.",
+      "parent_catalogue_id": "381448",
+      "parent_catalogue_url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/381448",
+      "candidate_record_id": "381466"
     },
     {
       "target_id": "cachimbo-1689",
@@ -394,11 +422,14 @@
       "signature": "ESCRIBANIA,319A",
       "date": "1672-04-28",
       "basis": "Find Campeche–Tabasco transport order/payment/witness statements; captain and Reyning association unconfirmed.",
-      "status": "catalogue_lookup_requested",
+      "status": "parent_verified_not_digitized",
       "record_id": null,
       "total_images": null,
       "identity_verified": false,
-      "novelty_check": "pending"
+      "novelty_check": "pending",
+      "parent_catalogue_id": "85753",
+      "parent_catalogue_url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/85753",
+      "catalogue_note": "Residencia by Juan de Arechaga of Fernando Francisco de Escobedo, 1672, concluded 1675; 3 piezas; no digitized record or child inventory link."
     },
     {
       "target_id": "spanish-prisoners-1666",
@@ -407,13 +438,13 @@
       "signature": "SANTO_DOMINGO,104,R.4,N.29A",
       "date": "1666-01-03",
       "basis": "Published citation candidate; locate original or parent N.29, Sancti Spiritus, and verify witnesses and itinerary.",
-      "status": "verified_parent_queued",
+      "status": "active_partial",
       "record_id": "399144",
-      "total_images": null,
+      "total_images": 20,
       "identity_verified": true,
       "novelty_check": "no_prior_review_found_in_available_context",
       "verified_signature": "SANTO_DOMINGO,104,R.4,N.29",
-      "catalogue_note": "Parent digitized; N.29A exact search yielded no results; inclusion of 3 January declarations unverified."
+      "catalogue_note": "Opening original examined; report of raid on Sancti Spiritus, associated 3 January witness statements still to locate."
     },
     {
       "target_id": "english-spy",
@@ -422,11 +453,15 @@
       "signature": "INDIFERENTE,2578",
       "date": null,
       "basis": "Published citation candidate; identify exact date, unit, witness and provenance before retrieval.",
-      "status": "catalogue_lookup_requested",
+      "status": "parent_verified_not_digitized",
       "record_id": null,
       "total_images": null,
       "identity_verified": false,
-      "novelty_check": "pending"
+      "novelty_check": "pending",
+      "parent_catalogue_id": "447369",
+      "parent_catalogue_url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/447369",
+      "former_signature": "152-4-22",
+      "catalogue_note": "Piratas en las Costas de Barlovento, 1681–1684; decrees, consultations, letters and other papers on piracy and prizes; precise spy declaration unresolved."
     },
     {
       "target_id": "matanzas-1689",
@@ -456,7 +491,7 @@
     "effort_is_quota": false
   },
   "catalogue_resolution": {
-    "status": "requested",
+    "status": "resolved_partial",
     "request_commit": "522227884b1bd80baa9dbcd9735021a2d53ce037",
     "revision": 10,
     "signatures": [
@@ -472,7 +507,10 @@
       "batabano-1689"
     ],
     "submitted_utc": "2026-12-08T01:41:32.498Z",
-    "run_id": 47964680578
+    "run_id": 47964680578,
+    "artifact_id": 16126030039,
+    "artifact_sha256": "94d35aa12f9300528219f8e0a897db24d6cdeacdcdf1d9b879f4e7897ebccaac",
+    "resolved_utc": "2026-12-08T01:48:16.887Z"
   },
   "catalogue_history": [
     {
@@ -513,6 +551,28 @@
       "artifact_id": 16125040896,
       "artifact_sha256": "08172cd6cd246a173b92a44908bc527625ea6b9ce191cf440e1655c72af23fb8",
       "resolved_utc": "2026-12-08T01:35:12.335Z"
+    },
+    {
+      "status": "resolved_partial",
+      "request_commit": "522227884b1bd80baa9dbcd9735021a2d53ce037",
+      "revision": 10,
+      "signatures": [
+        "PANAMA,24",
+        "ESCRIBANIA,319A",
+        "INDIFERENTE,2578",
+        "SANTO_DOMINGO,110,R.2"
+      ],
+      "target_ids": [
+        "jaime-1669",
+        "escobedo-1672",
+        "english-spy",
+        "batabano-1689"
+      ],
+      "submitted_utc": "2026-12-08T01:41:32.498Z",
+      "run_id": 47964680578,
+      "artifact_id": 16126030039,
+      "artifact_sha256": "94d35aa12f9300528219f8e0a897db24d6cdeacdcdf1d9b879f4e7897ebccaac",
+      "resolved_utc": "2026-12-08T01:48:16.887Z"
     }
   ],
   "lease": {
