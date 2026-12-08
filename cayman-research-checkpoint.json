@@ -72,7 +72,8 @@
     "reviewed": [],
     "retrieved": [],
     "unexamined_ranges": [],
-    "priority_score": 89
+    "priority_score": 89,
+    "last_run_id": 47964627389
   },
   "queue": [
     "399144"
@@ -313,7 +314,7 @@
       "signature": null,
       "date": "1689-02-20",
       "basis": "Explicit earlier dispatch of Diego Antonio de Viana Hinojosa in PARES 399588 image 1; search Gregorio de Hoyos y Montoya, Manuela del Campo, Jamaica and Batabano; obtain voyage declarations rather than repeated local-sale testimony.",
-      "status": "catalogue_resolution_pending",
+      "status": "catalogue_lookup_requested",
       "record_id": null,
       "total_images": null,
       "identity_verified": false,
@@ -339,7 +340,7 @@
       "signature": "PANAMA,24,R.1,N.18A",
       "date": "1669-05-10",
       "basis": "Published citation candidate, folios 5r–6v; search parent PANAMA,24,R.1,N.18 if suffix not independently indexed; verify document and voyage chronology.",
-      "status": "catalogue_resolution_pending",
+      "status": "catalogue_lookup_requested",
       "record_id": null,
       "total_images": null,
       "identity_verified": false,
@@ -393,7 +394,7 @@
       "signature": "ESCRIBANIA,319A",
       "date": "1672-04-28",
       "basis": "Find Campeche–Tabasco transport order/payment/witness statements; captain and Reyning association unconfirmed.",
-      "status": "catalogue_resolution_pending",
+      "status": "catalogue_lookup_requested",
       "record_id": null,
       "total_images": null,
       "identity_verified": false,
@@ -421,7 +422,7 @@
       "signature": "INDIFERENTE,2578",
       "date": null,
       "basis": "Published citation candidate; identify exact date, unit, witness and provenance before retrieval.",
-      "status": "catalogue_resolution_pending",
+      "status": "catalogue_lookup_requested",
       "record_id": null,
       "total_images": null,
       "identity_verified": false,
@@ -455,26 +456,22 @@
     "effort_is_quota": false
   },
   "catalogue_resolution": {
-    "status": "resolved_partial",
-    "request_commit": "e5c93767ffd0449b442c221898f422a5c6210759",
-    "revision": 9,
+    "status": "requested",
+    "request_commit": "522227884b1bd80baa9dbcd9735021a2d53ce037",
+    "revision": 10,
     "signatures": [
-      "PANAMA,24,R.1,N.18A",
-      "PANAMA,24,R.1,N.18",
-      "SANTA_FE,43,R.6,N.32",
-      "SANTO_DOMINGO,104,R.4,N.29A",
-      "SANTO_DOMINGO,104,R.4,N.29"
+      "PANAMA,24",
+      "ESCRIBANIA,319A",
+      "INDIFERENTE,2578",
+      "SANTO_DOMINGO,110,R.2"
     ],
     "target_ids": [
       "jaime-1669",
-      "roc-cartagena-1669",
-      "spanish-prisoners-1666"
+      "escobedo-1672",
+      "english-spy",
+      "batabano-1689"
     ],
-    "submitted_utc": "2026-12-08T01:32:15.827Z",
-    "run_id": 47963384606,
-    "artifact_id": 16125040896,
-    "artifact_sha256": "08172cd6cd246a173b92a44908bc527625ea6b9ce191cf440e1655c72af23fb8",
-    "resolved_utc": "2026-12-08T01:35:12.335Z"
+    "submitted_utc": "2026-12-08T01:41:32.498Z"
   },
   "catalogue_history": [
     {
