@@ -44,10 +44,10 @@
     "399144": {
       "signature": "SANTO_DOMINGO,104,R.4,N.29",
       "catalogue_date": "1666-01-30",
-      "identity_status": "verified_catalogue",
+      "identity_status": "verified_viewer",
       "catalogue_url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/399144",
-      "total_images": null,
-      "status": "queued_opening",
+      "total_images": 20,
+      "status": "active_partial",
       "priority": {
         "components": {
           "chronology": 25,
@@ -59,14 +59,58 @@
         "score": 89,
         "basis": "Digitized parent letter of Francisco Dávila Orejón Gastón; associated three prisoner declarations cited as N.29A, inclusion unverified."
       },
-      "screening": [],
-      "retrieved_ranges": [],
-      "unexamined_ranges": [],
+      "screening": [
+        {
+          "key": "399144:1-1:16125656885:visual-screen",
+          "range": [
+            1,
+            1
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "Opened original 854x1218 facsimile after ZIP and individual SHA-256, manifest identity/range, byte length and decoder verification.",
+          "legibility": "Main text legible; lower sentence continues on next image; some readings provisional.",
+          "note": "Governor's opening report to the Crown: received notice by letter of 9 January from lieutenant and local alcaldes of Sancti Spiritus, concerning raid the preceding month by more than 300 French men, burning houses and other hostilities. No explicit Cayman on opening. Associated prisoner statements remain to be located among 20 scans.",
+          "provenance": {
+            "artifact_id": 16125656885,
+            "run_id": 47964627389,
+            "request_commit": "00ea46a55307da55da9a0ead94c33db1b75e2ef9",
+            "zip_sha256": "848ccb8dab09b488557d676f4fe026ee2c2c2c4696b63701e8a6eeea74ec9589",
+            "image_sha256": "094ceb33e012cc4d1ae33eb3cd213a500924ad41b8ad6d26b9ec82898fbd6458",
+            "hashes_verified": true,
+            "manifest_identity_range_verified": true
+          },
+          "reviewed_utc": "2026-12-08T01:47:49.507Z"
+        }
+      ],
+      "retrieved_ranges": [
+        {
+          "range": [
+            1,
+            1
+          ],
+          "artifact_id": 16125656885,
+          "run_id": 47964627389,
+          "zip_sha256": "848ccb8dab09b488557d676f4fe026ee2c2c2c4696b63701e8a6eeea74ec9589",
+          "hashes_verified": true
+        }
+      ],
+      "unexamined_ranges": [
+        [
+          2,
+          20
+        ]
+      ],
       "catalogue_provenance": {
         "artifact_id": 16125040896,
         "run_id": 47963384606,
         "request_commit": "e5c93767ffd0449b442c221898f422a5c6210759",
         "zip_sha256": "08172cd6cd246a173b92a44908bc527625ea6b9ce191cf440e1655c72af23fb8"
+      },
+      "completion_policy": {
+        "version": "V5",
+        "class": "mandatory_1_50",
+        "reason": "Verified 20-image count; complete manuscript by default."
       }
     },
     "399568": {
