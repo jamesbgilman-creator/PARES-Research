@@ -130,17 +130,17 @@
     }
   },
   "progress_watchdog": {
-    "last_cycle_utc": "2026-12-08T01:06:51.974Z",
-    "last_cycle_id": "manual-handover-399577-2026-12-08T01:05:37.937Z",
-    "last_cycle_new_screened": 2,
+    "last_cycle_utc": "2026-12-08T01:32:15.827Z",
+    "last_cycle_id": "v6-catalogue-2026-12-08T01:31:46.352Z",
+    "last_cycle_new_screened": 0,
     "consecutive_zero_review_cycles": 0,
     "last_review_progress_utc": "2026-12-08T01:06:51.974Z",
-    "last_blocker_stage": null,
-    "last_blocker_summary": null,
+    "last_blocker_stage": "catalogue_digitization",
+    "last_blocker_summary": "First two parent legajos verified not digitized; no eligible unexamined scans. Next cited signatures submitted; no reviewable backlog.",
     "last_alert_utc": null,
     "stall_alerted": false,
     "last_cycle_reconciled_prior_turn": 0,
-    "last_cycle_actual_new_screened_this_turn": 2
+    "last_cycle_actual_new_screened_this_turn": 0
   },
   "deferred_manuscripts": {},
   "completion_policy": {
@@ -321,7 +321,7 @@
       "signature": "PANAMA,24,R.1,N.18A",
       "date": "1669-05-10",
       "basis": "Published citation candidate, folios 5r–6v; search parent PANAMA,24,R.1,N.18 if suffix not independently indexed; verify document and voyage chronology.",
-      "status": "catalogue_resolution_pending",
+      "status": "catalogue_lookup_requested",
       "record_id": null,
       "total_images": null,
       "identity_verified": false,
@@ -347,7 +347,7 @@
       "signature": "SANTA_FE,43,R.6,N.32",
       "date": "1669-06-14",
       "basis": "Published citation candidate; seek underlying prisoner statements, vessel movements and enclosures; verify chronology.",
-      "status": "catalogue_resolution_pending",
+      "status": "catalogue_lookup_requested",
       "record_id": null,
       "total_images": null,
       "identity_verified": false,
@@ -386,7 +386,7 @@
       "signature": "SANTO_DOMINGO,104,R.4,N.29A",
       "date": "1666-01-03",
       "basis": "Published citation candidate; locate original or parent N.29, Sancti Spiritus, and verify witnesses and itinerary.",
-      "status": "catalogue_resolution_pending",
+      "status": "catalogue_lookup_requested",
       "record_id": null,
       "total_images": null,
       "identity_verified": false,
@@ -433,25 +433,40 @@
     "effort_is_quota": false
   },
   "catalogue_resolution": {
-    "status": "resolved_parent_only",
-    "request_commit": "a5466f21c1693a0ec3ecc3b5cc214b1aa954641d",
-    "revision": 8,
+    "status": "requested",
+    "request_commit": "e5c93767ffd0449b442c221898f422a5c6210759",
+    "revision": 9,
     "signatures": [
-      "MEXICO,559",
-      "MEXICO,1006"
+      "PANAMA,24,R.1,N.18A",
+      "PANAMA,24,R.1,N.18",
+      "SANTA_FE,43,R.6,N.32",
+      "SANTO_DOMINGO,104,R.4,N.29A",
+      "SANTO_DOMINGO,104,R.4,N.29"
     ],
     "target_ids": [
-      "carreno-1669",
-      "delgado-1670"
+      "jaime-1669",
+      "roc-cartagena-1669",
+      "spanish-prisoners-1666"
     ],
-    "submitted_utc": "2026-12-08T01:30:22.345Z",
-    "run_id": 47963107435,
-    "artifact_id": 16122974413,
-    "artifact_sha256": "aeb93adf84212bec8dd7ecbb5ed019a502b2f552d6f073ef7af8921bc2b02e79"
+    "submitted_utc": "2026-12-08T01:32:15.827Z"
   },
-  "lease": {
-    "owner": "scheduled",
-    "cycle_id": "v6-catalogue-2026-12-08T01:31:46.352Z",
-    "expires_utc": "2026-12-08T01:46:46.352Z"
-  }
+  "catalogue_history": [
+    {
+      "status": "resolved_parent_only",
+      "request_commit": "a5466f21c1693a0ec3ecc3b5cc214b1aa954641d",
+      "revision": 8,
+      "signatures": [
+        "MEXICO,559",
+        "MEXICO,1006"
+      ],
+      "target_ids": [
+        "carreno-1669",
+        "delgado-1670"
+      ],
+      "submitted_utc": "2026-12-08T01:30:22.345Z",
+      "run_id": 47963107435,
+      "artifact_id": 16122974413,
+      "artifact_sha256": "aeb93adf84212bec8dd7ecbb5ed019a502b2f552d6f073ef7af8921bc2b02e79"
+    }
+  ]
 }
