@@ -96,7 +96,8 @@
         1
       ]
     ],
-    "last_artifact_id": 16129171849
+    "last_artifact_id": 16129171849,
+    "last_run_id": 47974439937
   },
   "queue": [
     "381456"
@@ -562,11 +563,13 @@
       "parent_catalogue_id": "86431",
       "record_id": null,
       "identity_verified": false,
-      "status": "catalogue_resolution_pending",
+      "status": "parent_verified_no_digital_link",
       "novelty_check": "no_prior_review_found_in_available_context",
       "basis": "Laprise p.11 n.58 precise source citation; PARES parent catalogue verified as Cartagena litigation, including Portobelo events. Exact piece and digital availability unresolved.",
       "published_source_url": "https://diable-volant.github.io/flibuste/blog/GdF2021-roc-le-bresilien.pdf",
-      "catalogue_note": " Revision 14 search failed with HTTP 502/503; retry exact verified parent later."
+      "catalogue_note": "Official indexed PARES description recovered despite revision 14 HTTP 502: ESCRIBANIA,577A (86431), 1668–1670. First listed case is Bracamonte's 1668 Portobelo proceedings, covering capitulations and Figueroa Barrantes's defense/relief preparations, transmitted to the Crown, five pieces. This strongly corroborates Laprise's N.1 pieza 5 citation but does not identify the Gallardina testimony as a separate digital unit. No digitization verified. Seek precise piece reproduction or independent duplicate in Panama 50,72,81 or Bracamonte residencia ESCRIBANIA,462A (published secondary source leads only).",
+      "catalogue_status": "parent_description_verified_exact_piece_unresolved",
+      "catalogue_url": "https://pares.mcu.es/ParesBusquedas20/catalogo/description/86431"
     }
   ],
   "target_queue_policy": {
