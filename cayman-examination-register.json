@@ -9,6 +9,66 @@
     "enclosures": 10
   },
   "records": {
+    "388983": {
+      "signature": "SANTA_FE,43,R.6,N.32",
+      "catalogue_date": "1669-06-14",
+      "identity_status": "verified_catalogue",
+      "catalogue_url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/388983",
+      "total_images": 6,
+      "total_images_basis": "prior reported examination, not newly verified viewer count",
+      "status": "prior_reported_complete",
+      "priority": {
+        "components": {
+          "chronology": 25,
+          "source_type": 25,
+          "geography": 22,
+          "entities": 10,
+          "enclosures": 10
+        },
+        "score": 92,
+        "basis": "Target previously reviewed according to prior research conversation reports; avoid redundant retrieval."
+      },
+      "screening": [
+        {
+          "range": [
+            1,
+            6
+          ],
+          "status": "prior_reported_screened",
+          "direct_cayman": "none_identified",
+          "method": "Prior conversation reports dated 6–7 December 2026; not freshly inspected here."
+        }
+      ],
+      "unexamined_ranges": []
+    },
+    "399144": {
+      "signature": "SANTO_DOMINGO,104,R.4,N.29",
+      "catalogue_date": "1666-01-30",
+      "identity_status": "verified_catalogue",
+      "catalogue_url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/399144",
+      "total_images": null,
+      "status": "queued_opening",
+      "priority": {
+        "components": {
+          "chronology": 25,
+          "source_type": 25,
+          "geography": 20,
+          "entities": 9,
+          "enclosures": 10
+        },
+        "score": 89,
+        "basis": "Digitized parent letter of Francisco Dávila Orejón Gastón; associated three prisoner declarations cited as N.29A, inclusion unverified."
+      },
+      "screening": [],
+      "retrieved_ranges": [],
+      "unexamined_ranges": [],
+      "catalogue_provenance": {
+        "artifact_id": 16125040896,
+        "run_id": 47963384606,
+        "request_commit": "e5c93767ffd0449b442c221898f422a5c6210759",
+        "zip_sha256": "08172cd6cd246a173b92a44908bc527625ea6b9ce191cf440e1655c72af23fb8"
+      }
+    },
     "399568": {
       "signature": "SANTO_DOMINGO,110,R.1,N.7",
       "catalogue_date": "1689-03-13/1692-12-01",
