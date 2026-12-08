@@ -59,107 +59,41 @@
       "method": "visual screening"
     }
   },
-  "current": {
+  "current": null,
+  "queue": [],
+  "direct_cayman_found": false,
+  "last_completed": {
     "record_id": "399144",
     "signature": "SANTO_DOMINGO,104,R.4,N.29",
-    "status": "retrieval_requested",
-    "next_range": [
-      2,
-      20
-    ],
+    "status": "reviewed_complete",
+    "next_range": null,
     "total_images": 20,
     "next_commit": "ef51fbc6471b51aaaf3410ed98f35f29c21a7563",
     "reviewed": [
       1,
-      1
+      20
     ],
     "retrieved": [
       1,
-      1
+      20
     ],
-    "unexamined_ranges": [
-      [
-        2,
-        20
-      ]
-    ],
+    "unexamined_ranges": [],
     "priority_score": 89,
     "reviewed_ranges": [
       [
         1,
-        1
+        20
       ]
     ],
     "retrieved_ranges": [
       [
         1,
-        1
+        20
       ]
     ],
-    "last_artifact_id": 16125656885,
-    "last_run_id": 47965650086
-  },
-  "queue": [
-    "399144"
-  ],
-  "direct_cayman_found": false,
-  "last_completed": {
-    "record_id": "399577",
-    "signature": "SANTO_DOMINGO,110,R.2,N.16",
-    "status": "reviewed_complete",
-    "next_range": null,
-    "total_images": 688,
-    "next_commit": "c3abfe51004cbeb023cb28a1ab74596bdd222fe7",
-    "reviewed": [
-      1,
-      688
-    ],
-    "retrieved": [
-      1,
-      688
-    ],
-    "unexamined_ranges": [],
-    "priority_score": 61,
-    "last_run_id": 47958353296,
-    "last_artifact_id": 16121737414,
-    "reviewed_ranges": [
-      [
-        1,
-        688
-      ]
-    ],
-    "retrieved_ranges": [
-      [
-        1,
-        688
-      ]
-    ],
-    "partial_retrieval": {
-      "requested_range": [
-        542,
-        688
-      ],
-      "available_ranges": [
-        [
-          543,
-          545
-        ],
-        [
-          547,
-          650
-        ],
-        [
-          653,
-          688
-        ]
-      ],
-      "missing_images": [],
-      "error": "Four image HTTP 503 failures",
-      "retry_only_after_available_images_reviewed": true,
-      "resolved_utc": "2026-12-08T01:06:51.974Z",
-      "recovery_artifact_id": 16121737414
-    },
-    "observation": "688/688 scans screened cumulatively; no explicit Cayman identified; physical loss on images 687–688 limits surviving text."
+    "last_artifact_id": 16125651650,
+    "last_run_id": 47965650086,
+    "observation": "N.29A enclosure located image 5, examinations 8–19; provisional Roque reference 17–18; no explicit Cayman."
   },
   "opening_screening_followups": {
     "399588-february-letter": {
@@ -171,25 +105,23 @@
     }
   },
   "progress_watchdog": {
-    "last_cycle_utc": "2026-12-08T01:48:16.887Z",
-    "last_cycle_id": "manual-review-399144-2026-12-08T01:46:51.002Z",
-    "last_cycle_new_screened": 1,
+    "last_cycle_utc": "2026-12-08T02:00:54.581Z",
+    "last_cycle_id": "manual-complete-399144-2026-12-08T01:50:30.550Z",
+    "last_cycle_new_screened": 19,
     "consecutive_zero_review_cycles": 0,
-    "last_review_progress_utc": "2026-12-08T01:48:16.887Z",
+    "last_review_progress_utc": "2026-12-08T02:00:54.581Z",
     "last_blocker_stage": null,
     "last_blocker_summary": null,
     "last_alert_utc": null,
     "stall_alerted": false,
     "last_cycle_reconciled_prior_turn": 0,
-    "last_cycle_actual_new_screened_this_turn": 1
+    "last_cycle_actual_new_screened_this_turn": 19
   },
   "deferred_manuscripts": {},
   "completion_policy": {
     "version": "V5",
     "updated_utc": "2026-12-07T14:02:46.148Z",
-    "completion_queue": [
-      "399144"
-    ],
+    "completion_queue": [],
     "mandatory_remaining_at_adoption": 96,
     "priority_remaining_at_adoption": 73,
     "known_completion_remaining_at_adoption": 169,
@@ -197,11 +129,11 @@
     "unknown_count_records": [],
     "source_register_commit": "850acd4e16bf7a8a7073b7d0bc0b773d377bc5ea",
     "note": "Adoption snapshot only; recompute live coverage each cycle. Current retrieval unchanged; historical deferrals retained in register.",
-    "known_completion_remaining": 19,
-    "mandatory_remaining": 19,
+    "known_completion_remaining": 0,
+    "mandatory_remaining": 0,
     "priority_remaining": 0,
     "large_reserve_remaining": 0,
-    "last_reconciled_utc": "2026-12-08T01:48:16.887Z",
+    "last_reconciled_utc": "2026-12-08T02:00:54.581Z",
     "additional_completion_records": {
       "399586": {
         "new_outstanding_at_screening": 11
@@ -438,13 +370,13 @@
       "signature": "SANTO_DOMINGO,104,R.4,N.29A",
       "date": "1666-01-03",
       "basis": "Published citation candidate; locate original or parent N.29, Sancti Spiritus, and verify witnesses and itinerary.",
-      "status": "active_partial",
+      "status": "reviewed_complete",
       "record_id": "399144",
       "total_images": 20,
       "identity_verified": true,
       "novelty_check": "no_prior_review_found_in_available_context",
       "verified_signature": "SANTO_DOMINGO,104,R.4,N.29",
-      "catalogue_note": "Opening original examined; report of raid on Sancti Spiritus, associated 3 January witness statements still to locate."
+      "catalogue_note": "Exact N.29A enclosure at image 5; 3 January examinations images 8–19; no explicit Cayman; targeted transcription needed for names and voyage details."
     },
     {
       "target_id": "english-spy",
@@ -475,6 +407,19 @@
       "total_images": null,
       "identity_verified": false,
       "novelty_check": "pending"
+    },
+    {
+      "target_id": "roque-1666-depositions",
+      "priority_score": 96,
+      "title": "Captain Roque in 1666 prisoner declarations — targeted transcription and related records",
+      "signature": "SANTO_DOMINGO,104,R.4,N.29A",
+      "record_id": "399144",
+      "date": "1666-01-03",
+      "identity_verified": true,
+      "status": "targeted_transcription_pending",
+      "basis": "Actual visual screening of images 17–18 suggests captain Roque in Jamaica context. Transcribe images 8–19 precisely, verify identity and routes and compare prior dossiers before pursuing related originals. Existing images already screened; no duplicate retrieval unless necessary for transcription.",
+      "novelty_check": "pending",
+      "source_locator": "PARES 399144 images 5,8–19; particularly 17–18"
     }
   ],
   "target_queue_policy": {
@@ -574,10 +519,5 @@
       "artifact_sha256": "94d35aa12f9300528219f8e0a897db24d6cdeacdcdf1d9b879f4e7897ebccaac",
       "resolved_utc": "2026-12-08T01:48:16.887Z"
     }
-  ],
-  "lease": {
-    "owner": "manual",
-    "cycle_id": "manual-complete-399144-2026-12-08T01:50:30.550Z",
-    "expires_utc": "2026-12-08T02:05:30.550Z"
-  }
+  ]
 }
