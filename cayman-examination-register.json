@@ -521,6 +521,35 @@
             "hashes_verified": true
           },
           "reviewed_utc": "2026-12-08T21:32:40.251Z"
+        },
+        {
+          "range": [
+            422,
+            451
+          ],
+          "status": "screened",
+          "verification_status": "fresh_visual_screening",
+          "direct_cayman": "none_additional_identified",
+          "method": "Opened all fifteen full-page paired views derived from raw ZIP; verified archive digest and all 150 manifest hashes and dimensions in current runtime. Thematic visual screening.",
+          "blank_images": [
+            425,
+            432
+          ],
+          "note": "422–423 closing of preserved declaration: mentions eight balandras sent to Santo Domingo coast for provisions, Pedro Martín and prospective raid on the city, English armada from England arriving Jamaica; witness states age about twenty-five and inability to sign. 424 certification Cartagena 9 Jan 1669. 426 rotated docket; 427–430 Sebastián Álvarez Alfonso letter dated Guatemala 30 Mar 1669, forwarding prisoner declarations and reporting lack of defensive resources; 430 endorsements. 431 starts N.11aj, duplicate copy of Nicolás de Coba criminal proceedings (previously screened N.11v, 246–301). 433–436 Granada 7–8 Oct 1668, accusations of assisting French corsairs and orders for examinations. 437–438 French prisoner Juan de Lebacoy (provisional spelling), Tortuga and Juan Gallardo, witness approximately 18; 439–441 French prisoner Pedro (surname unresolved), Maracaibo/Gibraltar, Coba and San Juan attack. 442–445 Lázaro Vásquez, capture of Honduras vessel, Gallardo and Francisco, raid and prisoners. 446–449 Alonso de Contreras, Havana frigate commanded by Joseph de Antequera (provisional), Bacalar coast provisioning, Cabo Gracias a Dios and release near Trujillo; Pedro Vásquez examination begins. 450–451 Pedro Vásquez: Cayo de Abraham, division of prizes, captured Havana frigate, San Juan River expedition. No additional direct Cayman identified. Duplicate testimony is not independent corroboration. Coba proceedings continue after 451.",
+          "provenance": {
+            "range": [
+              302,
+              451
+            ],
+            "artifact_id": 16216051008,
+            "run_id": 48160627256,
+            "request_commit": "5d664401981f52b768ab1543097b5fb0a9760e93",
+            "zip_sha256": "bd399b7d4a415a60d16bc076df78d7aa56713a59a0fdb48ac03d8eaf0c322aa2",
+            "manifest_identity_range_verified": true,
+            "all_150_image_hashes_verified": true,
+            "hashes_verified": true
+          },
+          "reviewed_utc": "2026-12-08T21:46:45.183Z"
         }
       ],
       "retrieved_ranges": [
@@ -569,7 +598,7 @@
           1
         ],
         [
-          422,
+          452,
           813
         ]
       ],
