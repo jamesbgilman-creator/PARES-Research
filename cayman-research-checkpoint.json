@@ -60,7 +60,9 @@
     }
   },
   "current": null,
-  "queue": [],
+  "queue": [
+    "347734"
+  ],
   "direct_cayman_found": false,
   "last_completed": {
     "record_id": "381456",
@@ -126,7 +128,9 @@
     "priority_remaining_at_adoption": 73,
     "known_completion_remaining_at_adoption": 169,
     "large_reserve_remaining_at_adoption": 567,
-    "unknown_count_records": [],
+    "unknown_count_records": [
+      "347734"
+    ],
     "source_register_commit": "850acd4e16bf7a8a7073b7d0bc0b773d377bc5ea",
     "note": "Adoption snapshot only; recompute live coverage each cycle. Current retrieval unchanged; historical deferrals retained in register.",
     "known_completion_remaining": 0,
@@ -522,11 +526,11 @@
       "parent_catalogue_id": "86431",
       "record_id": null,
       "identity_verified": false,
-      "status": "catalogue_lookup_requested",
+      "status": "parent_verified_no_digital_link",
       "novelty_check": "no_prior_review_found_in_available_context",
       "basis": "Laprise p.11 n.58 precise source citation; PARES parent catalogue verified as Cartagena litigation, including Portobelo events. Exact piece and digital availability unresolved.",
       "published_source_url": "https://diable-volant.github.io/flibuste/blog/GdF2021-roc-le-bresilien.pdf",
-      "catalogue_note": "Official indexed PARES description recovered despite revision 14 HTTP 502: ESCRIBANIA,577A (86431), 1668–1670. First listed case is Bracamonte's 1668 Portobelo proceedings, covering capitulations and Figueroa Barrantes's defense/relief preparations, transmitted to the Crown, five pieces. This strongly corroborates Laprise's N.1 pieza 5 citation but does not identify the Gallardina testimony as a separate digital unit. No digitization verified. Seek precise piece reproduction or independent duplicate in Panama 50,72,81 or Bracamonte residencia ESCRIBANIA,462A (published secondary source leads only). Portete N.8A now screened in full; Gallardina depositions are the next source-specific comparison to test vessel identity and nationality discrepancy. Laprise, Nouvelles perspectives pour l'étude d'Exquemelin, p.7 n.42 independently repeats exact citation and places Champagne's capture in August 1668. Published title names coast guard flagship capture at Barú. Later recapture corroborated by n.43. No accessible scans or proof of Cayman passage. Revision 15 retry HTTP502.",
+      "catalogue_note": "Revision 17 successfully recovered complete parent description 86431; confirms 1668 Bracamonte case, five pieces. No viewer or inventory link; exact N.1 search returned no results. Piece 5 not separately indexed in returned catalogue; direct scans not established.",
       "catalogue_status": "parent_description_verified_exact_piece_unresolved",
       "catalogue_url": "https://pares.mcu.es/ParesBusquedas20/catalogo/description/86431",
       "additional_published_source_url": "https://www.academia.edu/113708587/Nouvelles_perspectives_pour_l%C3%A9tude_dExquemelin"
@@ -537,14 +541,15 @@
       "priority_score": 90,
       "signature": "GUATEMALA,22,R.1,N.11AY",
       "date": "1670-10-28",
-      "status": "catalogue_lookup_requested",
-      "record_id": null,
-      "identity_verified": false,
-      "novelty_check": "pending",
+      "status": "verified_parent_queued",
+      "record_id": "347734",
+      "identity_verified": true,
+      "novelty_check": "no_prior_screening_found_in_register_or_returned_library_results",
       "basis": "Laprise, Nouvelles perspectives pour l'étude d'Exquemelin p.7 n.43, letter to governor of Santa Marta from Boquerón; cited for later capture at Rio de la Hacha by Edward Collier's detachment. Separate chronological event, not substitute for 1668 Barú prisoner examinations. No established Cayman reference.",
       "published_source_url": "https://www.academia.edu/113708587/Nouvelles_perspectives_pour_l%C3%A9tude_dExquemelin",
       "parent_catalogue_id": "347723",
-      "catalogue_note": "GUATEMALA,22 1666–1670 verified from search result; parent expansion and exact signature queries returned 502. Digital availability of exact enclosure unverified."
+      "catalogue_note": "Exact digitized parent N.11 confirmed revision 17; N.11AY not separately indexed; locate enclosure in facsimiles.",
+      "verified_signature": "GUATEMALA,22,R.1,N.11"
     },
     {
       "target_id": "juan-zon-fleet",
@@ -698,7 +703,7 @@
     "effort_is_quota": false
   },
   "catalogue_resolution": {
-    "status": "requested",
+    "status": "resolved_partial",
     "request_commit": "e9bdb38ff7a2020df2c599e24c8386d845a1979e",
     "revision": 17,
     "signatures": [
@@ -712,7 +717,12 @@
       "gallardina-prisoners",
       "gallardina-salazar-1670"
     ],
-    "submitted_utc": "2026-12-08T03:18:10.549Z"
+    "submitted_utc": "2026-12-08T03:18:10.549Z",
+    "run_id": 47977736095,
+    "artifact_id": 16130014337,
+    "artifact_sha256": "2ae42ed460afbfaa41bb3839af5842eb49601914ca5e40afa0c2d1b59a005da8",
+    "resolved_utc": "2026-12-08T03:20:28.985Z",
+    "note": "Actual catalogue.json and ZIP hash verified. ESCRIBANIA,577A description confirms 1668 Bracamonte case in five pieces; no image link or inventory link, exact N.1 search no data. GUATEMALA,22 has 55 digitized child units; exact N.11 verified 347734, 1666-05-30/1671-10-19, expediente on English hostilities, explicit Digitalizado and viewer link. N.11AY separately returns no data; inclusion in N.11 requires image examination."
   },
   "catalogue_history": [
     {
@@ -909,6 +919,28 @@
       "artifact_sha256": "a2626c4e1853650bffa3fd5002352081e298df67fd7ec4f42ba93a3d3a3dd3b1",
       "resolved_utc": "2026-12-08T03:18:04.549Z",
       "note": "ZIP SHA256 verified; actual catalogue.json inspected. 319B 85754 Delgado residencia, 6 pieces, 1672–1675, not digitized; 315A 85744 Aldana residencia by Delgado, 8 pieces, microfilmado, not digitized; 318A 85751 21 pieces, 318B 85752 135 pieces, primarily episcopal/governor visits, not digitized. 1191 87427 describes summary judgments; no Ignacio examination established. No manuscript screened."
+    },
+    {
+      "status": "resolved_partial",
+      "request_commit": "e9bdb38ff7a2020df2c599e24c8386d845a1979e",
+      "revision": 17,
+      "signatures": [
+        "ESCRIBANIA,577A",
+        "ESCRIBANIA,577A,N.1",
+        "GUATEMALA,22",
+        "GUATEMALA,22,R.1,N.11",
+        "GUATEMALA,22,R.1,N.11AY"
+      ],
+      "target_ids": [
+        "gallardina-prisoners",
+        "gallardina-salazar-1670"
+      ],
+      "submitted_utc": "2026-12-08T03:18:10.549Z",
+      "run_id": 47977736095,
+      "artifact_id": 16130014337,
+      "artifact_sha256": "2ae42ed460afbfaa41bb3839af5842eb49601914ca5e40afa0c2d1b59a005da8",
+      "resolved_utc": "2026-12-08T03:20:28.985Z",
+      "note": "Actual catalogue.json and ZIP hash verified. ESCRIBANIA,577A description confirms 1668 Bracamonte case in five pieces; no image link or inventory link, exact N.1 search no data. GUATEMALA,22 has 55 digitized child units; exact N.11 verified 347734, 1666-05-30/1671-10-19, expediente on English hostilities, explicit Digitalizado and viewer link. N.11AY separately returns no data; inclusion in N.11 requires image examination."
     }
   ],
   "research_focus": {
