@@ -1713,6 +1713,106 @@
             "manifest_identity_range_verified": true
           },
           "reviewed_utc": "2026-12-08T00:05:39.118Z"
+        },
+        {
+          "key": "399577:543-545:16117364245:visual-screen",
+          "range": [
+            543,
+            545
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "Actual paired/single original images opened at legible resolution; ZIP digest and all 143 retrieved SHA256 hashes verified; four missing images excluded.",
+          "blank_images": [
+            544
+          ],
+          "legibility": "Generally legible; thematic screening, not full transcription.",
+          "note": "18 October 1687 statement of royal accountant Diego de Peñalver Angulo and order regarding appraisal and treasury appeal, no explicit Cayman.",
+          "provenance": {
+            "artifact_id": 16117364245,
+            "run_id": 47950625908,
+            "request_commit": "bb8081c77b972a628ca94312a775102b24225f1a",
+            "zip_sha256": "037cc22aae451cdb8cc809d7306d75c4ad1a648f02506e18d21becbd2e6821a9",
+            "requested_range": [
+              542,
+              688
+            ],
+            "verified_retrieved_ranges": [
+              [
+                543,
+                545
+              ],
+              [
+                547,
+                650
+              ],
+              [
+                653,
+                688
+              ]
+            ],
+            "missing_images": [
+              542,
+              546,
+              651,
+              652
+            ],
+            "all_143_retrieved_hashes_verified": true,
+            "manifest_identity_range_verified": true
+          },
+          "reviewed_utc": "2026-12-08T00:18:04.202Z"
+        },
+        {
+          "key": "399577:547-559:16117364245:visual-screen",
+          "range": [
+            547,
+            559
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "Actual paired/single original images opened at legible resolution; ZIP digest and all 143 retrieved SHA256 hashes verified; four missing images excluded.",
+          "blank_images": [
+            552,
+            553,
+            554,
+            557,
+            558
+          ],
+          "legibility": "Generally legible; thematic screening, not full transcription.",
+          "note": "24–25 October 1687 orders, notifications and royal treasury disputes regarding valuation, fines, confiscation and Canary Islands merchandise duties, including Armada de Barlovento funding. No explicit Cayman.",
+          "provenance": {
+            "artifact_id": 16117364245,
+            "run_id": 47950625908,
+            "request_commit": "bb8081c77b972a628ca94312a775102b24225f1a",
+            "zip_sha256": "037cc22aae451cdb8cc809d7306d75c4ad1a648f02506e18d21becbd2e6821a9",
+            "requested_range": [
+              542,
+              688
+            ],
+            "verified_retrieved_ranges": [
+              [
+                543,
+                545
+              ],
+              [
+                547,
+                650
+              ],
+              [
+                653,
+                688
+              ]
+            ],
+            "missing_images": [
+              542,
+              546,
+              651,
+              652
+            ],
+            "all_143_retrieved_hashes_verified": true,
+            "manifest_identity_range_verified": true
+          },
+          "reviewed_utc": "2026-12-08T00:18:04.202Z"
         }
       ],
       "status": "active_partial",
@@ -1826,11 +1926,70 @@
           "run_id": 47944316688,
           "zip_sha256": "383a39fddf5843028fae5c499c4dbcf8589560092674242f320aa78e80eb9ffa",
           "hashes_verified": true
+        },
+        {
+          "range": [
+            543,
+            545
+          ],
+          "artifact_id": 16117364245,
+          "run_id": 47950625908,
+          "zip_sha256": "037cc22aae451cdb8cc809d7306d75c4ad1a648f02506e18d21becbd2e6821a9",
+          "hashes_verified": true,
+          "partial_retrieval": true,
+          "missing_images": [
+            542,
+            546,
+            651,
+            652
+          ]
+        },
+        {
+          "range": [
+            547,
+            650
+          ],
+          "artifact_id": 16117364245,
+          "run_id": 47950625908,
+          "zip_sha256": "037cc22aae451cdb8cc809d7306d75c4ad1a648f02506e18d21becbd2e6821a9",
+          "hashes_verified": true,
+          "partial_retrieval": true,
+          "missing_images": [
+            542,
+            546,
+            651,
+            652
+          ]
+        },
+        {
+          "range": [
+            653,
+            688
+          ],
+          "artifact_id": 16117364245,
+          "run_id": 47950625908,
+          "zip_sha256": "037cc22aae451cdb8cc809d7306d75c4ad1a648f02506e18d21becbd2e6821a9",
+          "hashes_verified": true,
+          "partial_retrieval": true,
+          "missing_images": [
+            542,
+            546,
+            651,
+            652
+          ]
         }
       ],
       "unexamined_ranges": [
         [
           542,
+          542
+        ],
+        [
+          546,
+          546
+        ],
+        [
+          560,
           688
         ]
       ],
