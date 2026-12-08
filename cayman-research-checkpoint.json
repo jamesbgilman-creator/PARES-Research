@@ -1041,5 +1041,10 @@
     },
     "note": "User approved prioritization; heuristic, not a quota. Preserve previous leads and completion rules; only public archival locators in GitHub, no private index or dossiers uploaded.",
     "updated_utc": "2026-12-08T03:14:22.419Z"
+  },
+  "lease": {
+    "owner": "scheduled",
+    "cycle_id": "scheduled-347734-2026-12-08T06:14:55.391Z",
+    "expires_utc": "2026-12-08T06:29:55.391Z"
   }
 }
