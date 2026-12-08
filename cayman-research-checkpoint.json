@@ -655,7 +655,7 @@
       "priority_score": 90,
       "signature": "GUATEMALA,22,R.1,N.11AY",
       "date": "1670-10-28",
-      "status": "active_partial",
+      "status": "located_visual_screening",
       "record_id": "347734",
       "identity_verified": true,
       "novelty_check": "no_prior_screening_found_in_register_or_returned_library_results",
@@ -664,7 +664,13 @@
       "parent_catalogue_id": "347723",
       "catalogue_note": "Exact digitized parent N.11 confirmed revision 17; N.11AY not separately indexed; locate enclosure in facsimiles. Viewer manifest confirms 813 images; opening small archival docket visible in diagnostic, original rejected by validator. N.11AY not yet located.",
       "verified_signature": "GUATEMALA,22,R.1,N.11",
-      "total_images": 813
+      "total_images": 813,
+      "located_images": [
+        579,
+        582
+      ],
+      "location_note": "Letter name visible at 581; English general Eduardo Collier (reading provisional) and Gallardina at 582. Original enclosure visually screened; diplomatic transcription pending.",
+      "located_utc": "2026-12-08T22:55:59.431Z"
     },
     {
       "target_id": "juan-zon-fleet",
