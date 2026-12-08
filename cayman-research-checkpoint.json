@@ -64,14 +64,14 @@
     "signature": "GUATEMALA,22,R.1,N.11",
     "status": "active_partial",
     "next_range": [
-      212,
+      236,
       301
     ],
     "total_images": 813,
     "next_commit": "5309d59c453dc5db14642a5218139fa3b1f48fc0",
     "reviewed": [
       2,
-      211
+      235
     ],
     "retrieved": [
       2,
@@ -83,7 +83,7 @@
         1
       ],
       [
-        212,
+        236,
         813
       ]
     ],
@@ -104,7 +104,7 @@
     "reviewed_ranges": [
       [
         2,
-        211
+        235
       ]
     ],
     "last_run_id": 48084212285,
@@ -117,7 +117,7 @@
     "fresh_reviewed_ranges": [
       [
         50,
-        211
+        235
       ]
     ]
   },
@@ -234,11 +234,11 @@
     "unknown_count_records": [],
     "source_register_commit": "850acd4e16bf7a8a7073b7d0bc0b773d377bc5ea",
     "note": "Adoption snapshot only; recompute live coverage each cycle. Current retrieval unchanged; historical deferrals retained in register.",
-    "known_completion_remaining": 603,
+    "known_completion_remaining": 579,
     "mandatory_remaining": 0,
     "priority_remaining": 0,
     "large_reserve_remaining": 0,
-    "last_reconciled_utc": "2026-12-08T20:50:12.498Z",
+    "last_reconciled_utc": "2026-12-08T20:55:31.232Z",
     "additional_completion_records": {
       "399586": {
         "new_outstanding_at_screening": 11
@@ -263,7 +263,7 @@
       ],
       "completed_utc": "2026-12-07T19:05:00.315Z"
     },
-    "large_completion_remaining": 603,
+    "large_completion_remaining": 579,
     "full_backlog_required": true,
     "full_backlog_adoption_utc": "2026-12-07T19:31:41.800Z",
     "full_backlog_remaining_at_adoption": 716,
