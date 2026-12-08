@@ -377,6 +377,26 @@
             "hashes_verified": true
           },
           "reviewed_utc": "2026-12-08T20:59:31.892Z"
+        },
+        {
+          "range": [
+            284,
+            301
+          ],
+          "status": "screened",
+          "verification_status": "fresh_visual_screening",
+          "direct_cayman": "none_identified",
+          "method": "Opened nine paired full-page original-derived facsimile views from revalidated GitHub ZIP. Thematic visual screening.",
+          "note": "284–287 continuation of French prisoner Esteban's declaration, surname appears de Metre/Metres (provisional); capture after San Juan river battle, Coba at Tortuga as fisherman, Maracaibo, Juan Gallardo, witness estimates French populations on Tortuga, Martinique, Saint Christopher, Guadeloupe, and Santa Cruz; no Cayman. 287–291 criminal charges against Nicolás de Coba and defense argument that he was seized while fishing in his homeland and forced to serve French corsairs, October 1668. 292–298 procedural orders and ratifications of testimony; image 294 names Pedro de Upen (provisional spelling) and image 293–294 Juan de Baca; 295 Lázaro Vásquez, 296 Pedro Vásquez, 297 Alonso de Contreras. 298–301 referral of proceedings to Audiencia of Guatemala, November/December 1668, with case continuing beyond retrieved batch. No explicit Cayman identified. Retain 246–301 as original testimony contextual lead, especially 271–286.",
+          "provenance": {
+            "artifact_id": 16178598530,
+            "run_id": 48084212285,
+            "zip_sha256": "3a9016ceca70aa2eba67f24c3ef1583390ced791753177579a6b367935c69e3e",
+            "manifest_identity_range_verified": true,
+            "all_150_image_hashes_verified": true,
+            "hashes_verified": true
+          },
+          "reviewed_utc": "2026-12-08T21:01:35.495Z"
         }
       ],
       "retrieved_ranges": [
@@ -412,7 +432,7 @@
           1
         ],
         [
-          284,
+          302,
           813
         ]
       ],
