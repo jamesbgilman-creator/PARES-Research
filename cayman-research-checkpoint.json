@@ -62,17 +62,32 @@
   "current": {
     "record_id": "347734",
     "signature": "GUATEMALA,22,R.1,N.11",
-    "status": "retrieval_requested",
+    "status": "active_partial",
     "next_range": [
-      1,
-      1
+      2,
+      151
     ],
-    "total_images": null,
+    "total_images": 813,
     "next_commit": "b5e80fadd838ccbbbf95415b98aa49679f17c57f",
     "reviewed": [],
     "retrieved": [],
-    "unexamined_ranges": [],
-    "priority_score": 90
+    "unexamined_ranges": [
+      [
+        1,
+        813
+      ]
+    ],
+    "priority_score": 90,
+    "last_run_id": 47978091196,
+    "last_artifact_id": 16131097116,
+    "blocked_ranges": [
+      [
+        1,
+        1
+      ]
+    ],
+    "retrieved_ranges": [],
+    "reviewed_ranges": []
   },
   "queue": [
     "347734"
@@ -121,37 +136,37 @@
     }
   },
   "progress_watchdog": {
-    "last_cycle_utc": "2026-12-08T03:01:08.976Z",
-    "last_cycle_id": "manual-complete-381456-2026-12-08T02:56:47.539Z",
-    "last_cycle_new_screened": 71,
-    "consecutive_zero_review_cycles": 0,
+    "last_cycle_utc": "2026-12-08T03:22:54.695Z",
+    "last_cycle_id": "manual-347734-diagnostic-2026-12-08T03:22:54.695Z",
+    "last_cycle_new_screened": 0,
+    "consecutive_zero_review_cycles": 1,
     "last_review_progress_utc": "2026-12-08T03:01:08.976Z",
-    "last_blocker_stage": null,
-    "last_blocker_summary": null,
+    "last_blocker_stage": "opening_image_validation",
+    "last_blocker_summary": "Image 1 is a 756×304 docket; original rejected, diagnostic reviewed for orientation only. Continue 2–151 and preserve 1 outstanding.",
     "last_alert_utc": null,
     "stall_alerted": false,
     "last_cycle_reconciled_prior_turn": 0,
-    "last_cycle_actual_new_screened_this_turn": 71
+    "last_cycle_actual_new_screened_this_turn": 0
   },
   "deferred_manuscripts": {},
   "completion_policy": {
     "version": "V5",
     "updated_utc": "2026-12-07T14:02:46.148Z",
-    "completion_queue": [],
+    "completion_queue": [
+      "347734"
+    ],
     "mandatory_remaining_at_adoption": 96,
     "priority_remaining_at_adoption": 73,
     "known_completion_remaining_at_adoption": 169,
     "large_reserve_remaining_at_adoption": 567,
-    "unknown_count_records": [
-      "347734"
-    ],
+    "unknown_count_records": [],
     "source_register_commit": "850acd4e16bf7a8a7073b7d0bc0b773d377bc5ea",
     "note": "Adoption snapshot only; recompute live coverage each cycle. Current retrieval unchanged; historical deferrals retained in register.",
-    "known_completion_remaining": 0,
+    "known_completion_remaining": 813,
     "mandatory_remaining": 0,
     "priority_remaining": 0,
     "large_reserve_remaining": 0,
-    "last_reconciled_utc": "2026-12-08T03:01:08.976Z",
+    "last_reconciled_utc": "2026-12-08T03:22:54.695Z",
     "additional_completion_records": {
       "399586": {
         "new_outstanding_at_screening": 11
@@ -176,7 +191,7 @@
       ],
       "completed_utc": "2026-12-07T19:05:00.315Z"
     },
-    "large_completion_remaining": 0,
+    "large_completion_remaining": 813,
     "full_backlog_required": true,
     "full_backlog_adoption_utc": "2026-12-07T19:31:41.800Z",
     "full_backlog_remaining_at_adoption": 716,
@@ -555,15 +570,16 @@
       "priority_score": 90,
       "signature": "GUATEMALA,22,R.1,N.11AY",
       "date": "1670-10-28",
-      "status": "verified_parent_queued",
+      "status": "active_partial",
       "record_id": "347734",
       "identity_verified": true,
       "novelty_check": "no_prior_screening_found_in_register_or_returned_library_results",
       "basis": "Laprise, Nouvelles perspectives pour l'étude d'Exquemelin p.7 n.43, letter to governor of Santa Marta from Boquerón; cited for later capture at Rio de la Hacha by Edward Collier's detachment. Separate chronological event, not substitute for 1668 Barú prisoner examinations. No established Cayman reference.",
       "published_source_url": "https://www.academia.edu/113708587/Nouvelles_perspectives_pour_l%C3%A9tude_dExquemelin",
       "parent_catalogue_id": "347723",
-      "catalogue_note": "Exact digitized parent N.11 confirmed revision 17; N.11AY not separately indexed; locate enclosure in facsimiles.",
-      "verified_signature": "GUATEMALA,22,R.1,N.11"
+      "catalogue_note": "Exact digitized parent N.11 confirmed revision 17; N.11AY not separately indexed; locate enclosure in facsimiles. Viewer manifest confirms 813 images; opening small archival docket visible in diagnostic, original rejected by validator. N.11AY not yet located.",
+      "verified_signature": "GUATEMALA,22,R.1,N.11",
+      "total_images": 813
     },
     {
       "target_id": "juan-zon-fleet",
