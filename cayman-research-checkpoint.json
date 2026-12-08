@@ -60,7 +60,9 @@
     }
   },
   "current": null,
-  "queue": [],
+  "queue": [
+    "399144"
+  ],
   "direct_cayman_found": false,
   "last_completed": {
     "record_id": "399577",
@@ -151,7 +153,9 @@
     "priority_remaining_at_adoption": 73,
     "known_completion_remaining_at_adoption": 169,
     "large_reserve_remaining_at_adoption": 567,
-    "unknown_count_records": [],
+    "unknown_count_records": [
+      "399144"
+    ],
     "source_register_commit": "850acd4e16bf7a8a7073b7d0bc0b773d377bc5ea",
     "note": "Adoption snapshot only; recompute live coverage each cycle. Current retrieval unchanged; historical deferrals retained in register.",
     "known_completion_remaining": 0,
@@ -321,11 +325,12 @@
       "signature": "PANAMA,24,R.1,N.18A",
       "date": "1669-05-10",
       "basis": "Published citation candidate, folios 5r–6v; search parent PANAMA,24,R.1,N.18 if suffix not independently indexed; verify document and voyage chronology.",
-      "status": "catalogue_lookup_requested",
+      "status": "catalogue_resolution_pending",
       "record_id": null,
       "total_images": null,
       "identity_verified": false,
-      "novelty_check": "pending"
+      "novelty_check": "pending",
+      "catalogue_note": "Exact searches N.18A and N.18 yielded no records; investigate parent legajo and alternative indexing."
     },
     {
       "target_id": "cachimbo-1689",
@@ -347,11 +352,12 @@
       "signature": "SANTA_FE,43,R.6,N.32",
       "date": "1669-06-14",
       "basis": "Published citation candidate; seek underlying prisoner statements, vessel movements and enclosures; verify chronology.",
-      "status": "catalogue_lookup_requested",
-      "record_id": null,
-      "total_images": null,
-      "identity_verified": false,
-      "novelty_check": "pending"
+      "status": "prior_reported_complete",
+      "record_id": "388983",
+      "total_images": 6,
+      "identity_verified": true,
+      "novelty_check": "previous_review_reported",
+      "catalogue_note": "Prior research reports all six facsimiles reviewed; no fresh visual review in this cycle."
     },
     {
       "target_id": "juan-ignacio",
@@ -386,11 +392,13 @@
       "signature": "SANTO_DOMINGO,104,R.4,N.29A",
       "date": "1666-01-03",
       "basis": "Published citation candidate; locate original or parent N.29, Sancti Spiritus, and verify witnesses and itinerary.",
-      "status": "catalogue_lookup_requested",
-      "record_id": null,
+      "status": "verified_parent_queued",
+      "record_id": "399144",
       "total_images": null,
-      "identity_verified": false,
-      "novelty_check": "pending"
+      "identity_verified": true,
+      "novelty_check": "no_prior_review_found_in_available_context",
+      "verified_signature": "SANTO_DOMINGO,104,R.4,N.29",
+      "catalogue_note": "Parent digitized; N.29A exact search yielded no results; inclusion of 3 January declarations unverified."
     },
     {
       "target_id": "english-spy",
@@ -433,7 +441,7 @@
     "effort_is_quota": false
   },
   "catalogue_resolution": {
-    "status": "requested",
+    "status": "resolved_partial",
     "request_commit": "e5c93767ffd0449b442c221898f422a5c6210759",
     "revision": 9,
     "signatures": [
@@ -448,7 +456,11 @@
       "roc-cartagena-1669",
       "spanish-prisoners-1666"
     ],
-    "submitted_utc": "2026-12-08T01:32:15.827Z"
+    "submitted_utc": "2026-12-08T01:32:15.827Z",
+    "run_id": 47963384606,
+    "artifact_id": 16125040896,
+    "artifact_sha256": "08172cd6cd246a173b92a44908bc527625ea6b9ce191cf440e1655c72af23fb8",
+    "resolved_utc": "2026-12-08T01:35:12.335Z"
   },
   "catalogue_history": [
     {
@@ -467,11 +479,28 @@
       "run_id": 47963107435,
       "artifact_id": 16122974413,
       "artifact_sha256": "aeb93adf84212bec8dd7ecbb5ed019a502b2f552d6f073ef7af8921bc2b02e79"
+    },
+    {
+      "status": "resolved_partial",
+      "request_commit": "e5c93767ffd0449b442c221898f422a5c6210759",
+      "revision": 9,
+      "signatures": [
+        "PANAMA,24,R.1,N.18A",
+        "PANAMA,24,R.1,N.18",
+        "SANTA_FE,43,R.6,N.32",
+        "SANTO_DOMINGO,104,R.4,N.29A",
+        "SANTO_DOMINGO,104,R.4,N.29"
+      ],
+      "target_ids": [
+        "jaime-1669",
+        "roc-cartagena-1669",
+        "spanish-prisoners-1666"
+      ],
+      "submitted_utc": "2026-12-08T01:32:15.827Z",
+      "run_id": 47963384606,
+      "artifact_id": 16125040896,
+      "artifact_sha256": "08172cd6cd246a173b92a44908bc527625ea6b9ce191cf440e1655c72af23fb8",
+      "resolved_utc": "2026-12-08T01:35:12.335Z"
     }
-  ],
-  "lease": {
-    "owner": "manual",
-    "cycle_id": "manual-catalogue-rev9-2026-12-08T01:34:43.942Z",
-    "expires_utc": "2026-12-08T01:49:43.942Z"
-  }
+  ]
 }
