@@ -133,6 +133,31 @@
             "hashes_verified": true
           },
           "reviewed_utc": "2026-12-08T07:47:28.084Z"
+        },
+        {
+          "range": [
+            96,
+            107
+          ],
+          "status": "screened",
+          "verification_status": "fresh_visual_screening",
+          "direct_cayman": "none_identified",
+          "method": "Opened six paired original-derived facsimile views; all 150 originals decoded and hashes and ZIP digest verified. Thematic visual screening, not diplomatic transcription.",
+          "blank_images": [
+            99,
+            105
+          ],
+          "note": "96–97 Mencos letter closing Guatemala 3 September 1666, fortifications and Juan de Salinas; docket with show-through. 98 Junta de guerra docket; 99 blank. 100–104 Junta proceedings Guatemala 12 August 1666, Granada and San Juan river defense, Mansfelt's 700 men at Turrialba, 14 vessels and 24 additional vessels from Jamaica (102), Santa Catalina occupation and concern over Jamaica/Windward Islands manpower (103); 104 proposed reinforcements. 105 blank. 106–107 further military opinion on coastal defense, English intentions, Jamaica, Mansfelt and combined 38 vessels. No explicit Cayman reference identified.",
+          "provenance": {
+            "artifact_id": 16132305157,
+            "run_id": 47978397822,
+            "request_commit": "5309d59c453dc5db14642a5218139fa3b1f48fc0",
+            "zip_sha256": "4012760823e7d085d32c3f98ef5164033705cbe151ce84e07b5d4e94f0cad211",
+            "manifest_identity_range_verified": true,
+            "all_150_image_hashes_verified": true,
+            "hashes_verified": true
+          },
+          "reviewed_utc": "2026-12-08T20:37:45.068Z"
         }
       ],
       "retrieved_ranges": [
@@ -156,7 +181,7 @@
           1
         ],
         [
-          96,
+          108,
           813
         ]
       ],
