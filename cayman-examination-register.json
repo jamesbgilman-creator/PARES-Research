@@ -16,7 +16,7 @@
       "catalogue_url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/381456",
       "identity_status": "verified_viewer",
       "total_images": 72,
-      "status": "active_partial",
+      "status": "reviewed_complete",
       "priority": {
         "components": {
           "chronology": 25,
@@ -48,6 +48,46 @@
             "manifest_identity_range_verified": true
           },
           "reviewed_utc": "2026-12-08T02:53:02.768Z"
+        },
+        {
+          "key": "381456:2-72:16128129772:visual-screen",
+          "range": [
+            2,
+            72
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "Verified ZIP digest, all 71 individual SHA256s, byte lengths, decoder dimensions and manifest sequence. Visually inspected paired views of images 2–59, including rotated 43–44 and docket 4. Images 60–72 identical by SHA256 to visually confirmed PARES blank placeholders 2–3 and 6.",
+          "blank_images": [
+            2,
+            3,
+            6,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72
+          ],
+          "legibility": "Generally legible; some abbreviated or uncertain names and dates. Image 43 appears to repeat image 42 in inverted orientation. Thematic screening, not full diplomatic transcription.",
+          "note": "4 covering-letter docket; 5 original N.8A title and handwritten shelfmark PANAMA 24 R1 N8a confirm enclosure, title names portete de Coclé and French captors; 7 judicial order Panama 5 September 1668; 8–14 first deposition of lieutenant Juan de los Ríos (reading supported by subsequent statements), reconnoitring Nicaragua coast, mouth of San Juan, Portete de Matina, enemy balandra and canoes, escape ashore; 14–19 Francisco Gallardo deposition; 19–23 Bartolomé Gómez (surname provisional) deposition; 23–29 sergeant Alonso Arias Romero; 29–33 soldier Pablo de Alvarado; 33–38 free Black sailor Pedro de Prado (reading provisional); additional testimony corroborates Matina and vessel loss, survivors escaped toward Cartago. 38–41 Bracamonte's written instructions, dated Panama 13 June 1668, including reconnaissance of coast of Nicaragua; 41–44 Juan de los Ríos's report; 45–51 additional sworn evidence, including mariner and soldiers, certifications of conduct and loss; 52–53 approval/authentication; 54 certification lists wounded/sick and explicitly says 'enemigo ingles', in contrast to French designation in covering correspondence and title; 54–56 further order and letter extract from Costa Rica governor Juan López de la Flor (name as read); 56–57 roster of survivors, including Alonso Arias, Juan de los Ríos, Pablo de Alvarado and Francisco Gallardo, and further decrees; 58–59 closing certifications dated 15 October 1668. No explicit Cayman, Roc or Reyning identified in screened text. This independently verifies the loss of the Spanish barco luengo at Matina but does not independently establish its later identity as Reyning's vessel. Preserve nationality and geographical discrepancies for comparison with Laprise and Gallardina testimony.",
+          "provenance": {
+            "artifact_id": 16128129772,
+            "run_id": 47974439937,
+            "request_commit": "78a08d9ec6e172ab488b5dde44bbadfb678dd8ba",
+            "zip_sha256": "45aa75f503794c0759a549d279f61ffca8662614fa27cfdf0c63324c7f58cefd",
+            "manifest_identity_range_verified": true,
+            "all_71_image_hashes_verified": true,
+            "hashes_verified": true
+          },
+          "reviewed_utc": "2026-12-08T03:00:51.578Z"
         }
       ],
       "retrieved_ranges": [
@@ -60,14 +100,19 @@
           "run_id": 47973982644,
           "zip_sha256": "74da448eea8562af4e29d1080648868c1721a75f43f6aae39e2cbe94c4523e07",
           "hashes_verified": true
+        },
+        {
+          "range": [
+            2,
+            72
+          ],
+          "artifact_id": 16128129772,
+          "run_id": 47974439937,
+          "zip_sha256": "45aa75f503794c0759a549d279f61ffca8662614fa27cfdf0c63324c7f58cefd",
+          "hashes_verified": true
         }
       ],
-      "unexamined_ranges": [
-        [
-          2,
-          72
-        ]
-      ],
+      "unexamined_ranges": [],
       "catalogue_provenance": {
         "artifact_id": 16126030039,
         "run_id": 47964680578,
@@ -78,14 +123,16 @@
       "completion_policy": {
         "version": "V5",
         "class": "priority_51_150",
-        "reason": "Verified 72-image source-specific manuscript; full examination required."
+        "reason": "Verified 72-image source-specific manuscript; full examination required.",
+        "completed_utc": "2026-12-08T03:00:51.578Z"
       },
       "enclosure_catalogue_provenance": {
         "artifact_id": 16128932931,
         "run_id": 47973771996,
         "zip_sha256": "1f3af0b9550361910e35b095630800586790c333ffa313e4eaafbbb26cbec987",
         "note": "Exact catalogue parent confirms N.8A enclosure dated 1668-10-15 and Suerre/Coclé/Matina discrepancy."
-      }
+      },
+      "completion_note": "72/72 accounted for, including 16 verified archive blanks. Exact N.8A found at image 5. Matina witness evidence; no explicit Cayman/Roc/Reyning identified. French/English descriptions differ; later vessel identity remains unresolved."
     },
     "388983": {
       "signature": "SANTA_FE,43,R.6,N.32",
