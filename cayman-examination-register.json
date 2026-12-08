@@ -629,6 +629,36 @@
             "hashes_verified": true
           },
           "reviewed_utc": "2026-12-08T22:45:36.528Z"
+        },
+        {
+          "range": [
+            524,
+            547
+          ],
+          "status": "screened",
+          "verification_status": "fresh_visual_screening",
+          "direct_cayman": "none_additional_identified",
+          "method": "Actually opened twelve paired full-page original-derived views from validated ZIP.",
+          "blank_images": [
+            529,
+            540,
+            545
+          ],
+          "note": "524–527 conclusion of August 1670 correspondence, Granada occupation and certification dated 7 September 1670. 528–530 president's second notice of Granada events, 9 September 1670, and docket. 531–539 Francisco de Valdés report, 30 August 1670, prisoner negotiations and itinerary: 534 reports that on coast of Cartagena at an island called Isla Fuerte raiders assembled, later went to Punta Gorda; 536 captain name appears Hans (provisional). San Juan River and Granada, local prisoners and vessels. No Cayman in this route passage. 541–546 Council consultation March 1671 on Nicaragua hostilities, English vessels originating Jamaica and new peace treaty, endorsements; 547 beginning further Council consultation 4 March 1671. No additional direct Cayman identified. Isla Fuerte not Cayman.",
+          "provenance": {
+            "range": [
+              452,
+              601
+            ],
+            "artifact_id": 16223260251,
+            "run_id": 48169103617,
+            "request_commit": "9e92fea04a1d2afce3e2019018be7b4d4f9eba38",
+            "zip_sha256": "5c63a8021c065d65503eabd79ce010b3b888ab4b7ae2b3bf79a8b00d7e27de3b",
+            "manifest_identity_range_verified": true,
+            "all_150_image_hashes_verified": true,
+            "hashes_verified": true
+          },
+          "reviewed_utc": "2026-12-08T22:47:58.528Z"
         }
       ],
       "retrieved_ranges": [
@@ -690,7 +720,7 @@
           1
         ],
         [
-          524,
+          548,
           813
         ]
       ],
