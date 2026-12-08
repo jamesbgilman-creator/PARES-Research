@@ -2139,6 +2139,29 @@
             "hashes_verified": true
           },
           "reviewed_utc": "2026-12-08T00:50:09.996Z"
+        },
+        {
+          "key": "399577:546-546:16121257214:visual-screen",
+          "range": [
+            546,
+            546
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "Actual original 840x1228 JPEG opened after ZIP, manifest identity/range, individual SHA256 and image decoder checks.",
+          "blank_images": [],
+          "legibility": "Surviving text generally legible; clipped right margin, thematic screening only.",
+          "note": "Order at Havana dated 20 October 1687 (reading probable), signed by Mena, regarding certification of duties on merchandise entering Havana, almojarifazgo and Armada de Barlovento, valuation of confiscated enslaved persons and royal treasury accounting. No explicit Cayman in visible text.",
+          "provenance": {
+            "artifact_id": 16121257214,
+            "run_id": 47957350664,
+            "request_commit": "fc015a9b2341bec91ccd0acb13481d36dd929604",
+            "zip_sha256": "0843a87c3c7793c8ebfb99f8f1c4bfeb790e6d2d063406a70b63023beb1b7caa",
+            "image_sha256": "44cf488e53d7496b26dd5a85ae152bd66d7d843068875a1482937b8a6b78fd7a",
+            "manifest_identity_range_verified": true,
+            "hashes_verified": true
+          },
+          "reviewed_utc": "2026-12-08T00:56:56.790Z"
         }
       ],
       "status": "active_partial",
@@ -2313,13 +2336,19 @@
           "run_id": 47955769135,
           "zip_sha256": "c5f8bdf30ae5eaabc177e9e99418d64ae8084b3230b8a61db23a7928ed914d84",
           "hashes_verified": true
+        },
+        {
+          "range": [
+            546,
+            546
+          ],
+          "artifact_id": 16121257214,
+          "run_id": 47957350664,
+          "zip_sha256": "0843a87c3c7793c8ebfb99f8f1c4bfeb790e6d2d063406a70b63023beb1b7caa",
+          "hashes_verified": true
         }
       ],
       "unexamined_ranges": [
-        [
-          546,
-          546
-        ],
         [
           651,
           652
