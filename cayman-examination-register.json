@@ -1813,6 +1813,57 @@
             "manifest_identity_range_verified": true
           },
           "reviewed_utc": "2026-12-08T00:18:04.202Z"
+        },
+        {
+          "key": "399577:560-581:16117364245:visual-screen",
+          "range": [
+            560,
+            581
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "Opened original paired views of all 22 scans 560–581; same previously verified partial artifact.",
+          "blank_images": [
+            568,
+            574,
+            578,
+            581
+          ],
+          "legibility": "Main text generally legible; bleed-through and uncertain names; thematic screening.",
+          "note": "560–564 October 1687 royal treasury officials' dispute over appraisal and collection of duties; 565–567 copy of royal cédula referencing an earlier confiscation of cacao, illicit merchandise and jurisdiction; 569–577 certifications, orders on payments, ownership/dowry of Florencia, and November notifications; 579–580 Pedro Rodríguez Lindo petition for certified testimony concerning costs. No explicit Cayman.",
+          "provenance": {
+            "artifact_id": 16117364245,
+            "run_id": 47950625908,
+            "request_commit": "bb8081c77b972a628ca94312a775102b24225f1a",
+            "zip_sha256": "037cc22aae451cdb8cc809d7306d75c4ad1a648f02506e18d21becbd2e6821a9",
+            "requested_range": [
+              542,
+              688
+            ],
+            "verified_retrieved_ranges": [
+              [
+                543,
+                545
+              ],
+              [
+                547,
+                650
+              ],
+              [
+                653,
+                688
+              ]
+            ],
+            "missing_images": [
+              542,
+              546,
+              651,
+              652
+            ],
+            "all_143_retrieved_hashes_verified": true,
+            "manifest_identity_range_verified": true
+          },
+          "reviewed_utc": "2026-12-08T00:20:01.940Z"
         }
       ],
       "status": "active_partial",
@@ -1989,7 +2040,7 @@
           546
         ],
         [
-          560,
+          582,
           688
         ]
       ],
