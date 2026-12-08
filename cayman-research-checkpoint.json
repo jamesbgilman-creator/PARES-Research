@@ -59,50 +59,37 @@
       "method": "visual screening"
     }
   },
-  "current": {
+  "current": null,
+  "queue": [],
+  "direct_cayman_found": false,
+  "last_completed": {
     "record_id": "399577",
     "signature": "SANTO_DOMINGO,110,R.2,N.16",
-    "status": "retrieval_requested",
-    "next_range": [
-      651,
-      652
-    ],
+    "status": "reviewed_complete",
+    "next_range": null,
     "total_images": 688,
     "next_commit": "c3abfe51004cbeb023cb28a1ab74596bdd222fe7",
     "reviewed": [
       1,
-      650
+      688
     ],
     "retrieved": [
       1,
-      650
+      688
     ],
-    "unexamined_ranges": [
-      [
-        651,
-        652
-      ]
-    ],
+    "unexamined_ranges": [],
     "priority_score": 61,
-    "last_run_id": 47957350664,
-    "last_artifact_id": 16121257214,
+    "last_run_id": 47958353296,
+    "last_artifact_id": 16121737414,
     "reviewed_ranges": [
       [
         1,
-        650
-      ],
-      [
-        653,
         688
       ]
     ],
     "retrieved_ranges": [
       [
         1,
-        650
-      ],
-      [
-        653,
         688
       ]
     ],
@@ -125,37 +112,13 @@
           688
         ]
       ],
-      "missing_images": [
-        651,
-        652
-      ],
+      "missing_images": [],
       "error": "Four image HTTP 503 failures",
-      "retry_only_after_available_images_reviewed": true
-    }
-  },
-  "queue": [
-    "399577"
-  ],
-  "direct_cayman_found": false,
-  "last_completed": {
-    "record_id": "399589",
-    "signature": "SANTO_DOMINGO,110,R.2,N.28",
-    "status": "reviewed_complete",
-    "total_images": 74,
-    "next_commit": "446371a7dab75f227633b11455901a9fa2a0a139",
-    "reviewed": [
-      1,
-      74
-    ],
-    "retrieved": [
-      1,
-      74
-    ],
-    "unexamined_ranges": [],
-    "priority_score": 21,
-    "last_run_id": 47907998009,
-    "last_artifact_id": 16100285772,
-    "observation": "Waterfront fortifications and local provisioning, no explicit Cayman."
+      "retry_only_after_available_images_reviewed": true,
+      "resolved_utc": "2026-12-08T01:06:51.974Z",
+      "recovery_artifact_id": 16121737414
+    },
+    "observation": "688/688 scans screened cumulatively; no explicit Cayman identified; physical loss on images 687–688 limits surviving text."
   },
   "opening_screening_followups": {
     "399588-february-letter": {
@@ -167,25 +130,23 @@
     }
   },
   "progress_watchdog": {
-    "last_cycle_utc": "2026-12-08T00:56:56.790Z",
-    "last_cycle_id": "manual-final-2026-12-08T00:55:35.624Z",
-    "last_cycle_new_screened": 1,
+    "last_cycle_utc": "2026-12-08T01:06:51.974Z",
+    "last_cycle_id": "manual-handover-399577-2026-12-08T01:05:37.937Z",
+    "last_cycle_new_screened": 2,
     "consecutive_zero_review_cycles": 0,
-    "last_review_progress_utc": "2026-12-08T00:56:56.790Z",
-    "last_blocker_stage": "partial_retrieval",
-    "last_blocker_summary": "Recovered 546 visually examined. Two scans remain missing.",
+    "last_review_progress_utc": "2026-12-08T01:06:51.974Z",
+    "last_blocker_stage": null,
+    "last_blocker_summary": null,
     "last_alert_utc": null,
     "stall_alerted": false,
     "last_cycle_reconciled_prior_turn": 0,
-    "last_cycle_actual_new_screened_this_turn": 1
+    "last_cycle_actual_new_screened_this_turn": 2
   },
   "deferred_manuscripts": {},
   "completion_policy": {
     "version": "V5",
     "updated_utc": "2026-12-07T14:02:46.148Z",
-    "completion_queue": [
-      "399577"
-    ],
+    "completion_queue": [],
     "mandatory_remaining_at_adoption": 96,
     "priority_remaining_at_adoption": 73,
     "known_completion_remaining_at_adoption": 169,
@@ -193,11 +154,11 @@
     "unknown_count_records": [],
     "source_register_commit": "850acd4e16bf7a8a7073b7d0bc0b773d377bc5ea",
     "note": "Adoption snapshot only; recompute live coverage each cycle. Current retrieval unchanged; historical deferrals retained in register.",
-    "known_completion_remaining": 2,
+    "known_completion_remaining": 0,
     "mandatory_remaining": 0,
     "priority_remaining": 0,
     "large_reserve_remaining": 0,
-    "last_reconciled_utc": "2026-12-08T00:56:56.790Z",
+    "last_reconciled_utc": "2026-12-08T01:06:51.974Z",
     "additional_completion_records": {
       "399586": {
         "new_outstanding_at_screening": 11
@@ -222,10 +183,11 @@
       ],
       "completed_utc": "2026-12-07T19:05:00.315Z"
     },
-    "large_completion_remaining": 2,
+    "large_completion_remaining": 0,
     "full_backlog_required": true,
     "full_backlog_adoption_utc": "2026-12-07T19:31:41.800Z",
-    "full_backlog_remaining_at_adoption": 716
+    "full_backlog_remaining_at_adoption": 716,
+    "full_backlog_completed_utc": "2026-12-08T01:06:51.974Z"
   },
   "pause_history": [
     {
@@ -293,10 +255,5 @@
       "reason": "Bounded reassessment; main proceedings Canary Islands–Baracoa–Havana and local sale deeds; incidental prize references, no direct Cayman. Remainder not examined.",
       "reactivated_utc": "2026-12-07T19:31:41.800Z"
     }
-  },
-  "lease": {
-    "owner": "manual",
-    "cycle_id": "manual-handover-399577-2026-12-08T01:05:37.937Z",
-    "expires_utc": "2026-12-08T01:20:37.937Z"
   }
 }
