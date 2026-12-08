@@ -212,21 +212,18 @@
     }
   ],
   "retrieval_policy": {
-    "scheduled_prefetch_enabled": false,
-    "mode": "backlog_only",
+    "scheduled_prefetch_enabled": true,
+    "mode": "source_led_new_targets",
     "paused_utc": "2026-12-07T19:15:17.330Z",
-    "reason": "User approved full backlog examination including the former 567-image large reserve.",
-    "allowed_records": [
-      "399587",
-      "399568",
-      "399589",
-      "399577"
-    ],
-    "resume_condition": "All four existing backlog manuscripts fully screened, including 399577 images 122–688. Report completion and obtain explicit user authorization before restoring scheduled prefetch or adding new targets.",
+    "reason": "User explicitly approved ranked source-led next targets and restoration of scheduled retrieval after full backlog completion.",
+    "allowed_records": [],
+    "resume_condition": "Honor ACTIVE/PAUSED/STOP_FOUND and promote only verified catalogue identities; no duplicate retrieval; full screening under V5.",
     "previous_schedule": "7,17,27,37,47,57 * * * *",
-    "full_backlog_required": true,
+    "full_backlog_required": false,
     "preferred_batch_size": 150,
-    "preferred_batch_reason": "User directs maximum 150 images per request whenever possible. Use min(150, contiguous unretrieved remainder); retain existing in-flight requests, consume retrieved pages first, recover partial artifacts and retry only missing ranges. Reduce only for documented access/reliability constraints."
+    "preferred_batch_reason": "User directs maximum 150 images per request whenever possible. Use min(150, contiguous unretrieved remainder); retain existing in-flight requests, consume retrieved pages first, recover partial artifacts and retry only missing ranges. Reduce only for documented access/reliability constraints.",
+    "prior_backlog_only_completed_utc": "2026-12-08T01:06:51.974Z",
+    "resumed_utc": "2026-12-08T01:29:28.381Z"
   },
   "historical_deferrals": {
     "399577": {
@@ -260,5 +257,176 @@
     "owner": "manual",
     "cycle_id": "manual-new-targets-2026-12-08T01:28:57.038Z",
     "expires_utc": "2026-12-08T01:43:57.038Z"
+  },
+  "target_queue": [
+    {
+      "target_id": "carreno-1669",
+      "priority_score": 99,
+      "title": "Carreño original proceedings",
+      "signature": "MEXICO,559",
+      "date": "1669-12-29",
+      "basis": "Locate exact unit and former signature 61-4-22; preceding judicial order, covering letter, additional prisoner declarations. Published reference, existing copy previously obtained; no duplicate review. PARES 20884 is a related-provenance map, not the target manuscript.",
+      "status": "catalogue_resolution_pending",
+      "record_id": null,
+      "total_images": null,
+      "identity_verified": false,
+      "novelty_check": "pending"
+    },
+    {
+      "target_id": "delgado-1670",
+      "priority_score": 97,
+      "title": "Frutos Delgado letter",
+      "signature": "MEXICO,1006",
+      "date": "1670-01-08",
+      "basis": "Resolve precise unit/folio and covering dispatches on Roc shipwreck and associates; published citation to verify.",
+      "status": "catalogue_resolution_pending",
+      "record_id": null,
+      "total_images": null,
+      "identity_verified": false,
+      "novelty_check": "pending"
+    },
+    {
+      "target_id": "batabano-1689",
+      "priority_score": 96,
+      "title": "Jamaica–southern Cuba declarations",
+      "signature": null,
+      "date": "1689-02-20",
+      "basis": "Explicit earlier dispatch of Diego Antonio de Viana Hinojosa in PARES 399588 image 1; search Gregorio de Hoyos y Montoya, Manuela del Campo, Jamaica and Batabano; obtain voyage declarations rather than repeated local-sale testimony.",
+      "status": "catalogue_resolution_pending",
+      "record_id": null,
+      "total_images": null,
+      "identity_verified": false,
+      "novelty_check": "pending"
+    },
+    {
+      "target_id": "nicolao-fishermen",
+      "priority_score": 95,
+      "title": "Juan Nicolao and English turtle fishermen",
+      "signature": null,
+      "date": "1686–1689",
+      "basis": "Locate original capture proceedings and fishermen's declarations; search Nicolao/Nicolas, tortugas, pescadores ingleses, cayos, and governor dispatches; verify dates and identity against sources.",
+      "status": "catalogue_resolution_pending",
+      "record_id": null,
+      "total_images": null,
+      "identity_verified": false,
+      "novelty_check": "pending"
+    },
+    {
+      "target_id": "jaime-1669",
+      "priority_score": 94,
+      "title": "Francisco Jaime declaration",
+      "signature": "PANAMA,24,R.1,N.18A",
+      "date": "1669-05-10",
+      "basis": "Published citation candidate, folios 5r–6v; search parent PANAMA,24,R.1,N.18 if suffix not independently indexed; verify document and voyage chronology.",
+      "status": "catalogue_resolution_pending",
+      "record_id": null,
+      "total_images": null,
+      "identity_verified": false,
+      "novelty_check": "pending"
+    },
+    {
+      "target_id": "cachimbo-1689",
+      "priority_score": 93,
+      "title": "El Cachimbo judicial proceedings",
+      "signature": null,
+      "date": "1689-07",
+      "basis": "PARES 399583 images 17, 29–32: captain Juan Nicolas, Trinidad, Diego de Penalver Angulo and lieutenant Andres Francisco (provisional); locate underlying proceedings and related letters; identity with Nicolao unconfirmed.",
+      "status": "catalogue_resolution_pending",
+      "record_id": null,
+      "total_images": null,
+      "identity_verified": false,
+      "novelty_check": "pending"
+    },
+    {
+      "target_id": "roc-cartagena-1669",
+      "priority_score": 92,
+      "title": "Cartagena governor report on Roc",
+      "signature": "SANTA_FE,43,R.6,N.32",
+      "date": "1669-06-14",
+      "basis": "Published citation candidate; seek underlying prisoner statements, vessel movements and enclosures; verify chronology.",
+      "status": "catalogue_resolution_pending",
+      "record_id": null,
+      "total_images": null,
+      "identity_verified": false,
+      "novelty_check": "pending"
+    },
+    {
+      "target_id": "juan-ignacio",
+      "priority_score": 91,
+      "title": "Juan Ignacio earlier examination",
+      "signature": null,
+      "date": "1668–1670",
+      "basis": "Locate prior examination before Frutos Delgado; compare later references and distinguish independent testimony from copies.",
+      "status": "catalogue_resolution_pending",
+      "record_id": null,
+      "total_images": null,
+      "identity_verified": false,
+      "novelty_check": "pending"
+    },
+    {
+      "target_id": "escobedo-1672",
+      "priority_score": 90,
+      "title": "Escobedo judicial review",
+      "signature": "ESCRIBANIA,319A",
+      "date": "1672-04-28",
+      "basis": "Find Campeche–Tabasco transport order/payment/witness statements; captain and Reyning association unconfirmed.",
+      "status": "catalogue_resolution_pending",
+      "record_id": null,
+      "total_images": null,
+      "identity_verified": false,
+      "novelty_check": "pending"
+    },
+    {
+      "target_id": "spanish-prisoners-1666",
+      "priority_score": 89,
+      "title": "Three Spanish prisoners' declarations",
+      "signature": "SANTO_DOMINGO,104,R.4,N.29A",
+      "date": "1666-01-03",
+      "basis": "Published citation candidate; locate original or parent N.29, Sancti Spiritus, and verify witnesses and itinerary.",
+      "status": "catalogue_resolution_pending",
+      "record_id": null,
+      "total_images": null,
+      "identity_verified": false,
+      "novelty_check": "pending"
+    },
+    {
+      "target_id": "english-spy",
+      "priority_score": 88,
+      "title": "English spy declaration",
+      "signature": "INDIFERENTE,2578",
+      "date": null,
+      "basis": "Published citation candidate; identify exact date, unit, witness and provenance before retrieval.",
+      "status": "catalogue_resolution_pending",
+      "record_id": null,
+      "total_images": null,
+      "identity_verified": false,
+      "novelty_check": "pending"
+    },
+    {
+      "target_id": "matanzas-1689",
+      "priority_score": 82,
+      "title": "Dutch vessels and French prize proceedings",
+      "signature": null,
+      "date": "1689-04–05",
+      "basis": "PARES 399580 image 4 explicitly refers to transmitted autos; locate separate testimony of arrival at Matanzas, repairs, departure to leeward and routes; not direct Cayman evidence yet.",
+      "status": "catalogue_resolution_pending",
+      "record_id": null,
+      "total_images": null,
+      "identity_verified": false,
+      "novelty_check": "pending"
+    }
+  ],
+  "target_queue_policy": {
+    "version": "source-led-v1",
+    "approved_utc": "2026-12-08T01:29:28.381Z",
+    "mode": "ranked_primary_source_followups",
+    "note": "Research target queue distinct from numeric retrieval queue; promote only exact identity verified in catalogue, compare existing register and private research for novelty before requesting. No estimated numeric IDs, no page-count inference.",
+    "effort_priorities": {
+      "roc_reyning_yallahs": 45,
+      "turtle_fisheries_privateers": 30,
+      "southern_cuban_cays": 20,
+      "other_corroboration": 5
+    },
+    "effort_is_quota": false
   }
 }
