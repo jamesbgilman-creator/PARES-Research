@@ -9,6 +9,37 @@
     "enclosures": 10
   },
   "records": {
+    "347734": {
+      "signature": "GUATEMALA,22,R.1,N.11",
+      "catalogue_title": "CARTAS DE AUDIENCIA",
+      "catalogue_date": "1666-05-30/1671-10-19",
+      "catalogue_url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/347734",
+      "identity_status": "verified_catalogue",
+      "total_images": null,
+      "status": "queued_opening",
+      "priority": {
+        "components": {
+          "chronology": 25,
+          "source_type": 23,
+          "geography": 20,
+          "entities": 12,
+          "enclosures": 10
+        },
+        "score": 90,
+        "basis": "Exact digitized parent N.11 of Laprise citation N.11AY (Salazar Betancur letter, 28 October 1670). Official catalogue describes expediente on English hostilities, with reports from Audiencia, viceroy and governors. Enclosure inclusion and Cayman connection not established. No prior screening found in current register or returned Library search results; novelty provisional."
+      },
+      "screening": [],
+      "retrieved_ranges": [],
+      "unexamined_ranges": [],
+      "catalogue_provenance": {
+        "artifact_id": 16130014337,
+        "run_id": 47977736095,
+        "request_commit": "e9bdb38ff7a2020df2c599e24c8386d845a1979e",
+        "inventory_parent_id": "347723",
+        "zip_sha256": "2ae42ed460afbfaa41bb3839af5842eb49601914ca5e40afa0c2d1b59a005da8",
+        "note": "Actual catalogue.json inspected; exact N.11 search result, matching viewer link, parent description explicitly Digitalizado."
+      }
+    },
     "381456": {
       "signature": "PANAMA,24,R.1,N.8",
       "catalogue_title": "Carta del presidente interino Agustín de Bracamonte",
