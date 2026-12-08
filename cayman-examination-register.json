@@ -115,6 +115,24 @@
             "zip_sha256": "4012760823e7d085d32c3f98ef5164033705cbe151ce84e07b5d4e94f0cad211"
           },
           "reviewed_utc": "2026-12-08T06:15:28.963Z"
+        },
+        {
+          "range": [
+            90,
+            95
+          ],
+          "status": "screened",
+          "verification_status": "fresh_visual_screening",
+          "direct_cayman": "none_identified",
+          "method": "Opened six original-resolution decoded facsimiles individually; all 150 manifest image hashes and ZIP digest verified.",
+          "note": "90–92 defense of provinces, English settlement of Jamaica and Windward Islands, Mansfelt expedition to Turrialba and Matina, population and militia. 93 retreat toward Veragua and Coclé, Santa Catalina, San Juan river defenses and Juan de Salinas. 94–95 military and treasury councils, funding and reinforcements, earlier alarms and Panama correspondence. No explicit Cayman reference identified.",
+          "provenance": {
+            "artifact_id": 16132305157,
+            "run_id": 47978397822,
+            "zip_sha256": "4012760823e7d085d32c3f98ef5164033705cbe151ce84e07b5d4e94f0cad211",
+            "hashes_verified": true
+          },
+          "reviewed_utc": "2026-12-08T07:47:28.084Z"
         }
       ],
       "retrieved_ranges": [
@@ -138,7 +156,7 @@
           1
         ],
         [
-          90,
+          96,
           813
         ]
       ],
