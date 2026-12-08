@@ -181,6 +181,53 @@
             "hashes_verified": true
           },
           "reviewed_utc": "2026-12-08T20:38:46.295Z"
+        },
+        {
+          "range": [
+            120,
+            141
+          ],
+          "blank_images": [
+            131,
+            134,
+            138,
+            141
+          ],
+          "note": "120–126 extended opinion on Costa Rican vulnerability, Cartago population, Matina/Caldera/Nicoya, coast of Portobelo and Veragua, Santa Catalina, trade with Cartagena and Portobelo, troop and funding recommendations, dated 13 August 1666. 127–128 separate opinion regarding English access to both seas and reinforcements from Jamaica and other unnamed islands; 129–130 opinion dated 13 August on aid to Nicaragua and Costa Rica. 132–133 military opinion on Turrialba and Granada, artillery and defense. 135–137 Juan Bernal del Cano's opinion on San Juan, island of Mosquitos near Costa Rica, patrols and relief. 139–140 further opinion on infantry readiness, dated 12 August. No explicit Cayman identified.",
+          "status": "screened",
+          "verification_status": "fresh_visual_screening",
+          "direct_cayman": "none_identified",
+          "method": "Opened paired original-derived facsimile views, verified raw ZIP and all original image hashes; thematic visual screening.",
+          "provenance": {
+            "artifact_id": 16132305157,
+            "run_id": 47978397822,
+            "zip_sha256": "4012760823e7d085d32c3f98ef5164033705cbe151ce84e07b5d4e94f0cad211",
+            "hashes_verified": true
+          },
+          "reviewed_utc": "2026-12-08T20:41:28.664Z"
+        },
+        {
+          "range": [
+            142,
+            151
+          ],
+          "blank_images": [
+            145,
+            148,
+            150
+          ],
+          "note": "142–144 Francisco de Noguero [surname reading provisional] military opinion dated 14 August 1666 regarding defense and two companies; 146–147 Juan Delgado de Monserrate opinion citing reports from Cartagena, Portobelo and Panama, Jamaica and Santa Catalina; 149 military opinion on recruiting and paying troops; 151 begins treasury official's opinion, cites declaration of two prisoners and reports from Jamaica/Cartagena context. No explicit Cayman identified. Image 151 continues into next batch.",
+          "status": "screened",
+          "verification_status": "fresh_visual_screening",
+          "direct_cayman": "none_identified",
+          "method": "Opened paired original-derived facsimile views, verified raw ZIP and all original image hashes; thematic visual screening.",
+          "provenance": {
+            "artifact_id": 16132305157,
+            "run_id": 47978397822,
+            "zip_sha256": "4012760823e7d085d32c3f98ef5164033705cbe151ce84e07b5d4e94f0cad211",
+            "hashes_verified": true
+          },
+          "reviewed_utc": "2026-12-08T20:41:28.664Z"
         }
       ],
       "retrieved_ranges": [
@@ -204,7 +251,7 @@
           1
         ],
         [
-          120,
+          152,
           813
         ]
       ],
