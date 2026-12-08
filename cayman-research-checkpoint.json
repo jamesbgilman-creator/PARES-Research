@@ -59,7 +59,21 @@
       "method": "visual screening"
     }
   },
-  "current": null,
+  "current": {
+    "record_id": "347734",
+    "signature": "GUATEMALA,22,R.1,N.11",
+    "status": "retrieval_requested",
+    "next_range": [
+      1,
+      1
+    ],
+    "total_images": null,
+    "next_commit": "b5e80fadd838ccbbbf95415b98aa49679f17c57f",
+    "reviewed": [],
+    "retrieved": [],
+    "unexamined_ranges": [],
+    "priority_score": 90
+  },
   "queue": [
     "347734"
   ],
@@ -955,10 +969,5 @@
     },
     "note": "User approved prioritization; heuristic, not a quota. Preserve previous leads and completion rules; only public archival locators in GitHub, no private index or dossiers uploaded.",
     "updated_utc": "2026-12-08T03:14:22.419Z"
-  },
-  "lease": {
-    "owner": "manual",
-    "cycle_id": "manual-gallardina-347734-2026-12-08T03:20:28.985Z",
-    "expires_utc": "2026-12-08T03:35:28.985Z"
   }
 }
