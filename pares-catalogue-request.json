@@ -1,19 +1,10 @@
 {
   "signatures": [
-    "SANTO_DOMINGO,110,R.2,N.13",
-    "SANTO_DOMINGO,110,R.2,N.15",
-    "SANTO_DOMINGO,110,R.2,N.16",
-    "SANTO_DOMINGO,110,R.2,N.17",
-    "SANTO_DOMINGO,110,R.2,N.18"
+    "MEXICO,559",
+    "MEXICO,1006"
   ],
-  "verified_parent_ids": {
-    "SANTO_DOMINGO,110,R.2,N.13": "399574",
-    "SANTO_DOMINGO,110,R.2,N.15": "399576",
-    "SANTO_DOMINGO,110,R.2,N.16": "399577",
-    "SANTO_DOMINGO,110,R.2,N.17": "399578",
-    "SANTO_DOMINGO,110,R.2,N.18": "399579"
-  },
-  "expand_parents": false,
-  "revision": 7,
-  "purpose": "Inspect newly indexed April and May 1689 governor dispatches for maritime captures"
+  "verified_parent_ids": {},
+  "expand_parents": true,
+  "revision": 8,
+  "purpose": "Resolve the exact archival context of the 1669 Carreño proceedings and 8 January 1670 Delgado dispatch; inspect catalogue parent and child inventories. No unverified IDs."
 }
