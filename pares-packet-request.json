@@ -1,0 +1,5 @@
+{
+  "version": 8,
+  "revision": 1,
+  "purpose": "Initial packet smoke test using existing verified raw artifact; select live unexamined pages, no duplicate retrieval."
+}
