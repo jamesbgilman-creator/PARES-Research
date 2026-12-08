@@ -59,82 +59,41 @@
       "method": "visual screening"
     }
   },
-  "current": {
+  "current": null,
+  "queue": [],
+  "direct_cayman_found": false,
+  "last_completed": {
     "record_id": "381456",
     "signature": "PANAMA,24,R.1,N.8",
-    "status": "retrieval_requested",
-    "next_range": [
-      2,
-      72
-    ],
+    "status": "reviewed_complete",
+    "next_range": null,
     "total_images": 72,
     "next_commit": "78a08d9ec6e172ab488b5dde44bbadfb678dd8ba",
     "reviewed": [
       1,
-      1
+      72
     ],
     "retrieved": [
       1,
-      1
+      72
     ],
-    "unexamined_ranges": [
-      [
-        2,
-        72
-      ]
-    ],
+    "unexamined_ranges": [],
     "priority_score": 95,
     "reviewed_ranges": [
       [
         1,
-        1
+        72
       ]
     ],
     "retrieved_ranges": [
       [
         1,
-        1
+        72
       ]
     ],
-    "last_artifact_id": 16129171849,
-    "last_run_id": 47974439937
-  },
-  "queue": [
-    "381456"
-  ],
-  "direct_cayman_found": false,
-  "last_completed": {
-    "record_id": "399558",
-    "signature": "SANTO_DOMINGO,109,R.4,N.80",
-    "status": "reviewed_complete",
-    "next_range": null,
-    "total_images": 52,
-    "next_commit": "9f1ecb2c93c8ab45092aa0eb1220f707b49de6e6",
-    "reviewed": [
-      1,
-      52
-    ],
-    "retrieved": [
-      1,
-      52
-    ],
-    "unexamined_ranges": [],
-    "priority_score": 73,
-    "reviewed_ranges": [
-      [
-        1,
-        52
-      ]
-    ],
-    "retrieved_ranges": [
-      [
-        1,
-        52
-      ]
-    ],
-    "last_artifact_id": 16127348995,
-    "last_run_id": 47970012205,
-    "observation": "52/52 screened; no explicit Cayman or Nicolao. Separate judicial cases in Santiago, Bayamo, Puerto Príncipe; Manuel Merino English balandra in April 1687."
+    "last_artifact_id": 16128129772,
+    "last_run_id": 47974439937,
+    "observation": "72/72 accounted for. N.8A at image 5. Matina depositions; nationality discrepancy French/English; no explicit Cayman/Roc/Reyning. Later vessel identity unconfirmed."
   },
   "opening_screening_followups": {
     "399588-february-letter": {
@@ -146,25 +105,23 @@
     }
   },
   "progress_watchdog": {
-    "last_cycle_utc": "2026-12-08T02:53:02.768Z",
-    "last_cycle_id": "manual-381456-opening-2026-12-08T02:53:02.768Z",
-    "last_cycle_new_screened": 1,
+    "last_cycle_utc": "2026-12-08T03:01:08.976Z",
+    "last_cycle_id": "manual-complete-381456-2026-12-08T02:56:47.539Z",
+    "last_cycle_new_screened": 71,
     "consecutive_zero_review_cycles": 0,
-    "last_review_progress_utc": "2026-12-08T02:53:02.768Z",
+    "last_review_progress_utc": "2026-12-08T03:01:08.976Z",
     "last_blocker_stage": null,
     "last_blocker_summary": null,
     "last_alert_utc": null,
     "stall_alerted": false,
     "last_cycle_reconciled_prior_turn": 0,
-    "last_cycle_actual_new_screened_this_turn": 1
+    "last_cycle_actual_new_screened_this_turn": 71
   },
   "deferred_manuscripts": {},
   "completion_policy": {
     "version": "V5",
     "updated_utc": "2026-12-07T14:02:46.148Z",
-    "completion_queue": [
-      "381456"
-    ],
+    "completion_queue": [],
     "mandatory_remaining_at_adoption": 96,
     "priority_remaining_at_adoption": 73,
     "known_completion_remaining_at_adoption": 169,
@@ -172,11 +129,11 @@
     "unknown_count_records": [],
     "source_register_commit": "850acd4e16bf7a8a7073b7d0bc0b773d377bc5ea",
     "note": "Adoption snapshot only; recompute live coverage each cycle. Current retrieval unchanged; historical deferrals retained in register.",
-    "known_completion_remaining": 71,
+    "known_completion_remaining": 0,
     "mandatory_remaining": 0,
-    "priority_remaining": 71,
+    "priority_remaining": 0,
     "large_reserve_remaining": 0,
-    "last_reconciled_utc": "2026-12-08T02:53:02.768Z",
+    "last_reconciled_utc": "2026-12-08T03:01:08.976Z",
     "additional_completion_records": {
       "399586": {
         "new_outstanding_at_screening": 11
@@ -546,12 +503,12 @@
       "date": "1668",
       "record_id": "381456",
       "identity_verified": true,
-      "status": "active_partial",
+      "status": "reviewed_complete",
       "novelty_check": "prior_attempt_failed_no_screening",
       "basis": "Laprise p.11 n.58 exact citation to testimony concerning vessel captured by French at Portete, connected to later Roc/Reyning brigantine; direct Cayman not established.",
       "published_source_url": "https://diable-volant.github.io/flibuste/blog/GdF2021-roc-le-bresilien.pdf",
       "verified_signature": "PANAMA,24,R.1,N.8",
-      "catalogue_note": "Official description explicitly confirms N.8A enclosure; dated 15 October 1668. Opening letter visually examined, no explicit Cayman. Exact enclosure page range pending.",
+      "catalogue_note": "Full thematic screening 72/72. N.8A shelfmark on image 5. Matina identified by witnesses; French in title/covering letter versus English in image 54. No explicit Cayman/Roc/Reyning. Later vessel identity remains unverified.",
       "total_images": 72
     },
     {
@@ -567,7 +524,7 @@
       "novelty_check": "no_prior_review_found_in_available_context",
       "basis": "Laprise p.11 n.58 precise source citation; PARES parent catalogue verified as Cartagena litigation, including Portobelo events. Exact piece and digital availability unresolved.",
       "published_source_url": "https://diable-volant.github.io/flibuste/blog/GdF2021-roc-le-bresilien.pdf",
-      "catalogue_note": "Official indexed PARES description recovered despite revision 14 HTTP 502: ESCRIBANIA,577A (86431), 1668–1670. First listed case is Bracamonte's 1668 Portobelo proceedings, covering capitulations and Figueroa Barrantes's defense/relief preparations, transmitted to the Crown, five pieces. This strongly corroborates Laprise's N.1 pieza 5 citation but does not identify the Gallardina testimony as a separate digital unit. No digitization verified. Seek precise piece reproduction or independent duplicate in Panama 50,72,81 or Bracamonte residencia ESCRIBANIA,462A (published secondary source leads only).",
+      "catalogue_note": "Official indexed PARES description recovered despite revision 14 HTTP 502: ESCRIBANIA,577A (86431), 1668–1670. First listed case is Bracamonte's 1668 Portobelo proceedings, covering capitulations and Figueroa Barrantes's defense/relief preparations, transmitted to the Crown, five pieces. This strongly corroborates Laprise's N.1 pieza 5 citation but does not identify the Gallardina testimony as a separate digital unit. No digitization verified. Seek precise piece reproduction or independent duplicate in Panama 50,72,81 or Bracamonte residencia ESCRIBANIA,462A (published secondary source leads only). Portete N.8A now screened in full; Gallardina depositions are the next source-specific comparison to test vessel identity and nationality discrepancy.",
       "catalogue_status": "parent_description_verified_exact_piece_unresolved",
       "catalogue_url": "https://pares.mcu.es/ParesBusquedas20/catalogo/description/86431"
     }
@@ -760,10 +717,5 @@
       "resolved_utc": "2026-12-08T02:53:02.768Z",
       "note": "Actual catalogue.json and SHA256 verified. N.8 exact parent description explicitly confirms N.8A, dated 15 October 1668; place discrepancy Suerre/Coclé/Matina. ESCRIBANIA 577A and N.1 HTTP502; INDIFERENTE 2578 HTTP503; unresolved, no negative inference."
     }
-  ],
-  "lease": {
-    "owner": "manual",
-    "cycle_id": "manual-complete-381456-2026-12-08T02:56:47.539Z",
-    "expires_utc": "2026-12-08T03:11:47.539Z"
-  }
+  ]
 }
