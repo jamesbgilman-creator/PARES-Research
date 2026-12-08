@@ -47,7 +47,7 @@
       "identity_status": "verified_viewer",
       "catalogue_url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/399144",
       "total_images": 20,
-      "status": "active_partial",
+      "status": "reviewed_complete",
       "priority": {
         "components": {
           "chronology": 25,
@@ -81,6 +81,31 @@
             "manifest_identity_range_verified": true
           },
           "reviewed_utc": "2026-12-08T01:47:49.507Z"
+        },
+        {
+          "key": "399144:2-20:16125651650:visual-screen",
+          "range": [
+            2,
+            20
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "Opened ten original paired or single-page views covering 2–20; verified ZIP SHA256, manifest identity/range, all 19 individual image SHA256s, byte lengths and decoder dimensions.",
+          "blank_images": [
+            3
+          ],
+          "legibility": "Generally legible manuscript; abbreviated names and place names provisional; thematic visual screening, not exhaustive transcription.",
+          "note": "2 governor letter explicitly refers to statements of persons taken by enemies, signed Havana 30 January 1666; 3 PARES blank; 4 rotated docket; 5–7 judicial enclosure labelled Sto Domingo 104 R4 N29A on image 5, order and letter reporting raid and movements from Jamaica (Negrillo), with route and commander names provisional; 8–9 order dated 3 January 1666 at Sancti Spiritus to examine released prisoners. 9–13 first deposition (name requires transcription), capture while travelling from Cartagena, Jamaica, southern Cuban coast, Bayamo, river mouth and intended Batamano/Batabano and Nicaragua. 13–16 Antonio Garcia Bolano (reading provisional), similar testimony, mentions Cape Cruz and Batamano. 16–19 third deposition Miguel Rodriguez (reading provisional), capture en route from Cartagena, Jamaica, apparent reference to capitan Roque in images 17–18; Cape Cruz, canal de Cavallos (provisional), rio de Sava (provisional), intended Batamano/Nicaragua. 20 order to send certified proceedings, authentication. No explicit Cayman identified. The apparent Roque reference needs close transcription and independent identity confirmation; do not equate with Cayman presence.",
+          "provenance": {
+            "artifact_id": 16125651650,
+            "run_id": 47965650086,
+            "request_commit": "ef51fbc6471b51aaaf3410ed98f35f29c21a7563",
+            "zip_sha256": "4bfe8d9493d3b449aa3460afad388e642f51c70df946b45287cbfcbc28487c89",
+            "manifest_identity_range_verified": true,
+            "all_19_image_hashes_verified": true,
+            "hashes_verified": true
+          },
+          "reviewed_utc": "2026-12-08T02:00:36.685Z"
         }
       ],
       "retrieved_ranges": [
@@ -93,14 +118,19 @@
           "run_id": 47964627389,
           "zip_sha256": "848ccb8dab09b488557d676f4fe026ee2c2c2c4696b63701e8a6eeea74ec9589",
           "hashes_verified": true
+        },
+        {
+          "range": [
+            2,
+            20
+          ],
+          "artifact_id": 16125651650,
+          "run_id": 47965650086,
+          "zip_sha256": "4bfe8d9493d3b449aa3460afad388e642f51c70df946b45287cbfcbc28487c89",
+          "hashes_verified": true
         }
       ],
-      "unexamined_ranges": [
-        [
-          2,
-          20
-        ]
-      ],
+      "unexamined_ranges": [],
       "catalogue_provenance": {
         "artifact_id": 16125040896,
         "run_id": 47963384606,
@@ -110,8 +140,10 @@
       "completion_policy": {
         "version": "V5",
         "class": "mandatory_1_50",
-        "reason": "Verified 20-image count; complete manuscript by default."
-      }
+        "reason": "Verified 20-image count; complete manuscript by default.",
+        "completed_utc": "2026-12-08T02:00:36.685Z"
+      },
+      "completion_note": "20/20 scans cumulatively screened; exact N.29A enclosure found from image 5, prisoner examinations on images 8–19, no explicit Cayman; names and place-name readings require targeted transcription."
     },
     "399568": {
       "signature": "SANTO_DOMINGO,110,R.1,N.7",
