@@ -14,9 +14,9 @@
       "catalogue_title": "Carta del presidente interino Agustín de Bracamonte",
       "catalogue_date": "1668-10-30",
       "catalogue_url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/381456",
-      "identity_status": "verified_catalogue",
-      "total_images": null,
-      "status": "queued_opening",
+      "identity_status": "verified_viewer",
+      "total_images": 72,
+      "status": "active_partial",
       "priority": {
         "components": {
           "chronology": 25,
@@ -28,15 +28,63 @@
         "score": 95,
         "basis": "Exact parent N.8 of published N.8A Portete vessel-loss citation (Laprise p.11 n.58). Parent verified through explicit signature, date and matching viewer/description URLs in catalogue revision 10 PANAMA,24 inventory. N.8A inclusion requires facsimile confirmation. Prior retrieval attempt failed; no completed screening located."
       },
-      "screening": [],
-      "retrieved_ranges": [],
-      "unexamined_ranges": [],
+      "screening": [
+        {
+          "range": [
+            1,
+            1
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "Visual inspection of original JPEG; ZIP and image SHA256 verified, manifest signature/range and count confirmed.",
+          "note": "Bracamonte's letter dated 30 October 1668, Panama. News from Costa Rica and Natá of enemy activity; dispatch of a barco luengo from Portobelo carrying 30 men, subsequently encountered French enemy at portete de Suerre; unsuccessful resistance and vessel taken. Letter explicitly forwards testimony. No explicit Cayman or named Roc/Reyning identified. Official catalogue revision 14 identifies enclosed N.8A dated 15 October 1668, title names Coclé while witness depositions name Matina; actual enclosure pages still to locate.",
+          "provenance": {
+            "artifact_id": 16129171849,
+            "run_id": 47973982644,
+            "request_commit": "e4d9d683b3f499602bb48180f4fb62ce291c33bd",
+            "zip_sha256": "74da448eea8562af4e29d1080648868c1721a75f43f6aae39e2cbe94c4523e07",
+            "image_sha256": "dc73326b85243095db0f867aa8f7fd6d5e6df70d2b096a8ab4c1302dc32439ff",
+            "hashes_verified": true,
+            "manifest_identity_range_verified": true
+          },
+          "reviewed_utc": "2026-12-08T02:53:02.768Z"
+        }
+      ],
+      "retrieved_ranges": [
+        {
+          "range": [
+            1,
+            1
+          ],
+          "artifact_id": 16129171849,
+          "run_id": 47973982644,
+          "zip_sha256": "74da448eea8562af4e29d1080648868c1721a75f43f6aae39e2cbe94c4523e07",
+          "hashes_verified": true
+        }
+      ],
+      "unexamined_ranges": [
+        [
+          2,
+          72
+        ]
+      ],
       "catalogue_provenance": {
         "artifact_id": 16126030039,
         "run_id": 47964680578,
         "inventory_parent_id": "381448",
         "inventory_page": 1,
         "zip_sha256": "94d35aa12f9300528219f8e0a897db24d6cdeacdcdf1d9b879f4e7897ebccaac"
+      },
+      "completion_policy": {
+        "version": "V5",
+        "class": "priority_51_150",
+        "reason": "Verified 72-image source-specific manuscript; full examination required."
+      },
+      "enclosure_catalogue_provenance": {
+        "artifact_id": 16128932931,
+        "run_id": 47973771996,
+        "zip_sha256": "1f3af0b9550361910e35b095630800586790c333ffa313e4eaafbbb26cbec987",
+        "note": "Exact catalogue parent confirms N.8A enclosure dated 1668-10-15 and Suerre/Coclé/Matina discrepancy."
       }
     },
     "388983": {
