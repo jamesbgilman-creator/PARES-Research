@@ -1,19 +1,16 @@
 {
   "signatures": [
-    "ESCRIBANIA,50A",
-    "ESCRIBANIA,50B",
-    "ESCRIBANIA,50C",
-    "ESCRIBANIA,51A",
-    "ESCRIBANIA,51B"
+    "PANAMA,24,R.1,N.8A",
+    "PANAMA,24,R.1,N.8",
+    "ESCRIBANIA,577A,N.1",
+    "ESCRIBANIA,577A",
+    "INDIFERENTE,2578"
   ],
   "verified_parent_ids": {
-    "ESCRIBANIA,50A": "85089",
-    "ESCRIBANIA,50B": "85090",
-    "ESCRIBANIA,50C": "85091",
-    "ESCRIBANIA,51A": "85092",
-    "ESCRIBANIA,51B": "85093"
+    "ESCRIBANIA,577A": "86431",
+    "INDIFERENTE,2578": "447369"
   },
   "expand_parents": true,
-  "revision": 13,
-  "purpose": "Read verified 1689–1690 Havana judicial legajo descriptions for Nicolao/Nicolas, El Cachimbo, confiscation of English turtle vessels and Batabano declarations. Parent IDs verified by explicit signature/date rows of S.5 inventory in revision 12. No assumed digitization."
+  "revision": 14,
+  "purpose": "Resolve exact citations from Laprise, En feuilletant Exquemelin, pp.11–12 nn.58–59: 1668 Portete vessel-loss proceedings; Gallardina prisoner examinations, piece 5; Cartagena declaration of indigenous spy, 9 Jan 1669 (catalogue date discrepancy). Avoid duplicate Jaime 381466, prior reported 122/122. Identify exact digitized unit before retrieval."
 }
