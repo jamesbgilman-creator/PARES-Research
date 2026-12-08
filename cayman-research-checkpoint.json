@@ -64,14 +64,14 @@
     "signature": "GUATEMALA,22,R.1,N.11",
     "status": "active_partial",
     "next_range": [
-      90,
+      96,
       151
     ],
     "total_images": 813,
     "next_commit": "5309d59c453dc5db14642a5218139fa3b1f48fc0",
     "reviewed": [
       2,
-      89
+      95
     ],
     "retrieved": [
       2,
@@ -83,7 +83,7 @@
         1
       ],
       [
-        90,
+        96,
         813
       ]
     ],
@@ -104,7 +104,7 @@
     "reviewed_ranges": [
       [
         2,
-        89
+        95
       ]
     ],
     "last_run_id": 47978397822,
@@ -117,7 +117,7 @@
     "fresh_reviewed_ranges": [
       [
         50,
-        89
+        95
       ]
     ]
   },
@@ -168,17 +168,57 @@
     }
   },
   "progress_watchdog": {
-    "last_cycle_utc": "2026-12-08T06:15:28.963Z",
-    "last_cycle_id": "scheduled-347734-2026-12-08T06:14:55.391Z",
+    "last_cycle_utc": "2026-12-08T07:47:30.589Z",
+    "last_cycle_id": "v7-347734-90-2026-12-08T07:46:41.155Z",
     "last_cycle_new_screened": 6,
     "consecutive_zero_review_cycles": 0,
-    "last_review_progress_utc": "2026-12-08T06:15:28.963Z",
+    "last_review_progress_utc": "2026-12-08T07:47:30.589Z",
     "last_blocker_stage": null,
     "last_blocker_summary": null,
     "last_alert_utc": null,
     "stall_alerted": false,
     "last_cycle_reconciled_prior_turn": 0,
-    "last_cycle_actual_new_screened_this_turn": 6
+    "last_cycle_actual_new_screened_this_turn": 6,
+    "last_cycle_diagnostics": {
+      "cycle_id": "v7-347734-90-2026-12-08T07:46:41.155Z",
+      "started_utc": "2026-12-08T07:46:21.031Z",
+      "ended_utc": "2026-12-08T07:47:30.589Z",
+      "elapsed_seconds": 69.558,
+      "startup_seconds": null,
+      "artifact_access_validation_seconds": null,
+      "visual_examination_seconds": null,
+      "commit_seconds": 2.505,
+      "other_seconds": null,
+      "actual_new_screened": 6,
+      "prior_reconciled": 0,
+      "ready_unexamined_at_start": 62,
+      "ready_unexamined_at_end": 56,
+      "stop_reason": "voluntary_safe_closure",
+      "stop_detail": "Closing to preserve committed progress and release lease; exact runtime constraint not measured or established. Stage boundary timestamps not captured.",
+      "last_completed_stage": "register_commit",
+      "blocker_error": null
+    },
+    "cycle_diagnostics_history": [
+      {
+        "cycle_id": "v7-347734-90-2026-12-08T07:46:41.155Z",
+        "started_utc": "2026-12-08T07:46:21.031Z",
+        "ended_utc": "2026-12-08T07:47:30.589Z",
+        "elapsed_seconds": 69.558,
+        "startup_seconds": null,
+        "artifact_access_validation_seconds": null,
+        "visual_examination_seconds": null,
+        "commit_seconds": 2.505,
+        "other_seconds": null,
+        "actual_new_screened": 6,
+        "prior_reconciled": 0,
+        "ready_unexamined_at_start": 62,
+        "ready_unexamined_at_end": 56,
+        "stop_reason": "voluntary_safe_closure",
+        "stop_detail": "Closing to preserve committed progress and release lease; exact runtime constraint not measured or established. Stage boundary timestamps not captured.",
+        "last_completed_stage": "register_commit",
+        "blocker_error": null
+      }
+    ]
   },
   "deferred_manuscripts": {},
   "completion_policy": {
@@ -194,7 +234,7 @@
     "unknown_count_records": [],
     "source_register_commit": "850acd4e16bf7a8a7073b7d0bc0b773d377bc5ea",
     "note": "Adoption snapshot only; recompute live coverage each cycle. Current retrieval unchanged; historical deferrals retained in register.",
-    "known_completion_remaining": 725,
+    "known_completion_remaining": 719,
     "mandatory_remaining": 0,
     "priority_remaining": 0,
     "large_reserve_remaining": 0,
@@ -223,7 +263,7 @@
       ],
       "completed_utc": "2026-12-07T19:05:00.315Z"
     },
-    "large_completion_remaining": 725,
+    "large_completion_remaining": 719,
     "full_backlog_required": true,
     "full_backlog_adoption_utc": "2026-12-07T19:31:41.800Z",
     "full_backlog_remaining_at_adoption": 716,
@@ -1041,10 +1081,5 @@
     },
     "note": "User approved prioritization; heuristic, not a quota. Preserve previous leads and completion rules; only public archival locators in GitHub, no private index or dossiers uploaded.",
     "updated_utc": "2026-12-08T03:14:22.419Z"
-  },
-  "lease": {
-    "owner": "scheduled",
-    "cycle_id": "v7-347734-90-2026-12-08T07:46:41.155Z",
-    "expires_utc": "2026-12-08T08:01:41.155Z"
   }
 }
