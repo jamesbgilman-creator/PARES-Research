@@ -29,6 +29,18 @@ def main():
     total=rr.get("total_images")
     if not isinstance(total,int) or total<1: print("Unknown count: existing catalogue/opening resolution required"); return
     remaining={n for n in remaining if 1<=n<=total}
+    # Reuse the immutable ready packet until consumed or expired.
+    # An explicit packet request also follows this rule; never regenerate identical work.
+    try:
+        import base64
+        idx=json.loads(base64.b64decode(api("/contents/pares-review-packet-index.json?ref=main")["content"]))
+        ready=idx.get("ready") or {}
+        if str(ready.get("record_id"))==rec and ready.get("signature")==rr["signature"] and remaining.intersection(ready.get("page_numbers",[])):
+            meta=api("/actions/artifacts/"+str(ready["artifact_id"]))
+            if not meta.get("expired") and (meta.get("digest") or "").removeprefix("sha256:")==ready.get("zip_sha256"):
+                print("Existing verified packet still has outstanding pages:",ready["artifact_id"]); return
+    except Exception as exc:
+        print("Ready pointer unavailable; recover from raw sources:",str(exc)[:250])
     # Find existing artifact coverage; no duplicate PARES retrieval in this builder.
     candidates=[]
     for row in rr.get("retrieved_ranges",[]):
