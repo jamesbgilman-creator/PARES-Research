@@ -693,6 +693,31 @@
             "hashes_verified": true
           },
           "reviewed_utc": "2026-12-08T22:51:12.138Z"
+        },
+        {
+          "range": [
+            572,
+            601
+          ],
+          "status": "screened",
+          "verification_status": "fresh_visual_screening",
+          "direct_cayman": "none_additional_identified",
+          "method": "Actually opened fifteen paired full-page original-derived views from validated ZIP.",
+          "note": "572–591 N.11AY enclosure: Cartagena and Santa Marta correspondence, Rio de la Hacha raid, captives and provisioning demands; Salazar Betancur letter located at 579–582, name at 581 and explicit English General Eduardo Collier (orthography provisional) and Gallardina at 582. Further Barranco correspondence and Gallardina reference at 588; certification. 592–594 notarization; 594–598 captain Antonio de Herrera declaration on voyage of San Antonio y las Ánimas from Havana to Trujillo, 2 January 1671, cargo and reports of enemy at San Agustín, Florida; 599–600 certification and fiscal referral; 601 summary of Rio de la Hacha and military defense. No additional explicit Cayman reference identified. No full diplomatic transcription undertaken.",
+          "provenance": {
+            "range": [
+              452,
+              601
+            ],
+            "artifact_id": 16223260251,
+            "run_id": 48169103617,
+            "request_commit": "9e92fea04a1d2afce3e2019018be7b4d4f9eba38",
+            "zip_sha256": "5c63a8021c065d65503eabd79ce010b3b888ab4b7ae2b3bf79a8b00d7e27de3b",
+            "manifest_identity_range_verified": true,
+            "all_150_image_hashes_verified": true,
+            "hashes_verified": true
+          },
+          "reviewed_utc": "2026-12-08T22:55:15.603Z"
         }
       ],
       "retrieved_ranges": [
@@ -754,7 +779,7 @@
           1
         ],
         [
-          572,
+          602,
           813
         ]
       ],
