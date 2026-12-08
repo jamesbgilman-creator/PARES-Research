@@ -62,13 +62,13 @@
   "current": {
     "record_id": "347734",
     "signature": "GUATEMALA,22,R.1,N.11",
-    "status": "active_partial",
+    "status": "retrieval_requested",
     "next_range": [
       602,
       751
     ],
     "total_images": 813,
-    "next_commit": "9e92fea04a1d2afce3e2019018be7b4d4f9eba38",
+    "next_commit": "4f8c6b2d13c03432b948f8c1e4118dd7e649ed73",
     "reviewed": [
       2,
       601
