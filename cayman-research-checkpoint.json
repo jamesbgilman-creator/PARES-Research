@@ -289,7 +289,7 @@
       "total_images": null,
       "identity_verified": false,
       "novelty_check": "pending",
-      "catalogue_note": "ESCRIBANIA 50A–51B descriptions inspected; no exact match. 51A contains distinct Batabanó port abandonment case. Prioritize source-specific citations, alternate copies and English diplomatic correspondence; no direct digital target identified.",
+      "catalogue_note": "ESCRIBANIA 50A–51B descriptions inspected; no exact match. 51A contains distinct Batabanó port abandonment case. Prioritize source-specific citations, alternate copies and English diplomatic correspondence; no direct digital target identified. English web name searches returned secondary account but no original match; identified Calendar of State Papers Colonial vols 12 (1685–1688) and 13 (1689–1692) as targeted alternative, online text access failed this cycle; full index screening not completed.",
       "published_source_url": "https://benersonlittle.com/2023/01/23/a-corsican-vendetta-against-the-pirates-of-the-caribbean/"
     },
     {
@@ -299,15 +299,16 @@
       "signature": "PANAMA,24,R.1,N.18A",
       "date": "1669-05-10",
       "basis": "Published citation candidate, folios 5r–6v; search parent PANAMA,24,R.1,N.18 if suffix not independently indexed; verify document and voyage chronology.",
-      "status": "parent_verified_citation_mismatch",
-      "record_id": null,
-      "total_images": null,
-      "identity_verified": false,
-      "novelty_check": "pending",
-      "catalogue_note": "Parent inventory 57 digitized children; N.18 appears only as R.2,N.18, dated 31 August 1669, not cited R.1,N.18A. Check previous review and original citation before requesting; no identity claim.",
+      "status": "prior_reported_complete",
+      "record_id": "381466",
+      "total_images": 122,
+      "identity_verified": true,
+      "novelty_check": "previous_review_reported",
+      "catalogue_note": "Previous research reports 122/122 screened and Jaime 10 May 1669 deposition at images 13–16; place name read Cauenas/Las Cuevas, not demonstrably Cayman. No fresh visual revalidation this cycle. Do not duplicate retrieval.",
       "parent_catalogue_id": "381448",
       "parent_catalogue_url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/381448",
-      "candidate_record_id": "381466"
+      "candidate_record_id": "381466",
+      "verified_signature": "PANAMA,24,R.2,N.18"
     },
     {
       "target_id": "cachimbo-1689",
@@ -386,9 +387,9 @@
       "priority_score": 88,
       "title": "English spy declaration",
       "signature": "INDIFERENTE,2578",
-      "date": null,
+      "date": "1669-01-09",
       "basis": "Published citation candidate; identify exact date, unit, witness and provenance before retrieval.",
-      "status": "parent_verified_not_digitized",
+      "status": "catalogue_lookup_requested",
       "record_id": null,
       "total_images": null,
       "identity_verified": false,
@@ -396,7 +397,8 @@
       "parent_catalogue_id": "447369",
       "parent_catalogue_url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/447369",
       "former_signature": "152-4-22",
-      "catalogue_note": "Piratas en las Costas de Barlovento, 1681–1684; decrees, consultations, letters and other papers on piracy and prizes; precise spy declaration unresolved."
+      "catalogue_note": "Laprise p.12 n.59 verifies exact date and Cartagena, indigenous witness in Karsten's crew. PARES parent description reports 1681–1684, creating chronological discrepancy; locate original or duplicate, not assume exact document identity.",
+      "published_source_url": "https://diable-volant.github.io/flibuste/blog/GdF2021-roc-le-bresilien.pdf"
     },
     {
       "target_id": "matanzas-1689",
@@ -492,6 +494,33 @@
       "identity_verified": false,
       "novelty_check": "pending",
       "basis": "Catalogue revision 13 explicitly describes two pieces of fiscal proceedings against Tomé Rodríguez, captain of company stationed at Batabanó, for abandoning the port; concluded 1699. Potential context for local maritime incidents; no link to Nicolao or Cayman established."
+    },
+    {
+      "target_id": "portete-barco-1668",
+      "title": "Loss of Spanish barco luengo at Portete",
+      "priority_score": 95,
+      "signature": "PANAMA,24,R.1,N.8A",
+      "date": "1668",
+      "record_id": null,
+      "identity_verified": false,
+      "status": "catalogue_lookup_requested",
+      "novelty_check": "no_prior_review_found_in_available_context",
+      "basis": "Laprise p.11 n.58 exact citation to testimony concerning vessel captured by French at Portete, connected to later Roc/Reyning brigantine; direct Cayman not established.",
+      "published_source_url": "https://diable-volant.github.io/flibuste/blog/GdF2021-roc-le-bresilien.pdf"
+    },
+    {
+      "target_id": "gallardina-prisoners",
+      "title": "La Gallardina prisoner examinations at Barú",
+      "priority_score": 94,
+      "signature": "ESCRIBANIA,577A,N.1,pieza 5",
+      "date": "1668–1670",
+      "parent_catalogue_id": "86431",
+      "record_id": null,
+      "identity_verified": false,
+      "status": "catalogue_lookup_requested",
+      "novelty_check": "no_prior_review_found_in_available_context",
+      "basis": "Laprise p.11 n.58 precise source citation; PARES parent catalogue verified as Cartagena litigation, including Portobelo events. Exact piece and digital availability unresolved.",
+      "published_source_url": "https://diable-volant.github.io/flibuste/blog/GdF2021-roc-le-bresilien.pdf"
     }
   ],
   "target_queue_policy": {
@@ -508,27 +537,22 @@
     "effort_is_quota": false
   },
   "catalogue_resolution": {
-    "status": "resolved_partial",
-    "request_commit": "aa5819a7e486b2b3bb2a5bbc8ea0c92369f4ab27",
-    "revision": 13,
+    "status": "requested",
+    "request_commit": "49b359a619308c6ca732175ce145055cac69c481",
+    "revision": 14,
     "signatures": [
-      "ESCRIBANIA,50A",
-      "ESCRIBANIA,50B",
-      "ESCRIBANIA,50C",
-      "ESCRIBANIA,51A",
-      "ESCRIBANIA,51B"
+      "PANAMA,24,R.1,N.8A",
+      "PANAMA,24,R.1,N.8",
+      "ESCRIBANIA,577A,N.1",
+      "ESCRIBANIA,577A",
+      "INDIFERENTE,2578"
     ],
     "target_ids": [
-      "nicolao-fishermen",
-      "cachimbo-1689",
-      "batabano-1689"
+      "portete-barco-1668",
+      "gallardina-prisoners",
+      "english-spy"
     ],
-    "submitted_utc": "2026-12-08T02:40:18.861Z",
-    "run_id": 47972712024,
-    "artifact_id": 16128802961,
-    "artifact_sha256": "1864a1e02cc5e7fbf64db8109dc757365187164ea0e79a6607a02b0e5753cc5b",
-    "resolved_utc": "2026-12-08T02:45:56.669Z",
-    "note": "Actual catalogue.json inspected, ZIP SHA256 verified. 50A–B: Rosario y Señor San José wreck and confiscation; 50C: Pitiguao invasion and customs; 51A: Tomé Rodríguez abandonment of Batabanó port (1689, two pieces, concluded 1699), Curaçao shipping and separate foreign commerce; 51B: customs litigation. None explicitly names Nicolao; no direct image or inventory links in these descriptions. No manuscript screening."
+    "submitted_utc": "2026-12-08T02:48:20.217Z"
   },
   "catalogue_history": [
     {
@@ -659,10 +683,5 @@
       "resolved_utc": "2026-12-08T02:45:56.669Z",
       "note": "Actual catalogue.json inspected, ZIP SHA256 verified. 50A–B: Rosario y Señor San José wreck and confiscation; 50C: Pitiguao invasion and customs; 51A: Tomé Rodríguez abandonment of Batabanó port (1689, two pieces, concluded 1699), Curaçao shipping and separate foreign commerce; 51B: customs litigation. None explicitly names Nicolao; no direct image or inventory links in these descriptions. No manuscript screening."
     }
-  ],
-  "lease": {
-    "owner": "manual",
-    "cycle_id": "manual-portete-2026-12-08T02:48:13.764Z",
-    "expires_utc": "2026-12-08T03:03:13.764Z"
-  }
+  ]
 }
