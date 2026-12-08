@@ -255,5 +255,10 @@
       "reason": "Bounded reassessment; main proceedings Canary Islands–Baracoa–Havana and local sale deeds; incidental prize references, no direct Cayman. Remainder not examined.",
       "reactivated_utc": "2026-12-07T19:31:41.800Z"
     }
+  },
+  "lease": {
+    "owner": "manual",
+    "cycle_id": "manual-new-targets-2026-12-08T01:28:57.038Z",
+    "expires_utc": "2026-12-08T01:43:57.038Z"
   }
 }
