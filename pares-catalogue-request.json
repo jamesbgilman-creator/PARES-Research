@@ -1,16 +1,19 @@
 {
   "signatures": [
-    "ESCRIBANIA,S.5",
-    "ESCRIBANIA,48B",
-    "ESCRIBANIA,49A",
-    "ESCRIBANIA,49B",
-    "ESCRIBANIA,50A"
+    "ESCRIBANIA,50A",
+    "ESCRIBANIA,50B",
+    "ESCRIBANIA,50C",
+    "ESCRIBANIA,51A",
+    "ESCRIBANIA,51B"
   ],
   "verified_parent_ids": {
-    "ESCRIBANIA,S.5": "85055",
-    "ESCRIBANIA,48B": "85086"
+    "ESCRIBANIA,50A": "85089",
+    "ESCRIBANIA,50B": "85090",
+    "ESCRIBANIA,50C": "85091",
+    "ESCRIBANIA,51A": "85092",
+    "ESCRIBANIA,51B": "85093"
   },
   "expand_parents": true,
-  "revision": 12,
-  "purpose": "Identify 1686–1689 maritime prize and confiscation litigation in Havana judicial series, focusing on Juan Nicolao/Nicolas, Arthur Burham and El Cachimbo; examine catalogue descriptions, do not assume identity or digitization."
+  "revision": 13,
+  "purpose": "Read verified 1689–1690 Havana judicial legajo descriptions for Nicolao/Nicolas, El Cachimbo, confiscation of English turtle vessels and Batabano declarations. Parent IDs verified by explicit signature/date rows of S.5 inventory in revision 12. No assumed digitization."
 }
