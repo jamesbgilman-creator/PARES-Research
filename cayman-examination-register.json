@@ -2162,9 +2162,37 @@
             "hashes_verified": true
           },
           "reviewed_utc": "2026-12-08T00:56:56.790Z"
+        },
+        {
+          "key": "399577:651-652:16121737414:visual-screen",
+          "range": [
+            651,
+            652
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "Opened both original JPEGs after ZIP SHA-256, manifest identity and range, individual SHA-256, byte lengths and decoder dimensions checked.",
+          "blank_images": [
+            652
+          ],
+          "legibility": "651 short legible closing text, with some uncertain abbreviations and signature; 652 archive-marked blank.",
+          "note": "651 marked folio 292 (recto probable), closing certification mentioning Sotomayor in the name of Miguel, described as Portuguese; no geographic or Cayman reference. 652 official PARES Imagen en blanco placeholder.",
+          "provenance": {
+            "artifact_id": 16121737414,
+            "run_id": 47958353296,
+            "request_commit": "c3abfe51004cbeb023cb28a1ab74596bdd222fe7",
+            "zip_sha256": "5fa1c371ad543c3835b1fc71b83d4f3250496ffc91423888da7e6cdc6a5cb862",
+            "image_sha256s": {
+              "651": "d8ced52d9bbbdd7e75690abce4b132fb8407c108cadd1bdcb8b8b501841d53e1",
+              "652": "4ec5417960c1a5bc6b1040b93402400a6b9535229e0a20f74704a33cfa7d3b2f"
+            },
+            "manifest_identity_range_verified": true,
+            "hashes_verified": true
+          },
+          "reviewed_utc": "2026-12-08T01:06:35.296Z"
         }
       ],
-      "status": "active_partial",
+      "status": "reviewed_complete",
       "catalogue_url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/399577",
       "retrieved_ranges": [
         {
@@ -2346,20 +2374,26 @@
           "run_id": 47957350664,
           "zip_sha256": "0843a87c3c7793c8ebfb99f8f1c4bfeb790e6d2d063406a70b63023beb1b7caa",
           "hashes_verified": true
+        },
+        {
+          "range": [
+            651,
+            652
+          ],
+          "artifact_id": 16121737414,
+          "run_id": 47958353296,
+          "zip_sha256": "5fa1c371ad543c3835b1fc71b83d4f3250496ffc91423888da7e6cdc6a5cb862",
+          "hashes_verified": true
         }
       ],
-      "unexamined_ranges": [
-        [
-          651,
-          652
-        ]
-      ],
+      "unexamined_ranges": [],
       "completion_policy": {
         "version": "V5",
         "class": "mandatory_full_large",
         "reactivated_utc": "2026-12-07T19:31:41.800Z",
         "previous_status": "deferred_partial",
-        "reason": "User explicitly approved complete examination of the 567 remaining images after the three existing backlog records; no further size-based deferral during backlog-only mode."
+        "reason": "User explicitly approved complete examination of the 567 remaining images after the three existing backlog records; no further size-based deferral during backlog-only mode.",
+        "completed_utc": "2026-12-08T01:06:35.296Z"
       },
       "physical_damage_notes": [
         {
@@ -2369,7 +2403,8 @@
           ],
           "note": "Original paper loss and torn margins; surviving text visually screened, missing text cannot be assessed from existing original facsimile."
         }
-      ]
+      ],
+      "completion_note": "688/688 scans visually screened in cumulative ledger. No explicit Cayman identified in examined surviving text. Physical paper loss on 687–688 retained as limitation; thematic screening, not full transcription."
     },
     "399578": {
       "signature": "SANTO_DOMINGO,110,R.2,N.17",
