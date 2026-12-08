@@ -1633,6 +1633,30 @@
             "manifest_identity_range_verified": true
           },
           "reviewed_utc": "2026-12-07T23:58:44.581Z"
+        },
+        {
+          "key": "399577:474-491:16115946450:visual-screen",
+          "range": [
+            474,
+            491
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "Actually opened nine paired original facsimile views 474–491; verified ZIP and original image hashes earlier in this cycle.",
+          "blank_images": [
+            478
+          ],
+          "legibility": "Generally readable, occasional clipped margins and uncertain names; thematic screening, not diplomatic transcription.",
+          "note": "474–476 defense depositions including Bernardo de Prada and Pedro Hernández Martínez (readings provisional), 15 July 1687, vessel condition and Lindo's local residence. 477 Sebastián Cid defense interrogatory regarding Captain Alexandro Thomas's privateering and sale of captured enslaved persons. 479–482 independent witnesses Bernardo de Prada, Pedro Hernández Martínez, and Manuel de Olivar (names provisional), sworn 16 July 1687, testify that they saw Thomas enter Havana after privateering voyages with captured enslaved persons publicly sold locally; no capture location or Cayman presence specified. 483–484 asiento factor's petition for royal cédula; 485–491 copied royal regulations on asiento and illicit introduction of enslaved persons, ports, licenses, confiscation, and consulado enforcement. No explicit Cayman.",
+          "provenance": {
+            "artifact_id": 16115946450,
+            "run_id": 47944316688,
+            "request_commit": "27ef651260314861efd68d509616b60f4478a6ee",
+            "zip_sha256": "383a39fddf5843028fae5c499c4dbcf8589560092674242f320aa78e80eb9ffa",
+            "all_150_image_hashes_verified": true,
+            "manifest_identity_range_verified": true
+          },
+          "reviewed_utc": "2026-12-08T00:00:28.182Z"
         }
       ],
       "status": "active_partial",
@@ -1750,7 +1774,7 @@
       ],
       "unexamined_ranges": [
         [
-          474,
+          492,
           688
         ]
       ],
