@@ -62,17 +62,42 @@
   "current": {
     "record_id": "381456",
     "signature": "PANAMA,24,R.1,N.8",
-    "status": "retrieval_requested",
+    "status": "active_partial",
     "next_range": [
+      2,
+      72
+    ],
+    "total_images": 72,
+    "next_commit": "e4d9d683b3f499602bb48180f4fb62ce291c33bd",
+    "reviewed": [
       1,
       1
     ],
-    "total_images": null,
-    "next_commit": "e4d9d683b3f499602bb48180f4fb62ce291c33bd",
-    "reviewed": [],
-    "retrieved": [],
-    "unexamined_ranges": [],
-    "priority_score": 95
+    "retrieved": [
+      1,
+      1
+    ],
+    "unexamined_ranges": [
+      [
+        2,
+        72
+      ]
+    ],
+    "priority_score": 95,
+    "reviewed_ranges": [
+      [
+        1,
+        1
+      ]
+    ],
+    "retrieved_ranges": [
+      [
+        1,
+        1
+      ]
+    ],
+    "last_artifact_id": 16129171849,
+    "last_run_id": 47973982644
   },
   "queue": [
     "381456"
@@ -121,37 +146,37 @@
     }
   },
   "progress_watchdog": {
-    "last_cycle_utc": "2026-12-08T02:27:47.336Z",
-    "last_cycle_id": "manual-complete-399558-2026-12-08T02:24:21.230Z",
-    "last_cycle_new_screened": 51,
+    "last_cycle_utc": "2026-12-08T02:53:02.768Z",
+    "last_cycle_id": "manual-381456-opening-2026-12-08T02:53:02.768Z",
+    "last_cycle_new_screened": 1,
     "consecutive_zero_review_cycles": 0,
-    "last_review_progress_utc": "2026-12-08T02:27:47.336Z",
+    "last_review_progress_utc": "2026-12-08T02:53:02.768Z",
     "last_blocker_stage": null,
     "last_blocker_summary": null,
     "last_alert_utc": null,
     "stall_alerted": false,
     "last_cycle_reconciled_prior_turn": 0,
-    "last_cycle_actual_new_screened_this_turn": 51
+    "last_cycle_actual_new_screened_this_turn": 1
   },
   "deferred_manuscripts": {},
   "completion_policy": {
     "version": "V5",
     "updated_utc": "2026-12-07T14:02:46.148Z",
-    "completion_queue": [],
+    "completion_queue": [
+      "381456"
+    ],
     "mandatory_remaining_at_adoption": 96,
     "priority_remaining_at_adoption": 73,
     "known_completion_remaining_at_adoption": 169,
     "large_reserve_remaining_at_adoption": 567,
-    "unknown_count_records": [
-      "381456"
-    ],
+    "unknown_count_records": [],
     "source_register_commit": "850acd4e16bf7a8a7073b7d0bc0b773d377bc5ea",
     "note": "Adoption snapshot only; recompute live coverage each cycle. Current retrieval unchanged; historical deferrals retained in register.",
-    "known_completion_remaining": 0,
+    "known_completion_remaining": 71,
     "mandatory_remaining": 0,
-    "priority_remaining": 0,
+    "priority_remaining": 71,
     "large_reserve_remaining": 0,
-    "last_reconciled_utc": "2026-12-08T02:27:47.336Z",
+    "last_reconciled_utc": "2026-12-08T02:53:02.768Z",
     "additional_completion_records": {
       "399586": {
         "new_outstanding_at_screening": 11
@@ -407,7 +432,7 @@
       "signature": "INDIFERENTE,2578",
       "date": "1669-01-09",
       "basis": "Published citation candidate; identify exact date, unit, witness and provenance before retrieval.",
-      "status": "catalogue_lookup_requested",
+      "status": "catalogue_resolution_pending",
       "record_id": null,
       "total_images": null,
       "identity_verified": false,
@@ -415,7 +440,7 @@
       "parent_catalogue_id": "447369",
       "parent_catalogue_url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/447369",
       "former_signature": "152-4-22",
-      "catalogue_note": "Laprise p.12 n.59 verifies exact date and Cartagena, indigenous witness in Karsten's crew. PARES parent description reports 1681–1684, creating chronological discrepancy; locate original or duplicate, not assume exact document identity.",
+      "catalogue_note": "Laprise p.12 n.59 verifies exact date and Cartagena, indigenous witness in Karsten's crew. PARES parent description reports 1681–1684, creating chronological discrepancy; locate original or duplicate, not assume exact document identity. Revision 14 search failed with HTTP 502/503; retry exact verified parent later.",
       "published_source_url": "https://diable-volant.github.io/flibuste/blog/GdF2021-roc-le-bresilien.pdf"
     },
     {
@@ -521,12 +546,13 @@
       "date": "1668",
       "record_id": "381456",
       "identity_verified": true,
-      "status": "verified_parent_queued",
+      "status": "active_partial",
       "novelty_check": "prior_attempt_failed_no_screening",
       "basis": "Laprise p.11 n.58 exact citation to testimony concerning vessel captured by French at Portete, connected to later Roc/Reyning brigantine; direct Cayman not established.",
       "published_source_url": "https://diable-volant.github.io/flibuste/blog/GdF2021-roc-le-bresilien.pdf",
       "verified_signature": "PANAMA,24,R.1,N.8",
-      "catalogue_note": "Parent N.8 verified in revision 10 inventory, 30 October 1668, with direct viewer link. Exact N.8A enclosure inclusion not yet confirmed."
+      "catalogue_note": "Official description explicitly confirms N.8A enclosure; dated 15 October 1668. Opening letter visually examined, no explicit Cayman. Exact enclosure page range pending.",
+      "total_images": 72
     },
     {
       "target_id": "gallardina-prisoners",
@@ -537,10 +563,11 @@
       "parent_catalogue_id": "86431",
       "record_id": null,
       "identity_verified": false,
-      "status": "catalogue_lookup_requested",
+      "status": "catalogue_resolution_pending",
       "novelty_check": "no_prior_review_found_in_available_context",
       "basis": "Laprise p.11 n.58 precise source citation; PARES parent catalogue verified as Cartagena litigation, including Portobelo events. Exact piece and digital availability unresolved.",
-      "published_source_url": "https://diable-volant.github.io/flibuste/blog/GdF2021-roc-le-bresilien.pdf"
+      "published_source_url": "https://diable-volant.github.io/flibuste/blog/GdF2021-roc-le-bresilien.pdf",
+      "catalogue_note": " Revision 14 search failed with HTTP 502/503; retry exact verified parent later."
     }
   ],
   "target_queue_policy": {
@@ -557,7 +584,7 @@
     "effort_is_quota": false
   },
   "catalogue_resolution": {
-    "status": "requested",
+    "status": "resolved_partial",
     "request_commit": "49b359a619308c6ca732175ce145055cac69c481",
     "revision": 14,
     "signatures": [
@@ -572,7 +599,12 @@
       "gallardina-prisoners",
       "english-spy"
     ],
-    "submitted_utc": "2026-12-08T02:48:20.217Z"
+    "submitted_utc": "2026-12-08T02:48:20.217Z",
+    "artifact_id": 16128932931,
+    "run_id": 47973771996,
+    "artifact_sha256": "1f3af0b9550361910e35b095630800586790c333ffa313e4eaafbbb26cbec987",
+    "resolved_utc": "2026-12-08T02:53:02.768Z",
+    "note": "Actual catalogue.json and SHA256 verified. N.8 exact parent description explicitly confirms N.8A, dated 15 October 1668; place discrepancy Suerre/Coclé/Matina. ESCRIBANIA 577A and N.1 HTTP502; INDIFERENTE 2578 HTTP503; unresolved, no negative inference."
   },
   "catalogue_history": [
     {
@@ -702,6 +734,29 @@
       "artifact_sha256": "1864a1e02cc5e7fbf64db8109dc757365187164ea0e79a6607a02b0e5753cc5b",
       "resolved_utc": "2026-12-08T02:45:56.669Z",
       "note": "Actual catalogue.json inspected, ZIP SHA256 verified. 50A–B: Rosario y Señor San José wreck and confiscation; 50C: Pitiguao invasion and customs; 51A: Tomé Rodríguez abandonment of Batabanó port (1689, two pieces, concluded 1699), Curaçao shipping and separate foreign commerce; 51B: customs litigation. None explicitly names Nicolao; no direct image or inventory links in these descriptions. No manuscript screening."
+    },
+    {
+      "status": "resolved_partial",
+      "request_commit": "49b359a619308c6ca732175ce145055cac69c481",
+      "revision": 14,
+      "signatures": [
+        "PANAMA,24,R.1,N.8A",
+        "PANAMA,24,R.1,N.8",
+        "ESCRIBANIA,577A,N.1",
+        "ESCRIBANIA,577A",
+        "INDIFERENTE,2578"
+      ],
+      "target_ids": [
+        "portete-barco-1668",
+        "gallardina-prisoners",
+        "english-spy"
+      ],
+      "submitted_utc": "2026-12-08T02:48:20.217Z",
+      "artifact_id": 16128932931,
+      "run_id": 47973771996,
+      "artifact_sha256": "1f3af0b9550361910e35b095630800586790c333ffa313e4eaafbbb26cbec987",
+      "resolved_utc": "2026-12-08T02:53:02.768Z",
+      "note": "Actual catalogue.json and SHA256 verified. N.8 exact parent description explicitly confirms N.8A, dated 15 October 1668; place discrepancy Suerre/Coclé/Matina. ESCRIBANIA 577A and N.1 HTTP502; INDIFERENTE 2578 HTTP503; unresolved, no negative inference."
     }
   ],
   "lease": {
