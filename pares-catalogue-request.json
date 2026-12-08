@@ -1,13 +1,12 @@
 {
   "signatures": [
-    "PANAMA,24,R.1,N.18A",
-    "PANAMA,24,R.1,N.18",
-    "SANTA_FE,43,R.6,N.32",
-    "SANTO_DOMINGO,104,R.4,N.29A",
-    "SANTO_DOMINGO,104,R.4,N.29"
+    "PANAMA,24",
+    "ESCRIBANIA,319A",
+    "INDIFERENTE,2578",
+    "SANTO_DOMINGO,110,R.2"
   ],
   "verified_parent_ids": {},
   "expand_parents": true,
-  "revision": 9,
-  "purpose": "Resolve exact cited witness examinations and parent units; no inferred numeric IDs"
+  "revision": 10,
+  "purpose": "Resolve parent context for Francisco Jaime, Escobedo judicial review, English spy declaration, and cited February 1689 Havana governor dispatch. Verify exact identities; no assumed numeric IDs."
 }
