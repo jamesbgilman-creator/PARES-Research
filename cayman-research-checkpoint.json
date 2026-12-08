@@ -62,20 +62,20 @@
   "current": {
     "record_id": "347734",
     "signature": "GUATEMALA,22,R.1,N.11",
-    "status": "retrieval_requested",
+    "status": "active_partial",
     "next_range": [
-      452,
+      476,
       601
     ],
     "total_images": 813,
     "next_commit": "9e92fea04a1d2afce3e2019018be7b4d4f9eba38",
     "reviewed": [
       2,
-      451
+      475
     ],
     "retrieved": [
       2,
-      451
+      601
     ],
     "unexamined_ranges": [
       [
@@ -83,12 +83,12 @@
         1
       ],
       [
-        452,
+        476,
         813
       ]
     ],
     "priority_score": 90,
-    "last_artifact_id": 16216051008,
+    "last_artifact_id": 16223260251,
     "blocked_ranges": [
       [
         1,
@@ -98,16 +98,16 @@
     "retrieved_ranges": [
       [
         2,
-        451
+        601
       ]
     ],
     "reviewed_ranges": [
       [
         2,
-        451
+        475
       ]
     ],
-    "last_run_id": 48160627256,
+    "last_run_id": 48169103617,
     "prior_reported_reconciled_ranges": [
       [
         2,
@@ -117,7 +117,7 @@
     "fresh_reviewed_ranges": [
       [
         50,
-        451
+        475
       ]
     ]
   },
@@ -234,11 +234,11 @@
     "unknown_count_records": [],
     "source_register_commit": "850acd4e16bf7a8a7073b7d0bc0b773d377bc5ea",
     "note": "Adoption snapshot only; recompute live coverage each cycle. Current retrieval unchanged; historical deferrals retained in register.",
-    "known_completion_remaining": 363,
+    "known_completion_remaining": 339,
     "mandatory_remaining": 0,
     "priority_remaining": 0,
     "large_reserve_remaining": 0,
-    "last_reconciled_utc": "2026-12-08T21:46:45.183Z",
+    "last_reconciled_utc": "2026-12-08T22:41:15.264Z",
     "additional_completion_records": {
       "399586": {
         "new_outstanding_at_screening": 11
@@ -263,7 +263,7 @@
       ],
       "completed_utc": "2026-12-07T19:05:00.315Z"
     },
-    "large_completion_remaining": 363,
+    "large_completion_remaining": 339,
     "full_backlog_required": true,
     "full_backlog_adoption_utc": "2026-12-07T19:31:41.800Z",
     "full_backlog_remaining_at_adoption": 716,
