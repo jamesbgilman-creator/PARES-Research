@@ -1,15 +1,15 @@
 {
   "signatures": [
-    "GUATEMALA,22,R.1,N.11AY",
-    "GUATEMALA,22,R.1,N.11",
-    "GUATEMALA,22",
-    "ESCRIBANIA,577A",
-    "SANTA_FE,43"
+    "ESCRIBANIA,319B",
+    "ESCRIBANIA,315A",
+    "ESCRIBANIA,318A",
+    "ESCRIBANIA,318B",
+    "ESCRIBANIA,1191"
   ],
   "verified_parent_ids": {
-    "ESCRIBANIA,577A": "86431"
+    "ESCRIBANIA,1191": "87427"
   },
   "expand_parents": true,
-  "revision": 15,
-  "purpose": "Resolve Laprise Nouvelles perspectives pour l'étude d'Exquemelin p.7 nn.42–43: Gallardina prisoner examinations 1668 and Pedro de Salazar Betancur letter to Santa Marta governor, Boqueron 28 October 1670, concerning later capture. Seek digitized parent and Cartagena correspondence; check prior screening before retrieval."
+  "revision": 16,
+  "purpose": "Locate Delgado's 1672–1675 residencia and 1669–1670 proceedings against Rodrigo Flores de Aldana, and corresponding Council judgment. Seek original Juan Ignacio examination via source-specific 362709 image 74 lead; exact internal unit and digitization remain unverified. Do not assume a match."
 }
