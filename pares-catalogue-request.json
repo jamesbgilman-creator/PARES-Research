@@ -1,16 +1,15 @@
 {
   "signatures": [
-    "PANAMA,24,R.1,N.8A",
-    "PANAMA,24,R.1,N.8",
-    "ESCRIBANIA,577A,N.1",
+    "GUATEMALA,22,R.1,N.11AY",
+    "GUATEMALA,22,R.1,N.11",
+    "GUATEMALA,22",
     "ESCRIBANIA,577A",
-    "INDIFERENTE,2578"
+    "SANTA_FE,43"
   ],
   "verified_parent_ids": {
-    "ESCRIBANIA,577A": "86431",
-    "INDIFERENTE,2578": "447369"
+    "ESCRIBANIA,577A": "86431"
   },
   "expand_parents": true,
-  "revision": 14,
-  "purpose": "Resolve exact citations from Laprise, En feuilletant Exquemelin, pp.11–12 nn.58–59: 1668 Portete vessel-loss proceedings; Gallardina prisoner examinations, piece 5; Cartagena declaration of indigenous spy, 9 Jan 1669 (catalogue date discrepancy). Avoid duplicate Jaime 381466, prior reported 122/122. Identify exact digitized unit before retrieval."
+  "revision": 15,
+  "purpose": "Resolve Laprise Nouvelles perspectives pour l'étude d'Exquemelin p.7 nn.42–43: Gallardina prisoner examinations 1668 and Pedro de Salazar Betancur letter to Santa Marta governor, Boqueron 28 October 1670, concerning later capture. Seek digitized parent and Cartagena correspondence; check prior screening before retrieval."
 }
