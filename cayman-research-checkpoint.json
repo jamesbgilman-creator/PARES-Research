@@ -59,81 +59,41 @@
       "method": "visual screening"
     }
   },
-  "current": {
+  "current": null,
+  "queue": [],
+  "direct_cayman_found": false,
+  "last_completed": {
     "record_id": "399558",
     "signature": "SANTO_DOMINGO,109,R.4,N.80",
-    "status": "retrieval_requested",
-    "next_range": [
-      2,
-      52
-    ],
+    "status": "reviewed_complete",
+    "next_range": null,
     "total_images": 52,
     "next_commit": "9f1ecb2c93c8ab45092aa0eb1220f707b49de6e6",
     "reviewed": [
       1,
-      1
+      52
     ],
     "retrieved": [
       1,
-      1
+      52
     ],
-    "unexamined_ranges": [
-      [
-        2,
-        52
-      ]
-    ],
+    "unexamined_ranges": [],
     "priority_score": 73,
     "reviewed_ranges": [
       [
         1,
-        1
+        52
       ]
     ],
     "retrieved_ranges": [
       [
         1,
-        1
+        52
       ]
     ],
-    "last_artifact_id": 16126683303
-  },
-  "queue": [
-    "399558"
-  ],
-  "direct_cayman_found": false,
-  "last_completed": {
-    "record_id": "399144",
-    "signature": "SANTO_DOMINGO,104,R.4,N.29",
-    "status": "reviewed_complete",
-    "next_range": null,
-    "total_images": 20,
-    "next_commit": "ef51fbc6471b51aaaf3410ed98f35f29c21a7563",
-    "reviewed": [
-      1,
-      20
-    ],
-    "retrieved": [
-      1,
-      20
-    ],
-    "unexamined_ranges": [],
-    "priority_score": 89,
-    "reviewed_ranges": [
-      [
-        1,
-        20
-      ]
-    ],
-    "retrieved_ranges": [
-      [
-        1,
-        20
-      ]
-    ],
-    "last_artifact_id": 16125651650,
-    "last_run_id": 47965650086,
-    "observation": "N.29A enclosure located image 5, examinations 8–19; provisional Roque reference 17–18; no explicit Cayman."
+    "last_artifact_id": 16127348995,
+    "last_run_id": 47970012205,
+    "observation": "52/52 screened; no explicit Cayman or Nicolao. Separate judicial cases in Santiago, Bayamo, Puerto Príncipe; Manuel Merino English balandra in April 1687."
   },
   "opening_screening_followups": {
     "399588-february-letter": {
@@ -145,25 +105,23 @@
     }
   },
   "progress_watchdog": {
-    "last_cycle_utc": "2026-12-08T02:20:13.290Z",
-    "last_cycle_id": "manual-review-399558-2026-12-08T02:19:33.425Z",
-    "last_cycle_new_screened": 1,
+    "last_cycle_utc": "2026-12-08T02:27:47.336Z",
+    "last_cycle_id": "manual-complete-399558-2026-12-08T02:24:21.230Z",
+    "last_cycle_new_screened": 51,
     "consecutive_zero_review_cycles": 0,
-    "last_review_progress_utc": "2026-12-08T02:20:13.290Z",
+    "last_review_progress_utc": "2026-12-08T02:27:47.336Z",
     "last_blocker_stage": null,
     "last_blocker_summary": null,
     "last_alert_utc": null,
     "stall_alerted": false,
     "last_cycle_reconciled_prior_turn": 0,
-    "last_cycle_actual_new_screened_this_turn": 1
+    "last_cycle_actual_new_screened_this_turn": 51
   },
   "deferred_manuscripts": {},
   "completion_policy": {
     "version": "V5",
     "updated_utc": "2026-12-07T14:02:46.148Z",
-    "completion_queue": [
-      "399558"
-    ],
+    "completion_queue": [],
     "mandatory_remaining_at_adoption": 96,
     "priority_remaining_at_adoption": 73,
     "known_completion_remaining_at_adoption": 169,
@@ -171,11 +129,11 @@
     "unknown_count_records": [],
     "source_register_commit": "850acd4e16bf7a8a7073b7d0bc0b773d377bc5ea",
     "note": "Adoption snapshot only; recompute live coverage each cycle. Current retrieval unchanged; historical deferrals retained in register.",
-    "known_completion_remaining": 51,
+    "known_completion_remaining": 0,
     "mandatory_remaining": 0,
-    "priority_remaining": 51,
+    "priority_remaining": 0,
     "large_reserve_remaining": 0,
-    "last_reconciled_utc": "2026-12-08T02:20:13.290Z",
+    "last_reconciled_utc": "2026-12-08T02:27:47.336Z",
     "additional_completion_records": {
       "399586": {
         "new_outstanding_at_screening": 11
@@ -474,11 +432,37 @@
       "record_id": "399558",
       "date": "1687-10-12/1688-09-06",
       "identity_verified": true,
-      "status": "active_partial",
+      "status": "reviewed_complete",
       "novelty_check": "no_prior_examination_found_in_available_register_and_research_context",
       "basis": "Distinct named judicial case in recovered SD109 inventory; investigate maritime routes and testimony as possible context for southern Cuba seizures; no direct Nicolao or Cayman link established.",
       "total_images": 52,
-      "catalogue_note": "Opening fiscal review explicitly concerns foreign vessels and illicit commerce; no direct Cayman identified."
+      "catalogue_note": "No explicit Cayman/Nicolao; separate proceedings and named April 1687 English balandra lead preserved."
+    },
+    {
+      "target_id": "pizarro-cortes-1687-judicial",
+      "priority_score": 86,
+      "title": "Separate Pizarro Cortés illicit-commerce inquiries at Santiago, Bayamo and Puerto Príncipe",
+      "signature": null,
+      "date": "1686–1688",
+      "status": "catalogue_resolution_pending",
+      "record_id": null,
+      "identity_verified": false,
+      "novelty_check": "pending",
+      "basis": "399558 images 3–11 and 25–33 explicitly refer to separate proceedings under royal cédula 14 June 1686; named Gil Correoso Catalán, Joseph García, Álvaro Romero de Venegas, Francisco de Torres. Seek underlying original maritime witness statements and confiscation records.",
+      "source_locator": "PARES 399558 images 3–11,25–33"
+    },
+    {
+      "target_id": "manuel-merino-1687",
+      "priority_score": 84,
+      "title": "Manuel Merino and English balandra, April 1687",
+      "signature": null,
+      "date": "1687-04",
+      "status": "catalogue_resolution_pending",
+      "record_id": null,
+      "identity_verified": false,
+      "novelty_check": "pending",
+      "basis": "399558 image 26, judicial order dated 6 May 1687 refers to English balandra arriving in April with former resident Don Manuel Merino (reading probable), described as alzado. Locate independent voyage or capture proceedings; no Cayman connection established.",
+      "source_locator": "PARES 399558 images 25–27"
     }
   ],
   "target_queue_policy": {
@@ -600,10 +584,5 @@
       "resolved_utc": "2026-12-08T02:17:17.956Z",
       "note": "Verified full digitized child inventories: SD110 73, SD109 82, SD108 65. Sole SD110 item dated 20 Feb 1689 is previously completed 399571, unrelated widow petition. Exact referenced declarations not identified; no assumed identity. SD109 named illicit commerce proceedings 399558 identified as distinct candidate."
     }
-  ],
-  "lease": {
-    "owner": "manual",
-    "cycle_id": "manual-complete-399558-2026-12-08T02:24:21.230Z",
-    "expires_utc": "2026-12-08T02:39:21.230Z"
-  }
+  ]
 }
