@@ -62,13 +62,13 @@
   "current": {
     "record_id": "399577",
     "signature": "SANTO_DOMINGO,110,R.2,N.16",
-    "status": "reviewed_partial",
+    "status": "retrieval_requested",
     "next_range": [
-      542,
-      542
+      546,
+      546
     ],
     "total_images": 688,
-    "next_commit": "c6f66acefe3acd6c172e0df581422a4c736f110b",
+    "next_commit": "fc015a9b2341bec91ccd0acb13481d36dd929604",
     "reviewed": [
       1,
       545
