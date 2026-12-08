@@ -158,6 +158,29 @@
             "hashes_verified": true
           },
           "reviewed_utc": "2026-12-08T20:37:45.068Z"
+        },
+        {
+          "range": [
+            108,
+            119
+          ],
+          "status": "screened",
+          "verification_status": "fresh_visual_screening",
+          "direct_cayman": "none_identified",
+          "method": "Opened six paired original-derived facsimile views from verified ZIP; thematic visual screening.",
+          "blank_images": [
+            112,
+            115,
+            118
+          ],
+          "note": "108–109 military opinion, Jamaica and other islands, Santa Catalina and proximity to threatened ports, Granada prisoners, San Juan and financial defense needs. 110–111 further opinion on defending Costa Rica and Nicaragua and sending 200 men, dated Guatemala 14 August 1666. 113–114 opinion recommending two companies of 100 men, dated 13 August. 116–117 military opinion dated 12 August, Santa Catalina reportedly fortified with 26 artillery pieces, Mansfelt fleet reported as 38 sails, distances from island of Mosquitos to San Juan river and from Santa Catalina to port; geographical readings not Cayman. 119 begins further opinion on Costa Rica, supplies, enemy intentions. No explicit Cayman identified.",
+          "provenance": {
+            "artifact_id": 16132305157,
+            "run_id": 47978397822,
+            "zip_sha256": "4012760823e7d085d32c3f98ef5164033705cbe151ce84e07b5d4e94f0cad211",
+            "hashes_verified": true
+          },
+          "reviewed_utc": "2026-12-08T20:38:46.295Z"
         }
       ],
       "retrieved_ranges": [
@@ -181,7 +204,7 @@
           1
         ],
         [
-          108,
+          120,
           813
         ]
       ],
