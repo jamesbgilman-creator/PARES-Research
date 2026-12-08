@@ -306,6 +306,32 @@
             "hashes_verified": true
           },
           "reviewed_utc": "2026-12-08T20:50:12.498Z"
+        },
+        {
+          "range": [
+            212,
+            235
+          ],
+          "status": "screened",
+          "verification_status": "fresh_visual_screening",
+          "direct_cayman": "none_identified",
+          "method": "Opened twelve paired full-page original-derived facsimile views; reused and revalidated local GitHub ZIP and all manifest hashes/dimensions. Thematic visual screening.",
+          "blank_images": [
+            214,
+            218,
+            226,
+            234
+          ],
+          "note": "212–215 Martín Carlos letter Madrid 16 Aug 1668, defense Nicaragua/Costa Rica and docket. 216–219 Sebastián Álvarez Alfonso Guatemala 20 Aug 1668, forwarding Antonio Fermín de Ávila and Juan López de la Flor reports, enemy occupation of Portobelo, Spanish river patrol, San Juan/Granada. 220–225 authenticated report of Portobelo attack (August 1668 correspondence, later certified Oct 1668); 220 describes castellan initially supposing enemy canoes were 'canoas tortugueras del Escudo' (regional turtle fishing, not Cayman); 222 cites prior English prisoners at Portobelo in enemy capitulation proposal. 227–230 Guatemala 27 Oct 1668, Spanish patrol under Juan de Medina Coto, two Spanish and two French prisoners; 231–233 excerpts bishop and governor Nicaragua, Granada Aug/Sept 1668, armed longboat Nuestra Señora del Buen Suceso, French canoe force and prisoners, two Spaniards from vessel previously captured in gulf. 235 duplicate copy of Portobelo account, repeats turtle-fishing canoes of El Escudo. No explicit Cayman reference identified.",
+          "provenance": {
+            "artifact_id": 16178598530,
+            "run_id": 48084212285,
+            "zip_sha256": "3a9016ceca70aa2eba67f24c3ef1583390ced791753177579a6b367935c69e3e",
+            "manifest_identity_range_verified": true,
+            "all_150_image_hashes_verified": true,
+            "hashes_verified": true
+          },
+          "reviewed_utc": "2026-12-08T20:55:31.232Z"
         }
       ],
       "retrieved_ranges": [
@@ -341,7 +367,7 @@
           1
         ],
         [
-          212,
+          236,
           813
         ]
       ],
