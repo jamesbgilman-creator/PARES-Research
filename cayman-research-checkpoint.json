@@ -64,14 +64,14 @@
     "signature": "GUATEMALA,22,R.1,N.11",
     "status": "discovery",
     "next_range": [
-      398,
+      422,
       451
     ],
     "total_images": 813,
     "next_commit": "5d664401981f52b768ab1543097b5fb0a9760e93",
     "reviewed": [
       2,
-      397
+      421
     ],
     "retrieved": [
       2,
@@ -83,7 +83,7 @@
         1
       ],
       [
-        398,
+        422,
         813
       ]
     ],
@@ -104,7 +104,7 @@
     "reviewed_ranges": [
       [
         2,
-        397
+        421
       ]
     ],
     "last_run_id": 48160627256,
@@ -117,7 +117,7 @@
     "fresh_reviewed_ranges": [
       [
         50,
-        397
+        421
       ]
     ]
   },
@@ -1103,7 +1103,8 @@
     "artifact_id": 16216051008,
     "run_id": 48160627256,
     "utc": "2026-12-08T21:27:00.962Z",
-    "status": "direct_reference_verified_novelty_pending",
-    "note": "Direct reference visually confirmed. Private evidence preservation and novelty check required before resumption."
-  }
+    "status": "direct_reference_verified_evidence_preserved_novelty_pending",
+    "note": "Direct reference visually confirmed; original ZIP and key facsimiles privately preserved. Independent corroboration and novelty remain provisional."
+  },
+  "last_reconciled_utc": "2026-12-08T21:32:40.251Z"
 }
