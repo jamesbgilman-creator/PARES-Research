@@ -9,6 +9,36 @@
     "enclosures": 10
   },
   "records": {
+    "381456": {
+      "signature": "PANAMA,24,R.1,N.8",
+      "catalogue_title": "Carta del presidente interino Agustín de Bracamonte",
+      "catalogue_date": "1668-10-30",
+      "catalogue_url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/381456",
+      "identity_status": "verified_catalogue",
+      "total_images": null,
+      "status": "queued_opening",
+      "priority": {
+        "components": {
+          "chronology": 25,
+          "source_type": 25,
+          "geography": 21,
+          "entities": 14,
+          "enclosures": 10
+        },
+        "score": 95,
+        "basis": "Exact parent N.8 of published N.8A Portete vessel-loss citation (Laprise p.11 n.58). Parent verified through explicit signature, date and matching viewer/description URLs in catalogue revision 10 PANAMA,24 inventory. N.8A inclusion requires facsimile confirmation. Prior retrieval attempt failed; no completed screening located."
+      },
+      "screening": [],
+      "retrieved_ranges": [],
+      "unexamined_ranges": [],
+      "catalogue_provenance": {
+        "artifact_id": 16126030039,
+        "run_id": 47964680578,
+        "inventory_parent_id": "381448",
+        "inventory_page": 1,
+        "zip_sha256": "94d35aa12f9300528219f8e0a897db24d6cdeacdcdf1d9b879f4e7897ebccaac"
+      }
+    },
     "388983": {
       "signature": "SANTA_FE,43,R.6,N.32",
       "catalogue_date": "1669-06-14",
