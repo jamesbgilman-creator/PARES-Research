@@ -717,5 +717,10 @@
       "resolved_utc": "2026-12-08T02:53:02.768Z",
       "note": "Actual catalogue.json and SHA256 verified. N.8 exact parent description explicitly confirms N.8A, dated 15 October 1668; place discrepancy Suerre/Coclé/Matina. ESCRIBANIA 577A and N.1 HTTP502; INDIFERENTE 2578 HTTP503; unresolved, no negative inference."
     }
-  ]
+  ],
+  "lease": {
+    "owner": "manual",
+    "cycle_id": "manual-gallardina-2026-12-08T03:03:22.997Z",
+    "expires_utc": "2026-12-08T03:18:22.997Z"
+  }
 }
