@@ -62,13 +62,13 @@
   "current": {
     "record_id": "399558",
     "signature": "SANTO_DOMINGO,109,R.4,N.80",
-    "status": "active_partial",
+    "status": "retrieval_requested",
     "next_range": [
       2,
       52
     ],
     "total_images": 52,
-    "next_commit": "2a8dbfee511e7df9314cbfe35a71ada28372c9a1",
+    "next_commit": "9f1ecb2c93c8ab45092aa0eb1220f707b49de6e6",
     "reviewed": [
       1,
       1
@@ -96,8 +96,7 @@
         1
       ]
     ],
-    "last_artifact_id": 16126683303,
-    "last_run_id": 47969610942
+    "last_artifact_id": 16126683303
   },
   "queue": [
     "399558"
@@ -601,10 +600,5 @@
       "resolved_utc": "2026-12-08T02:17:17.956Z",
       "note": "Verified full digitized child inventories: SD110 73, SD109 82, SD108 65. Sole SD110 item dated 20 Feb 1689 is previously completed 399571, unrelated widow petition. Exact referenced declarations not identified; no assumed identity. SD109 named illicit commerce proceedings 399558 identified as distinct candidate."
     }
-  ],
-  "lease": {
-    "owner": "manual",
-    "cycle_id": "manual-review-399558-2026-12-08T02:19:33.425Z",
-    "expires_utc": "2026-12-08T02:34:33.425Z"
-  }
+  ]
 }
