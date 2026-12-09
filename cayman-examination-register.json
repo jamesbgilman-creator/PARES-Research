@@ -1103,7 +1103,7 @@
       "retrieved_ranges": [
         [
           1,
-          250
+          270
         ],
         [
           430,
@@ -1517,6 +1517,32 @@
             ]
           },
           "reviewed_utc": "2026-12-09T14:30:27.654Z"
+        },
+        {
+          "key": "362712:251-270:16296606127:second-pass",
+          "range": [
+            251,
+            270
+          ],
+          "status": "targeted_second_pass_screened",
+          "verification_status": "fresh_visual_targeted_reexamination",
+          "unique_new_images": 0,
+          "direct_cayman": "none_identified",
+          "method": "Opened all twenty original-derived manuscript pages in ten consecutive readable paired views. ZIP SHA256, manifest identity, each retrieved image hash, byte size and dimensions independently verified.",
+          "note": "251–253 sworn declaration Nicolas Nuñez, free Black man, 23 May 1674, age about 30; recounts conversations in prison concerning Alonso Matheos and alleged trade with enemies in Laguna de Terminos, hearsay from Andres Velarde and Juan Quintana, not proof. 253–255 orders 25–28 May for legal review by Diego Carrillo. 255–257 Gaspar Fernandez Magaña, 28 May, age 25, confirms Cucu's arrival for deposited silver and separate 1673 capture of pingue of Joseph de la Cueva; does not establish date of Paja Larga expedition. 257–262 unsuccessful searches for witnesses, departure of some toward Veracruz, Santiago Lizondo (provisional) denies earlier allegation. 262–270 judicial orders and opinions of Diego Carrillo on accusations of espionage and contraband against Mateos and associates, identifies cattle estate Ticalango (provisional spelling) near Laguna de Terminos at 263 and 267; 269–270 discusses allegations against Domingo Silvestre and discharge of cacao from vessel La Pescadora associated with Veracruz squadron, not Paja Larga squadron. No new explicit Remes, Paja Larga or direct Cayman encounter identified. Minor edge damage; full transcription deferred.",
+          "provenance": {
+            "artifact_id": 16296606127,
+            "run_id": 48324737830,
+            "zip_sha256": "cd095339ed4a58246fe0bec660da74d5067babe7b69c26d77136eff957c27edf",
+            "all_20_retrieved_image_hashes_verified": true,
+            "manifest_identity_range_verified": true,
+            "actual_retrieved_range": [
+              251,
+              270
+            ],
+            "retrieval_error": "Viewer HTTP 502; images 271–300 unattempted"
+          },
+          "reviewed_utc": "2026-12-09T14:35:15.294Z"
         }
       ],
       "second_pass": {
@@ -1524,7 +1550,7 @@
         "screened_ranges": [
           [
             1,
-            250
+            270
           ],
           [
             430,
@@ -1533,13 +1559,13 @@
         ],
         "remaining_ranges": [
           [
-            251,
+            271,
             429
           ]
         ],
         "status": "in_progress",
         "next_priority": [
-          251,
+          271,
           300
         ],
         "new_unique_images": 0
