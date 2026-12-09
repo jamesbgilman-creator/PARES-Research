@@ -383,20 +383,14 @@
       "signature": null,
       "date": "1669–1670 (inferred from Delgado tenure)",
       "basis": "AGI MEXICO,48,R.1,N.39, PARES 362709, image 74 / f.36v, examination 20 August 1672 explicitly refers to earlier examination before Don Frutos and English surgeon Luis Ricardo. Previously reviewed source, no repeat full retrieval. Seek earlier judicial record or duplicate in Delgado-era correspondence and residencias. Search Juan Ygnacio, Luis Ricardo, Luis Richardo. Delgado tenure narrows date; no exact date/location established.",
-      "status": "catalogue_resolution_pending",
+      "status": "parent_candidates_verified_no_digital_link",
       "record_id": null,
       "total_images": null,
       "identity_verified": false,
       "novelty_check": "pending",
       "source_locator": "362709 image 74; see also images 71–75; distinguish report images 246–252 from sworn testimony.",
-      "catalogue_note": "Revision 16 confirms Delgado residencia 85754 (6 pieces), Aldana proceedings 85744 (microfilmed) and related 85751/85752 not digitized. Exact earlier Ignacio examination unresolved. Prior Dec 4 catalogue review identified 316A,317A/B/C as additional 1670 residencias; use targeted catalogue expansion. MEXICO,307 is a comparator containing documented Campeche interrogation of Juan Ake 1 Oct 1669 (ff.16–18v, published citation), not evidence of Ignacio. Prior 364655/364662 partial screening reported no explicit Cayman; no duplicate credit. Search Dutch, legless, baptized at Merida around 1669, Luis Ricardo, Juan Ygnacio. Revision 19: all five catalogue requests HTTP 502; exact examination unresolved. Retry via alternate access route. Revision 20 individual retry resolved MEXICO,307 parent 369461, 1667–1670, not digitized, no item inventory; Ignacio presence unverified. Revision 21 confirms 316A, 1670 Delgado residencia of Aldana, third legajo, twelve pieces primarily named claims, no viewer or inventory link. Juan Ignacio unresolved. Revision 22 individual retry ESCRIBANIA,317A failed HTTP502; unresolved. Alternative TinyFish direct description succeeded after revision 22 HTTP502: 317A ID85748, seven pieces, microfilm, criminal proceedings concluded 1672. No online viewer or child inventory link. No manuscript examination. Revision 23 verified 317B parent, six pieces, no viewer or unique inventory link.",
-      "individual_retry_queue": [
-        "MEXICO,307",
-        "ESCRIBANIA,316A",
-        "ESCRIBANIA,317A",
-        "ESCRIBANIA,317B",
-        "ESCRIBANIA,317C"
-      ],
+      "catalogue_note": "Revision 16 confirms Delgado residencia 85754 (6 pieces), Aldana proceedings 85744 (microfilmed) and related 85751/85752 not digitized. Exact earlier Ignacio examination unresolved. Prior Dec 4 catalogue review identified 316A,317A/B/C as additional 1670 residencias; use targeted catalogue expansion. MEXICO,307 is a comparator containing documented Campeche interrogation of Juan Ake 1 Oct 1669 (ff.16–18v, published citation), not evidence of Ignacio. Prior 364655/364662 partial screening reported no explicit Cayman; no duplicate credit. Search Dutch, legless, baptized at Merida around 1669, Luis Ricardo, Juan Ygnacio. Revision 19: all five catalogue requests HTTP 502; exact examination unresolved. Retry via alternate access route. Revision 20 individual retry resolved MEXICO,307 parent 369461, 1667–1670, not digitized, no item inventory; Ignacio presence unverified. Revision 21 confirms 316A, 1670 Delgado residencia of Aldana, third legajo, twelve pieces primarily named claims, no viewer or inventory link. Juan Ignacio unresolved. Revision 22 individual retry ESCRIBANIA,317A failed HTTP502; unresolved. Alternative TinyFish direct description succeeded after revision 22 HTTP502: 317A ID85748, seven pieces, microfilm, criminal proceedings concluded 1672. No online viewer or child inventory link. No manuscript examination. Revision 23 verified 317B parent, six pieces, no viewer or unique inventory link. Individual retry sequence completed: 317C verified as seventh legajo, four pieces, criminal case by Delgado against Aldana and Montealegre concluded 1672. No digital viewer or child inventory link. All five parent signatures resolved, no exact declaration identified. Seek Inventario de la Sección de Escribanía tomo III and alternative digitized copies; do not retrieve unrelated manuscripts or order paid copies.",
+      "individual_retry_queue": [],
       "individual_retry_results": [
         {
           "signature": "MEXICO,307",
@@ -434,8 +428,17 @@
           "parent_catalogue_id": "85749",
           "pieces": 6,
           "revision": 23
+        },
+        {
+          "signature": "ESCRIBANIA,317C",
+          "status": "parent_verified_no_digital_link",
+          "parent_catalogue_id": "85750",
+          "pieces": 4,
+          "access_route": "TinyFish direct PARES description",
+          "verified_utc": "2026-12-09T02:54:36.585Z"
         }
-      ]
+      ],
+      "next_action": "Locate detailed inventory and alternate copies of earlier Juan Ignacio testimony; consider separate baptismal record at Mérida ca.1669 as identifying lead."
     },
     {
       "target_id": "jones-reyning-yhallahs",
