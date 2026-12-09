@@ -316,7 +316,7 @@
       "signature": "INDIFERENTE,2578",
       "date": "1669-01-09",
       "basis": "User-designated highest priority. Laprise, En feuilletant Exquemelin : le cas de Roc le Brésilien, pp.3 n.14 and 12 n.59, cites declaration of an Indigenous witness from Captain Karsten's crew, Cartagena 9 Jan 1669, including Roque reference. Compare with GUATEMALA,22,R.1,N.11AH, PARES 347734 images 406–424, especially 407 and 420. Seek complete declaration and certification; test Castro/Casten/Karsten readings through independent paleography and collation. Parallel copy not independent witness; identity unresolved. Parent date discrepancy 1681–1684; verify exact unit, folios and digital availability before promoting to retrieval queue.",
-      "status": "catalogue_resolution_pending",
+      "status": "catalogue_lookup_pending",
       "record_id": null,
       "total_images": null,
       "identity_verified": false,
@@ -324,7 +324,7 @@
       "parent_catalogue_id": "447369",
       "parent_catalogue_url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/447369",
       "former_signature": "152-4-22",
-      "catalogue_note": "Laprise p.12 n.59 verifies exact date and Cartagena, indigenous witness in Karsten's crew. PARES parent description reports 1681–1684, creating chronological discrepancy; locate original or duplicate, not assume exact document identity. Revision 14 search failed with HTTP 502/503; retry exact verified parent later.",
+      "catalogue_note": "Laprise p.12 n.59 verifies exact date and Cartagena, indigenous witness in Karsten's crew. PARES parent description reports 1681–1684, creating chronological discrepancy; locate original or duplicate, not assume exact document identity. Revision 14 search failed with HTTP 502/503; retry exact verified parent later. Both Laprise footnotes visually reverified. Moranchel Pocaterra 2007 inventory p.382 independently lists 2578 as Piratas en las Costas de Barlovento, 1681–1684. Direct PARES description/show and legacy host inaccessible through web access; retry using existing GitHub catalogue workflow. Chronological comparator 2541 is not a verified match.",
       "published_source_url": "https://diable-volant.github.io/flibuste/blog/GdF2021-roc-le-bresilien.pdf",
       "priority_updated_utc": "2026-12-09T01:57:07.988Z"
     },
@@ -837,26 +837,19 @@
     "effort_is_quota": false
   },
   "catalogue_resolution": {
-    "status": "resolved_partial",
-    "request_commit": "e9bdb38ff7a2020df2c599e24c8386d845a1979e",
-    "revision": 17,
+    "status": "pending",
+    "request_commit": "ec9d7a8fca296c9fdf5edb85b7934c9030bcbd3e",
+    "revision": 18,
     "signatures": [
-      "ESCRIBANIA,577A",
-      "ESCRIBANIA,577A,N.1",
-      "GUATEMALA,22",
-      "GUATEMALA,22,R.1,N.11",
-      "GUATEMALA,22,R.1,N.11AY"
+      "INDIFERENTE,2578",
+      "152-4-22",
+      "INDIFERENTE,2541"
     ],
     "target_ids": [
-      "gallardina-prisoners",
-      "gallardina-salazar-1670"
+      "english-spy"
     ],
-    "submitted_utc": "2026-12-08T03:18:10.549Z",
-    "run_id": 47977736095,
-    "artifact_id": 16130014337,
-    "artifact_sha256": "2ae42ed460afbfaa41bb3839af5842eb49601914ca5e40afa0c2d1b59a005da8",
-    "resolved_utc": "2026-12-08T03:20:28.985Z",
-    "note": "Actual catalogue.json and ZIP hash verified. ESCRIBANIA,577A description confirms 1668 Bracamonte case in five pieces; no image link or inventory link, exact N.1 search no data. GUATEMALA,22 has 55 digitized child units; exact N.11 verified 347734, 1666-05-30/1671-10-19, expediente on English hostilities, explicit Digitalizado and viewer link. N.11AY separately returns no data; inclusion in N.11 requires image examination."
+    "submitted_utc": "2026-12-09T01:59:48.139Z",
+    "note": "Explicit user Proceed authorizes this targeted catalogue investigation only; retain general retrieval pause."
   },
   "catalogue_history": [
     {
@@ -1053,6 +1046,28 @@
       "artifact_sha256": "a2626c4e1853650bffa3fd5002352081e298df67fd7ec4f42ba93a3d3a3dd3b1",
       "resolved_utc": "2026-12-08T03:18:04.549Z",
       "note": "ZIP SHA256 verified; actual catalogue.json inspected. 319B 85754 Delgado residencia, 6 pieces, 1672–1675, not digitized; 315A 85744 Aldana residencia by Delgado, 8 pieces, microfilmado, not digitized; 318A 85751 21 pieces, 318B 85752 135 pieces, primarily episcopal/governor visits, not digitized. 1191 87427 describes summary judgments; no Ignacio examination established. No manuscript screened."
+    },
+    {
+      "status": "resolved_partial",
+      "request_commit": "e9bdb38ff7a2020df2c599e24c8386d845a1979e",
+      "revision": 17,
+      "signatures": [
+        "ESCRIBANIA,577A",
+        "ESCRIBANIA,577A,N.1",
+        "GUATEMALA,22",
+        "GUATEMALA,22,R.1,N.11",
+        "GUATEMALA,22,R.1,N.11AY"
+      ],
+      "target_ids": [
+        "gallardina-prisoners",
+        "gallardina-salazar-1670"
+      ],
+      "submitted_utc": "2026-12-08T03:18:10.549Z",
+      "run_id": 47977736095,
+      "artifact_id": 16130014337,
+      "artifact_sha256": "2ae42ed460afbfaa41bb3839af5842eb49601914ca5e40afa0c2d1b59a005da8",
+      "resolved_utc": "2026-12-08T03:20:28.985Z",
+      "note": "Actual catalogue.json and ZIP hash verified. ESCRIBANIA,577A description confirms 1668 Bracamonte case in five pieces; no image link or inventory link, exact N.1 search no data. GUATEMALA,22 has 55 digitized child units; exact N.11 verified 347734, 1666-05-30/1671-10-19, expediente on English hostilities, explicit Digitalizado and viewer link. N.11AY separately returns no data; inclusion in N.11 requires image examination."
     },
     {
       "status": "resolved_partial",
