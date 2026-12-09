@@ -1156,8 +1156,55 @@
             "all_21_image_hashes_verified": true
           },
           "reviewed_utc": "2026-12-09T04:55:51.283Z"
+        },
+        {
+          "key": "362712:430-450:16250166948:second-pass-01",
+          "range": [
+            430,
+            450
+          ],
+          "status": "targeted_second_pass_screened",
+          "verification_status": "fresh_visual_targeted_reexamination",
+          "unique_new_images": 0,
+          "direct_cayman": "none_identified",
+          "method": "Verified ZIP SHA256 and all 21 original image hashes and decoded dimensions against manifest; actually opened all 21 pages in paired original-resolution views (and selected individual facsimiles). Targeted names/vessel/royal protection review; not complete diplomatic transcription.",
+          "note": "430–431 English commissioners sent by Jamaica governor confer with Spanish authorities regarding peace, restitution of captured property and vessels. 431–432 expressly names Pabalarga in seizure of vessels at 'vocas de Conil' after finding them cutting logwood; English claim right to cut as far as Cabo de Catoche. 433–436 orders voluntary declaration of English/other foreigners, and 434 specifically Englishmen arriving aboard Pabalarga under protection, objection to forced repatriation. 437 captain and lieutenant entries previously transcribed. 438–441 list of foreigners, total 39; 441 concluding statement refers to Pabalarga, Spanish crown protection and royal word given by Fernando de Escobedo, but exact negative/affirmative syntax and nationality breakdown need collation. 442–447 orders for departure, provisioning and receipts. 448 four Englishmen subsequently opt to return to Jamaica; none explicitly identified as Belicat or Remes. 449–450 copy of Escobedo's reply to Jamaica governor begins and continues beyond artifact. No additional explicit Remes by name, no direct Cayman. Distinguish Pabalarga as alias from ship name and claims from verified identities.",
+          "provenance": {
+            "artifact_id": 16250166948,
+            "run_id": 48231255751,
+            "zip_sha256": "3fb37b7cab2df7324de836aefb86e95b4fa7d5654cff8011369b7d9c31fa9fc4",
+            "hashes_verified": true,
+            "manifest_identity_range_verified": true,
+            "all_21_image_hashes_verified": true
+          },
+          "reviewed_utc": "2026-12-09T05:06:46.581Z"
         }
-      ]
+      ],
+      "second_pass": {
+        "scope": "Belicat/Belecar, Remes, Pabalarga and spelling variants; crew, surrender, royal protection and Jamaica correspondence",
+        "screened_ranges": [
+          [
+            430,
+            450
+          ]
+        ],
+        "remaining_ranges": [
+          [
+            1,
+            429
+          ],
+          [
+            451,
+            652
+          ]
+        ],
+        "status": "in_progress",
+        "next_priority": [
+          451,
+          600
+        ],
+        "new_unique_images": 0
+      }
     },
     "381456": {
       "signature": "PANAMA,24,R.1,N.8",
