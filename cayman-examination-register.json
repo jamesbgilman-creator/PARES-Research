@@ -1093,6 +1093,10 @@
         [
           20,
           64
+        ],
+        [
+          144,
+          164
         ]
       ],
       "unexamined_ranges": [
@@ -1102,6 +1106,10 @@
         ],
         [
           65,
+          143
+        ],
+        [
+          165,
           267
         ]
       ],
@@ -1175,6 +1183,31 @@
             ]
           },
           "reviewed_utc": "2026-12-09T23:24:36.638Z"
+        },
+        {
+          "key": "362709:144-164:16347387715:targeted",
+          "range": [
+            144,
+            164
+          ],
+          "status": "targeted_visual_rereading",
+          "verification_status": "original_facsimile_verified",
+          "unique_new_images": 0,
+          "direct_cayman": "none_confirmed",
+          "method": "All 21 original JPEGs individually opened; ZIP digest, manifest identity/range, per-image hashes, sizes and dimensions verified.",
+          "note": "Juan Lucas declaration 16 October 1673 at 144–155, supplementary 17 October at 156–158. Image 150 f74v firsthand participant account of capture of both armed vessels of Paja Larga and recovery of English logwood ketch approximately five months earlier; approximate May 1673, not exact date. 150–151 mentions Dutch crew, no named Remes. 154 Cayo de doce leguas not Cayman. 157–158 Matheos allegations distinguish firsthand observations from prisoner reports. 159–161 Jan Rins (provisional) separate earlier capture of his sloop by Paja Larga. 161–163 Demis Wintam (provisional); 163–164 Jorge of Barbados, continuation pending. No death circumstances established. Wooders not in batch; extend to 165–185. Raw archive and selected translations preserved privately.",
+          "provenance": {
+            "artifact_id": 16347387715,
+            "run_id": 48430187692,
+            "zip_sha256": "afa9940eff42c7b03d5826b3c17cbb5a4d49f65b6c9ae045850c713350f5f869",
+            "all_21_image_hashes_verified": true,
+            "manifest_identity_range_verified": true,
+            "actual_retrieved_range": [
+              144,
+              164
+            ]
+          },
+          "reviewed_utc": "2026-12-09T23:48:50.096Z"
         }
       ],
       "targeted_reexamination": {
@@ -1195,12 +1228,16 @@
           [
             20,
             64
+          ],
+          [
+            144,
+            164
           ]
         ],
         "remaining_priority_ranges": [
           [
-            144,
-            164
+            165,
+            185
           ],
           [
             65,
@@ -1208,8 +1245,8 @@
           ]
         ],
         "next_priority": [
-          144,
-          164
+          165,
+          185
         ],
         "retrieval_error": null
       }
