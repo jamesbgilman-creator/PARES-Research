@@ -464,7 +464,17 @@
       "status": "targeted_transcription_pending",
       "basis": "Actual visual screening of images 17–18 suggests captain Roque in Jamaica context. Transcribe images 8–19 precisely, verify identity and routes and compare prior dossiers before pursuing related originals. Existing images already screened; no duplicate retrieval unless necessary for transcription.",
       "novelty_check": "pending",
-      "source_locator": "PARES 399144 images 5,8–19; particularly 17–18"
+      "source_locator": "PARES 399144 images 8–19; additional second-witness Roque references at 13–14, third-witness at 17–18",
+      "latest_targeted_review": {
+        "range": [
+          8,
+          16
+        ],
+        "unique_new_images": 0,
+        "utc": "2026-12-09T03:48:39Z",
+        "register_commit": "edfa52cf653810b21bfb5f087ef6480238e41d16",
+        "note": "Additional witness names Roque; contextual southern Cuba and projected Nicaragua expedition; no direct Cayman. Full diplomatic transcription remains pending."
+      }
     },
     {
       "target_id": "ary-hutchinson-attacks",
