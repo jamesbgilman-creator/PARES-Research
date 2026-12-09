@@ -1699,6 +1699,46 @@
             ],
             "folios": "111r–113r",
             "status": "complete working semi-diplomatic transcription and English translation; unresolved words marked; final editorial review pending"
+          },
+          {
+            "witness": "Joseph de Guzman",
+            "date": "1674-05-21",
+            "images": [
+              227,
+              230
+            ],
+            "folios": "113r–114v",
+            "status": "complete working semi-diplomatic transcription and English translation; final editorial review pending"
+          },
+          {
+            "witness": "Domingo de los Reyes",
+            "date": "1674-05-22",
+            "images": [
+              230,
+              233
+            ],
+            "folios": "114v–116r",
+            "status": "complete working semi-diplomatic transcription and English translation; final editorial review pending"
+          },
+          {
+            "witness": "Francisco de Arce (provisional)",
+            "date": "1674-05-22",
+            "images": [
+              233,
+              235
+            ],
+            "folios": "116r–117r",
+            "status": "complete working semi-diplomatic transcription and English translation; final editorial review pending"
+          },
+          {
+            "witness": "Simon Ignacio de la Luz",
+            "date": "1674-05-22",
+            "images": [
+              235,
+              238
+            ],
+            "folios": "117r–118v",
+            "status": "complete working semi-diplomatic transcription and English translation; final editorial review pending"
           }
         ],
         "selected_passages_verified": [
@@ -1732,8 +1772,10 @@
           }
         ],
         "note": "All 16 original-resolution facsimiles individually reread; byte-identical to source ZIP SHA256 568fdfb0f6aa4e9327a99ca0bd2f886abd307eddb4250d18f34984b250972b87. Private working text preserved. f.112v explicit death reference 'si Gil de las casas no fuera muerto lo hisiera ahorcar'; death reported by 21 May 1674, no death date/place/cause. f.112r fourteen men PLUS boys, not fourteen total; twenty in balandra with Gil. f.116v twenty in brigantine, most boys; twenty in balandra; six shots for two pieces; f.117v six charges, enemy in two vessels and intelligence allegedly two days before capture. Five witness accounts concern capture of brigantine; none names Remes, dates capture absolutely, or explicitly confirms balandra capture. f.116r names another captive Crisostomo of Merida, nine days cutting wood with Domingo and Francisco. f.114v earlier Guzman declaration before Antonio Tello de Aguilar and Juan Bejarano; f.111v references Velarde's first booklet folios 23–24. Enemy assertions about Mateos not independently proven. No direct Cayman. No extra second-pass credit.",
-        "next_stage": "Complete diplomatic transcription and English translation of Guzman, Domingo, Francisco, Simon; then verify 436–441",
-        "updated_utc": "2026-12-09T15:16:13.817Z"
+        "next_stage": "Verify and transcribe Belicat and Remes declarations 436–441",
+        "updated_utc": "2026-12-09T15:28:36.695Z",
+        "survivor_working_transcription_status": "five of five complete",
+        "stage2_note": "Reopened all 12 original-resolution facsimiles 227–238. Four full working Spanish transcriptions with English translations and folio boundaries preserved privately. Domingo begins on last line of 230, not 231. Guzman distinguishes capture-day conversation, second three days later, piragua with fourteen men after seven or eight days captivity returned following day; expressly does not know outcome. Francisco surname still provisional. No absolute date, explicit balandra capture or Remes identification. Editorial uncertainty retained; not final diplomatic edition."
       }
     },
     "381456": {
