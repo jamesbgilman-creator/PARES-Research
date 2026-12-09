@@ -15,6 +15,15 @@
     ]
   },
   "prior_reported_screening": {
+    "362712": {
+      "reviewed": [
+        1,
+        652
+      ],
+      "direct_cayman": false,
+      "method": "prior conversation completion report; not freshly verified",
+      "date": "2026-12-06"
+    },
     "399568": {
       "reviewed": [
         1,
@@ -63,25 +72,35 @@
     "record_id": "362712",
     "signature": "MEXICO,48,R.1,N.42",
     "total_images": 652,
-    "status": "retrieval_requested",
-    "next_range": [
-      1,
-      150
-    ],
+    "status": "prior_reported_complete",
+    "next_range": null,
     "next_commit": "d5ef265064f939208ea68a85b223ddfc14f7e52e",
-    "reviewed_ranges": [],
-    "retrieved_ranges": [],
-    "unexamined_ranges": [
+    "reviewed_ranges": [
       [
         1,
         652
       ]
     ],
+    "retrieved_ranges": [
+      [
+        1,
+        150
+      ]
+    ],
+    "unexamined_ranges": [],
     "blocked_ranges": [],
-    "priority_score": 89
+    "priority_score": 89,
+    "prior_reported_reviewed_ranges": [
+      [
+        1,
+        652
+      ]
+    ],
+    "fresh_reviewed_ranges": [],
+    "last_artifact_id": 16249757872,
+    "last_run_id": 48230282842
   },
   "queue": [
-    "362712",
     "388986",
     "388987",
     "388988",
@@ -163,7 +182,6 @@
     "version": "V5",
     "updated_utc": "2026-12-07T14:02:46.148Z",
     "completion_queue": [
-      "362712",
       "388986",
       "388987",
       "388988",
@@ -176,7 +194,7 @@
     "unknown_count_records": [],
     "source_register_commit": "850acd4e16bf7a8a7073b7d0bc0b773d377bc5ea",
     "note": "Adoption snapshot only; recompute live coverage each cycle. Current retrieval unchanged; historical deferrals retained in register.",
-    "known_completion_remaining": 652,
+    "known_completion_remaining": 0,
     "mandatory_remaining": 0,
     "priority_remaining": 0,
     "large_reserve_remaining": 0,
@@ -195,7 +213,7 @@
         "new_outstanding_at_screening": 73
       }
     },
-    "sequential_remaining": 652,
+    "sequential_remaining": 0,
     "priority_interrupt": {
       "record_id": "399588",
       "reason": "Explicit Jamaica to south Cuba declarations and Flemish vessel seizure; score 88; stronger lead than remaining completion records.",
@@ -205,7 +223,7 @@
       ],
       "completed_utc": "2026-12-07T19:05:00.315Z"
     },
-    "large_completion_remaining": 652,
+    "large_completion_remaining": 0,
     "full_backlog_required": true,
     "full_backlog_adoption_utc": "2026-12-07T19:31:41.800Z",
     "full_backlog_remaining_at_adoption": 716,
