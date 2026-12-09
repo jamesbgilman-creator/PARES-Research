@@ -1900,7 +1900,18 @@
           "distinct_final_collation_images": 99,
           "scope": "research notes, not a public dossier or final diplomatic edition"
         },
-        "completed_utc": "2026-12-09T19:33:19.351Z"
+        "completed_utc": "2026-12-09T19:33:19.351Z",
+        "historical_dossier": {
+          "status": "compiled_private",
+          "filename": "PARES-362712_Final_Historical_Dossier.pdf",
+          "pages": 132,
+          "facsimiles": 99,
+          "embedded_jpegs_byte_identical": true,
+          "sha256": "9ae400fc3eeec2403e2ef4613cdd9f5da3a714e5b439d18c439b9ca3ba0f396d",
+          "library_file_id": "libfile_f7a7c2dbe42881918473b6fb979a1fa4",
+          "scope": "Final compiled research edition; complete working semi-diplomatic transcriptions of five survivors and two individual register entries, selected translated passages, 12 notes, chronology, original facsimiles; not complete 652-image diplomatic edition; provisional readings and watermark discrepancy retained",
+          "compiled_utc": "2026-12-09T19:58:43.699Z"
+        }
       }
     },
     "381456": {
