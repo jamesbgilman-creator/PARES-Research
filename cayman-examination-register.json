@@ -1404,6 +1404,27 @@
             "manifest_identity_range_verified": true
           },
           "reviewed_utc": "2026-12-09T12:18:46.512Z"
+        },
+        {
+          "key": "362712:51-70:16249757872:second-pass",
+          "range": [
+            51,
+            70
+          ],
+          "status": "targeted_second_pass_screened",
+          "verification_status": "fresh_visual_targeted_reexamination",
+          "unique_new_images": 0,
+          "direct_cayman": "none_identified",
+          "method": "Opened all twenty original-derived manuscript images in ten consecutive readable paired views, extracted original key images from ZIP. ZIP SHA256 matched prior verified artifact. Thematic reading and selected transcription, not full collation.",
+          "note": "51–53 Velarde continuation, alleged trade with English and Dutch, Gaspar de Potes and Lorenzo Guerrero. 54–59 orders April 1674 re Lorenzo Guerrero, legal adviser Diego Carrillo and transfer to Campeche. 60–70 sworn declaration Juan Quintana, Campeche 4 May 1674, age 54. 61 f.30r names Pajalarga otherwise Gil de las Casas, Dutch, became Catholic in Campeche, lived at witness's house, surrendered to Governor Escobedo and rendered services with his vessel. 62 f.30v names his lieutenant Rremes residing with Gil's surgeon in a shop of Francisco de Solis Osorio's houses; reports conversation with Remes about alleged merchandise brought by master Cucu, Melchor de Larroxa and unloading by ten or twelve compatriots; pronoun reference and spellings need collation. 64 repeats Remes told witness of cargo launch; witness places events roughly two years earlier, not exact date. 65–70 allegations of pressure and inducements in Mateos case, alleged illicit unloading and Velarde. No direct Cayman or explicit Reyning alias. Private key facsimiles and selected note uploaded. No new unique first-pass coverage.",
+          "provenance": {
+            "artifact_id": 16249757872,
+            "run_id": 48230282842,
+            "zip_sha256": "c304cee49af47e3aaa835f6f9ab74ec2c5b2e289b9956739bdcae30b1c731d4f",
+            "prior_manifest_hash_validation": true,
+            "zip_digest_rechecked": true
+          },
+          "reviewed_utc": "2026-12-09T12:38:33.500Z"
         }
       ],
       "second_pass": {
@@ -1411,7 +1432,7 @@
         "screened_ranges": [
           [
             1,
-            50
+            70
           ],
           [
             430,
@@ -1420,13 +1441,13 @@
         ],
         "remaining_ranges": [
           [
-            51,
+            71,
             429
           ]
         ],
         "status": "in_progress",
         "next_priority": [
-          51,
+          71,
           150
         ],
         "new_unique_images": 0
