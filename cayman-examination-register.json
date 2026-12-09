@@ -1103,10 +1103,6 @@
       "retrieved_ranges": [
         [
           1,
-          300
-        ],
-        [
-          430,
           652
         ]
       ],
@@ -1568,6 +1564,31 @@
             ]
           },
           "reviewed_utc": "2026-12-09T14:41:16.787Z"
+        },
+        {
+          "key": "362712:301-324:16295288484:second-pass",
+          "range": [
+            301,
+            324
+          ],
+          "status": "targeted_second_pass_screened",
+          "verification_status": "fresh_visual_targeted_reexamination",
+          "unique_new_images": 0,
+          "direct_cayman": "none_identified",
+          "method": "Opened 12 consecutive paired original-derived views of all 24 pages. Independently verified ZIP SHA256, exact manifest identity/range and all 129 image hashes, sizes and decoder dimensions.",
+          "note": "301–310 continuation of Gaspar Potes de Lima confession: Pedro de Arques Dutch captain, English logwood cutters, return of small boat, disputed cargo and seizure of Aldana's pingue in 1673; 303 f.151r says girl from Panama was free and ill, boy was Ostender and subject of Spanish king rather than English, claims to have rescued prisoners. 307–310 separate 1673 pingue capture and guard dispute, no connection established to Paja Larga's squadron. 311–313 orders seeking earlier 1672 inquiry concerning Cucu, not found in Juan Bejarano's archive at time of search. 313–324 confession Bartolome Potes de Lima, 7 June 1674, age 36, native Sanlucar de Barrameda, denies illicit commerce, alleges witness inducement by Juan Quintana and Francisco de Solis Osorio; 315 mentions Pedro Garcia Navarrete as prisoner, identity not established as brigantine commander; 317–322 reiterates brother's licensed mission to recover seized vessel and prisoners and correspondence with English/Dutch captains, disputes allegations of merchandise and silver; 323–324 Cucu's 1672 arrival, purpose recovering deposited silver and people of his nation, denies trading. No additional explicit Yallahs, Remes or direct Cayman identified. Distinguish interrogator allegations from accused's answers; no full collation yet.",
+          "provenance": {
+            "artifact_id": 16295288484,
+            "run_id": 48326953109,
+            "zip_sha256": "8784524fb603106b8cbd5785867022a2ea314aef46a77fd0e9b82bc997f4cba6",
+            "all_129_image_hashes_verified": true,
+            "manifest_identity_range_verified": true,
+            "actual_retrieved_range": [
+              301,
+              429
+            ]
+          },
+          "reviewed_utc": "2026-12-09T14:50:04.910Z"
         }
       ],
       "second_pass": {
@@ -1575,7 +1596,7 @@
         "screened_ranges": [
           [
             1,
-            300
+            324
           ],
           [
             430,
@@ -1584,13 +1605,13 @@
         ],
         "remaining_ranges": [
           [
-            301,
+            325,
             429
           ]
         ],
         "status": "in_progress",
         "next_priority": [
-          301,
+          325,
           429
         ],
         "new_unique_images": 0
