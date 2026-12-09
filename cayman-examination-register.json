@@ -1467,6 +1467,56 @@
             ]
           },
           "reviewed_utc": "2026-12-09T14:23:49.784Z"
+        },
+        {
+          "key": "362712:183-222:16290704279:second-pass",
+          "range": [
+            183,
+            222
+          ],
+          "status": "targeted_second_pass_screened",
+          "verification_status": "fresh_visual_targeted_reexamination",
+          "unique_new_images": 0,
+          "direct_cayman": "none_identified",
+          "method": "Opened every page in consecutive readable paired original-derived views. Targeted visual reading, full collation deferred.",
+          "note": "183–185 Francisco Marganes (provisional), commercial allegations, separate pingue capture; 185–193 May 15–18 1674 orders and witness confirmations; 191 locates prior 1672 inquiry late April/early May in papers relating to vessels from Jamaica and Don Ricardo Cug, Don Roberto (surname provisional). 193–197 Sargento Antonio de Herrera, May 18 1674, age 26: 194 explicitly names Simon Ignacio de la Luz and Joseph Perez, free mulatto, as returned captives; reports captors' assertions about Matheos and smoke signal. 197–205 Domingo Silvestre, orders/inventory Cristobal Lorenzo Bravo. 205–211 Captain Diego Garcia de la Gala, May 18 1674, age 32: 207 f.103r reports FOUR soldiers of Captain Paxa Larga alias Gil de las Casas, 'los dos olandeses y los dos yngleses', in Cucu silver seizure of 1672; public report for initial seizure, witness personally saw arrest, 208 says approx 600 pesos. Reconciles mixed nationality reports provisionally. 211–219 further testimony about Domingo Silvestre and alleged unloading, orders. 219–223 Juan Gonzales de Ulloa reports allegations, notes prior declaration of Matheos, reports Paja Larga people seized silver in Cucu episode. Separate 1673 Aldana pingue capture not to be conflated with squadron capture. Key originals 193–211 preserved privately.",
+          "provenance": {
+            "artifact_id": 16290704279,
+            "run_id": 48313844841,
+            "zip_sha256": "568fdfb0f6aa4e9327a99ca0bd2f886abd307eddb4250d18f34984b250972b87",
+            "all_100_retrieved_image_hashes_verified": true,
+            "manifest_identity_range_verified": true,
+            "actual_retrieved_range": [
+              151,
+              250
+            ]
+          },
+          "reviewed_utc": "2026-12-09T14:30:27.654Z"
+        },
+        {
+          "key": "362712:223-250:16290704279:second-pass",
+          "range": [
+            223,
+            250
+          ],
+          "status": "targeted_second_pass_screened",
+          "verification_status": "fresh_visual_targeted_reexamination",
+          "unique_new_images": 0,
+          "direct_cayman": "none_identified",
+          "method": "Opened every page in consecutive readable paired original-derived views. Targeted visual reading, full collation deferred.",
+          "note": "FIVE ORIGINAL SURVIVOR DEPOSITIONS located. 223–227 Joseph Perez, free mulatto, age 40, Campeche 21 May 1674, firsthand soldier aboard Pedro Garcia brigantine in Gil de las Casas squadron, captured at Laguna de Terminos. 225 reports captors' detailed claims: fourteen men and remainder boys aboard brigantine, twenty men aboard balandra with Gil de las Casas, two small pieces, powder and lack of small craft; distinguish captor statements from verified roster. 226 refers to Gil de las Casas already dead (terminus ante quem 21 May 1674, provisional), Perez says released with others by way of Veracruz, earlier declaration sought by Juan Bejarano. 227–230 Joseph de Guzman, age 26, same date, firsthand capture, explicitly English and French enemies, says earlier declaration before Antonio Tello de Aguilar and Juan Bejarano on returning. 231–233 Domingo de los Reyes, free mulatto, age 26, 22 May 1674, firsthand aboard Pedro Garcia brigantine, reports English and French captors and smoke signal. 233–235 Francisco de Arce (surname provisional), age 26, same date, prisoner aboard brigantine, reports woodcutting captivity nine days with Domingo and Crisostomo of Merida, 234 quotes reported twenty men mostly boys aboard brigantine and twenty aboard balandra, six shots of powder for two pieces (reading provisional). 235–238 Simon Ignacio de la Luz, age 21, same date, firsthand captivity with soldiers and sailors aboard brigantine; 236 names brigantine and balandra, captors in two vessels, repeats claims about intelligence, young crews and limited ammunition. All five heard overlapping captor allegations; not independent proof of Matheos culpability. 238–240 Fernando Melendez Moran, 240–244 Alonso Infante, 244–245 Sebastian Garcia, 245–250 Miguel de Chao (provisional), corroboration/denials concerning illicit commerce and separate Aldana pingue incident. No explicit Remes aboard captured squadron or direct Cayman in this range. Originals 223–238 privately preserved; diplomatic transcription deferred.",
+          "provenance": {
+            "artifact_id": 16290704279,
+            "run_id": 48313844841,
+            "zip_sha256": "568fdfb0f6aa4e9327a99ca0bd2f886abd307eddb4250d18f34984b250972b87",
+            "all_100_retrieved_image_hashes_verified": true,
+            "manifest_identity_range_verified": true,
+            "actual_retrieved_range": [
+              151,
+              250
+            ]
+          },
+          "reviewed_utc": "2026-12-09T14:30:27.654Z"
         }
       ],
       "second_pass": {
@@ -1474,7 +1524,7 @@
         "screened_ranges": [
           [
             1,
-            182
+            250
           ],
           [
             430,
@@ -1483,14 +1533,14 @@
         ],
         "remaining_ranges": [
           [
-            183,
+            251,
             429
           ]
         ],
         "status": "in_progress",
         "next_priority": [
-          183,
-          250
+          251,
+          300
         ],
         "new_unique_images": 0
       }
