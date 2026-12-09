@@ -1101,60 +1101,14 @@
         }
       ],
       "retrieved_ranges": [
-        {
-          "range": [
-            1,
-            150
-          ],
-          "artifact_id": 16249757872,
-          "run_id": 48230282842,
-          "request_commit": "d5ef265064f939208ea68a85b223ddfc14f7e52e",
-          "zip_sha256": "c304cee49af47e3aaa835f6f9ab74ec2c5b2e289b9956739bdcae30b1c731d4f",
-          "status": "artifact_bytes_verified",
-          "hashes_verified": true,
-          "note": "Duplicate retrieval completed before prior review was recovered; no examination credit.",
-          "manifest_identity_range_verified": true,
-          "all_150_image_hashes_verified": true
-        },
-        {
-          "range": [
-            430,
-            450
-          ],
-          "artifact_id": 16250166948,
-          "run_id": 48231255751,
-          "request_commit": "15dc5d83f6d2f6a436c3ca7fc534d6bab930c1af",
-          "zip_sha256": "3fb37b7cab2df7324de836aefb86e95b4fa7d5654cff8011369b7d9c31fa9fc4",
-          "hashes_verified": true,
-          "manifest_identity_range_verified": true,
-          "all_21_image_hashes_verified": true
-        },
-        {
-          "range": [
-            451,
-            600
-          ],
-          "artifact_id": 16251910378,
-          "run_id": 48233522113,
-          "request_commit": "666be2b47fbaaac34ff341efc831f576d8f10694",
-          "zip_sha256": "34fd061ee6af1789174b650b667c5b2f971dbd2816c2e345b0dd74e923db25e6",
-          "hashes_verified": true,
-          "manifest_identity_range_verified": true,
-          "all_150_image_hashes_verified": true
-        },
-        {
-          "range": [
-            601,
-            652
-          ],
-          "artifact_id": 16252258062,
-          "run_id": 48236259510,
-          "request_commit": "7f1616023724c5826bcbe0a286225f9fce9da1bc",
-          "zip_sha256": "cdb66732ee22eacfd6bffae14fcdee3caef32380768f60c2f47587a0e700df23",
-          "hashes_verified": true,
-          "manifest_identity_range_verified": true,
-          "all_52_image_hashes_verified": true
-        }
+        [
+          1,
+          250
+        ],
+        [
+          430,
+          652
+        ]
       ],
       "unexamined_ranges": [],
       "catalogue_provenance": {
@@ -1488,6 +1442,31 @@
             "manifest_identity_range_verified": true
           },
           "reviewed_utc": "2026-12-09T13:34:11.079Z"
+        },
+        {
+          "key": "362712:151-182:16290704279:second-pass",
+          "range": [
+            151,
+            182
+          ],
+          "status": "targeted_second_pass_screened",
+          "verification_status": "fresh_visual_targeted_reexamination",
+          "unique_new_images": 0,
+          "direct_cayman": "none_identified",
+          "method": "Opened 16 consecutive readable paired views of original facsimiles. Verified ZIP digest and all 100 retrieved original hashes, sizes and dimensions; manifest partial 151–250, 251–300 unattempted due to PARES print form locator timeout.",
+          "note": "151–159 Maroto continuation: 152–154 Cucu 1672 arrival, allegations against Potes and others; 154–159 separate capture of Aldana's pingue and unsuccessful recovery. 160–166 Captain Juan de Frias Salazar, 13 May 1674: 161 f.80r reports prisoner information regarding Matheos and Gil de las Casas's squadron, alleged departure of Matheos two days beforehand; 162 states saw two Dutch soldiers of Paxa Larga in jail following seizure of silver in Cucu episode. 166–176 Agustin Hurtado de Mendoza, 14 May 1674: 168 reports Dutch captain Pedro de Arques (provisional) in canoe with goods, and returned soldiers' reports. 169 f.84r explicitly identifies Gil de las Casas alias Paxa Larga, reports expedition from Campeche toward Laguna de Terminos with three-day stop at Champoton; names returned prisoners including Joseph Perez, other names provisional; reports smoke signal and alleged Matheos connection, hearsay not established fact. 170–173 Cucu's 1672 arrival with governor of Jamaica letter for Escobedo; witness reports personally inspecting English vessel and finding recovered silver in lodging of soldiers of Paxa Larga, approximate 500 pesos, allegations of ownership require collation. 174–175 separate pingue seizure. 176–177 Juan de Herrera; 177–182 Fernando Cavallon, 180 reports Dutch soldiers of Paxa Larga seized worked silver, arrests and banishment, silver returned to Cucu; 182 opening Juan Marganes (provisional). No explicit Remes or direct Cayman identified. Preserved 160–175 privately. Full transcription deferred.",
+          "provenance": {
+            "artifact_id": 16290704279,
+            "run_id": 48313844841,
+            "zip_sha256": "568fdfb0f6aa4e9327a99ca0bd2f886abd307eddb4250d18f34984b250972b87",
+            "all_100_retrieved_image_hashes_verified": true,
+            "manifest_identity_range_verified": true,
+            "actual_retrieved_range": [
+              151,
+              250
+            ]
+          },
+          "reviewed_utc": "2026-12-09T14:23:49.784Z"
         }
       ],
       "second_pass": {
@@ -1495,7 +1474,7 @@
         "screened_ranges": [
           [
             1,
-            150
+            182
           ],
           [
             430,
@@ -1504,14 +1483,14 @@
         ],
         "remaining_ranges": [
           [
-            151,
+            183,
             429
           ]
         ],
         "status": "in_progress",
         "next_priority": [
-          151,
-          300
+          183,
+          250
         ],
         "new_unique_images": 0
       }
