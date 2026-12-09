@@ -383,7 +383,7 @@
       "signature": null,
       "date": "1669–1670 (inferred from Delgado tenure)",
       "basis": "AGI MEXICO,48,R.1,N.39, PARES 362709, image 74 / f.36v, examination 20 August 1672 explicitly refers to earlier examination before Don Frutos and English surgeon Luis Ricardo. Previously reviewed source, no repeat full retrieval. Seek earlier judicial record or duplicate in Delgado-era correspondence and residencias. Search Juan Ygnacio, Luis Ricardo, Luis Richardo. Delgado tenure narrows date; no exact date/location established.",
-      "status": "catalogue_resolution_pending",
+      "status": "catalogue_lookup_pending",
       "record_id": null,
       "total_images": null,
       "identity_verified": false,
@@ -855,21 +855,17 @@
     "effort_is_quota": false
   },
   "catalogue_resolution": {
-    "status": "resolved_partial",
-    "request_commit": "6bad2486224c1420c0eab255c8b8e23ba975c8ce",
-    "revision": 20,
+    "status": "pending",
+    "request_commit": "3110dfe65b9ce8b2051a255f87430cbb7d90a758",
+    "revision": 21,
     "signatures": [
-      "MEXICO,307"
+      "ESCRIBANIA,316A"
     ],
     "target_ids": [
       "juan-ignacio"
     ],
-    "submitted_utc": "2026-12-09T02:45:25.284Z",
-    "note": "ZIP SHA256 verified and catalogue.json inspected. Exact MEXICO,307 record 369461, former MEXICO,60-3-7, Cartas y expedientes de personas eclesiásticas, 1667–1670, one legajo, explicitly No Digitalizadas in exact search. No viewer or child inventory link. No specific Ignacio document identified or manuscript examined.",
-    "run_id": 48215613231,
-    "artifact_id": 16241114906,
-    "artifact_sha256": "02500127e876ddee9d37d1b5a34954085def673cda350d6477d1690cb7e62086",
-    "resolved_utc": "2026-12-09T02:47:41.913Z"
+    "submitted_utc": "2026-12-09T02:47:48.810Z",
+    "note": "Second individual retry under user-authorized sequence; general retrieval remains paused."
   },
   "catalogue_history": [
     {
@@ -1150,6 +1146,23 @@
       "artifact_id": 16241399306,
       "artifact_sha256": "c2e86a1ee0e77ab77919ea20c2f2a8cf13578065490974d40377664e56a32a67",
       "resolved_utc": "2026-12-09T02:43:29.173Z"
+    },
+    {
+      "status": "resolved_partial",
+      "request_commit": "6bad2486224c1420c0eab255c8b8e23ba975c8ce",
+      "revision": 20,
+      "signatures": [
+        "MEXICO,307"
+      ],
+      "target_ids": [
+        "juan-ignacio"
+      ],
+      "submitted_utc": "2026-12-09T02:45:25.284Z",
+      "note": "ZIP SHA256 verified and catalogue.json inspected. Exact MEXICO,307 record 369461, former MEXICO,60-3-7, Cartas y expedientes de personas eclesiásticas, 1667–1670, one legajo, explicitly No Digitalizadas in exact search. No viewer or child inventory link. No specific Ignacio document identified or manuscript examined.",
+      "run_id": 48215613231,
+      "artifact_id": 16241114906,
+      "artifact_sha256": "02500127e876ddee9d37d1b5a34954085def673cda350d6477d1690cb7e62086",
+      "resolved_utc": "2026-12-09T02:47:41.913Z"
     }
   ],
   "research_focus": {
