@@ -461,19 +461,19 @@
       "record_id": "399144",
       "date": "1666-01-03",
       "identity_verified": true,
-      "status": "targeted_transcription_pending",
+      "status": "first_diplomatic_collation_complete",
       "basis": "Actual visual screening of images 17–18 suggests captain Roque in Jamaica context. Transcribe images 8–19 precisely, verify identity and routes and compare prior dossiers before pursuing related originals. Existing images already screened; no duplicate retrieval unless necessary for transcription.",
       "novelty_check": "pending",
       "source_locator": "PARES 399144 images 8–19; additional second-witness Roque references at 13–14, third-witness at 17–18",
       "latest_targeted_review": {
         "range": [
           8,
-          16
+          19
         ],
         "unique_new_images": 0,
-        "utc": "2026-12-09T03:48:39Z",
-        "register_commit": "edfa52cf653810b21bfb5f087ef6480238e41d16",
-        "note": "Additional witness names Roque; contextual southern Cuba and projected Nicaragua expedition; no direct Cayman. Full diplomatic transcription remains pending."
+        "utc": "2026-12-09T04:02:59.301Z",
+        "register_commit": "14f9d677f66c72abc4a3465e1762495ee6f2640b",
+        "note": "Spanish collation and English translation privately preserved; uncertain readings require further verification. No direct Cayman."
       }
     },
     {
