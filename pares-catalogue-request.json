@@ -1,18 +1,9 @@
 {
   "signatures": [
-    "ESCRIBANIA,316A",
-    "ESCRIBANIA,317A",
-    "ESCRIBANIA,317B",
-    "ESCRIBANIA,317C",
     "MEXICO,307"
   ],
-  "verified_parent_ids": {
-    "ESCRIBANIA,316A": "85746",
-    "ESCRIBANIA,317A": "85748",
-    "ESCRIBANIA,317B": "85749",
-    "ESCRIBANIA,317C": "85750"
-  },
+  "verified_parent_ids": {},
   "expand_parents": true,
-  "revision": 19,
-  "purpose": "User approved next focused investigation of Juan Ignacio's earlier examination before Frutos Delgado c.1669–1670 (known 1672 deposition MEXICO,48,R.1,N.39 image 74). Resolve 1670 Yucatan residencia subunits and MEXICO,307 (published citations attest local 1669–1670 interrogations in this legajo). Look for underlying examinations, enclosures, chronology, precise shelfmarks, digitization and inventories. Do not infer target presence or duplicate previously reviewed records."
+  "revision": 20,
+  "purpose": "User explicitly requests individual retries, MEXICO,307 first. Resolve exact legajo (not MP-MEXICO,307), inventory and digitization. Published research cites 1668 proceedings against Rodrigo Flores de Aldana and 1669 Yucatan complaints and interrogations. Seek Juan Ignacio earlier examination before Frutos Delgado, but do not infer presence. No other signatures in this run."
 }
