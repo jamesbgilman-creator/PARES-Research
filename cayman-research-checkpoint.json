@@ -72,17 +72,31 @@
     "record_id": "362709",
     "signature": "MEXICO,48,R.1,N.39",
     "total_images": 267,
-    "status": "targeted_reexamination_pending",
+    "status": "targeted_reexamination_in_progress",
     "next_range": [
-      20,
-      62
+      60,
+      64
     ],
     "next_commit": "e212328f7f2137af1bfa264ecfe2b291aceee5e3",
-    "reviewed_ranges": [],
-    "retrieved_ranges": [],
+    "reviewed_ranges": [
+      [
+        20,
+        59
+      ]
+    ],
+    "retrieved_ranges": [
+      [
+        20,
+        59
+      ]
+    ],
     "unexamined_ranges": [
       [
         1,
+        19
+      ],
+      [
+        60,
         267
       ]
     ],
@@ -94,9 +108,15 @@
         62
       ],
       "request_commit": "e212328f7f2137af1bfa264ecfe2b291aceee5e3",
-      "status": "requested",
+      "status": "partial_artifact_consumed",
       "purpose": "Locate Cavechen, Magalen and Bernabe de Camara; verify capture evidence; follow with Juan Lucas and Wooders once folio map confirmed",
-      "register_commit": "3e8f83002b1e58fab2147bc1f36390201532f564"
+      "register_commit": "844eb3f17c32781d6210917b568940ab1338034a",
+      "artifact_id": 16343958472,
+      "run_id": 48425610623,
+      "actual_retrieved_range": [
+        20,
+        59
+      ]
     }
   },
   "queue": [
