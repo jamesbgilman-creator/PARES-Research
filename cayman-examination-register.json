@@ -1446,6 +1446,27 @@
             "manifest_identity_range_verified": true
           },
           "reviewed_utc": "2026-12-09T13:28:03.762Z"
+        },
+        {
+          "key": "362712:95-132:16249757872:second-pass",
+          "range": [
+            95,
+            132
+          ],
+          "status": "targeted_second_pass_screened",
+          "verification_status": "fresh_visual_targeted_reexamination",
+          "unique_new_images": 0,
+          "direct_cayman": "none_identified",
+          "method": "Opened every image in 19 consecutive readable paired views from the verified original artifact.",
+          "note": "95–112 May 1674 confiscation inventories and arrest orders for Juan Bejarano, Melchor de Larroxa, Alonso Matheos, Andres Velarde, Juan Mayor, Bartolome and Gaspar Potes; 107–108 inventory of unfinished frigate of Potes brothers, shipbuilder Nicolas Sanchez, keel 44 codos, not established as captured squadron vessel. 112–122 testimony Captain Luis de Vargas Machuca, royal treasury administrator, age about 50; 115 f.57r explicitly identifies Dutch Remes as lieutenant of Paja Larga, resident in Solis Osorio's shop, reports Remes's statements concerning Melchor's purchases from Cucu and unloading, including English associate cashier (provisional). 116–117 repeats silver seizure by Paja Larga's soldiers described as English; witness says he saw silver in their possession, distinguish from public reports of initial seizure. 122–131 testimony Captain Melchor Pacheco de Albornoz, 8 May 1674, age 70; 123–125 reports separate capture of pingue in 1673 and denies knowledge of Mateos being double spy; 125–126 Cucu's 1672 arrival from Jamaica, stated purpose recovering people and deposited prize silver, public sales; 127 f.63r appears to describe soldiers of Paja Larga as Dutch, versus English in earlier testimony, reports seizure of worked silver and return by Melchor; 129–130 allegations of illicit commerce and transfer of forty enslaved people to Havana-bound La Prudencia, witness explicitly did not know certainty of latter. 131–132 opens Pedro Marin declaration, 9 May 1674, denies knowledge of double espionage. Original images 112–131 privately preserved; names/precise wording provisional. No direct Cayman or explicit Reyning alias. No fresh unique first-pass credit.",
+          "provenance": {
+            "artifact_id": 16249757872,
+            "run_id": 48230282842,
+            "zip_sha256": "c304cee49af47e3aaa835f6f9ab74ec2c5b2e289b9956739bdcae30b1c731d4f",
+            "all_150_image_hashes_verified": true,
+            "manifest_identity_range_verified": true
+          },
+          "reviewed_utc": "2026-12-09T13:31:49.821Z"
         }
       ],
       "second_pass": {
@@ -1453,7 +1474,7 @@
         "screened_ranges": [
           [
             1,
-            94
+            132
           ],
           [
             430,
@@ -1462,13 +1483,13 @@
         ],
         "remaining_ranges": [
           [
-            95,
+            133,
             429
           ]
         ],
         "status": "in_progress",
         "next_priority": [
-          95,
+          133,
           150
         ],
         "new_unique_images": 0
