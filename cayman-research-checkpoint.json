@@ -60,45 +60,28 @@
     }
   },
   "current": {
-    "record_id": "388986",
-    "signature": "SANTA_FE,43,R.7,N.35",
-    "total_images": 4,
-    "status": "reviewed_complete",
-    "next_range": null,
-    "next_commit": "f31097a679d4f15f2e1be841802aa72399b9e25c",
-    "reviewed_ranges": [
+    "record_id": "362712",
+    "signature": "MEXICO,48,R.1,N.42",
+    "total_images": 652,
+    "status": "retrieval_requested",
+    "next_range": [
+      1,
+      150
+    ],
+    "next_commit": "d5ef265064f939208ea68a85b223ddfc14f7e52e",
+    "reviewed_ranges": [],
+    "retrieved_ranges": [],
+    "unexamined_ranges": [
       [
         1,
-        4
+        652
       ]
     ],
-    "retrieved_ranges": [
-      [
-        1,
-        4
-      ]
-    ],
-    "unexamined_ranges": [],
     "blocked_ranges": [],
-    "priority_score": 82,
-    "reviewed": [
-      1,
-      4
-    ],
-    "fresh_reviewed_ranges": [
-      [
-        1,
-        4
-      ]
-    ],
-    "retrieved": [
-      1,
-      4
-    ],
-    "last_artifact_id": 16245462011,
-    "last_run_id": 48220058360
+    "priority_score": 89
   },
   "queue": [
+    "362712",
     "388986",
     "388987",
     "388988",
@@ -180,6 +163,7 @@
     "version": "V5",
     "updated_utc": "2026-12-07T14:02:46.148Z",
     "completion_queue": [
+      "362712",
       "388986",
       "388987",
       "388988",
@@ -192,7 +176,7 @@
     "unknown_count_records": [],
     "source_register_commit": "850acd4e16bf7a8a7073b7d0bc0b773d377bc5ea",
     "note": "Adoption snapshot only; recompute live coverage each cycle. Current retrieval unchanged; historical deferrals retained in register.",
-    "known_completion_remaining": 0,
+    "known_completion_remaining": 652,
     "mandatory_remaining": 0,
     "priority_remaining": 0,
     "large_reserve_remaining": 0,
@@ -211,7 +195,7 @@
         "new_outstanding_at_screening": 73
       }
     },
-    "sequential_remaining": 0,
+    "sequential_remaining": 652,
     "priority_interrupt": {
       "record_id": "399588",
       "reason": "Explicit Jamaica to south Cuba declarations and Flemish vessel seizure; score 88; stronger lead than remaining completion records.",
@@ -221,7 +205,7 @@
       ],
       "completed_utc": "2026-12-07T19:05:00.315Z"
     },
-    "large_completion_remaining": 0,
+    "large_completion_remaining": 652,
     "full_backlog_required": true,
     "full_backlog_adoption_utc": "2026-12-07T19:31:41.800Z",
     "full_backlog_remaining_at_adoption": 716,
