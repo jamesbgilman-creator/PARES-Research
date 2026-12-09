@@ -1576,6 +1576,25 @@
             "all_19_image_hashes_verified": true
           },
           "reviewed_utc": "2026-12-09T03:48:39Z"
+        },
+        {
+          "key": "399144:8-19:16125651650:diplomatic-first-collation",
+          "range": [
+            8,
+            19
+          ],
+          "status": "first_diplomatic_collation_complete",
+          "verification_status": "fresh_visual_targeted_reexamination",
+          "unique_new_images": 0,
+          "direct_cayman": "none_identified",
+          "method": "Opened all twelve original image positions individually; transcribed judicial order and three declarations through closing attestations, with uncertainty marked; English translation prepared. Image 8 preceding letter fragment excluded from scope. Private copies preserved.",
+          "note": "Two witnesses explicitly name Captain Roque. First collation covers all three declarations; unresolved readings remain and require expert collation. No new unique screening coverage.",
+          "provenance": {
+            "artifact_id": 16125651650,
+            "run_id": 47965650086,
+            "zip_sha256": "4bfe8d9493d3b449aa3460afad388e642f51c70df946b45287cbfcbc28487c89"
+          },
+          "reviewed_utc": "2026-12-09T04:02:56.105Z"
         }
       ]
     },
