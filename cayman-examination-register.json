@@ -1096,7 +1096,7 @@
         ],
         [
           144,
-          185
+          205
         ]
       ],
       "unexamined_ranges": [
@@ -1109,7 +1109,7 @@
           143
         ],
         [
-          186,
+          206,
           267
         ]
       ],
@@ -1233,6 +1233,31 @@
             ]
           },
           "reviewed_utc": "2026-12-09T23:54:09.345Z"
+        },
+        {
+          "key": "362709:186-205:16348791786:targeted",
+          "range": [
+            186,
+            205
+          ],
+          "status": "targeted_visual_rereading",
+          "verification_status": "original_facsimile_verified",
+          "unique_new_images": 0,
+          "direct_cayman": "none_confirmed",
+          "method": "Opened all 20 recovered pages in ten paired views; images 188 and 190 separately reread. Verified ZIP digest, manifest identity/range, all image hashes, sizes and decoder dimensions.",
+          "note": "186–187 Juan Jonson (provisional), Panama and Cuba context. 188–189 ff93v–94r Guillermo Buidez (provisional), probable William Wooders, Protestant sailor born Bermuda, age 28, examined Oct 18 1673, no death or Cayman stated. 190 f94v translated English patent dated 3 May 1673 from Jorge de Ribs, captain of Magdalena, granting Juan Lucas authority to take Spanish vessels; probable George Reeves. No death or capture date in patent. 190–192 Miguel del Castillo Oct 19, barber age 22, reports captors' allegations against Matheos, not independent proof. 193–202 further examinations Oct 23–24; 203–205 separate December inquiry regarding El Sevillano, no identity with Reyning's vessel proven. Alternate watermark on 191 needs verification. Originals and working notes preserved privately. No explicit new Cayman encounter. Next 65–70 to finish prior priority deposition.",
+          "provenance": {
+            "artifact_id": 16348791786,
+            "run_id": 48434832509,
+            "zip_sha256": "83ebc818609685a5995a29ffe035797a184f2e9dc2aca150a4d12a4b4e82ecc4",
+            "all_20_image_hashes_verified": true,
+            "manifest_identity_range_verified": true,
+            "actual_retrieved_range": [
+              186,
+              205
+            ]
+          },
+          "reviewed_utc": "2026-12-09T23:59:06.496Z"
         }
       ],
       "targeted_reexamination": {
@@ -1256,24 +1281,29 @@
           ],
           [
             144,
-            185
+            205
           ]
         ],
         "remaining_priority_ranges": [
-          [
-            186,
-            205
-          ],
           [
             65,
             70
           ]
         ],
         "next_priority": [
-          186,
-          205
+          65,
+          70
         ],
-        "retrieval_error": null
+        "retrieval_error": null,
+        "wooders_candidate": {
+          "images": [
+            188,
+            189
+          ],
+          "folios": "93v–94r",
+          "date": "1673-10-18",
+          "status": "probable identification; spelling pending"
+        }
       }
     },
     "362712": {
