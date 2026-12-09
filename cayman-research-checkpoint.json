@@ -383,13 +383,13 @@
       "signature": null,
       "date": "1669–1670 (inferred from Delgado tenure)",
       "basis": "AGI MEXICO,48,R.1,N.39, PARES 362709, image 74 / f.36v, examination 20 August 1672 explicitly refers to earlier examination before Don Frutos and English surgeon Luis Ricardo. Previously reviewed source, no repeat full retrieval. Seek earlier judicial record or duplicate in Delgado-era correspondence and residencias. Search Juan Ygnacio, Luis Ricardo, Luis Richardo. Delgado tenure narrows date; no exact date/location established.",
-      "status": "catalogue_lookup_pending",
+      "status": "catalogue_resolution_pending",
       "record_id": null,
       "total_images": null,
       "identity_verified": false,
       "novelty_check": "pending",
       "source_locator": "362709 image 74; see also images 71–75; distinguish report images 246–252 from sworn testimony.",
-      "catalogue_note": "Revision 16 confirms Delgado residencia 85754 (6 pieces), Aldana proceedings 85744 (microfilmed) and related 85751/85752 not digitized. Exact earlier Ignacio examination unresolved. Prior Dec 4 catalogue review identified 316A,317A/B/C as additional 1670 residencias; use targeted catalogue expansion. MEXICO,307 is a comparator containing documented Campeche interrogation of Juan Ake 1 Oct 1669 (ff.16–18v, published citation), not evidence of Ignacio. Prior 364655/364662 partial screening reported no explicit Cayman; no duplicate credit. Search Dutch, legless, baptized at Merida around 1669, Luis Ricardo, Juan Ygnacio. Revision 19: all five catalogue requests HTTP 502; exact examination unresolved. Retry via alternate access route. Revision 20 individual retry resolved MEXICO,307 parent 369461, 1667–1670, not digitized, no item inventory; Ignacio presence unverified. Revision 21 confirms 316A, 1670 Delgado residencia of Aldana, third legajo, twelve pieces primarily named claims, no viewer or inventory link. Juan Ignacio unresolved.",
+      "catalogue_note": "Revision 16 confirms Delgado residencia 85754 (6 pieces), Aldana proceedings 85744 (microfilmed) and related 85751/85752 not digitized. Exact earlier Ignacio examination unresolved. Prior Dec 4 catalogue review identified 316A,317A/B/C as additional 1670 residencias; use targeted catalogue expansion. MEXICO,307 is a comparator containing documented Campeche interrogation of Juan Ake 1 Oct 1669 (ff.16–18v, published citation), not evidence of Ignacio. Prior 364655/364662 partial screening reported no explicit Cayman; no duplicate credit. Search Dutch, legless, baptized at Merida around 1669, Luis Ricardo, Juan Ygnacio. Revision 19: all five catalogue requests HTTP 502; exact examination unresolved. Retry via alternate access route. Revision 20 individual retry resolved MEXICO,307 parent 369461, 1667–1670, not digitized, no item inventory; Ignacio presence unverified. Revision 21 confirms 316A, 1670 Delgado residencia of Aldana, third legajo, twelve pieces primarily named claims, no viewer or inventory link. Juan Ignacio unresolved. Revision 22 individual retry ESCRIBANIA,317A failed HTTP502; unresolved.",
       "individual_retry_queue": [
         "MEXICO,307",
         "ESCRIBANIA,316A",
@@ -411,6 +411,12 @@
           "parent_catalogue_id": "85746",
           "revision": 21,
           "pieces": 12
+        },
+        {
+          "signature": "ESCRIBANIA,317A",
+          "status": "access_failed",
+          "error": "HTTP 502",
+          "revision": 22
         }
       ]
     },
@@ -862,7 +868,7 @@
     "effort_is_quota": false
   },
   "catalogue_resolution": {
-    "status": "pending",
+    "status": "access_failed",
     "request_commit": "75b554717ff4bae4f48d062cfe7a9890ed0591f5",
     "revision": 22,
     "signatures": [
@@ -872,7 +878,11 @@
       "juan-ignacio"
     ],
     "submitted_utc": "2026-12-09T02:49:39.832Z",
-    "note": "Third individual retry under user-authorized sequence; general retrieval remains paused."
+    "note": "Downloaded ZIP, verified SHA256 and inspected catalogue.json. ESCRIBANIA,317A HTTP502; no description or inventory recovered. No negative inference or manuscript examination.",
+    "run_id": 48216150217,
+    "artifact_id": 16244101025,
+    "artifact_sha256": "106187c0e6ec7ed38b45c2d70d2d20f9f1bb95ea0c1fc93b254bc3fd2dd705f1",
+    "resolved_utc": "2026-12-09T02:52:10.189Z"
   },
   "catalogue_history": [
     {
