@@ -1103,7 +1103,7 @@
       "retrieved_ranges": [
         [
           1,
-          270
+          300
         ],
         [
           430,
@@ -1543,6 +1543,31 @@
             "retrieval_error": "Viewer HTTP 502; images 271–300 unattempted"
           },
           "reviewed_utc": "2026-12-09T14:35:15.294Z"
+        },
+        {
+          "key": "362712:271-300:16296868314:second-pass",
+          "range": [
+            271,
+            300
+          ],
+          "status": "targeted_second_pass_screened",
+          "verification_status": "fresh_visual_targeted_reexamination",
+          "unique_new_images": 0,
+          "direct_cayman": "none_identified",
+          "method": "Opened every page in 15 consecutive readable paired views; independently verified ZIP SHA256, manifest identity, all 30 original hashes, byte sizes and decoder dimensions.",
+          "note": "271–273 Diego Carrillo legal opinion on permissible witness interrogation, orders to bring witnesses. 274–278 Lorenzo Morador (reading provisional), 30 May 1674, age 30: 275 f.137r appears to read 'quando la armadilla de yles salio deste dicho puerto', reports public hearsay that Mateos departed two days before squadron, allegedly gave information to enemy. Yles reading provisional, not a newly proven alias. 276 describes Cucu's arrival and separate pingue seizure. 278–280 Domingo Ques (provisional), Indigenous witness interpreted by Juan de Tolosa Zamora, 2 June 1674, apparent age 24; firsthand voyage with Gaspar de Potes to Laguna de Terminos in 1672, twenty days there, English vessel and transfer of small English boy and cargo, arrival of young Black girl in Campeche, circumstances uncertain; another Indigenous witness reportedly remained prisoner of enemy. 281–291 procedural powers, petitions and medical certificates for Cristobal Lorenzo Bravo, fiscal appointment. 291–296 Captain Juan Ambrosio Patron (provisional), 4 June 1674, age 52: 292 Ticalango estate, 293 Cucu's Jamaican governor letters, 294 f.146v public report that Dutch soldiers of Captain Paxa Larga resident in port took approximately 800 pesos of worked silver from Cucu's launch using a piragua; witness does not know if returned. Amount differs from other depositions and is hearsay. 295 Pedro de Arques (provisional), Dutch captain, logwood/piragua seizure and compensation, witness reports nephew's letter. 296 separate 1673 pingue seizure, not squadron capture. 297–300 Gaspar Potes de Lima confession 6 June 1674, denies illicit trade, refers to governor correspondence and alleged witness inducement. No explicit Remes presence on captured squadron or direct Cayman identified. Originals 274–280 and 292–296 preserved privately. Full transcription deferred.",
+          "provenance": {
+            "artifact_id": 16296868314,
+            "run_id": 48325723207,
+            "zip_sha256": "dbb4aa1c4589310f2ef668f02d2f92dc6d887c1d52cf5330650f41d7eadfbfac",
+            "all_30_image_hashes_verified": true,
+            "manifest_identity_range_verified": true,
+            "actual_retrieved_range": [
+              271,
+              300
+            ]
+          },
+          "reviewed_utc": "2026-12-09T14:41:16.787Z"
         }
       ],
       "second_pass": {
@@ -1550,7 +1575,7 @@
         "screened_ranges": [
           [
             1,
-            270
+            300
           ],
           [
             430,
@@ -1559,14 +1584,14 @@
         ],
         "remaining_ranges": [
           [
-            271,
+            301,
             429
           ]
         ],
         "status": "in_progress",
         "next_priority": [
-          271,
-          300
+          301,
+          429
         ],
         "new_unique_images": 0
       }
