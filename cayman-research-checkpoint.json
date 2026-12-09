@@ -131,7 +131,7 @@
         ],
         [
           430,
-          474
+          498
         ]
       ],
       "remaining_ranges": [
@@ -140,17 +140,17 @@
           429
         ],
         [
-          475,
+          499,
           652
         ]
       ],
       "next_range": [
-        475,
+        499,
         600
       ],
       "request_commit": "666be2b47fbaaac34ff341efc831f576d8f10694",
       "retrieval_status": "artifact_verified",
-      "register_commit": "cb13897918c4178ab62ec93782875edc36a61b85",
+      "register_commit": "1318be20adef62c91151924577dea43cfd196a6c",
       "artifact_id": 16251910378,
       "run_id": 48233522113
     }
