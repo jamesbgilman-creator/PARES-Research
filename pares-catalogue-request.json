@@ -1,16 +1,13 @@
 {
   "signatures": [
-    "ESCRIBANIA,577A",
-    "ESCRIBANIA,577A,N.1",
-    "GUATEMALA,22",
-    "GUATEMALA,22,R.1,N.11",
-    "GUATEMALA,22,R.1,N.11AY"
+    "INDIFERENTE,2578",
+    "152-4-22",
+    "INDIFERENTE,2541"
   ],
   "verified_parent_ids": {
-    "ESCRIBANIA,577A": "86431",
-    "GUATEMALA,22": "347723"
+    "INDIFERENTE,2578": "447369"
   },
   "expand_parents": true,
-  "revision": 17,
-  "purpose": "User specifically requests retry of Gallardina catalogue after prior HTTP502. Resolve exact ESCRIBANIA,577A,N.1,pieza 5 Barú prisoner testimony and separate Salazar Betancur 28 October 1670 letter GUATEMALA,22,R.1,N.11AY; use verified direct parent descriptions and inventories, distinguish confirmed digital unit from non-digitized or unavailable parent."
+  "revision": 18,
+  "purpose": "Resolve user-designated Cartagena 9 January 1669 Indigenous witness declaration cited twice by Laprise as INDIFERENTE/2578, parallel-copy candidate to GUATEMALA,22,R.1,N.11AH. Recheck verified parent and original historical signature. INDIFERENTE,2541 is a bounded alternative catalogue lead only because published inventory lists 1668–1669 armada/Barlovento consultas; no claim of target identity. No unrelated manuscript retrieval."
 }
