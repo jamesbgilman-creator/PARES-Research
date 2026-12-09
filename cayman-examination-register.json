@@ -873,6 +873,30 @@
             "hashes_verified": true
           },
           "reviewed_utc": "2026-12-09T00:06:03.727Z"
+        },
+        {
+          "range": [
+            752,
+            771
+          ],
+          "status": "screened",
+          "verification_status": "fresh_visual_screening",
+          "direct_cayman": "none_additional_identified",
+          "method": "Actually opened ten paired full-page original-derived views; verified ZIP digest, all 62 image hashes, dimensions and decode.",
+          "blank_images": [
+            756
+          ],
+          "note": "752–757 Junta consultations 1666–1667, Armada de Barlovento and defensive measures, Jamaica and other occupied places; endorsements. 758–761 Casa de Contratación letter Sevilla 15 Jan 1667, refers Nicolás Rodríguez declaration, seven vessels of various nations from Tortuga and Maracaibo/Gibraltar raid, Santa Catalina. 762–769 sworn declaration aboard Santa Cruz at Cádiz 15 Jan 1667, Nicolás Rodríguez, shipmaster; voyage from La Guaira, enemy vessels near Havana, Maracaibo/Gibraltar and Santa Catalina, captured Spanish vessels; no explicit Cayman identified. 770–771 Junta correspondence on maritime defense and consultation, 1671. Some readings provisional; thematic screening.",
+          "provenance": {
+            "artifact_id": 16232402755,
+            "run_id": 48192987622,
+            "request_commit": "3093384394dcff43c5c335938be7d6123d8476ba",
+            "zip_sha256": "bc2049a0ff2f164f3f5cb03e3c419ebbe8cd18f692e595d9311c921e31ce7cdc",
+            "manifest_identity_range_verified": true,
+            "all_62_image_hashes_verified": true,
+            "hashes_verified": true
+          },
+          "reviewed_utc": "2026-12-09T00:12:26.380Z"
         }
       ],
       "retrieved_ranges": [
@@ -939,6 +963,19 @@
           "manifest_identity_range_verified": true,
           "all_150_image_hashes_verified": true,
           "hashes_verified": true
+        },
+        {
+          "range": [
+            752,
+            813
+          ],
+          "artifact_id": 16232402755,
+          "run_id": 48192987622,
+          "request_commit": "3093384394dcff43c5c335938be7d6123d8476ba",
+          "zip_sha256": "bc2049a0ff2f164f3f5cb03e3c419ebbe8cd18f692e595d9311c921e31ce7cdc",
+          "manifest_identity_range_verified": true,
+          "all_62_image_hashes_verified": true,
+          "hashes_verified": true
         }
       ],
       "unexamined_ranges": [
@@ -947,7 +984,7 @@
           1
         ],
         [
-          752,
+          772,
           813
         ]
       ],
