@@ -1229,7 +1229,7 @@
       "catalogue_url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/388987",
       "identity_status": "verified_viewer",
       "total_images": 4,
-      "status": "retrieval_requested",
+      "status": "reviewed_complete",
       "priority": {
         "components": {
           "chronology": 25,
@@ -1241,19 +1241,53 @@
         "score": 82,
         "basis": "February 1670 Cartagena governor dispatch, related archival series and period of prisoner investigations. Viewer confirms one block of four images. No evidence of specific target declaration yet."
       },
-      "screening": [],
-      "retrieved_ranges": [],
-      "unexamined_ranges": [
-        [
-          1,
-          4
-        ]
+      "screening": [
+        {
+          "range": [
+            1,
+            4
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "Verified ZIP SHA256, manifest record/signature/range, all four image SHA256 hashes and decoded dimensions. Opened and visually examined each image separately.",
+          "blank_images": [
+            3
+          ],
+          "note": "Image 1 marginal summary: governor reports services and merits of castellano Don Gonzalo de Herrera. Text explicitly identifies him as 'hijo primogenito del marques de Villalta', serving in paid garrison company, previously captain of inland infantry company and appointed castellano of Bocachica after death of Don Geronimo de Peñalosa (surname provisional), attention to arms, munitions, powder and provisions, personal expenditures. Image 2 recommendation to Crown and signature Pedro de Ulloa Rivadeneyra, Cartagena 15 February 1670. Image 3 archive blank. Image 4 docket dated 1670, Council notation July 12 (provisional). Distinguish son from titleholder in future Villalta correspondence; precise individual referenced by Medina Coto remains to verify against original. No prisoner examinations or explicit Cayman/Roc/Reyning/Karsten.",
+          "provenance": {
+            "artifact_id": 16244987300,
+            "run_id": 48219486666,
+            "request_commit": "5cf9556d366c7c55fb6e608fdb66fd3caf94a31f",
+            "zip_sha256": "74bc3a45271db14cc3331a2a8b2444381331d928badd7e0efcd9f689988b6f88",
+            "hashes_verified": true,
+            "manifest_identity_range_verified": true,
+            "all_4_image_hashes_verified": true
+          },
+          "reviewed_utc": "2026-12-09T03:18:08.152Z"
+        }
       ],
+      "retrieved_ranges": [
+        {
+          "range": [
+            1,
+            4
+          ],
+          "artifact_id": 16244987300,
+          "run_id": 48219486666,
+          "request_commit": "5cf9556d366c7c55fb6e608fdb66fd3caf94a31f",
+          "zip_sha256": "74bc3a45271db14cc3331a2a8b2444381331d928badd7e0efcd9f689988b6f88",
+          "hashes_verified": true,
+          "manifest_identity_range_verified": true,
+          "all_4_image_hashes_verified": true
+        }
+      ],
+      "unexamined_ranges": [],
       "catalogue_provenance": {
         "method": "Official PARES description previously verified; viewer verified via alternate direct catalogue access",
         "parent_id": "388951",
         "verified_utc": "2026-12-09T03:15:16.699Z"
-      }
+      },
+      "completion_note": "4/4 accounted for: three manuscript images including docket and one archive blank. Herrera family distinction is contextual, no direct Cayman encounter."
     },
     "388988": {
       "signature": "SANTA_FE,43,R.7,N.37",
