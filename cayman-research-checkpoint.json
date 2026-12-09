@@ -119,30 +119,18 @@
       "register_commit": "5f7877734f89e89c453b2be502eb38531a0aac5c"
     },
     "second_pass": {
-      "status": "in_progress",
+      "status": "complete",
       "reviewed_ranges": [
         [
           1,
-          366
-        ],
-        [
-          430,
           652
         ]
       ],
-      "remaining_ranges": [
-        [
-          367,
-          429
-        ]
-      ],
-      "next_range": [
-        367,
-        429
-      ],
+      "remaining_ranges": [],
+      "next_range": null,
       "request_commit": "679646c515d5bbc8c3002106de1169e61737dffd",
-      "retrieval_status": "artifact_verified",
-      "register_commit": "daa89c1847b82451e637aee476d6de576e4f101f",
+      "retrieval_status": "artifact_consumed",
+      "register_commit": "4e4432044ab8bb84b37608dbf1b56deb00355d22",
       "artifact_id": 16295288484,
       "run_id": 48326953109,
       "requested_range": [
@@ -153,7 +141,9 @@
         301,
         429
       ],
-      "retrieval_error": null
+      "retrieval_error": null,
+      "completed_utc": "2026-12-09T15:03:03.181Z",
+      "next_stage": "final_paleographic_verification_then_diplomatic_transcription_and_chronology"
     }
   },
   "queue": [
