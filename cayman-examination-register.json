@@ -1076,7 +1076,7 @@
       "catalogue_provenance": {
         "method": "Direct official catalogue and viewer fetched through alternate browser; exact signature, digitized unrestricted, 267 imgs in viewer; final displayed label 267–270."
       },
-      "status": "targeted_reexamination_pending",
+      "status": "targeted_reexamination_in_progress",
       "priority": {
         "components": {
           "chronology": 25,
@@ -1089,10 +1089,19 @@
         "basis": "User-directed recheck of published dated depositions, explicit Gil de las Casas capture reference and corroboration targets; prior manuscript reviewed in part."
       },
       "screening": [],
-      "retrieved_ranges": [],
+      "retrieved_ranges": [
+        [
+          20,
+          59
+        ]
+      ],
       "unexamined_ranges": [
         [
           1,
+          19
+        ],
+        [
+          60,
           267
         ]
       ],
@@ -1116,10 +1125,35 @@
           "direct_cayman": "none_confirmed",
           "note": "Actual rendered manuscript pages opened from prior saved PDF, printed viewer labels 23–31 and 49–53; image 51 opens Bernabe de Camara testimony June 1673, image 52 f25v explicitly refers to balandra that departed with brigantine under Gil de las Casas and was taken in Laguna de Terminos. Final reading from raw artifact required. Printed labels not yet mapped to global retrieval indexes; do not assume equivalence at later pages. Lilly narrative in modern study cites English CSP 742, not Magalen; no new direct Cayman encounter established.",
           "reviewed_utc": "2026-12-09T22:57:16.131Z"
+        },
+        {
+          "key": "362709:20-59:16343958472:targeted",
+          "range": [
+            20,
+            59
+          ],
+          "status": "targeted_visual_rereading",
+          "verification_status": "original_facsimile_verified",
+          "unique_new_images": 0,
+          "direct_cayman": "none_confirmed",
+          "method": "Opened every one of 40 recovered pages in twenty readable paired original-derived views; manifest identity/range, all JPEG hashes, byte sizes and decoder dimensions verified; partial recovery.",
+          "note": "Targeted examination of cited depositions and contextual correspondence completed for available 20–59. Cavechen 23–25, Magalen 26–32, Camara 51–56, Castillo 57–59 (continues). 52 and 58 explicitly support capture of Gil's balandra and brigantine before 16 June 1673; 54–59 reported prior prize, not independent proof of captor assertions; 28–29 separate earlier sloop capture by Gil, not from him. 50 translated 1672 letter naming Yles and Paba Larga. No new direct Cayman identified. Selected readings and original artifact preserved privately. 60–62 missing after print locator timeout. Provisional names and pronouns retained; no full diplomatic transcription.",
+          "provenance": {
+            "artifact_id": 16343958472,
+            "run_id": 48425610623,
+            "zip_sha256": "05980a7e6bd89457f4ee2f5a21c1b6eebed0a13293857cf01866e397f5a614d4",
+            "all_40_image_hashes_verified": true,
+            "manifest_identity_range_verified": true,
+            "actual_retrieved_range": [
+              20,
+              59
+            ]
+          },
+          "reviewed_utc": "2026-12-09T23:07:03.677Z"
         }
       ],
       "targeted_reexamination": {
-        "status": "requested",
+        "status": "partial_artifact_consumed",
         "requested_range": [
           20,
           62
@@ -1131,7 +1165,28 @@
           "75r",
           "William Wooders declaration 18 October 1673 (locator unverified)"
         ],
-        "scope": "Original-resolution verification of cited passages; no fresh unique screening credit until reconciled."
+        "scope": "Original-resolution verification of cited passages; no fresh unique screening credit until reconciled.",
+        "screened_ranges": [
+          [
+            20,
+            59
+          ]
+        ],
+        "remaining_priority_ranges": [
+          [
+            60,
+            64
+          ],
+          [
+            145,
+            160
+          ]
+        ],
+        "next_priority": [
+          60,
+          64
+        ],
+        "retrieval_error": "Print form locator timeout; 60–62 unattempted"
       }
     },
     "362712": {
