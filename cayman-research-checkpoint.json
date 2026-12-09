@@ -383,13 +383,13 @@
       "signature": null,
       "date": "1669–1670 (inferred from Delgado tenure)",
       "basis": "AGI MEXICO,48,R.1,N.39, PARES 362709, image 74 / f.36v, examination 20 August 1672 explicitly refers to earlier examination before Don Frutos and English surgeon Luis Ricardo. Previously reviewed source, no repeat full retrieval. Seek earlier judicial record or duplicate in Delgado-era correspondence and residencias. Search Juan Ygnacio, Luis Ricardo, Luis Richardo. Delgado tenure narrows date; no exact date/location established.",
-      "status": "catalogue_resolution_pending",
+      "status": "catalogue_lookup_pending",
       "record_id": null,
       "total_images": null,
       "identity_verified": false,
       "novelty_check": "pending",
       "source_locator": "362709 image 74; see also images 71–75; distinguish report images 246–252 from sworn testimony.",
-      "catalogue_note": "Revision 16 confirms Delgado residencia 85754 (6 pieces), Aldana proceedings 85744 (microfilmed) and related 85751/85752 not digitized. Exact earlier Ignacio examination unresolved."
+      "catalogue_note": "Revision 16 confirms Delgado residencia 85754 (6 pieces), Aldana proceedings 85744 (microfilmed) and related 85751/85752 not digitized. Exact earlier Ignacio examination unresolved. Prior Dec 4 catalogue review identified 316A,317A/B/C as additional 1670 residencias; use targeted catalogue expansion. MEXICO,307 is a comparator containing documented Campeche interrogation of Juan Ake 1 Oct 1669 (ff.16–18v, published citation), not evidence of Ignacio. Prior 364655/364662 partial screening reported no explicit Cayman; no duplicate credit. Search Dutch, legless, baptized at Merida around 1669, Luis Ricardo, Juan Ygnacio."
     },
     {
       "target_id": "jones-reyning-yhallahs",
@@ -839,23 +839,21 @@
     "effort_is_quota": false
   },
   "catalogue_resolution": {
-    "status": "resolved_partial",
-    "request_commit": "ec9d7a8fca296c9fdf5edb85b7934c9030bcbd3e",
-    "revision": 18,
+    "status": "pending",
+    "request_commit": "41edc4124be55ea4cf8a2e7db13b9416216782ad",
+    "revision": 19,
     "signatures": [
-      "INDIFERENTE,2578",
-      "152-4-22",
-      "INDIFERENTE,2541"
+      "ESCRIBANIA,316A",
+      "ESCRIBANIA,317A",
+      "ESCRIBANIA,317B",
+      "ESCRIBANIA,317C",
+      "MEXICO,307"
     ],
     "target_ids": [
-      "english-spy"
+      "juan-ignacio"
     ],
-    "submitted_utc": "2026-12-09T01:59:48.139Z",
-    "note": "Downloaded catalogue ZIP, verified SHA256, inspected catalogue.json. 447369 confirms INDIFERENTE,2578, former INDIFERENTE,152-4-22, Piratas en las Costas de Barlovento, 1681–1684, one legajo, no digital viewer or unique inventory link returned. Exact bare former-signature search returned no data. INDIFERENTE,2541, 447332, 1668–1669, explicitly No Digitalizadas, no verified link to declaration. Exact 1669 item and folios unresolved. No manuscript retrieved.",
-    "run_id": 48209412500,
-    "artifact_id": 16238049538,
-    "artifact_sha256": "bb27dac6ee47fc277f6fa1418ffff0e20d2158d1706ec80e49b3f779816c3c02",
-    "resolved_utc": "2026-12-09T02:04:03.644Z"
+    "submitted_utc": "2026-12-09T02:38:26.636Z",
+    "note": "User approved focused next target; general retrieval remains paused. Candidate legajos only."
   },
   "catalogue_history": [
     {
@@ -1096,6 +1094,25 @@
       "artifact_sha256": "2ae42ed460afbfaa41bb3839af5842eb49601914ca5e40afa0c2d1b59a005da8",
       "resolved_utc": "2026-12-08T03:20:28.985Z",
       "note": "Actual catalogue.json and ZIP hash verified. ESCRIBANIA,577A description confirms 1668 Bracamonte case in five pieces; no image link or inventory link, exact N.1 search no data. GUATEMALA,22 has 55 digitized child units; exact N.11 verified 347734, 1666-05-30/1671-10-19, expediente on English hostilities, explicit Digitalizado and viewer link. N.11AY separately returns no data; inclusion in N.11 requires image examination."
+    },
+    {
+      "status": "resolved_partial",
+      "request_commit": "ec9d7a8fca296c9fdf5edb85b7934c9030bcbd3e",
+      "revision": 18,
+      "signatures": [
+        "INDIFERENTE,2578",
+        "152-4-22",
+        "INDIFERENTE,2541"
+      ],
+      "target_ids": [
+        "english-spy"
+      ],
+      "submitted_utc": "2026-12-09T01:59:48.139Z",
+      "note": "Downloaded catalogue ZIP, verified SHA256, inspected catalogue.json. 447369 confirms INDIFERENTE,2578, former INDIFERENTE,152-4-22, Piratas en las Costas de Barlovento, 1681–1684, one legajo, no digital viewer or unique inventory link returned. Exact bare former-signature search returned no data. INDIFERENTE,2541, 447332, 1668–1669, explicitly No Digitalizadas, no verified link to declaration. Exact 1669 item and folios unresolved. No manuscript retrieved.",
+      "run_id": 48209412500,
+      "artifact_id": 16238049538,
+      "artifact_sha256": "bb27dac6ee47fc277f6fa1418ffff0e20d2158d1706ec80e49b3f779816c3c02",
+      "resolved_utc": "2026-12-09T02:04:03.644Z"
     }
   ],
   "research_focus": {
