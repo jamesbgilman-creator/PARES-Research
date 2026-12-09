@@ -1072,7 +1072,7 @@
       "catalogue_url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/362712",
       "identity_status": "verified_viewer",
       "total_images": 652,
-      "status": "retrieval_requested",
+      "status": "prior_reported_complete",
       "priority": {
         "components": {
           "chronology": 24,
@@ -1084,17 +1084,42 @@
         "score": 89,
         "basis": "User-directed review; catalogue confirms 325 folios, digitized; official viewer returns 652 imgs. Published citations identify 1674 prisoner testimony and captain Cook, Arques, Laguna de Terminos; no direct Cayman established."
       },
-      "screening": [],
-      "retrieved_ranges": [],
-      "unexamined_ranges": [
-        [
-          1,
-          652
-        ]
+      "screening": [
+        {
+          "key": "362712:1-652:prior-conversation-completion-20261206",
+          "range": [
+            1,
+            652
+          ],
+          "status": "prior_reported_screened",
+          "verification_status": "prior_reported_screening_reconciled",
+          "direct_cayman": "none_reported",
+          "method": "Recovered prior conversation completion report dated 6 December 2026 and intermediate review checkpoints; no new visual examination or independent revalidation in this turn.",
+          "note": "Prior reports record 652/652 complete, zero confirmed direct Cayman references; image 454 unnamed island unresolved; general screening closed. Earlier reports include Jamaica, Laguna de Terminos, English and Dutch privateers and Master Cook. Targeted fols.217v–220r Juan Remes/Yallahs lead based on published transcription remains unverified against original scan; do not equate Remes with Reyning without evidence.",
+          "prior_reported_date": "2026-12-06",
+          "unique_new_images": 0
+        }
       ],
+      "retrieved_ranges": [
+        {
+          "range": [
+            1,
+            150
+          ],
+          "artifact_id": 16249757872,
+          "run_id": 48230282842,
+          "request_commit": "d5ef265064f939208ea68a85b223ddfc14f7e52e",
+          "zip_sha256": "c304cee49af47e3aaa835f6f9ab74ec2c5b2e289b9956739bdcae30b1c731d4f",
+          "status": "artifact_metadata_verified_not_downloaded",
+          "hashes_verified": false,
+          "note": "Duplicate retrieval completed before prior review was recovered; no examination credit."
+        }
+      ],
+      "unexamined_ranges": [],
       "catalogue_provenance": {
         "method": "Official PARES printable description and direct viewer verified via alternate fetch; viewer header 652 imgs; display labels reach 654, use global image count and validate manifest."
-      }
+      },
+      "completion_note": "Prior reported review complete; fresh verification not claimed. Exclude routine duplicate screening. Targeted paleography remains eligible."
     },
     "381456": {
       "signature": "PANAMA,24,R.1,N.8",
