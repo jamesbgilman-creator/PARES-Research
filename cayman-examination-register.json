@@ -1065,6 +1065,75 @@
       ],
       "completion_note": "812 substantive/blank original facsimiles screened, opening label screened via verified diagnostic screenshot. Full thematic review complete; diplomatic transcription of previously preserved discovery pending."
     },
+    "362709": {
+      "signature": "MEXICO,48,R.1,N.39",
+      "catalogue_title": "Testimonio de autos sobre las noticias de enemigos en Veracruz",
+      "catalogue_date": "1674-05-08",
+      "catalogue_url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/362709",
+      "identity_status": "verified_catalogue",
+      "total_images": 267,
+      "catalogue_folios": 134,
+      "catalogue_provenance": {
+        "method": "Direct official catalogue and viewer fetched through alternate browser; exact signature, digitized unrestricted, 267 imgs in viewer; final displayed label 267–270."
+      },
+      "status": "targeted_reexamination_pending",
+      "priority": {
+        "components": {
+          "chronology": 25,
+          "source_type": 25,
+          "geography": 21,
+          "entities": 15,
+          "enclosures": 10
+        },
+        "score": 96,
+        "basis": "User-directed recheck of published dated depositions, explicit Gil de las Casas capture reference and corroboration targets; prior manuscript reviewed in part."
+      },
+      "screening": [],
+      "retrieved_ranges": [],
+      "unexamined_ranges": [
+        [
+          1,
+          267
+        ]
+      ],
+      "prior_review_note": "Checkpoint target_queue records prior review including image 74/f36v; no complete prior coverage established by this register. Existing saved viewer-print PDF found privately; raw materialization unavailable in current context. No duplicate full retrieval requested.",
+      "targeted_reexaminations": [
+        {
+          "key": "362709:library-render-23-31-49-53:20261209",
+          "range_intervals": [
+            [
+              23,
+              31
+            ],
+            [
+              49,
+              53
+            ]
+          ],
+          "status": "selected_visual_rereading",
+          "verification_status": "visual_render_from_existing_viewer_print_pdf",
+          "unique_new_images": 0,
+          "direct_cayman": "none_confirmed",
+          "note": "Actual rendered manuscript pages opened from prior saved PDF, printed viewer labels 23–31 and 49–53; image 51 opens Bernabe de Camara testimony June 1673, image 52 f25v explicitly refers to balandra that departed with brigantine under Gil de las Casas and was taken in Laguna de Terminos. Final reading from raw artifact required. Printed labels not yet mapped to global retrieval indexes; do not assume equivalence at later pages. Lilly narrative in modern study cites English CSP 742, not Magalen; no new direct Cayman encounter established.",
+          "reviewed_utc": "2026-12-09T22:57:16.131Z"
+        }
+      ],
+      "targeted_reexamination": {
+        "status": "requested",
+        "requested_range": [
+          20,
+          62
+        ],
+        "next_priority_folios": [
+          "10v–12r",
+          "13r–15v",
+          "25r–30r",
+          "75r",
+          "William Wooders declaration 18 October 1673 (locator unverified)"
+        ],
+        "scope": "Original-resolution verification of cited passages; no fresh unique screening credit until reconciled."
+      }
+    },
     "362712": {
       "signature": "MEXICO,48,R.1,N.42",
       "catalogue_title": "Testimonio de autos contra Alonso Mateos, vecino de Campeche, sobre trato y comercio con los ingleses",
