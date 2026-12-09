@@ -16,7 +16,7 @@
       "catalogue_url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/347734",
       "identity_status": "verified_viewer",
       "total_images": 813,
-      "status": "active_partial",
+      "status": "label_exception_pending",
       "priority": {
         "components": {
           "chronology": 25,
@@ -897,6 +897,37 @@
             "hashes_verified": true
           },
           "reviewed_utc": "2026-12-09T00:12:26.380Z"
+        },
+        {
+          "range": [
+            772,
+            813
+          ],
+          "status": "screened",
+          "verification_status": "fresh_visual_screening",
+          "direct_cayman": "none_additional_identified",
+          "method": "Opened twenty-one paired full-page original-derived facsimile views from verified final ZIP.",
+          "blank_images": [
+            772,
+            778,
+            786,
+            812
+          ],
+          "note": "773–776 Junta de guerra 10 Sept 1671, defensive response to hostilities in Santa Marta, Caracas and Nicaragua; Fernando de Escobedo named 774 as governor of Yucatán and intended interim president of Guatemala; San Juan fortification. 777–779 Marqués de Mancera letter Mexico 16 April 1671 with docket. 780–785 bishop-president of Guatemala letter and copies of reports on Panama, March 1671, certified 16 April. 787 stamped sheet; 788–811 certified chapter of Juan Pérez de Guzmán, president of Panama, letter dated 11 Feb 1671 from Villa de los Santos, extensive report of Chagres/Panama events; 807 cites English prisoner declaration and capture of Santa Catalina, no Cayman. Mexico Junta 16 April 1671 and certification 20 April at 809–811; 813 stamped sheet. No additional direct Cayman reference identified. All substantive manuscript images through 813 now screened; opening docket image 1 remains validator exception.",
+          "provenance": {
+            "range": [
+              752,
+              813
+            ],
+            "artifact_id": 16232402755,
+            "run_id": 48192987622,
+            "request_commit": "3093384394dcff43c5c335938be7d6123d8476ba",
+            "zip_sha256": "bc2049a0ff2f164f3f5cb03e3c419ebbe8cd18f692e595d9311c921e31ce7cdc",
+            "manifest_identity_range_verified": true,
+            "all_62_image_hashes_verified": true,
+            "hashes_verified": true
+          },
+          "reviewed_utc": "2026-12-09T00:16:05.038Z"
         }
       ],
       "retrieved_ranges": [
@@ -982,10 +1013,6 @@
         [
           1,
           1
-        ],
-        [
-          772,
-          813
         ]
       ],
       "catalogue_provenance": {
