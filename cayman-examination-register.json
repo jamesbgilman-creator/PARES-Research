@@ -1092,7 +1092,7 @@
       "retrieved_ranges": [
         [
           20,
-          59
+          64
         ]
       ],
       "unexamined_ranges": [
@@ -1101,7 +1101,7 @@
           19
         ],
         [
-          60,
+          65,
           267
         ]
       ],
@@ -1150,10 +1150,35 @@
             ]
           },
           "reviewed_utc": "2026-12-09T23:07:03.677Z"
+        },
+        {
+          "key": "362709:60-64:16345026852:targeted",
+          "range": [
+            60,
+            64
+          ],
+          "status": "targeted_visual_rereading",
+          "verification_status": "original_facsimile_verified",
+          "unique_new_images": 0,
+          "direct_cayman": "none_confirmed",
+          "method": "All five original JPEGs individually opened; ZIP digest and manifest identity, image hashes, sizes and dimensions verified.",
+          "note": "60–61 concludes Castillo; 17 June 1673 order names Camara and Castillo, accumulates testimony with 1672 records. 62 certification dated 20 June 1673 then separate Veracruz proceedings 18 August 1672. 63–64 opening English prisoner examination, f31v identifies Dutch captain Yeles Belecat (provisional) commanding balandra out of Campeche that seized pingue. Declaration continues. No new direct Cayman. Originals and notes privately preserved. Selected saved viewer-print renders of October section locate relevant chronological neighborhood, no raw-image screening credit for those.",
+          "provenance": {
+            "artifact_id": 16345026852,
+            "run_id": 48427316402,
+            "zip_sha256": "5537e112d396da5f459f05814f8a6fb8e9a58d98f868fddfc9e835ca64a3c14d",
+            "all_5_image_hashes_verified": true,
+            "manifest_identity_range_verified": true,
+            "actual_retrieved_range": [
+              60,
+              64
+            ]
+          },
+          "reviewed_utc": "2026-12-09T23:24:36.638Z"
         }
       ],
       "targeted_reexamination": {
-        "status": "partial_artifact_consumed",
+        "status": "artifact_consumed",
         "requested_range": [
           20,
           62
@@ -1169,24 +1194,24 @@
         "screened_ranges": [
           [
             20,
-            59
+            64
           ]
         ],
         "remaining_priority_ranges": [
           [
-            60,
-            64
+            144,
+            164
           ],
           [
-            145,
-            160
+            65,
+            70
           ]
         ],
         "next_priority": [
-          60,
-          64
+          144,
+          164
         ],
-        "retrieval_error": "Print form locator timeout; 60–62 unattempted"
+        "retrieval_error": null
       }
     },
     "362712": {
