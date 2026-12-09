@@ -151,6 +151,10 @@
         [
           223,
           238
+        ],
+        [
+          436,
+          441
         ]
       ],
       "working_transcription_complete": [
@@ -167,11 +171,12 @@
         "Simon Ignacio de la Luz"
       ],
       "next_range": [
-        436,
-        441
+        60,
+        84
       ],
-      "next_stage": "Verify and transcribe Belicat and Remes declarations",
-      "register_commit": "dc3b1c91aa4006df92d89365547bfcc9fb396541"
+      "next_stage": "Verify and transcribe relevant passages from 60–84 and 112–131; reconcile nationality, conversion, military service and silver seizure; then expedition chronology and official summaries",
+      "register_commit": "9a963a6d4510cd910bba44716668c1e286cabf54",
+      "captain_lieutenant_working_transcriptions": "complete"
     }
   },
   "queue": [
