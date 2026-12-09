@@ -1425,6 +1425,27 @@
             "zip_digest_rechecked": true
           },
           "reviewed_utc": "2026-12-09T12:38:33.500Z"
+        },
+        {
+          "key": "362712:71-94:16249757872:second-pass",
+          "range": [
+            71,
+            94
+          ],
+          "status": "targeted_second_pass_screened",
+          "verification_status": "fresh_visual_targeted_reexamination",
+          "unique_new_images": 0,
+          "direct_cayman": "none_identified",
+          "method": "Visually opened all 24 images in 12 consecutive readable paired views; ZIP SHA256, manifest identity, all 150 image hashes, byte sizes and dimensions verified.",
+          "note": "71–84 sworn testimony of Captain Francisco de Solis Osorio, Campeche, 4 May 1674, age 52. 73 f.36r explicitly identifies 'Juan Rremes de nacion olandes theniente de paja larga' (provisional reading); witness reports conversations with Remes, who lived in a shop in witness's house, about merchandise brought by master Cucu from Jamaica in 1672. 73 also reports Joseph Perez soldier in captured brigantine under Pedro Garcia; source of capture/intelligence claim requires collation. 74–76 Remes reportedly accompanied English associates and related unloading; Alejandro Estraton (provisional), English-language inventory of merchandise valued at 5,500 pesos, remaining 1,200 pesos; distinguish witness's observations from reported statements. 77–78 public report that English soldiers of Paja Larga seized silver from master Cucu's launch; witness states he saw recovery of silver from one Englishman. 79–84 further allegations of illicit trade, Alonso Matheos, Andres Velarde, Gaspar de Potes, capture of pingue; no proof of culpability. 85–94 orders of 4–5 May 1674 and seizure inventories of Bartolome and Gaspar Potes and Juan Bejarano. No direct Cayman identified, no explicit Reyning alias. Original images 71–84 preserved privately; full transcription deferred. No fresh unique first-pass credit.",
+          "provenance": {
+            "artifact_id": 16249757872,
+            "run_id": 48230282842,
+            "zip_sha256": "c304cee49af47e3aaa835f6f9ab74ec2c5b2e289b9956739bdcae30b1c731d4f",
+            "all_150_image_hashes_verified": true,
+            "manifest_identity_range_verified": true
+          },
+          "reviewed_utc": "2026-12-09T13:28:03.762Z"
         }
       ],
       "second_pass": {
@@ -1432,7 +1453,7 @@
         "screened_ranges": [
           [
             1,
-            70
+            94
           ],
           [
             430,
@@ -1441,13 +1462,13 @@
         ],
         "remaining_ranges": [
           [
-            71,
+            95,
             429
           ]
         ],
         "status": "in_progress",
         "next_priority": [
-          71,
+          95,
           150
         ],
         "new_unique_images": 0
