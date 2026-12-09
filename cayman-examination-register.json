@@ -1096,7 +1096,7 @@
         ],
         [
           144,
-          164
+          185
         ]
       ],
       "unexamined_ranges": [
@@ -1109,7 +1109,7 @@
           143
         ],
         [
-          165,
+          186,
           267
         ]
       ],
@@ -1208,6 +1208,31 @@
             ]
           },
           "reviewed_utc": "2026-12-09T23:48:50.096Z"
+        },
+        {
+          "key": "362709:165-185:16349360755:targeted",
+          "range": [
+            165,
+            185
+          ],
+          "status": "targeted_visual_rereading",
+          "verification_status": "original_facsimile_verified",
+          "unique_new_images": 0,
+          "direct_cayman": "none_confirmed",
+          "method": "All 21 pages actually opened in individual or paired original-derived views. Verified ZIP SHA256, manifest identity/range, individual hashes, sizes and decoded dimensions.",
+          "note": "165 concludes previous witness, age 20, voluntarily passed to Spanish side. 166–167 James Nat (provisional), English tailor, Mosquito coast, Laguna de Terminos eight or nine months. 168–169 Esteban (surname uncertain), shoemaker, London to Virginia, Conil logwood, Jamaica and Terminos. 170 certification Oct 18 then separate Oct 17 order. 171–179 examination of prisoners Pedro Lorete, Adrian Cornelio, Joseph de Sinar, Thomas Rabin (names provisional), cruising and claimed licences from Jamaica/Tortuga, no named target. 179 suspends French examinations owing to language difficulty. 180 appoints French interpreter Alonso de la Torre Oct 18. 181–184 Miguel Pele and Pedro Regordi (provisional), French sailors. 185 f92r appoints Juan de Lens (provisional) to examine remaining English prisoners and translate English-language patent; next Protestant prisoner's deposition begins, continues 186. No explicit Wooders, death circumstances or new direct Cayman. Originals and private notes saved. Library preview of next range failed internally; request raw 186–205.",
+          "provenance": {
+            "artifact_id": 16349360755,
+            "run_id": 48434007340,
+            "zip_sha256": "f87d6eb1461d33ef20a70b0d1f46225289c0ac752b70a1e53f7ecd8dd88d7b54",
+            "all_21_image_hashes_verified": true,
+            "manifest_identity_range_verified": true,
+            "actual_retrieved_range": [
+              165,
+              185
+            ]
+          },
+          "reviewed_utc": "2026-12-09T23:54:09.345Z"
         }
       ],
       "targeted_reexamination": {
@@ -1231,13 +1256,13 @@
           ],
           [
             144,
-            164
+            185
           ]
         ],
         "remaining_priority_ranges": [
           [
-            165,
-            185
+            186,
+            205
           ],
           [
             65,
@@ -1245,8 +1270,8 @@
           ]
         ],
         "next_priority": [
-          165,
-          185
+          186,
+          205
         ],
         "retrieval_error": null
       }
