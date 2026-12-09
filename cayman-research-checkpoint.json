@@ -88,7 +88,7 @@
       ],
       [
         430,
-        600
+        652
       ]
     ],
     "unexamined_ranges": [],
@@ -131,28 +131,24 @@
         ],
         [
           430,
-          600
+          652
         ]
       ],
       "remaining_ranges": [
         [
           11,
           429
-        ],
-        [
-          601,
-          652
         ]
       ],
       "next_range": [
-        601,
-        652
+        11,
+        150
       ],
-      "request_commit": "7f1616023724c5826bcbe0a286225f9fce9da1bc",
-      "retrieval_status": "retrieval_requested",
-      "register_commit": "93d004fe93054c631dcbbc50fb2c3fbadd63fad3",
-      "artifact_id": null,
-      "run_id": null
+      "request_commit": "d5ef265064f939208ea68a85b223ddfc14f7e52e",
+      "retrieval_status": "artifact_verified",
+      "register_commit": "e3c771dfe2b9bb2606504d90a1541479d23f5140",
+      "artifact_id": 16249757872,
+      "run_id": 48230282842
     }
   },
   "queue": [
