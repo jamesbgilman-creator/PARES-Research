@@ -121,6 +121,32 @@
       "folio": "218r",
       "unique_new_images": 0,
       "register_commit": "5f7877734f89e89c453b2be502eb38531a0aac5c"
+    },
+    "second_pass": {
+      "status": "in_progress",
+      "reviewed_ranges": [
+        [
+          430,
+          450
+        ]
+      ],
+      "remaining_ranges": [
+        [
+          1,
+          429
+        ],
+        [
+          451,
+          652
+        ]
+      ],
+      "next_range": [
+        451,
+        600
+      ],
+      "request_commit": "666be2b47fbaaac34ff341efc831f576d8f10694",
+      "retrieval_status": "retrieval_requested",
+      "register_commit": "d35cc24b3be3017dfa067023747715ad45c357f9"
     }
   },
   "queue": [
