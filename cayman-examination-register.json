@@ -1685,6 +1685,14 @@
         "status": "in_progress",
         "verified_ranges": [
           [
+            60,
+            84
+          ],
+          [
+            112,
+            131
+          ],
+          [
             223,
             238
           ],
@@ -1776,8 +1784,8 @@
           }
         ],
         "note": "All 16 original-resolution facsimiles individually reread; byte-identical to source ZIP SHA256 568fdfb0f6aa4e9327a99ca0bd2f886abd307eddb4250d18f34984b250972b87. Private working text preserved. f.112v explicit death reference 'si Gil de las casas no fuera muerto lo hisiera ahorcar'; death reported by 21 May 1674, no death date/place/cause. f.112r fourteen men PLUS boys, not fourteen total; twenty in balandra with Gil. f.116v twenty in brigantine, most boys; twenty in balandra; six shots for two pieces; f.117v six charges, enemy in two vessels and intelligence allegedly two days before capture. Five witness accounts concern capture of brigantine; none names Remes, dates capture absolutely, or explicitly confirms balandra capture. f.116r names another captive Crisostomo of Merida, nine days cutting wood with Domingo and Francisco. f.114v earlier Guzman declaration before Antonio Tello de Aguilar and Juan Bejarano; f.111v references Velarde's first booklet folios 23–24. Enemy assertions about Mateos not independently proven. No direct Cayman. No extra second-pass credit.",
-        "next_stage": "Verify and transcribe relevant passages from 60–84 and 112–131; reconcile nationality, conversion, military service and silver seizure; then expedition chronology and official summaries",
-        "updated_utc": "2026-12-09T15:31:27.048Z",
+        "next_stage": "Verify expedition chronology in 145–150 and 166–176, mixed crew in 207, and official summaries 612,623–624,644–645; distinguish separate capture events and source dependencies",
+        "updated_utc": "2026-12-09T18:55:16.906Z",
         "survivor_working_transcription_status": "five of five complete",
         "stage2_note": "Reopened all 12 original-resolution facsimiles 227–238. Four full working Spanish transcriptions with English translations and folio boundaries preserved privately. Domingo begins on last line of 230, not 231. Guzman distinguishes capture-day conversation, second three days later, piragua with fourteen men after seven or eight days captivity returned following day; expressly does not know outcome. Francisco surname still provisional. No absolute date, explicit balandra capture or Remes identification. Editorial uncertainty retained; not final diplomatic edition.",
         "captain_lieutenant_collation": {
@@ -1792,6 +1800,23 @@
           "run_id": 48231255751,
           "zip_sha256": "3fb37b7cab2df7324de836aefb86e95b4fa7d5654cff8011369b7d9c31fa9fc4",
           "note": "All 21 originals verified hashes/dimensions; all six target facsimiles reread, 437/441 enlarged. f.218r entries 1–2: Capitan Ylis Belicat (first name provisional) dueño y capitan de la fragata que comun llaman paba larga; surrendered under royal word/protection, pichilingue, free and unwilling to go to Jamaica. Juan Remes explicitly theniente de dicha fragata paba larga, pichilingue, voluntary residence and unwilling to go to Jamaica. Frigate Paba Larga explicitly vessel name, not merely personal alias; do not equate with later brigantine/balandra without evidence. No explicit Reyning alias. f.220r tally 39, 5 English, 3 Irish, 1 Scottish, 30 described collectively as Dutch; individual labels more diverse, not established as full crew muster. Apparent negative 'no hauer benido' in collective statement retained, syntax/contradiction with individual voluntary statements unresolved; Escobedo royal word explicit. No direct Cayman. Private verified ZIP and collation preserved."
+        },
+        "nationality_service_collation": {
+          "status": "complete selected relevant working semi-diplomatic passages and translations; full unrelated deposition text not transcribed; editorial verification pending",
+          "images": [
+            [
+              60,
+              84
+            ],
+            [
+              112,
+              131
+            ]
+          ],
+          "artifact_id": 16249757872,
+          "run_id": 48230282842,
+          "zip_sha256": "c304cee49af47e3aaa835f6f9ab74ec2c5b2e289b9956739bdcae30b1c731d4f",
+          "note": "All 45 target pages visually reread; all 150 source images verified against manifest hashes, sizes and dimensions. Quintana 4 May 1674 age 54: f.30r Gil alias Paja Larga Dutch, became Catholic in Campeche, resident at witness's house, admitted following surrender to Fernando Francisco de Escobedo and services with vessel; f.30v Remes lieutenant lived with Gil's unnamed surgeon in shop adjoining witness's house, provided by Solis to treat ill wife (likely Solis's). Remes reported unloading with ten or twelve men of his nation, pronouns ambiguous. f.31v approx two years earlier refers commercial episode not capture. Solis 4 May age 52: f.36r Remes Dutch and lieutenant; ff.36v–37r expressly witnessed departure from shop at night with ten English soldiers; Remes reported accompanying Potes to receive goods and subsequent unloading, not firsthand observation by Solis. f.37r English packing list 5500 pesos; f.37v reported Remes's criticism of uneven application of published peace to English; exact closing words uncertain. f.38r saw up to 700 pesos worked silver as part payment, not definitive seizure value; subsequent seizure public report, arrests/recovery seen, lieutenant in recovery passage is Melchor de Larrosa, not Remes. Vargas 7 May age about 50, royal treasury administrator: ff.57r–58r calls Remes Dutch lieutenant, reports conversations and friendship with English cashier, 5000–6000 pesos in three lots, repeated unloading narrative, witnessed silver in possession of English soldiers. Pacheco 8 May age 70 f.63r calls soldiers Dutch, witnessed arrest and restitution, initial seizure public report. No evidence Remes personally took silver, no explicit Reyning alias or capture presence, no direct Cayman. Private stage 3 file preserved; selected passages, not complete unrelated depositions."
         }
       }
     },
