@@ -69,158 +69,34 @@
     }
   },
   "current": {
-    "record_id": "362712",
-    "signature": "MEXICO,48,R.1,N.42",
-    "total_images": 652,
-    "status": "prior_reported_complete",
-    "next_range": null,
-    "next_commit": "d5ef265064f939208ea68a85b223ddfc14f7e52e",
-    "reviewed_ranges": [
+    "record_id": "362709",
+    "signature": "MEXICO,48,R.1,N.39",
+    "total_images": 267,
+    "status": "targeted_reexamination_pending",
+    "next_range": [
+      20,
+      62
+    ],
+    "next_commit": "e212328f7f2137af1bfa264ecfe2b291aceee5e3",
+    "reviewed_ranges": [],
+    "retrieved_ranges": [],
+    "unexamined_ranges": [
       [
         1,
-        652
+        267
       ]
     ],
-    "retrieved_ranges": [
-      [
-        1,
-        652
-      ]
-    ],
-    "unexamined_ranges": [],
     "blocked_ranges": [],
-    "priority_score": 89,
-    "prior_reported_reviewed_ranges": [
-      [
-        1,
-        652
-      ]
-    ],
-    "fresh_reviewed_ranges": [],
-    "last_artifact_id": 16249757872,
-    "last_run_id": 48230282842,
+    "priority_score": 96,
     "targeted_retrieval": {
       "range": [
-        430,
-        450
+        20,
+        62
       ],
-      "request_commit": "15dc5d83f6d2f6a436c3ca7fc534d6bab930c1af",
-      "status": "targeted_transcription_complete",
-      "purpose": "Locate fols.217v–220r; Juan Remes and Paja Larga, 9 April 1672; folio-to-image mapping provisional; no fresh screening credit",
-      "artifact_id": 16250166948,
-      "run_id": 48231255751,
-      "visually_examined": [
-        436,
-        441
-      ],
-      "transcribed_image": 437,
-      "folio": "218r",
-      "unique_new_images": 0,
-      "register_commit": "5f7877734f89e89c453b2be502eb38531a0aac5c"
-    },
-    "second_pass": {
-      "status": "complete",
-      "reviewed_ranges": [
-        [
-          1,
-          652
-        ]
-      ],
-      "remaining_ranges": [],
-      "next_range": null,
-      "request_commit": "679646c515d5bbc8c3002106de1169e61737dffd",
-      "retrieval_status": "artifact_consumed",
-      "register_commit": "4e4432044ab8bb84b37608dbf1b56deb00355d22",
-      "artifact_id": 16295288484,
-      "run_id": 48326953109,
-      "requested_range": [
-        301,
-        429
-      ],
-      "actual_retrieved_range": [
-        301,
-        429
-      ],
-      "retrieval_error": null,
-      "completed_utc": "2026-12-09T15:03:03.181Z",
-      "next_stage": "final_paleographic_verification_then_diplomatic_transcription_and_chronology"
-    },
-    "final_collation": {
-      "status": "research_source_notes_complete",
-      "verified_ranges": [
-        [
-          60,
-          84
-        ],
-        [
-          112,
-          131
-        ],
-        [
-          145,
-          150
-        ],
-        [
-          166,
-          176
-        ],
-        [
-          207,
-          207
-        ],
-        [
-          223,
-          238
-        ],
-        [
-          431,
-          434
-        ],
-        [
-          436,
-          441
-        ],
-        [
-          467,
-          469
-        ],
-        [
-          611,
-          613
-        ],
-        [
-          623,
-          624
-        ],
-        [
-          644,
-          645
-        ]
-      ],
-      "working_transcription_complete": [
-        "Joseph Perez",
-        "Joseph de Guzman",
-        "Domingo de los Reyes",
-        "Francisco de Arce (provisional)",
-        "Simon Ignacio de la Luz"
-      ],
-      "selected_passages_verified": [
-        "Joseph de Guzman",
-        "Domingo de los Reyes",
-        "Francisco de Arce (provisional)",
-        "Simon Ignacio de la Luz"
-      ],
-      "next_range": null,
-      "next_stage": null,
-      "register_commit": "223805ea4493dc5a5a2dd478ed9f62d210a2b624",
-      "captain_lieutenant_working_transcriptions": "complete",
-      "nationality_service_working_selected_passages": "complete",
-      "completed_utc": "2026-12-09T19:33:22.636Z",
-      "source_notes_filename": "PARES-362712-Research-Source-Notes.md",
-      "source_notes_bundle": "PARES-362712-Research-Source-Notes.zip",
-      "historical_dossier_status": "complete",
-      "historical_dossier_filename": "PARES-362712_Final_Historical_Dossier.pdf",
-      "historical_dossier_pages": 132
+      "request_commit": "e212328f7f2137af1bfa264ecfe2b291aceee5e3",
+      "status": "requested",
+      "purpose": "Locate Cavechen, Magalen and Bernabe de Camara; verify capture evidence; follow with Juan Lucas and Wooders once folio map confirmed",
+      "register_commit": "3e8f83002b1e58fab2147bc1f36390201532f564"
     }
   },
   "queue": [
@@ -1433,5 +1309,160 @@
       "resumed_utc": "2026-12-08T21:44:09.005Z",
       "resume_authorization": "User explicitly requested full remaining manuscript review before diplomatic transcription."
     }
-  ]
+  ],
+  "previous_completed_targeted_record": {
+    "record_id": "362712",
+    "signature": "MEXICO,48,R.1,N.42",
+    "total_images": 652,
+    "status": "prior_reported_complete",
+    "next_range": null,
+    "next_commit": "d5ef265064f939208ea68a85b223ddfc14f7e52e",
+    "reviewed_ranges": [
+      [
+        1,
+        652
+      ]
+    ],
+    "retrieved_ranges": [
+      [
+        1,
+        652
+      ]
+    ],
+    "unexamined_ranges": [],
+    "blocked_ranges": [],
+    "priority_score": 89,
+    "prior_reported_reviewed_ranges": [
+      [
+        1,
+        652
+      ]
+    ],
+    "fresh_reviewed_ranges": [],
+    "last_artifact_id": 16249757872,
+    "last_run_id": 48230282842,
+    "targeted_retrieval": {
+      "range": [
+        430,
+        450
+      ],
+      "request_commit": "15dc5d83f6d2f6a436c3ca7fc534d6bab930c1af",
+      "status": "targeted_transcription_complete",
+      "purpose": "Locate fols.217v–220r; Juan Remes and Paja Larga, 9 April 1672; folio-to-image mapping provisional; no fresh screening credit",
+      "artifact_id": 16250166948,
+      "run_id": 48231255751,
+      "visually_examined": [
+        436,
+        441
+      ],
+      "transcribed_image": 437,
+      "folio": "218r",
+      "unique_new_images": 0,
+      "register_commit": "5f7877734f89e89c453b2be502eb38531a0aac5c"
+    },
+    "second_pass": {
+      "status": "complete",
+      "reviewed_ranges": [
+        [
+          1,
+          652
+        ]
+      ],
+      "remaining_ranges": [],
+      "next_range": null,
+      "request_commit": "679646c515d5bbc8c3002106de1169e61737dffd",
+      "retrieval_status": "artifact_consumed",
+      "register_commit": "4e4432044ab8bb84b37608dbf1b56deb00355d22",
+      "artifact_id": 16295288484,
+      "run_id": 48326953109,
+      "requested_range": [
+        301,
+        429
+      ],
+      "actual_retrieved_range": [
+        301,
+        429
+      ],
+      "retrieval_error": null,
+      "completed_utc": "2026-12-09T15:03:03.181Z",
+      "next_stage": "final_paleographic_verification_then_diplomatic_transcription_and_chronology"
+    },
+    "final_collation": {
+      "status": "research_source_notes_complete",
+      "verified_ranges": [
+        [
+          60,
+          84
+        ],
+        [
+          112,
+          131
+        ],
+        [
+          145,
+          150
+        ],
+        [
+          166,
+          176
+        ],
+        [
+          207,
+          207
+        ],
+        [
+          223,
+          238
+        ],
+        [
+          431,
+          434
+        ],
+        [
+          436,
+          441
+        ],
+        [
+          467,
+          469
+        ],
+        [
+          611,
+          613
+        ],
+        [
+          623,
+          624
+        ],
+        [
+          644,
+          645
+        ]
+      ],
+      "working_transcription_complete": [
+        "Joseph Perez",
+        "Joseph de Guzman",
+        "Domingo de los Reyes",
+        "Francisco de Arce (provisional)",
+        "Simon Ignacio de la Luz"
+      ],
+      "selected_passages_verified": [
+        "Joseph de Guzman",
+        "Domingo de los Reyes",
+        "Francisco de Arce (provisional)",
+        "Simon Ignacio de la Luz"
+      ],
+      "next_range": null,
+      "next_stage": null,
+      "register_commit": "223805ea4493dc5a5a2dd478ed9f62d210a2b624",
+      "captain_lieutenant_working_transcriptions": "complete",
+      "nationality_service_working_selected_passages": "complete",
+      "completed_utc": "2026-12-09T19:33:22.636Z",
+      "source_notes_filename": "PARES-362712-Research-Source-Notes.md",
+      "source_notes_bundle": "PARES-362712-Research-Source-Notes.zip",
+      "historical_dossier_status": "complete",
+      "historical_dossier_filename": "PARES-362712_Final_Historical_Dossier.pdf",
+      "historical_dossier_pages": 132
+    }
+  }
 }
