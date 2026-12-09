@@ -1383,6 +1383,27 @@
             "all_52_image_hashes_verified": true
           },
           "reviewed_utc": "2026-12-09T12:12:53.106Z"
+        },
+        {
+          "key": "362712:11-50:16249757872:second-pass",
+          "range": [
+            11,
+            50
+          ],
+          "status": "targeted_second_pass_screened",
+          "verification_status": "fresh_visual_targeted_reexamination",
+          "unique_new_images": 0,
+          "direct_cayman": "none_identified",
+          "method": "Opened every image 11–50 in twenty consecutive paired original-resolution views. ZIP SHA256 and all 150 original image hashes, bytes and dimensions reverified. Thematic visual reading, not full diplomatic transcription.",
+          "note": "11–20 Alonso Matheos examination, his own captivity in Laguna de Terminos, English Cook and Dutch Arques (provisional readings), logwood commerce, other captured vessels. 21–24 further examination 29 March 1674, allegations of pressure not to testify. 25–30 arrest, custody and transfer orders and hospital certification. 31–43 sworn examination of Andres Velarde, Merida, 10 April 1674, native Florida and resident Campeche, about 27. 41–42 f.20r–v: explicitly names Captain Gil de las Casas, commander of armadilla; soldier Simon Ygnacio de la Luz returned from captivity, aboard brigantine under Pedro Garcia; Joseph Perez soldier of same brigantine. Velarde reports soldiers said captors had received intelligence from Alonso Matheos on troop strength, vessels and artillery, and says he personally saw Mateos leave Campeche two days before squadron departed. Capture narrative is hearsay from returned soldiers, not direct witness by Velarde; alleged intelligence not established fact. Joseph Perez reportedly reluctant to testify before Juan Bejarano, exact wording requires collation. 43–47 orders, correspondence from Gaspar Fernandez Magana on capture of logwood/maize cargo and compensation; 47–50 Velarde further declaration 20 April 1674, details Cook/Arques and alleged commerce, continued beyond image 50. No explicit Remes/Ramos or Cayman identified. Upper-edge paper loss particularly 11–24, stains on 43–46. Private evidence ZIP, original images 31,41,42,43 and selected transcription note uploaded successfully. No fresh first-pass credit.",
+          "provenance": {
+            "artifact_id": 16249757872,
+            "run_id": 48230282842,
+            "zip_sha256": "c304cee49af47e3aaa835f6f9ab74ec2c5b2e289b9956739bdcae30b1c731d4f",
+            "all_150_image_hashes_verified": true,
+            "manifest_identity_range_verified": true
+          },
+          "reviewed_utc": "2026-12-09T12:18:46.512Z"
         }
       ],
       "second_pass": {
@@ -1390,7 +1411,7 @@
         "screened_ranges": [
           [
             1,
-            10
+            50
           ],
           [
             430,
@@ -1399,13 +1420,13 @@
         ],
         "remaining_ranges": [
           [
-            11,
+            51,
             429
           ]
         ],
         "status": "in_progress",
         "next_priority": [
-          11,
+          51,
           150
         ],
         "new_unique_images": 0
