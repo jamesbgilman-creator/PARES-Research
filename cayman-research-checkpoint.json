@@ -144,11 +144,15 @@
         151,
         300
       ],
-      "request_commit": "d5ef265064f939208ea68a85b223ddfc14f7e52e",
-      "retrieval_status": "next_range_needed",
+      "request_commit": "0666763afda5fa2fad99eda8e2fdc07f5f70a857",
+      "retrieval_status": "requested",
       "register_commit": "61e0836544c2d0e6af6501df24560f4f7bc28b1f",
       "artifact_id": 16249757872,
-      "run_id": 48230282842
+      "run_id": 48230282842,
+      "requested_range": [
+        151,
+        300
+      ]
     }
   },
   "queue": [
