@@ -74,10 +74,10 @@
     "total_images": 267,
     "status": "targeted_reexamination_in_progress",
     "next_range": [
-      186,
-      205
+      65,
+      70
     ],
-    "next_commit": "a10a1f5159dc296c3c6513c1f7a052a7a064994b",
+    "next_commit": "fd539b96dab8dc8ada9609b5363e42c4684e924d",
     "reviewed_ranges": [
       [
         20,
@@ -85,7 +85,7 @@
       ],
       [
         144,
-        185
+        205
       ]
     ],
     "retrieved_ranges": [
@@ -95,7 +95,7 @@
       ],
       [
         144,
-        185
+        205
       ]
     ],
     "unexamined_ranges": [
@@ -108,7 +108,7 @@
         143
       ],
       [
-        186,
+        206,
         267
       ]
     ],
@@ -116,18 +116,18 @@
     "priority_score": 96,
     "targeted_retrieval": {
       "range": [
-        186,
-        205
+        65,
+        70
       ],
-      "request_commit": "a10a1f5159dc296c3c6513c1f7a052a7a064994b",
+      "request_commit": "fd539b96dab8dc8ada9609b5363e42c4684e924d",
       "status": "requested",
       "purpose": "Locate Cavechen, Magalen and Bernabe de Camara; verify capture evidence; follow with Juan Lucas and Wooders once folio map confirmed",
-      "register_commit": "f5d895cbfca2c3eed3653549f5e0f33fcb02d1f8",
-      "artifact_id": 16349360755,
-      "run_id": 48434007340,
+      "register_commit": "1a7937e5683601f4ad398b67bce29bc61810169b",
+      "artifact_id": 16348791786,
+      "run_id": 48434832509,
       "actual_retrieved_range": [
-        165,
-        185
+        186,
+        205
       ]
     }
   },
