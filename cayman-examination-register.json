@@ -1326,6 +1326,27 @@
             "zip_digest_rechecked": true
           },
           "reviewed_utc": "2026-12-09T05:25:01.054Z"
+        },
+        {
+          "key": "362712:571-600:16251910378:second-pass",
+          "range": [
+            571,
+            600
+          ],
+          "status": "targeted_second_pass_screened",
+          "verification_status": "fresh_visual_targeted_reexamination",
+          "unique_new_images": 0,
+          "direct_cayman": "none_identified",
+          "method": "Opened all thirty manuscript images individually in fifteen readable paired views. Reused locally validated originals; prior ZIP SHA256 rechecked this session. Targeted thematic visual reading, not full diplomatic transcription.",
+          "note": "571–574 June 1674 orders concerning Bartolome and Gaspar Perez/Por de Lima (surname uncertain), recusal of authorities and appointment of Juan de Arechaga and Juan de los Reyes Marchena (provisional), dispatch of copies to Crown/Council of Indies and viceroy. 575–583 notifications, prisoners' petitions disputing costs and bail and arguing inability to prepare defenses; notary Manuel Lozano de la Pena requests funds for certified copies. 584–592 orders and accounting for sale of seized tobacco, silver and mirrors, auction/deposit records; no voyage testimony. 593–600 repeated orders on recusals, certified copies and notices; 597–598 Merida officials decline appointment or seek excuse; 599–600 governor explains inability to proceed without independent officials and referral to viceroy, orders continued custody. No further explicit Belicat/Belecar, Remes/Ramos, Pabalarga or direct Cayman identified; provisional readings of names. Thematic review complete for the available 451–600 artifact.",
+          "provenance": {
+            "artifact_id": 16251910378,
+            "run_id": 48233522113,
+            "zip_sha256": "34fd061ee6af1789174b650b667c5b2f971dbd2816c2e345b0dd74e923db25e6",
+            "prior_manifest_hash_validation": true,
+            "zip_digest_rechecked": true
+          },
+          "reviewed_utc": "2026-12-09T05:28:14.630Z"
         }
       ],
       "second_pass": {
@@ -1337,7 +1358,7 @@
           ],
           [
             430,
-            570
+            600
           ]
         ],
         "remaining_ranges": [
@@ -1346,14 +1367,14 @@
             429
           ],
           [
-            571,
+            601,
             652
           ]
         ],
         "status": "in_progress",
         "next_priority": [
-          571,
-          600
+          601,
+          652
         ],
         "new_unique_images": 0
       }
