@@ -1687,6 +1687,10 @@
           [
             223,
             238
+          ],
+          [
+            436,
+            441
           ]
         ],
         "completed_working_transcriptions": [
@@ -1772,10 +1776,23 @@
           }
         ],
         "note": "All 16 original-resolution facsimiles individually reread; byte-identical to source ZIP SHA256 568fdfb0f6aa4e9327a99ca0bd2f886abd307eddb4250d18f34984b250972b87. Private working text preserved. f.112v explicit death reference 'si Gil de las casas no fuera muerto lo hisiera ahorcar'; death reported by 21 May 1674, no death date/place/cause. f.112r fourteen men PLUS boys, not fourteen total; twenty in balandra with Gil. f.116v twenty in brigantine, most boys; twenty in balandra; six shots for two pieces; f.117v six charges, enemy in two vessels and intelligence allegedly two days before capture. Five witness accounts concern capture of brigantine; none names Remes, dates capture absolutely, or explicitly confirms balandra capture. f.116r names another captive Crisostomo of Merida, nine days cutting wood with Domingo and Francisco. f.114v earlier Guzman declaration before Antonio Tello de Aguilar and Juan Bejarano; f.111v references Velarde's first booklet folios 23–24. Enemy assertions about Mateos not independently proven. No direct Cayman. No extra second-pass credit.",
-        "next_stage": "Verify and transcribe Belicat and Remes declarations 436–441",
-        "updated_utc": "2026-12-09T15:28:36.695Z",
+        "next_stage": "Verify and transcribe relevant passages from 60–84 and 112–131; reconcile nationality, conversion, military service and silver seizure; then expedition chronology and official summaries",
+        "updated_utc": "2026-12-09T15:31:27.048Z",
         "survivor_working_transcription_status": "five of five complete",
-        "stage2_note": "Reopened all 12 original-resolution facsimiles 227–238. Four full working Spanish transcriptions with English translations and folio boundaries preserved privately. Domingo begins on last line of 230, not 231. Guzman distinguishes capture-day conversation, second three days later, piragua with fourteen men after seven or eight days captivity returned following day; expressly does not know outcome. Francisco surname still provisional. No absolute date, explicit balandra capture or Remes identification. Editorial uncertainty retained; not final diplomatic edition."
+        "stage2_note": "Reopened all 12 original-resolution facsimiles 227–238. Four full working Spanish transcriptions with English translations and folio boundaries preserved privately. Domingo begins on last line of 230, not 231. Guzman distinguishes capture-day conversation, second three days later, piragua with fourteen men after seven or eight days captivity returned following day; expressly does not know outcome. Francisco surname still provisional. No absolute date, explicit balandra capture or Remes identification. Editorial uncertainty retained; not final diplomatic edition.",
+        "captain_lieutenant_collation": {
+          "status": "complete working transcriptions and translations of both individual entries; selected census context and conclusion; full roster pending",
+          "date": "1672-04-09",
+          "images": [
+            436,
+            441
+          ],
+          "folios": "217v–220r",
+          "artifact_id": 16250166948,
+          "run_id": 48231255751,
+          "zip_sha256": "3fb37b7cab2df7324de836aefb86e95b4fa7d5654cff8011369b7d9c31fa9fc4",
+          "note": "All 21 originals verified hashes/dimensions; all six target facsimiles reread, 437/441 enlarged. f.218r entries 1–2: Capitan Ylis Belicat (first name provisional) dueño y capitan de la fragata que comun llaman paba larga; surrendered under royal word/protection, pichilingue, free and unwilling to go to Jamaica. Juan Remes explicitly theniente de dicha fragata paba larga, pichilingue, voluntary residence and unwilling to go to Jamaica. Frigate Paba Larga explicitly vessel name, not merely personal alias; do not equate with later brigantine/balandra without evidence. No explicit Reyning alias. f.220r tally 39, 5 English, 3 Irish, 1 Scottish, 30 described collectively as Dutch; individual labels more diverse, not established as full crew muster. Apparent negative 'no hauer benido' in collective statement retained, syntax/contradiction with individual voluntary statements unresolved; Escobedo royal word explicit. No direct Cayman. Private verified ZIP and collation preserved."
+        }
       }
     },
     "381456": {
