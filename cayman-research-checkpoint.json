@@ -316,7 +316,7 @@
       "signature": "INDIFERENTE,2578",
       "date": "1669-01-09",
       "basis": "User-designated highest priority. Laprise, En feuilletant Exquemelin : le cas de Roc le Brésilien, pp.3 n.14 and 12 n.59, cites declaration of an Indigenous witness from Captain Karsten's crew, Cartagena 9 Jan 1669, including Roque reference. Compare with GUATEMALA,22,R.1,N.11AH, PARES 347734 images 406–424, especially 407 and 420. Seek complete declaration and certification; test Castro/Casten/Karsten readings through independent paleography and collation. Parallel copy not independent witness; identity unresolved. Parent date discrepancy 1681–1684; verify exact unit, folios and digital availability before promoting to retrieval queue.",
-      "status": "catalogue_lookup_pending",
+      "status": "parent_verified_no_digital_link",
       "record_id": null,
       "total_images": null,
       "identity_verified": false,
@@ -324,9 +324,11 @@
       "parent_catalogue_id": "447369",
       "parent_catalogue_url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/447369",
       "former_signature": "152-4-22",
-      "catalogue_note": "Laprise p.12 n.59 verifies exact date and Cartagena, indigenous witness in Karsten's crew. PARES parent description reports 1681–1684, creating chronological discrepancy; locate original or duplicate, not assume exact document identity. Revision 14 search failed with HTTP 502/503; retry exact verified parent later. Both Laprise footnotes visually reverified. Moranchel Pocaterra 2007 inventory p.382 independently lists 2578 as Piratas en las Costas de Barlovento, 1681–1684. Direct PARES description/show and legacy host inaccessible through web access; retry using existing GitHub catalogue workflow. Chronological comparator 2541 is not a verified match.",
+      "catalogue_note": "Laprise p.12 n.59 verifies exact date and Cartagena, indigenous witness in Karsten's crew. PARES parent description reports 1681–1684, creating chronological discrepancy; locate original or duplicate, not assume exact document identity. Revision 14 search failed with HTTP 502/503; retry exact verified parent later. Both Laprise footnotes visually reverified. Moranchel Pocaterra 2007 inventory p.382 independently lists 2578 as Piratas en las Costas de Barlovento, 1681–1684. Direct PARES description/show and legacy host inaccessible through web access; retry using existing GitHub catalogue workflow. Chronological comparator 2541 is not a verified match. Revision 18 confirms exact modern and former signatures in live parent description, one legajo, no viewer or child inventory link returned. Former-signature search no results. Alternative 2541 explicitly not digitized; no link to target. Seek AGI or Laprise clarification and precise item/folios; do not assume citation erroneous or target absent.",
       "published_source_url": "https://diable-volant.github.io/flibuste/blog/GdF2021-roc-le-bresilien.pdf",
-      "priority_updated_utc": "2026-12-09T01:57:07.988Z"
+      "priority_updated_utc": "2026-12-09T01:57:07.988Z",
+      "next_action": "Request confirmation of 9 January 1669 Cartagena declaration and exact folios from AGI or Laprise; seek existing copy before paid reproduction.",
+      "catalogue_verified_utc": "2026-12-09T02:04:03.644Z"
     },
     {
       "target_id": "carreno-1669",
@@ -837,7 +839,7 @@
     "effort_is_quota": false
   },
   "catalogue_resolution": {
-    "status": "pending",
+    "status": "resolved_partial",
     "request_commit": "ec9d7a8fca296c9fdf5edb85b7934c9030bcbd3e",
     "revision": 18,
     "signatures": [
@@ -849,7 +851,11 @@
       "english-spy"
     ],
     "submitted_utc": "2026-12-09T01:59:48.139Z",
-    "note": "Explicit user Proceed authorizes this targeted catalogue investigation only; retain general retrieval pause."
+    "note": "Downloaded catalogue ZIP, verified SHA256, inspected catalogue.json. 447369 confirms INDIFERENTE,2578, former INDIFERENTE,152-4-22, Piratas en las Costas de Barlovento, 1681–1684, one legajo, no digital viewer or unique inventory link returned. Exact bare former-signature search returned no data. INDIFERENTE,2541, 447332, 1668–1669, explicitly No Digitalizadas, no verified link to declaration. Exact 1669 item and folios unresolved. No manuscript retrieved.",
+    "run_id": 48209412500,
+    "artifact_id": 16238049538,
+    "artifact_sha256": "bb27dac6ee47fc277f6fa1418ffff0e20d2158d1706ec80e49b3f779816c3c02",
+    "resolved_utc": "2026-12-09T02:04:03.644Z"
   },
   "catalogue_history": [
     {
