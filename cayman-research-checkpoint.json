@@ -98,7 +98,16 @@
     ],
     "fresh_reviewed_ranges": [],
     "last_artifact_id": 16249757872,
-    "last_run_id": 48230282842
+    "last_run_id": 48230282842,
+    "targeted_retrieval": {
+      "range": [
+        430,
+        450
+      ],
+      "request_commit": "15dc5d83f6d2f6a436c3ca7fc534d6bab930c1af",
+      "status": "retrieval_requested",
+      "purpose": "Locate fols.217v–220r; Juan Remes and Paja Larga, 9 April 1672; folio-to-image mapping provisional; no fresh screening credit"
+    }
   },
   "queue": [
     "388986",
