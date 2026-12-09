@@ -1,11 +1,11 @@
 {
   "signatures": [
-    "ESCRIBANIA,316A"
+    "ESCRIBANIA,317A"
   ],
   "verified_parent_ids": {
-    "ESCRIBANIA,316A": "85746"
+    "ESCRIBANIA,317A": "85748"
   },
   "expand_parents": true,
-  "revision": 21,
-  "purpose": "Sequential individual retry authorized by user; after MEXICO,307 resolved non-digitized, verify 1670 Yucatan judicial proceedings ESCRIBANIA,316A and inventory/digital availability for Juan Ignacio earlier examination. Do not assume witness presence."
+  "revision": 22,
+  "purpose": "Next individual retry authorized by user. Verify ESCRIBANIA,317A 1670 Yucatan residencia, scope, inventory and digitization for Juan Ignacio earlier examination. No inference of witness presence."
 }
