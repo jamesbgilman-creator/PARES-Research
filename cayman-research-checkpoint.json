@@ -383,7 +383,7 @@
       "signature": null,
       "date": "1669–1670 (inferred from Delgado tenure)",
       "basis": "AGI MEXICO,48,R.1,N.39, PARES 362709, image 74 / f.36v, examination 20 August 1672 explicitly refers to earlier examination before Don Frutos and English surgeon Luis Ricardo. Previously reviewed source, no repeat full retrieval. Seek earlier judicial record or duplicate in Delgado-era correspondence and residencias. Search Juan Ygnacio, Luis Ricardo, Luis Richardo. Delgado tenure narrows date; no exact date/location established.",
-      "status": "catalogue_resolution_pending",
+      "status": "catalogue_lookup_pending",
       "record_id": null,
       "total_images": null,
       "identity_verified": false,
@@ -862,21 +862,17 @@
     "effort_is_quota": false
   },
   "catalogue_resolution": {
-    "status": "resolved_partial",
-    "request_commit": "3110dfe65b9ce8b2051a255f87430cbb7d90a758",
-    "revision": 21,
+    "status": "pending",
+    "request_commit": "75b554717ff4bae4f48d062cfe7a9890ed0591f5",
+    "revision": 22,
     "signatures": [
-      "ESCRIBANIA,316A"
+      "ESCRIBANIA,317A"
     ],
     "target_ids": [
       "juan-ignacio"
     ],
-    "submitted_utc": "2026-12-09T02:47:48.810Z",
-    "note": "Downloaded ZIP, verified SHA256, inspected catalogue.json. ESCRIBANIA,316A parent 85746, 1670, third legajo, twelve pieces, residencia Rodrigo Flores de Aldana by Frutos Delgado, claims of Pedro Velazquez, Mariana Perea Pantoja, Antonio Munoz, Ignacio de Vargas, Pedro de Estrada. No digital viewer or unique inventory link; cannot conclude non-digitized solely from absence of link. No Ignacio examination located. No manuscript examined.",
-    "run_id": 48215919850,
-    "artifact_id": 16243036705,
-    "artifact_sha256": "79f9d0b8529730d2925037933fd37886bb71dfa4f719ff964e0fab9420dcc6af",
-    "resolved_utc": "2026-12-09T02:49:33.097Z"
+    "submitted_utc": "2026-12-09T02:49:39.832Z",
+    "note": "Third individual retry under user-authorized sequence; general retrieval remains paused."
   },
   "catalogue_history": [
     {
@@ -1174,6 +1170,23 @@
       "artifact_id": 16241114906,
       "artifact_sha256": "02500127e876ddee9d37d1b5a34954085def673cda350d6477d1690cb7e62086",
       "resolved_utc": "2026-12-09T02:47:41.913Z"
+    },
+    {
+      "status": "resolved_partial",
+      "request_commit": "3110dfe65b9ce8b2051a255f87430cbb7d90a758",
+      "revision": 21,
+      "signatures": [
+        "ESCRIBANIA,316A"
+      ],
+      "target_ids": [
+        "juan-ignacio"
+      ],
+      "submitted_utc": "2026-12-09T02:47:48.810Z",
+      "note": "Downloaded ZIP, verified SHA256, inspected catalogue.json. ESCRIBANIA,316A parent 85746, 1670, third legajo, twelve pieces, residencia Rodrigo Flores de Aldana by Frutos Delgado, claims of Pedro Velazquez, Mariana Perea Pantoja, Antonio Munoz, Ignacio de Vargas, Pedro de Estrada. No digital viewer or unique inventory link; cannot conclude non-digitized solely from absence of link. No Ignacio examination located. No manuscript examined.",
+      "run_id": 48215919850,
+      "artifact_id": 16243036705,
+      "artifact_sha256": "79f9d0b8529730d2925037933fd37886bb71dfa4f719ff964e0fab9420dcc6af",
+      "resolved_utc": "2026-12-09T02:49:33.097Z"
     }
   ],
   "research_focus": {
