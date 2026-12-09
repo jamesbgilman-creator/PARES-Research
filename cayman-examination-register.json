@@ -845,6 +845,34 @@
             "hashes_verified": true
           },
           "reviewed_utc": "2026-12-09T00:00:52.137Z"
+        },
+        {
+          "range": [
+            720,
+            751
+          ],
+          "status": "screened",
+          "verification_status": "fresh_visual_screening",
+          "direct_cayman": "none_additional_identified",
+          "method": "Opened sixteen paired full-page original-derived views from validated ZIP.",
+          "blank_images": [
+            749
+          ],
+          "note": "720–726 closing Mateo Calderón statement, Pedro Fernández and Juan Gómez Dávila depositions regarding San Carlos surrender and Isla de Zapotes, Lake Nicaragua. 726–733 Juan de Medina Coto declaration Sept 22 1670; French intentions and staging, uncertain personal names; 732 cites French prisoners' Cartagena declarations forwarded by Gonzalo de Herrera, Marqués de Villalta, copies intercepted by enemy. 733–736 arrest and inventory of Gonzalo de Noguera, repeats Herrera correspondence. 737–745 Pedro Gutiérrez soldier deposition on surrender and subsequent movements in Lake Nicaragua, including Zapotes. 746–748 order of Antonio Fermín de Ávila, Granada 1 Oct 1670, certification November 1670. 749 blank, 750 stamped paper/docket, 751 Junta memorandum concerning bishop of Nicaragua letter of 12 Jan 1667 and Martín Carlos de Mencos, 1666–1667 defense deliberations. No additional direct Cayman reference identified; contextual screening not diplomatic transcription.",
+          "provenance": {
+            "range": [
+              602,
+              751
+            ],
+            "artifact_id": 16227386255,
+            "run_id": 48181511713,
+            "request_commit": "4f8c6b2d13c03432b948f8c1e4118dd7e649ed73",
+            "zip_sha256": "bbafa89080c6fc215154c912424611c2c78c62cdeb17cba94b0fe83ca66b2ef2",
+            "manifest_identity_range_verified": true,
+            "all_150_image_hashes_verified": true,
+            "hashes_verified": true
+          },
+          "reviewed_utc": "2026-12-09T00:06:03.727Z"
         }
       ],
       "retrieved_ranges": [
@@ -919,7 +947,7 @@
           1
         ],
         [
-          720,
+          752,
           813
         ]
       ],
