@@ -144,14 +144,14 @@
         301,
         429
       ],
-      "request_commit": "98a07f69c3f06a6f7b6818e8135aa4c24c0205a5",
-      "retrieval_status": "artifact_consumed",
+      "request_commit": "679646c515d5bbc8c3002106de1169e61737dffd",
+      "retrieval_status": "requested",
       "register_commit": "cb7b7f9cdde75a6c7fb0de1279268e411e4d289b",
       "artifact_id": 16296868314,
       "run_id": 48325723207,
       "requested_range": [
-        271,
-        300
+        301,
+        429
       ],
       "actual_retrieved_range": [
         271,
