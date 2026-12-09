@@ -212,12 +212,15 @@
       ],
       "next_range": null,
       "next_stage": null,
-      "register_commit": "766ff00f4ca468510fc3050713ae4c4d83b98a18",
+      "register_commit": "223805ea4493dc5a5a2dd478ed9f62d210a2b624",
       "captain_lieutenant_working_transcriptions": "complete",
       "nationality_service_working_selected_passages": "complete",
       "completed_utc": "2026-12-09T19:33:22.636Z",
       "source_notes_filename": "PARES-362712-Research-Source-Notes.md",
-      "source_notes_bundle": "PARES-362712-Research-Source-Notes.zip"
+      "source_notes_bundle": "PARES-362712-Research-Source-Notes.zip",
+      "historical_dossier_status": "complete",
+      "historical_dossier_filename": "PARES-362712_Final_Historical_Dossier.pdf",
+      "historical_dossier_pages": 132
     }
   },
   "queue": [
