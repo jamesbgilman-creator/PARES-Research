@@ -1113,13 +1113,51 @@
           "status": "artifact_metadata_verified_not_downloaded",
           "hashes_verified": false,
           "note": "Duplicate retrieval completed before prior review was recovered; no examination credit."
+        },
+        {
+          "range": [
+            430,
+            450
+          ],
+          "artifact_id": 16250166948,
+          "run_id": 48231255751,
+          "request_commit": "15dc5d83f6d2f6a436c3ca7fc534d6bab930c1af",
+          "zip_sha256": "3fb37b7cab2df7324de836aefb86e95b4fa7d5654cff8011369b7d9c31fa9fc4",
+          "hashes_verified": true,
+          "manifest_identity_range_verified": true,
+          "all_21_image_hashes_verified": true
         }
       ],
       "unexamined_ranges": [],
       "catalogue_provenance": {
         "method": "Official PARES printable description and direct viewer verified via alternate fetch; viewer header 652 imgs; display labels reach 654, use global image count and validate manifest."
       },
-      "completion_note": "Prior reported review complete; fresh verification not claimed. Exclude routine duplicate screening. Targeted paleography remains eligible."
+      "completion_note": "Prior reported review complete; fresh verification not claimed. Exclude routine duplicate screening. Targeted paleography remains eligible.",
+      "targeted_reexaminations": [
+        {
+          "key": "362712:436-441:16250166948:targeted-census",
+          "range": [
+            436,
+            441
+          ],
+          "status": "targeted_transcription_complete",
+          "unique_new_images": 0,
+          "verification_status": "fresh_visual_targeted_reexamination",
+          "direct_cayman": "none_identified",
+          "method": "Visually opened six original facsimiles, enlarged image 437 for close paleography; transcribed two entries in full, not all census entries. Original artifact and targeted note privately preserved.",
+          "note": "Folio 217v–220r census dated 9 April 1672. Folio 218r image 437 consecutive captain and lieutenant entries; Juan Remes explicitly lieutenant of same frigate. Both decline return to Jamaica. Names and vessel spelling provisional; historical identity inference not explicit. No direct Cayman reference.",
+          "provenance": {
+            "artifact_id": 16250166948,
+            "run_id": 48231255751,
+            "request_commit": "15dc5d83f6d2f6a436c3ca7fc534d6bab930c1af",
+            "zip_sha256": "3fb37b7cab2df7324de836aefb86e95b4fa7d5654cff8011369b7d9c31fa9fc4",
+            "hashes_verified": true,
+            "manifest_identity_range_verified": true,
+            "all_21_image_hashes_verified": true
+          },
+          "reviewed_utc": "2026-12-09T04:55:51.283Z"
+        }
+      ]
     },
     "381456": {
       "signature": "PANAMA,24,R.1,N.8",
