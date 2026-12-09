@@ -820,6 +820,31 @@
             "hashes_verified": true
           },
           "reviewed_utc": "2026-12-08T23:57:15.710Z"
+        },
+        {
+          "range": [
+            696,
+            719
+          ],
+          "status": "screened",
+          "verification_status": "fresh_visual_screening",
+          "direct_cayman": "none_additional_identified",
+          "method": "Opened twelve paired full-page original-derived views from validated ZIP.",
+          "note": "696–700 completion of Juan Xavier [surname provisional] statement on loss of San Carlos fort, escape and Isla de Zapotes; 700–703 Nicolás Velázquez; 703–707 Roque Sánchez, sailor of the barco luengo (not the privateer Roc); 707–713 sergeant Juan Martín; 713–717 Francisco de Córdoba; 717–719 Mateo Calderón. All Granada Sept 1670, local fort, river and lake events. No additional explicit Cayman identified.",
+          "provenance": {
+            "range": [
+              602,
+              751
+            ],
+            "artifact_id": 16227386255,
+            "run_id": 48181511713,
+            "request_commit": "4f8c6b2d13c03432b948f8c1e4118dd7e649ed73",
+            "zip_sha256": "bbafa89080c6fc215154c912424611c2c78c62cdeb17cba94b0fe83ca66b2ef2",
+            "manifest_identity_range_verified": true,
+            "all_150_image_hashes_verified": true,
+            "hashes_verified": true
+          },
+          "reviewed_utc": "2026-12-09T00:00:52.137Z"
         }
       ],
       "retrieved_ranges": [
@@ -894,7 +919,7 @@
           1
         ],
         [
-          696,
+          720,
           813
         ]
       ],
