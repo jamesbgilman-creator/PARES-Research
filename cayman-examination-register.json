@@ -1263,6 +1263,27 @@
             "zip_digest_rechecked": true
           },
           "reviewed_utc": "2026-12-09T05:17:54.307Z"
+        },
+        {
+          "key": "362712:499-522:16251910378:second-pass",
+          "range": [
+            499,
+            522
+          ],
+          "status": "targeted_second_pass_screened",
+          "verification_status": "fresh_visual_targeted_reexamination",
+          "unique_new_images": 0,
+          "direct_cayman": "none_identified",
+          "method": "Opened paired manuscript facsimiles 499–522 individually in twelve views; reused verified original-derived files. Targeted thematic visual reading, not diplomatic transcription.",
+          "note": "499–501 continuation of Joseph de Nilo [name provisional] on royal English vessels, inspections and enslaved attendants; 501–504 Fernando Cavallon [provisional] confirms envoys, dates of arrival and departure, denies trade; 504–508 Juan de Castilla y Valdes [provisional], calls Don Ricardo Cug and Don Roberto Heber [provisional readings] English gentlemen sent from Jamaica, notes Ricardo went to Merida, witness sold beef with judicial permission. 508–513 Agustin Hurtado de Mendoza, military aide, describes surveillance, embassy reception and provisioning; 513–518 Pedro de Ugarte [provisional], alcalde de la mar, deposition 25 April 1672, describes two Jamaican vessels, interpreters and patrols; 518–520 Manuel Pereira [provisional], ship carpenter, no known trade; 520–522 Francisco Suarez [provisional], military aide, repeats inspection orders and supplies. No further explicit Belicat, Remes, Ramos, Pabalarga or Cayman identified. Repetitive witness denials do not independently establish absence of illicit commerce. Names and precise details subject to collation.",
+          "provenance": {
+            "artifact_id": 16251910378,
+            "run_id": 48233522113,
+            "zip_sha256": "34fd061ee6af1789174b650b667c5b2f971dbd2816c2e345b0dd74e923db25e6",
+            "prior_manifest_hash_validation": true,
+            "zip_digest_rechecked": true
+          },
+          "reviewed_utc": "2026-12-09T05:20:04.416Z"
         }
       ],
       "second_pass": {
@@ -1274,7 +1295,7 @@
           ],
           [
             430,
-            498
+            522
           ]
         ],
         "remaining_ranges": [
@@ -1283,13 +1304,13 @@
             429
           ],
           [
-            499,
+            523,
             652
           ]
         ],
         "status": "in_progress",
         "next_priority": [
-          499,
+          523,
           600
         ],
         "new_unique_images": 0
