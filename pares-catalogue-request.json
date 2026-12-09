@@ -1,11 +1,11 @@
 {
   "signatures": [
-    "ESCRIBANIA,317A"
+    "ESCRIBANIA,317B"
   ],
   "verified_parent_ids": {
-    "ESCRIBANIA,317A": "85748"
+    "ESCRIBANIA,317B": "85749"
   },
   "expand_parents": true,
-  "revision": 22,
-  "purpose": "Next individual retry authorized by user. Verify ESCRIBANIA,317A 1670 Yucatan residencia, scope, inventory and digitization for Juan Ignacio earlier examination. No inference of witness presence."
+  "revision": 23,
+  "purpose": "Next individual retry authorized by user. Verify ESCRIBANIA,317B 1670 Yucatan residencia, scope, inventory and digitization for Juan Ignacio earlier examination. No inference of witness presence."
 }
