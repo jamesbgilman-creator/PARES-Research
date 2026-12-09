@@ -144,13 +144,13 @@
         251,
         300
       ],
-      "request_commit": "0666763afda5fa2fad99eda8e2fdc07f5f70a857",
-      "retrieval_status": "partial_artifact_consumed",
+      "request_commit": "41b39ffb3de2b655834f4d829189058b4305c3d6",
+      "retrieval_status": "requested_recovery",
       "register_commit": "0723e1b89b870c57fc90a5e57b403bd99a5348ad",
       "artifact_id": 16290704279,
       "run_id": 48313844841,
       "requested_range": [
-        151,
+        251,
         300
       ],
       "actual_retrieved_range": [
