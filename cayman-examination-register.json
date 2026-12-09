@@ -1614,6 +1614,56 @@
             ]
           },
           "reviewed_utc": "2026-12-09T14:53:56.170Z"
+        },
+        {
+          "key": "362712:367-377:16295288484:second-pass",
+          "range": [
+            367,
+            377
+          ],
+          "status": "targeted_second_pass_screened",
+          "verification_status": "fresh_visual_targeted_reexamination",
+          "unique_new_images": 0,
+          "direct_cayman": "none_identified",
+          "method": "Actually opened every page in sequential readable original-derived paired views (429 singly). Thematic paleographic screening; complete diplomatic collation deferred.",
+          "note": "367–375 fiscal accusations against Potes brothers and Cristobal Lorenzo Bravo, repeats earlier allegations, not independent testimony. 369 f.184r explicitly names Captain Paxa Larga 'y por otro nombre Gil de las Casas' and soldiers taking worked silver from Cucu launch, 370 describes Hurtado de Mendoza recovering silver from Alejandro Estraton (reading provisional) and return to English master. 371–373 complaints about enemy attacks on coastal commerce and shelter at Laguna de Terminos. 375–377 June 1674 procedural orders and renewed search for earlier inquiry; no explicit Remes or new Cayman.",
+          "provenance": {
+            "artifact_id": 16295288484,
+            "run_id": 48326953109,
+            "zip_sha256": "8784524fb603106b8cbd5785867022a2ea314aef46a77fd0e9b82bc997f4cba6",
+            "all_129_image_hashes_verified": true,
+            "manifest_identity_range_verified": true,
+            "actual_retrieved_range": [
+              301,
+              429
+            ]
+          },
+          "reviewed_utc": "2026-12-09T15:02:58.788Z"
+        },
+        {
+          "key": "362712:378-429:16295288484:second-pass",
+          "range": [
+            378,
+            429
+          ],
+          "status": "targeted_second_pass_screened",
+          "verification_status": "fresh_visual_targeted_reexamination",
+          "unique_new_images": 0,
+          "direct_cayman": "none_identified",
+          "method": "Actually opened every page in sequential readable original-derived paired views (429 singly). Thematic paleographic screening; complete diplomatic collation deferred.",
+          "note": "378–381 contemporaneous March 1672 record of English ship arriving from Jamaica, declaration of English interpreter Isaac (surname provisional) naming America de Londres, captain Andrea/Andres (surname provisional), relates seizure of pirate off Cabo de Cruz and Jamaican governor Thomas Lynch letters. 381–387 formal reception of envoys Don Roberto Gebet/Reber and Don Ricardo Cug (spellings provisional), peace correspondence. 387–394 Spanish copy of Thomas Lynch letter: references peace publication, restitution, Captain David Martin's seizure and detention aboard frigate, penalties against English pirates; letter's exact dual-style date requires collation. 395–404 inspection/reception accounts, March 17–18 embargo on commercial dealings and orders regarding boats, provisioning. 404–410 provisioning requests and letters of Fernando Francisco de Escobedo 19–23 March 1672. 411–418 arrival of second English royal frigate 1 April and firsthand declaration of English captain Juan Maurizio (provisional spelling), 2 April 1672: left Jamaica 29 February with America de Londres, orders to patrol Cabo de Cruz, Cays of Twelve Leagues and other Cuban coast locations (exact readings to collate), apprehend English rebels; reports taking twenty-two English and French men at Cays of Twelve Leagues associated with captured Spanish frigate and handing them and vessels over at Jamaica before continuing to Campeche. Vessel name of smaller frigate uncertain; no identification with Paja Larga's captured squadron established. 419–429 orders regarding provisioning, no trade, departure of Jamaican vessels and protests; 423, 428–429 Escobedo at Campeche intending to depart for Guatemala, April 1672. No direct Cayman encounter or explicit Remes located in these final 52 images. Full artifact 301–429 preserved privately for final collation; no fresh first-pass credit.",
+          "provenance": {
+            "artifact_id": 16295288484,
+            "run_id": 48326953109,
+            "zip_sha256": "8784524fb603106b8cbd5785867022a2ea314aef46a77fd0e9b82bc997f4cba6",
+            "all_129_image_hashes_verified": true,
+            "manifest_identity_range_verified": true,
+            "actual_retrieved_range": [
+              301,
+              429
+            ]
+          },
+          "reviewed_utc": "2026-12-09T15:02:58.788Z"
         }
       ],
       "second_pass": {
@@ -1621,25 +1671,15 @@
         "screened_ranges": [
           [
             1,
-            366
-          ],
-          [
-            430,
             652
           ]
         ],
-        "remaining_ranges": [
-          [
-            367,
-            429
-          ]
-        ],
-        "status": "in_progress",
-        "next_priority": [
-          367,
-          429
-        ],
-        "new_unique_images": 0
+        "remaining_ranges": [],
+        "status": "complete",
+        "next_priority": null,
+        "new_unique_images": 0,
+        "completed_utc": "2026-12-09T15:02:58.788Z",
+        "completion_note": "All 652 images covered by targeted second-pass visual screening, per accumulated register. No new direct Cayman encounter identified. Five original survivor depositions at 223–238 located; exact capture date, Remes/Reyning identity and presence, and Yallahs death circumstances remain unresolved. Final paleographic verification and diplomatic collation are next; prior provisional readings and damage qualifications retained."
       }
     },
     "381456": {
