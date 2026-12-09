@@ -85,6 +85,10 @@
       [
         1,
         150
+      ],
+      [
+        430,
+        450
       ]
     ],
     "unexamined_ranges": [],
@@ -105,8 +109,18 @@
         450
       ],
       "request_commit": "15dc5d83f6d2f6a436c3ca7fc534d6bab930c1af",
-      "status": "retrieval_requested",
-      "purpose": "Locate fols.217v–220r; Juan Remes and Paja Larga, 9 April 1672; folio-to-image mapping provisional; no fresh screening credit"
+      "status": "targeted_transcription_complete",
+      "purpose": "Locate fols.217v–220r; Juan Remes and Paja Larga, 9 April 1672; folio-to-image mapping provisional; no fresh screening credit",
+      "artifact_id": 16250166948,
+      "run_id": 48231255751,
+      "visually_examined": [
+        436,
+        441
+      ],
+      "transcribed_image": 437,
+      "folio": "218r",
+      "unique_new_images": 0,
+      "register_commit": "5f7877734f89e89c453b2be502eb38531a0aac5c"
     }
   },
   "queue": [
