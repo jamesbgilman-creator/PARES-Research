@@ -127,7 +127,7 @@
       "reviewed_ranges": [
         [
           1,
-          132
+          150
         ],
         [
           430,
@@ -136,17 +136,17 @@
       ],
       "remaining_ranges": [
         [
-          133,
+          151,
           429
         ]
       ],
       "next_range": [
-        133,
-        150
+        151,
+        300
       ],
       "request_commit": "d5ef265064f939208ea68a85b223ddfc14f7e52e",
-      "retrieval_status": "artifact_verified",
-      "register_commit": "404e18a6c2b051c5c0a2d67d55fb57be35b1aeaf",
+      "retrieval_status": "next_range_needed",
+      "register_commit": "61e0836544c2d0e6af6501df24560f4f7bc28b1f",
       "artifact_id": 16249757872,
       "run_id": 48230282842
     }
