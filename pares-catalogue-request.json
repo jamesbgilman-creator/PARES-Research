@@ -1,13 +1,18 @@
 {
   "signatures": [
-    "INDIFERENTE,2578",
-    "152-4-22",
-    "INDIFERENTE,2541"
+    "ESCRIBANIA,316A",
+    "ESCRIBANIA,317A",
+    "ESCRIBANIA,317B",
+    "ESCRIBANIA,317C",
+    "MEXICO,307"
   ],
   "verified_parent_ids": {
-    "INDIFERENTE,2578": "447369"
+    "ESCRIBANIA,316A": "85746",
+    "ESCRIBANIA,317A": "85748",
+    "ESCRIBANIA,317B": "85749",
+    "ESCRIBANIA,317C": "85750"
   },
   "expand_parents": true,
-  "revision": 18,
-  "purpose": "Resolve user-designated Cartagena 9 January 1669 Indigenous witness declaration cited twice by Laprise as INDIFERENTE/2578, parallel-copy candidate to GUATEMALA,22,R.1,N.11AH. Recheck verified parent and original historical signature. INDIFERENTE,2541 is a bounded alternative catalogue lead only because published inventory lists 1668–1669 armada/Barlovento consultas; no claim of target identity. No unrelated manuscript retrieval."
+  "revision": 19,
+  "purpose": "User approved next focused investigation of Juan Ignacio's earlier examination before Frutos Delgado c.1669–1670 (known 1672 deposition MEXICO,48,R.1,N.39 image 74). Resolve 1670 Yucatan residencia subunits and MEXICO,307 (published citations attest local 1669–1670 interrogations in this legajo). Look for underlying examinations, enclosures, chronology, precise shelfmarks, digitization and inventories. Do not infer target presence or duplicate previously reviewed records."
 }
