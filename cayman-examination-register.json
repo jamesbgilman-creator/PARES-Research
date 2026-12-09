@@ -1222,6 +1222,39 @@
       ],
       "unexamined_ranges": []
     },
+    "388986": {
+      "signature": "SANTA_FE,43,R.7,N.35",
+      "catalogue_title": "CARTAS DE GOBERNADORES — Carta de D. Pedro de Ulloa Rivadeneyra, Gobernador de Cartagena",
+      "catalogue_date": "1669-12-15",
+      "catalogue_url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/388986",
+      "identity_status": "verified_viewer",
+      "total_images": 4,
+      "status": "retrieval_requested",
+      "priority": {
+        "components": {
+          "chronology": 25,
+          "source_type": 20,
+          "geography": 25,
+          "entities": 10,
+          "enclosures": 2
+        },
+        "score": 82,
+        "basis": "December 1669 Cartagena governor dispatch, third distinct digitized candidate for referenced French prisoner examinations. Viewer confirms four images; exact contents unknown."
+      },
+      "screening": [],
+      "retrieved_ranges": [],
+      "unexamined_ranges": [
+        [
+          1,
+          4
+        ]
+      ],
+      "catalogue_provenance": {
+        "method": "Official PARES description and viewer verified through alternative catalogue access",
+        "parent_id": "388951",
+        "verified_utc": "2026-12-09T03:19:50.769Z"
+      }
+    },
     "388987": {
       "signature": "SANTA_FE,43,R.7,N.36",
       "catalogue_title": "CARTAS DE GOBERNADORES — Carta de D. Pedro de Ulloa Rivadeneyra, Gobernador de Cartagena",
