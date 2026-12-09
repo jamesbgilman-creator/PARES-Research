@@ -1680,6 +1680,60 @@
         "new_unique_images": 0,
         "completed_utc": "2026-12-09T15:02:58.788Z",
         "completion_note": "All 652 images covered by targeted second-pass visual screening, per accumulated register. No new direct Cayman encounter identified. Five original survivor depositions at 223–238 located; exact capture date, Remes/Reyning identity and presence, and Yallahs death circumstances remain unresolved. Final paleographic verification and diplomatic collation are next; prior provisional readings and damage qualifications retained."
+      },
+      "final_collation": {
+        "status": "in_progress",
+        "verified_ranges": [
+          [
+            223,
+            238
+          ]
+        ],
+        "completed_working_transcriptions": [
+          {
+            "witness": "Joseph Perez",
+            "date": "1674-05-21",
+            "images": [
+              223,
+              227
+            ],
+            "folios": "111r–113r",
+            "status": "complete working semi-diplomatic transcription and English translation; unresolved words marked; final editorial review pending"
+          }
+        ],
+        "selected_passages_verified": [
+          {
+            "witness": "Joseph de Guzman",
+            "images": [
+              227,
+              230
+            ]
+          },
+          {
+            "witness": "Domingo de los Reyes",
+            "images": [
+              231,
+              233
+            ]
+          },
+          {
+            "witness": "Francisco de Arce (provisional)",
+            "images": [
+              233,
+              235
+            ]
+          },
+          {
+            "witness": "Simon Ignacio de la Luz",
+            "images": [
+              235,
+              238
+            ]
+          }
+        ],
+        "note": "All 16 original-resolution facsimiles individually reread; byte-identical to source ZIP SHA256 568fdfb0f6aa4e9327a99ca0bd2f886abd307eddb4250d18f34984b250972b87. Private working text preserved. f.112v explicit death reference 'si Gil de las casas no fuera muerto lo hisiera ahorcar'; death reported by 21 May 1674, no death date/place/cause. f.112r fourteen men PLUS boys, not fourteen total; twenty in balandra with Gil. f.116v twenty in brigantine, most boys; twenty in balandra; six shots for two pieces; f.117v six charges, enemy in two vessels and intelligence allegedly two days before capture. Five witness accounts concern capture of brigantine; none names Remes, dates capture absolutely, or explicitly confirms balandra capture. f.116r names another captive Crisostomo of Merida, nine days cutting wood with Domingo and Francisco. f.114v earlier Guzman declaration before Antonio Tello de Aguilar and Juan Bejarano; f.111v references Velarde's first booklet folios 23–24. Enemy assertions about Mateos not independently proven. No direct Cayman. No extra second-pass credit.",
+        "next_stage": "Complete diplomatic transcription and English translation of Guzman, Domingo, Francisco, Simon; then verify 436–441",
+        "updated_utc": "2026-12-09T15:16:13.817Z"
       }
     },
     "381456": {
