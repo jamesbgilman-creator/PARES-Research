@@ -1141,6 +1141,19 @@
           "hashes_verified": true,
           "manifest_identity_range_verified": true,
           "all_150_image_hashes_verified": true
+        },
+        {
+          "range": [
+            601,
+            652
+          ],
+          "artifact_id": 16252258062,
+          "run_id": 48236259510,
+          "request_commit": "7f1616023724c5826bcbe0a286225f9fce9da1bc",
+          "zip_sha256": "cdb66732ee22eacfd6bffae14fcdee3caef32380768f60c2f47587a0e700df23",
+          "hashes_verified": true,
+          "manifest_identity_range_verified": true,
+          "all_52_image_hashes_verified": true
         }
       ],
       "unexamined_ranges": [],
@@ -1347,6 +1360,29 @@
             "zip_digest_rechecked": true
           },
           "reviewed_utc": "2026-12-09T05:28:14.630Z"
+        },
+        {
+          "key": "362712:601-652:16252258062:second-pass",
+          "range": [
+            601,
+            652
+          ],
+          "status": "targeted_second_pass_screened",
+          "verification_status": "fresh_visual_targeted_reexamination",
+          "unique_new_images": 0,
+          "direct_cayman": "none_identified",
+          "method": "Opened all 52 original facsimiles in 26 readable paired views; individually enlarged 612,623,645. Validated ZIP SHA256, exact identity, requested range, all image sizes and hashes. Thematic visual reading, not complete transcription; upper-edge material loss 637–652 (especially 651–652).",
+          "note": "601–602 June 1674 certifications; 603–610 governor's report to viceroy dated June 28 1674; 610–637 fiscal opinion ending December 6 1674. 612 f.305v allegation English captured Gil de las Casas's armadilla after leaving port, allegedly through intelligence from Alonso Matheos; attributed to captured witnesses hearing captors, not independent testimony. 623–624 f.311r–v explicitly 'Gil de las Casas llamado paba larga'; soldiers or sailors reportedly took silver/reales in launch from Ricardo Cug; men detained and silver recovered, alleged proceeds of commerce. 625–636 fiscal recommendations, names and commerce allegations; 634–635 reiterate census and proposed removal of foreigners. 637–640 December 1674 orders and ratification by Juan Lucas, named English/French captains and Mateos's alleged assistance. 641–649 instructions dated December 15 1674 to new governor: 644–645 repeat Gil de las Casas or Pabalarga, order examination of soldiers/sailors regarding silver and crew of armadilla captured explicitly in Laguna de Terminos. 649–652 January–March 1675 correspondence and June 1675 certification, damaged. No additional explicit Remes/Ramos named; date/name of captured vessel and his presence unresolved. Related summaries/orders not independent event counts. Private ZIP, three key originals and transcription note uploaded. No direct Cayman identified in readable portions.",
+          "provenance": {
+            "artifact_id": 16252258062,
+            "run_id": 48236259510,
+            "request_commit": "7f1616023724c5826bcbe0a286225f9fce9da1bc",
+            "zip_sha256": "cdb66732ee22eacfd6bffae14fcdee3caef32380768f60c2f47587a0e700df23",
+            "hashes_verified": true,
+            "manifest_identity_range_verified": true,
+            "all_52_image_hashes_verified": true
+          },
+          "reviewed_utc": "2026-12-09T12:12:53.106Z"
         }
       ],
       "second_pass": {
@@ -1358,23 +1394,19 @@
           ],
           [
             430,
-            600
+            652
           ]
         ],
         "remaining_ranges": [
           [
             11,
             429
-          ],
-          [
-            601,
-            652
           ]
         ],
         "status": "in_progress",
         "next_priority": [
-          601,
-          652
+          11,
+          150
         ],
         "new_unique_images": 0
       }
