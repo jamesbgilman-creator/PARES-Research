@@ -146,7 +146,7 @@
       "next_stage": "final_paleographic_verification_then_diplomatic_transcription_and_chronology"
     },
     "final_collation": {
-      "status": "in_progress",
+      "status": "research_source_notes_complete",
       "verified_ranges": [
         [
           60,
@@ -157,12 +157,44 @@
           131
         ],
         [
+          145,
+          150
+        ],
+        [
+          166,
+          176
+        ],
+        [
+          207,
+          207
+        ],
+        [
           223,
           238
         ],
         [
+          431,
+          434
+        ],
+        [
           436,
           441
+        ],
+        [
+          467,
+          469
+        ],
+        [
+          611,
+          613
+        ],
+        [
+          623,
+          624
+        ],
+        [
+          644,
+          645
         ]
       ],
       "working_transcription_complete": [
@@ -178,14 +210,14 @@
         "Francisco de Arce (provisional)",
         "Simon Ignacio de la Luz"
       ],
-      "next_range": [
-        145,
-        150
-      ],
-      "next_stage": "Verify expedition chronology in 145–150 and 166–176, mixed crew in 207, and official summaries 612,623–624,644–645; distinguish separate capture events and source dependencies",
-      "register_commit": "90a13a0f572e21b62b9d1c271de1309f8ed33306",
+      "next_range": null,
+      "next_stage": null,
+      "register_commit": "766ff00f4ca468510fc3050713ae4c4d83b98a18",
       "captain_lieutenant_working_transcriptions": "complete",
-      "nationality_service_working_selected_passages": "complete"
+      "nationality_service_working_selected_passages": "complete",
+      "completed_utc": "2026-12-09T19:33:22.636Z",
+      "source_notes_filename": "PARES-362712-Research-Source-Notes.md",
+      "source_notes_bundle": "PARES-362712-Research-Source-Notes.zip"
     }
   },
   "queue": [
