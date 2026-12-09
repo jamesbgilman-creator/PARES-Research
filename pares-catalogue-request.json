@@ -1,9 +1,11 @@
 {
   "signatures": [
-    "MEXICO,307"
+    "ESCRIBANIA,316A"
   ],
-  "verified_parent_ids": {},
+  "verified_parent_ids": {
+    "ESCRIBANIA,316A": "85746"
+  },
   "expand_parents": true,
-  "revision": 20,
-  "purpose": "User explicitly requests individual retries, MEXICO,307 first. Resolve exact legajo (not MP-MEXICO,307), inventory and digitization. Published research cites 1668 proceedings against Rodrigo Flores de Aldana and 1669 Yucatan complaints and interrogations. Seek Juan Ignacio earlier examination before Frutos Delgado, but do not infer presence. No other signatures in this run."
+  "revision": 21,
+  "purpose": "Sequential individual retry authorized by user; after MEXICO,307 resolved non-digitized, verify 1670 Yucatan judicial proceedings ESCRIBANIA,316A and inventory/digital availability for Juan Ignacio earlier examination. Do not assume witness presence."
 }
