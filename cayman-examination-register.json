@@ -1284,6 +1284,48 @@
             "zip_digest_rechecked": true
           },
           "reviewed_utc": "2026-12-09T05:20:04.416Z"
+        },
+        {
+          "range": [
+            523,
+            544
+          ],
+          "note": "523–524 continuation of witness on surveillance of the English envoys, no known commerce; 525–528 Sergeant Juan Fernandez Conde describes two Jamaica vessels, permitted provisions, Havana-bound logwood vessels and strict patrols, no observed commercial exchange. 529–531 Sergeant Major Joseph de Cervantes [provisional]; 531–534 Nicolas Sanchez, shipwright; 534–538 Juan Tello; 538–541 Cosme Alvarez; 541–544 Vicente Flores, owner of a launch; all concern Jamaican embassy, surveillance, provisioning and suspected illicit trade in enslaved persons. 544 order dated 28 April 1672 closes inquiry after 23 witnesses, stating no culpability or indication of trade with the Jamaican English or other vessels results from declarations. Later certification of copy follows. No additional explicit Belicat, Remes, Ramos, Pabalarga or Cayman.",
+          "key": "362712:523-544:16251910378:second-pass",
+          "status": "targeted_second_pass_screened",
+          "verification_status": "fresh_visual_targeted_reexamination",
+          "unique_new_images": 0,
+          "direct_cayman": "none_identified",
+          "method": "Actually opened all credited manuscript images in consecutive paired readable views; reused locally verified originals; ZIP SHA256 rechecked. Targeted thematic visual reading, not full diplomatic transcription.",
+          "provenance": {
+            "artifact_id": 16251910378,
+            "run_id": 48233522113,
+            "zip_sha256": "34fd061ee6af1789174b650b667c5b2f971dbd2816c2e345b0dd74e923db25e6",
+            "prior_manifest_hash_validation": true,
+            "zip_digest_rechecked": true
+          },
+          "reviewed_utc": "2026-12-09T05:25:01.050Z"
+        },
+        {
+          "range": [
+            545,
+            570
+          ],
+          "note": "545 certification and new petition by prosecutor Joseph de Ongay (surname provisional), June 1674. 546–549 requests to identify unnamed suspect and arrest/confiscate property of Alonso Matheos el Viejo. 549–555 prosecutorial requests and judicial orders on confronting witnesses and obtaining declarations concerning illicit commerce in Campeche and Laguna de Terminos; proposed torture of Domingo Silvestre and request to examine Geronimo de Torres. 555–558 allegations of purchases of enslaved persons from a vessel from Jamaica; image 556 names its owner as Captain Don Roberto Cug [provisional reading, compare earlier Ricardo Cug; do not merge], allegations against Juan de Frias Salazar and Andres Garcia Bellorin [provisional]. 558–562 requests and orders concerning concealed property, seizure and inventories including Juan Velazano [provisional]. 562–566 witness confrontation orders, ratification by Captain Miguel de Chao [surname provisional], June 12 1674. 567–570 petitions of prisoners Bartolome Perez de Lima and Gaspar Cor de Lima [provisional], alleging lack of access to defense and seeking recusal. These are allegations and procedural actions, not proof of culpability. No additional explicit target names/vessel or direct Cayman identified. No fresh unique first-pass credit.",
+          "key": "362712:545-570:16251910378:second-pass",
+          "status": "targeted_second_pass_screened",
+          "verification_status": "fresh_visual_targeted_reexamination",
+          "unique_new_images": 0,
+          "direct_cayman": "none_identified",
+          "method": "Actually opened all credited manuscript images in consecutive paired readable views; reused locally verified originals; ZIP SHA256 rechecked. Targeted thematic visual reading, not full diplomatic transcription.",
+          "provenance": {
+            "artifact_id": 16251910378,
+            "run_id": 48233522113,
+            "zip_sha256": "34fd061ee6af1789174b650b667c5b2f971dbd2816c2e345b0dd74e923db25e6",
+            "prior_manifest_hash_validation": true,
+            "zip_digest_rechecked": true
+          },
+          "reviewed_utc": "2026-12-09T05:25:01.054Z"
         }
       ],
       "second_pass": {
@@ -1295,7 +1337,7 @@
           ],
           [
             430,
-            522
+            570
           ]
         ],
         "remaining_ranges": [
@@ -1304,13 +1346,13 @@
             429
           ],
           [
-            523,
+            571,
             652
           ]
         ],
         "status": "in_progress",
         "next_priority": [
-          523,
+          571,
           600
         ],
         "new_unique_images": 0
