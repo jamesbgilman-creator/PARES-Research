@@ -63,22 +63,40 @@
     "record_id": "388987",
     "signature": "SANTA_FE,43,R.7,N.36",
     "total_images": 4,
-    "status": "retrieval_requested",
-    "next_range": [
-      1,
-      4
-    ],
+    "status": "reviewed_complete",
+    "next_range": null,
     "next_commit": "5cf9556d366c7c55fb6e608fdb66fd3caf94a31f",
-    "reviewed_ranges": [],
-    "retrieved_ranges": [],
-    "unexamined_ranges": [
+    "reviewed_ranges": [
       [
         1,
         4
       ]
     ],
+    "retrieved_ranges": [
+      [
+        1,
+        4
+      ]
+    ],
+    "unexamined_ranges": [],
     "blocked_ranges": [],
-    "priority_score": 82
+    "priority_score": 82,
+    "reviewed": [
+      1,
+      4
+    ],
+    "fresh_reviewed_ranges": [
+      [
+        1,
+        4
+      ]
+    ],
+    "retrieved": [
+      1,
+      4
+    ],
+    "last_artifact_id": 16244987300,
+    "last_run_id": 48219486666
   },
   "queue": [
     "388987",
@@ -87,12 +105,12 @@
   ],
   "direct_cayman_found": false,
   "last_completed": {
-    "record_id": "388988",
-    "signature": "SANTA_FE,43,R.7,N.37",
-    "reviewed_images": 88,
-    "original_facsimile_count": 79,
-    "archive_blank_count": 9,
-    "completed_utc": "2026-12-09T03:13:15.561Z"
+    "record_id": "388987",
+    "signature": "SANTA_FE,43,R.7,N.36",
+    "reviewed_images": 4,
+    "original_facsimile_count": 3,
+    "archive_blank_count": 1,
+    "completed_utc": "2026-12-09T03:18:08.152Z"
   },
   "opening_screening_followups": {
     "399588-february-letter": {
@@ -172,11 +190,11 @@
     "unknown_count_records": [],
     "source_register_commit": "850acd4e16bf7a8a7073b7d0bc0b773d377bc5ea",
     "note": "Adoption snapshot only; recompute live coverage each cycle. Current retrieval unchanged; historical deferrals retained in register.",
-    "known_completion_remaining": 4,
+    "known_completion_remaining": 0,
     "mandatory_remaining": 0,
-    "priority_remaining": 4,
+    "priority_remaining": 0,
     "large_reserve_remaining": 0,
-    "last_reconciled_utc": "2026-12-09T03:15:16.699Z",
+    "last_reconciled_utc": "2026-12-09T03:18:08.152Z",
     "additional_completion_records": {
       "399586": {
         "new_outstanding_at_screening": 11
@@ -751,7 +769,7 @@
       "priority_score": 89,
       "signature": null,
       "date": "1670 or earlier",
-      "status": "candidate_retrieval_requested",
+      "status": "candidate_screened_target_unresolved",
       "record_id": null,
       "identity_verified": false,
       "novelty_check": "pending",
@@ -770,8 +788,9 @@
           "record_id": "388987",
           "signature": "SANTA_FE,43,R.7,N.36",
           "date": "1670-02-15",
-          "status": "retrieval_requested",
-          "total_images": 4
+          "status": "reviewed_complete",
+          "total_images": 4,
+          "note": "4/4 accounted for. Image 1 explicitly Don Gonzalo de Herrera eldest son of Marqués de Villalta, castellano Bocachica. No prisoners or Cayman; do not conflate son and titleholder."
         },
         {
           "record_id": "388986",
@@ -781,7 +800,7 @@
         }
       ],
       "catalogue_note": "Parent 388951 official inventory 58 digitized units. July 21 and February 15 1670 and December 15 1669 letters by Pedro de Ulloa Rivadeneyra; November 30 1669 N.34 pay of infantry excluded. July viewer shows 88 images in 2 blocks, prioritize full screening. Exact Villalta enclosures unresolved. User-approved explicit targeted retrieval, scheduled broad retrieval remains paused.",
-      "next_action": "Review all four images of 388987 after retrieval; then verify 388986 if target remains unresolved."
+      "next_action": "Verify 388986 and retrieve next candidate; distinguish father/son in Medina Coto reference."
     },
     {
       "target_id": "pizarro-cortes-1687-judicial",
