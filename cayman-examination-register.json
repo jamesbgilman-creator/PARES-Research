@@ -1065,6 +1065,37 @@
       ],
       "completion_note": "812 substantive/blank original facsimiles screened, opening label screened via verified diagnostic screenshot. Full thematic review complete; diplomatic transcription of previously preserved discovery pending."
     },
+    "362712": {
+      "signature": "MEXICO,48,R.1,N.42",
+      "catalogue_title": "Testimonio de autos contra Alonso Mateos, vecino de Campeche, sobre trato y comercio con los ingleses",
+      "catalogue_date": "1675-06-22",
+      "catalogue_url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/362712",
+      "identity_status": "verified_viewer",
+      "total_images": 652,
+      "status": "retrieval_requested",
+      "priority": {
+        "components": {
+          "chronology": 24,
+          "source_type": 25,
+          "geography": 20,
+          "entities": 10,
+          "enclosures": 10
+        },
+        "score": 89,
+        "basis": "User-directed review; catalogue confirms 325 folios, digitized; official viewer returns 652 imgs. Published citations identify 1674 prisoner testimony and captain Cook, Arques, Laguna de Terminos; no direct Cayman established."
+      },
+      "screening": [],
+      "retrieved_ranges": [],
+      "unexamined_ranges": [
+        [
+          1,
+          652
+        ]
+      ],
+      "catalogue_provenance": {
+        "method": "Official PARES printable description and direct viewer verified via alternate fetch; viewer header 652 imgs; display labels reach 654, use global image count and validate manifest."
+      }
+    },
     "381456": {
       "signature": "PANAMA,24,R.1,N.8",
       "catalogue_title": "Carta del presidente interino Agustín de Bracamonte",
