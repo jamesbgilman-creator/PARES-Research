@@ -1553,7 +1553,31 @@
         "reason": "Verified 20-image count; complete manuscript by default.",
         "completed_utc": "2026-12-08T02:00:36.685Z"
       },
-      "completion_note": "20/20 scans cumulatively screened; exact N.29A enclosure found from image 5, prisoner examinations on images 8–19, no explicit Cayman; names and place-name readings require targeted transcription."
+      "completion_note": "20/20 scans cumulatively screened; exact N.29A enclosure found from image 5, prisoner examinations on images 8–19, no explicit Cayman; names and place-name readings require targeted transcription.",
+      "targeted_reexaminations": [
+        {
+          "key": "399144:8-16:16125651650:targeted-paleography-20261209",
+          "range": [
+            8,
+            16
+          ],
+          "status": "targeted_reexamination",
+          "verification_status": "fresh_visual_targeted_reexamination",
+          "unique_new_images": 0,
+          "direct_cayman": "none_identified",
+          "method": "Opened original images 8–16 individually; ZIP SHA256, identity/range, all 19 original file hashes and decoder dimensions verified. Targeted contextual paleography, not full diplomatic transcription.",
+          "note": "Image 8 establishes date 3 Jan 1666. Images 9–13 first released captive Salvador de la Luz (provisional), aged about 50, describes Jamaica, Pedro el Aleman and southern Cuba; 13–16 second captive Antonio Garcia Bolaños (provisional), aged about 40, explicitly names capitan Roque at 13–14; distinguishes Pedro el Aleman from Roque. This is a separate witness from the previously recorded third declaration on 17–18. Batamano canoe seizures described as intended for Nicaragua, not accomplished; no direct Cayman identified. Exact names, routes and full transcription pending. No new unique coverage credited.",
+          "provenance": {
+            "artifact_id": 16125651650,
+            "run_id": 47965650086,
+            "zip_sha256": "4bfe8d9493d3b449aa3460afad388e642f51c70df946b45287cbfcbc28487c89",
+            "hashes_verified": true,
+            "manifest_identity_range_verified": true,
+            "all_19_image_hashes_verified": true
+          },
+          "reviewed_utc": "2026-12-09T03:48:39Z"
+        }
+      ]
     },
     "399558": {
       "signature": "SANTO_DOMINGO,109,R.4,N.80",
