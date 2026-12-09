@@ -1229,7 +1229,7 @@
       "catalogue_url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/388988",
       "identity_status": "verified_viewer",
       "total_images": 88,
-      "status": "review_in_progress",
+      "status": "reviewed_complete",
       "priority": {
         "components": {
           "chronology": 25,
@@ -1261,6 +1261,37 @@
             "all_88_image_hashes_verified": true
           },
           "reviewed_utc": "2026-12-09T03:07:54.556Z"
+        },
+        {
+          "range": [
+            45,
+            88
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "Opened and visually read paired original-resolution facsimiles 45–79 and individually visible archive blank placeholders 80–88. Thematic screening, not full diplomatic transcription.",
+          "blank_images": [
+            80,
+            81,
+            82,
+            83,
+            84,
+            85,
+            86,
+            87,
+            88
+          ],
+          "note": "45–53 defensive letters and orders; 51 explicitly three Spaniards released by pirates, originally captured near Havana; 53 reports examinations ordered on July 11. 54–61 summarized sworn testimony of Luis Jerónimo, native of Seville (reading provisional), married in Havana; captured while fishing near Havana, Bahia Honda, captured Armada de Barlovento patache, English captain Thomas Baas (provisional), sailing near Havana and meeting vessels off Jamaica/Barlovento, names Príncipe and Barrache (readings provisional), Cuba/Baracoa and Santa Marta/Magdalena; Indigenous Felipe as local pilot; Juan and Andrés named as Black pilots. 61–68 second examination Juan Bautista, mariner from Canary Islands (Garachico, provisional), fishing with Alonso near Havana, captured by English, captain Thomas, Príncipe and Bacha (name variants unresolved), Cuban coast, Mompox expedition, describes English privateers' frustration and peace between England and Spain, potential further raids. 69 Alonso Hernández, Cádiz mariner married in Isla de León, corroborates Juan Bautista, captured together. 69–78 subsequent administrative letters, additional declaration of a passenger referenced image 71, defenses and orders. 79 certification Cartagena 16 July 1670 and notarial authentication 30 July (readings provisional). 80–88 PARES explicitly marked Imagen en blanco. No direct Cayman, named Roc, Reyning, Karsten, or specific French prisoner declarations identified. Separate deposition of escaped Englishman not located. Do not equate Spanish/Cuban/Canary captive testimony with French prisoners forwarded by Villalta. Detailed captain identities and chronology require collation.",
+          "provenance": {
+            "artifact_id": 16244121516,
+            "run_id": 48217315002,
+            "request_commit": "5387556db2adff0ecf88d3cd074790fb9b3a9050",
+            "zip_sha256": "f2f5706d5fcdc8a1f4ef464d2632bd33e3db241afac185a559e209b6967ed635",
+            "hashes_verified": true,
+            "manifest_identity_range_verified": true,
+            "all_88_image_hashes_verified": true
+          },
+          "reviewed_utc": "2026-12-09T03:13:15.561Z"
         }
       ],
       "retrieved_ranges": [
@@ -1278,17 +1309,13 @@
           "all_88_image_hashes_verified": true
         }
       ],
-      "unexamined_ranges": [
-        [
-          45,
-          88
-        ]
-      ],
+      "unexamined_ranges": [],
       "catalogue_provenance": {
         "method": "Official PARES description and viewer via alternate direct catalogue access",
         "parent_id": "388951",
         "verified_utc": "2026-12-09T02:58:40.006Z"
-      }
+      },
+      "completion_note": "88/88 image positions visually accounted for, including 9 archive blank placeholders; 79 substantive/document images. No direct Cayman or target Villalta French prisoners. New prisoner testimony locators 54–69 useful for contextual research."
     },
     "399144": {
       "signature": "SANTO_DOMINGO,104,R.4,N.29",
