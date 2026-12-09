@@ -1229,7 +1229,7 @@
       "catalogue_url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/388988",
       "identity_status": "verified_viewer",
       "total_images": 88,
-      "status": "retrieval_requested",
+      "status": "review_in_progress",
       "priority": {
         "components": {
           "chronology": 25,
@@ -1241,11 +1241,46 @@
         "score": 92,
         "basis": "Cartagena governor dispatch July 21 1670, immediately preceding September 22 Medina Coto reference to French prisoner examinations. Verified digitized 88-image viewer with second document block 5–88. No evidence yet that prisoners' declarations are included; author Ulloa not Villalta."
       },
-      "screening": [],
-      "retrieved_ranges": [],
+      "screening": [
+        {
+          "range": [
+            1,
+            44
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "Opened and visually read paired original-resolution facsimiles 1–44, verified all 88 original files' hashes and decoded dimensions; thematic screening, not diplomatic transcription.",
+          "note": "1–4 Pedro de Ulloa Rivadeneyra letter dated Cartagena 21 July 1670, raid attempt on Mompox via Río Magdalena, Indigenous guide Felipe (origin reading provisional), 400 enemy reported, retreat and fighting at Malambo. 5 enclosure explicit shelfmark N.37A, certification by Juan Ximénez de A[s?] (surname provisional), preparations against English enemy from Jamaica. 7–10 report of Indigenous spy at Barrancas/San Blas, landed near Punta del Volcán, expected ship at Sabanilla/mouth of Magdalena, reportedly 22 guns 100 men; governor's order to take declaration, spy retracted earlier account through alleged fear of torment. 11–18 July reports of nine/ten piraguas, local response led by Manuel de Acuña, Diego de Olivares, Juan de Zabaleta, attacks by Indigenous residents of Cotore (spelling provisional), retreat. 19 explicit escaped Englishman (no separate deposition yet located). 20–30 dispatches, fortification orders, enemy reported at mouth and Malambo, 29 four large vessels off Camba/Canba (reading provisional), ten piraguas and 33 canoes. 31–40 coastal movements, ships near Sabanilla, Camacho, warnings of enemy landing for meat or provisions (not Cayman). 41–44 fighting at Malambo, pirates killing livestock and leaving food and plunder, subsequent reports. No explicit Cayman, named Karsten/Roc/Reyning, or Villalta French prisoner deposition in examined range. Names and force counts provisional; do not credit later unseen pages.",
+          "provenance": {
+            "artifact_id": 16244121516,
+            "run_id": 48217315002,
+            "request_commit": "5387556db2adff0ecf88d3cd074790fb9b3a9050",
+            "zip_sha256": "f2f5706d5fcdc8a1f4ef464d2632bd33e3db241afac185a559e209b6967ed635",
+            "hashes_verified": true,
+            "manifest_identity_range_verified": true,
+            "all_88_image_hashes_verified": true
+          },
+          "reviewed_utc": "2026-12-09T03:07:54.556Z"
+        }
+      ],
+      "retrieved_ranges": [
+        {
+          "range": [
+            1,
+            88
+          ],
+          "artifact_id": 16244121516,
+          "run_id": 48217315002,
+          "request_commit": "5387556db2adff0ecf88d3cd074790fb9b3a9050",
+          "zip_sha256": "f2f5706d5fcdc8a1f4ef464d2632bd33e3db241afac185a559e209b6967ed635",
+          "hashes_verified": true,
+          "manifest_identity_range_verified": true,
+          "all_88_image_hashes_verified": true
+        }
+      ],
       "unexamined_ranges": [
         [
-          1,
+          45,
           88
         ]
       ],
