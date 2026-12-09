@@ -1222,6 +1222,39 @@
       ],
       "unexamined_ranges": []
     },
+    "388987": {
+      "signature": "SANTA_FE,43,R.7,N.36",
+      "catalogue_title": "CARTAS DE GOBERNADORES — Carta de D. Pedro de Ulloa Rivadeneyra, Gobernador de Cartagena",
+      "catalogue_date": "1670-02-15",
+      "catalogue_url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/388987",
+      "identity_status": "verified_viewer",
+      "total_images": 4,
+      "status": "retrieval_requested",
+      "priority": {
+        "components": {
+          "chronology": 25,
+          "source_type": 20,
+          "geography": 25,
+          "entities": 10,
+          "enclosures": 2
+        },
+        "score": 82,
+        "basis": "February 1670 Cartagena governor dispatch, related archival series and period of prisoner investigations. Viewer confirms one block of four images. No evidence of specific target declaration yet."
+      },
+      "screening": [],
+      "retrieved_ranges": [],
+      "unexamined_ranges": [
+        [
+          1,
+          4
+        ]
+      ],
+      "catalogue_provenance": {
+        "method": "Official PARES description previously verified; viewer verified via alternate direct catalogue access",
+        "parent_id": "388951",
+        "verified_utc": "2026-12-09T03:15:16.699Z"
+      }
+    },
     "388988": {
       "signature": "SANTA_FE,43,R.7,N.37",
       "catalogue_title": "CARTAS DE GOBERNADORES — Carta de D. Pedro de Ulloa Rivadeneyra, Gobernador de Cartagena",
