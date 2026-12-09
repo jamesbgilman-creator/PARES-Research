@@ -84,7 +84,7 @@
     "retrieved_ranges": [
       [
         1,
-        150
+        250
       ],
       [
         430,
@@ -127,7 +127,7 @@
       "reviewed_ranges": [
         [
           1,
-          150
+          182
         ],
         [
           430,
@@ -136,23 +136,28 @@
       ],
       "remaining_ranges": [
         [
-          151,
+          183,
           429
         ]
       ],
       "next_range": [
-        151,
-        300
+        183,
+        250
       ],
       "request_commit": "0666763afda5fa2fad99eda8e2fdc07f5f70a857",
-      "retrieval_status": "requested",
-      "register_commit": "61e0836544c2d0e6af6501df24560f4f7bc28b1f",
-      "artifact_id": 16249757872,
-      "run_id": 48230282842,
+      "retrieval_status": "partial_artifact_verified",
+      "register_commit": "7c4c5e01f342786d07ec06e087b3d3d430bb1eb2",
+      "artifact_id": 16290704279,
+      "run_id": 48313844841,
       "requested_range": [
         151,
         300
-      ]
+      ],
+      "actual_retrieved_range": [
+        151,
+        250
+      ],
+      "retrieval_error": "Locator.wait_for: Timeout 30000ms exceeded waiting for visorImpresionForm link; 251–300 unattempted"
     }
   },
   "queue": [
