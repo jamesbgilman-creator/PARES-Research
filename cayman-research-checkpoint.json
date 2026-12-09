@@ -144,6 +144,30 @@
       "retrieval_error": null,
       "completed_utc": "2026-12-09T15:03:03.181Z",
       "next_stage": "final_paleographic_verification_then_diplomatic_transcription_and_chronology"
+    },
+    "final_collation": {
+      "status": "in_progress",
+      "verified_ranges": [
+        [
+          223,
+          238
+        ]
+      ],
+      "working_transcription_complete": [
+        "Joseph Perez"
+      ],
+      "selected_passages_verified": [
+        "Joseph de Guzman",
+        "Domingo de los Reyes",
+        "Francisco de Arce (provisional)",
+        "Simon Ignacio de la Luz"
+      ],
+      "next_range": [
+        227,
+        238
+      ],
+      "next_stage": "Complete remaining four survivor transcriptions and translations, then 436–441",
+      "register_commit": "2d4c207758f2bab93239df41588f43273f6b1b5d"
     }
   },
   "queue": [
