@@ -1589,6 +1589,31 @@
             ]
           },
           "reviewed_utc": "2026-12-09T14:50:04.910Z"
+        },
+        {
+          "key": "362712:325-366:16295288484:second-pass",
+          "range": [
+            325,
+            366
+          ],
+          "status": "targeted_second_pass_screened",
+          "verification_status": "fresh_visual_targeted_reexamination",
+          "unique_new_images": 0,
+          "direct_cayman": "none_identified",
+          "method": "Opened all 42 pages in 21 consecutive readable paired views from verified originals.",
+          "note": "325–327 conclusion of Bartolome Potes confession, denies alleged 5500 pesos cargo and payments to Cucu's cashier Alejandro Estrat(on) (provisional) and inducement of Velarde. 327–330 Cristobal Lorenzo Bravo, 7 June 1674, age 64, native Lepe near Ayamonte, denies trading with Cucu and claims two enslaved boys were bought via Juan Marquez in Havana. 331–338 orders and Diego Carrillo opinion, weighs sufficiency of evidence and hearsay. 339–341 f.169r–170r contemporary copy of Melchor de Larrosa letter, Campeche 17 June 1672: Gaspar Potes returned from Laguna de Terminos without recovery of vessels, brought two letters, English sealed, Dutch unsealed; 341–342 contemporary inspection dated 16 June 1672 by Joseph de la Barreda y Zarate and guard, found small chest of clothing and three empty jars, contrasts later accusations. 343–352 judicial edicts, arrests and search for prior 1672 inquiry; 351 notary Pedro Alvarez Miranda certifies prior inquiry late April or early May 1672 in response to Solis Osorio report of dealings with vessels under Don Ricardo Cog and Don Roberto Gebet (readings provisional), 23 or 24 witnesses, proceedings delivered to Juan Bejarano, no longer with certifying notary; 352–366 prosecutor Joseph de Ongay (provisional) formal charges against Potes brothers, details alleged illicit commerce at Laguna, English Don Roberto Cuc and Dutch Arques, cargoes and separate 1673 Aldana pingue capture. These are allegations, not independent proof. No new explicit Paja Larga/Remes or direct Cayman identified. Full diplomatic collation deferred.",
+          "provenance": {
+            "artifact_id": 16295288484,
+            "run_id": 48326953109,
+            "zip_sha256": "8784524fb603106b8cbd5785867022a2ea314aef46a77fd0e9b82bc997f4cba6",
+            "all_129_image_hashes_verified": true,
+            "manifest_identity_range_verified": true,
+            "actual_retrieved_range": [
+              301,
+              429
+            ]
+          },
+          "reviewed_utc": "2026-12-09T14:53:56.170Z"
         }
       ],
       "second_pass": {
@@ -1596,7 +1621,7 @@
         "screened_ranges": [
           [
             1,
-            324
+            366
           ],
           [
             430,
@@ -1605,13 +1630,13 @@
         ],
         "remaining_ranges": [
           [
-            325,
+            367,
             429
           ]
         ],
         "status": "in_progress",
         "next_priority": [
-          325,
+          367,
           429
         ],
         "new_unique_images": 0
