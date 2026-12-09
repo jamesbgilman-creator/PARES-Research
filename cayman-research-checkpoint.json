@@ -383,7 +383,7 @@
       "signature": null,
       "date": "1669–1670 (inferred from Delgado tenure)",
       "basis": "AGI MEXICO,48,R.1,N.39, PARES 362709, image 74 / f.36v, examination 20 August 1672 explicitly refers to earlier examination before Don Frutos and English surgeon Luis Ricardo. Previously reviewed source, no repeat full retrieval. Seek earlier judicial record or duplicate in Delgado-era correspondence and residencias. Search Juan Ygnacio, Luis Ricardo, Luis Richardo. Delgado tenure narrows date; no exact date/location established.",
-      "status": "catalogue_resolution_pending",
+      "status": "catalogue_lookup_pending",
       "record_id": null,
       "total_images": null,
       "identity_verified": false,
@@ -868,21 +868,17 @@
     "effort_is_quota": false
   },
   "catalogue_resolution": {
-    "status": "access_failed",
-    "request_commit": "75b554717ff4bae4f48d062cfe7a9890ed0591f5",
-    "revision": 22,
+    "status": "pending",
+    "request_commit": "7c01dda070480ba67976cbda0c51ebfce8ae5d35",
+    "revision": 23,
     "signatures": [
-      "ESCRIBANIA,317A"
+      "ESCRIBANIA,317B"
     ],
     "target_ids": [
       "juan-ignacio"
     ],
-    "submitted_utc": "2026-12-09T02:49:39.832Z",
-    "note": "Downloaded ZIP, verified SHA256 and inspected catalogue.json. ESCRIBANIA,317A HTTP502; no description or inventory recovered. No negative inference or manuscript examination.",
-    "run_id": 48216150217,
-    "artifact_id": 16244101025,
-    "artifact_sha256": "106187c0e6ec7ed38b45c2d70d2d20f9f1bb95ea0c1fc93b254bc3fd2dd705f1",
-    "resolved_utc": "2026-12-09T02:52:10.189Z"
+    "submitted_utc": "2026-12-09T02:52:19.175Z",
+    "note": "Fourth individual retry under user-authorized sequence; general retrieval remains paused."
   },
   "catalogue_history": [
     {
@@ -1197,6 +1193,23 @@
       "artifact_id": 16243036705,
       "artifact_sha256": "79f9d0b8529730d2925037933fd37886bb71dfa4f719ff964e0fab9420dcc6af",
       "resolved_utc": "2026-12-09T02:49:33.097Z"
+    },
+    {
+      "status": "access_failed",
+      "request_commit": "75b554717ff4bae4f48d062cfe7a9890ed0591f5",
+      "revision": 22,
+      "signatures": [
+        "ESCRIBANIA,317A"
+      ],
+      "target_ids": [
+        "juan-ignacio"
+      ],
+      "submitted_utc": "2026-12-09T02:49:39.832Z",
+      "note": "Downloaded ZIP, verified SHA256 and inspected catalogue.json. ESCRIBANIA,317A HTTP502; no description or inventory recovered. No negative inference or manuscript examination.",
+      "run_id": 48216150217,
+      "artifact_id": 16244101025,
+      "artifact_sha256": "106187c0e6ec7ed38b45c2d70d2d20f9f1bb95ea0c1fc93b254bc3fd2dd705f1",
+      "resolved_utc": "2026-12-09T02:52:10.189Z"
     }
   ],
   "research_focus": {
