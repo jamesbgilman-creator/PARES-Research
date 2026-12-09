@@ -62,13 +62,13 @@
   "current": {
     "record_id": "347734",
     "signature": "GUATEMALA,22,R.1,N.11",
-    "status": "active_partial",
+    "status": "retrieval_requested",
     "next_range": [
       752,
       813
     ],
     "total_images": 813,
-    "next_commit": "4f8c6b2d13c03432b948f8c1e4118dd7e649ed73",
+    "next_commit": "3093384394dcff43c5c335938be7d6123d8476ba",
     "reviewed": [
       2,
       751
@@ -832,6 +832,19 @@
       "identity_verified": false,
       "novelty_check": "pending",
       "basis": "PARES 347734 image 61, Junta summary of 30 May letter: Englishman ashore at Cartagena declared fourteen vessels departed Jamaica; Cartagena governor transmitted news to Panama president and testimony to Mencos. Find original declaration or duplicate; Cayman not established."
+    },
+    {
+      "target_id": "cartagena-french-prisoners-1670",
+      "title": "French prisoner declarations forwarded by Marqués de Villalta",
+      "priority_score": 89,
+      "signature": null,
+      "date": "1670 or earlier",
+      "status": "catalogue_resolution_pending",
+      "record_id": null,
+      "identity_verified": false,
+      "novelty_check": "pending",
+      "basis": "PARES 347734 image 732, declaration of Juan de Medina Coto dated 22 September 1670: references declarations of French prisoners interrogated in Cartagena, forwarded by Gonzalo de Herrera, Marqués de Villalta. Copies sent toward Nicaragua reportedly intercepted. Image 736 records correspondence. Locate original Cartagena proceedings or independent copies; no direct Cayman reference established.",
+      "source_locator": "PARES 347734 images 726–733,736"
     }
   ],
   "target_queue_policy": {
