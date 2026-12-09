@@ -154,7 +154,11 @@
         ]
       ],
       "working_transcription_complete": [
-        "Joseph Perez"
+        "Joseph Perez",
+        "Joseph de Guzman",
+        "Domingo de los Reyes",
+        "Francisco de Arce (provisional)",
+        "Simon Ignacio de la Luz"
       ],
       "selected_passages_verified": [
         "Joseph de Guzman",
@@ -163,11 +167,11 @@
         "Simon Ignacio de la Luz"
       ],
       "next_range": [
-        227,
-        238
+        436,
+        441
       ],
-      "next_stage": "Complete remaining four survivor transcriptions and translations, then 436–441",
-      "register_commit": "2d4c207758f2bab93239df41588f43273f6b1b5d"
+      "next_stage": "Verify and transcribe Belicat and Remes declarations",
+      "register_commit": "dc3b1c91aa4006df92d89365547bfcc9fb396541"
     }
   },
   "queue": [
