@@ -131,7 +131,7 @@
         ],
         [
           430,
-          570
+          600
         ]
       ],
       "remaining_ranges": [
@@ -140,19 +140,19 @@
           429
         ],
         [
-          571,
+          601,
           652
         ]
       ],
       "next_range": [
-        571,
-        600
+        601,
+        652
       ],
-      "request_commit": "666be2b47fbaaac34ff341efc831f576d8f10694",
-      "retrieval_status": "artifact_verified",
-      "register_commit": "956140150d14e637c5c2d262fd95f0bfcad96c13",
-      "artifact_id": 16251910378,
-      "run_id": 48233522113
+      "request_commit": "7f1616023724c5826bcbe0a286225f9fce9da1bc",
+      "retrieval_status": "retrieval_requested",
+      "register_commit": "93d004fe93054c631dcbbc50fb2c3fbadd63fad3",
+      "artifact_id": null,
+      "run_id": null
     }
   },
   "queue": [
