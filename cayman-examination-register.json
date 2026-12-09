@@ -16,7 +16,7 @@
       "catalogue_url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/347734",
       "identity_status": "verified_viewer",
       "total_images": 813,
-      "status": "label_exception_pending",
+      "status": "reviewed_complete",
       "priority": {
         "components": {
           "chronology": 25,
@@ -928,6 +928,25 @@
             "hashes_verified": true
           },
           "reviewed_utc": "2026-12-09T00:16:05.038Z"
+        },
+        {
+          "range": [
+            1,
+            1
+          ],
+          "status": "screened",
+          "verification_status": "diagnostic_visual_label_only",
+          "direct_cayman": "none_identified",
+          "method": "Downloaded original failed retrieval ZIP, verified SHA256, manifest identity and requested range, and actually opened diagnostic.png. Complete label visible in PARES print-view screenshot; original JPEG bytes unavailable due size validator. Not credited as original facsimile.",
+          "note": "Archival title label reads '1667 a 1671 / Sre. lo sucedido en aquella provincia / con los cosarios Yngleses' (abbreviation provisional). No substantive testimony; no Cayman. All image positions visually screened.",
+          "provenance": {
+            "artifact_id": 16131097116,
+            "run_id": 47978091196,
+            "zip_sha256": "2b663471dea60cbec91b839b1505736ce7d8257d123e7072ec686d771e734d27",
+            "manifest_identity_range_verified": true,
+            "original_jpeg_available": false
+          },
+          "reviewed_utc": "2026-12-09T00:17:06.145Z"
         }
       ],
       "retrieved_ranges": [
@@ -1009,12 +1028,7 @@
           "hashes_verified": true
         }
       ],
-      "unexamined_ranges": [
-        [
-          1,
-          1
-        ]
-      ],
+      "unexamined_ranges": [],
       "catalogue_provenance": {
         "artifact_id": 16130014337,
         "run_id": 47977736095,
@@ -1042,7 +1056,14 @@
           "note": "Actual archive contains diagnostic.png and manifest.json, no original JPEG. Diagnostic visibly shows complete small docket with matching signature and text '1667 a 1671 ... lo sucedido en aquella provincia con los cosarios Ingleses'. Manifest reports 813 images. Docket read for orientation only; image 1 remains outstanding for validated original recovery. No Cayman reference in label.",
           "utc": "2026-12-08T03:22:54.695Z"
         }
-      ]
+      ],
+      "original_file_exceptions": [
+        [
+          1,
+          1
+        ]
+      ],
+      "completion_note": "812 substantive/blank original facsimiles screened, opening label screened via verified diagnostic screenshot. Full thematic review complete; diplomatic transcription of previously preserved discovery pending."
     },
     "381456": {
       "signature": "PANAMA,24,R.1,N.8",
