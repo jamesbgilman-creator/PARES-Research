@@ -804,7 +804,26 @@
         }
       ],
       "catalogue_note": "Parent 388951 official inventory 58 digitized units. July 21 and February 15 1670 and December 15 1669 letters by Pedro de Ulloa Rivadeneyra; November 30 1669 N.34 pay of infantry excluded. July viewer shows 88 images in 2 blocks, prioritize full screening. Exact Villalta enclosures unresolved. User-approved explicit targeted retrieval, scheduled broad retrieval remains paused.",
-      "next_action": "Re-read exact Medina Coto source images 732 and 736 for sender/recipient and precise archival tracing before further retrieval."
+      "next_action": "Trace ordered notarial extracts in remaining San Carlos judicial dossier and parallel Nicaragua/Guatemala correspondence, using exact names and September 1670 dates. Consider sender's correspondence outside Cartagena governor series.",
+      "reference_recheck": {
+        "record_id": "347734",
+        "images": [
+          732,
+          736,
+          737,
+          738,
+          739,
+          740,
+          741,
+          742,
+          743
+        ],
+        "artifact_id": 16227386255,
+        "zip_sha256": "bbafa89080c6fc215154c912424611c2c78c62cdeb17cba94b0fe83ca66b2ef2",
+        "method": "Reopened original JPEGs, matching SHA256 in manifest; not new coverage.",
+        "note": "732 expressly names 'don Gonzalo de Herrera Marques de Villalta' as sender of a letter to Medina Coto mentioning 'unas declaraciones hechas en Cartaxena por unos franceses prisioneros'. Letters had been on frigate seized by enemy; Medina Coto handed his letter and others to Gonzalo de Noguera (reading supported by 738). 736 inventory mentions three letters from Herrera and two from a pilot (name uncertain), recovered papers; orders notary to extract chapters about enemy news and then return letters to owners. 737–743 begin and continue Pedro Gutiérrez testimony, Granada 30 September 1670, about San Carlos; not the ordered letter extracts. Exact copied chapters or original French declarations not yet located. Do not conflate father and son automatically. No new Cayman encounter.",
+        "reviewed_utc": "2026-12-09T03:43:30.508Z"
+      }
     },
     {
       "target_id": "pizarro-cortes-1687-judicial",
