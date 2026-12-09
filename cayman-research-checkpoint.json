@@ -383,13 +383,13 @@
       "signature": null,
       "date": "1669–1670 (inferred from Delgado tenure)",
       "basis": "AGI MEXICO,48,R.1,N.39, PARES 362709, image 74 / f.36v, examination 20 August 1672 explicitly refers to earlier examination before Don Frutos and English surgeon Luis Ricardo. Previously reviewed source, no repeat full retrieval. Seek earlier judicial record or duplicate in Delgado-era correspondence and residencias. Search Juan Ygnacio, Luis Ricardo, Luis Richardo. Delgado tenure narrows date; no exact date/location established.",
-      "status": "catalogue_lookup_pending",
+      "status": "catalogue_resolution_pending",
       "record_id": null,
       "total_images": null,
       "identity_verified": false,
       "novelty_check": "pending",
       "source_locator": "362709 image 74; see also images 71–75; distinguish report images 246–252 from sworn testimony.",
-      "catalogue_note": "Revision 16 confirms Delgado residencia 85754 (6 pieces), Aldana proceedings 85744 (microfilmed) and related 85751/85752 not digitized. Exact earlier Ignacio examination unresolved. Prior Dec 4 catalogue review identified 316A,317A/B/C as additional 1670 residencias; use targeted catalogue expansion. MEXICO,307 is a comparator containing documented Campeche interrogation of Juan Ake 1 Oct 1669 (ff.16–18v, published citation), not evidence of Ignacio. Prior 364655/364662 partial screening reported no explicit Cayman; no duplicate credit. Search Dutch, legless, baptized at Merida around 1669, Luis Ricardo, Juan Ygnacio. Revision 19: all five catalogue requests HTTP 502; exact examination unresolved. Retry via alternate access route. Revision 20 individual retry resolved MEXICO,307 parent 369461, 1667–1670, not digitized, no item inventory; Ignacio presence unverified.",
+      "catalogue_note": "Revision 16 confirms Delgado residencia 85754 (6 pieces), Aldana proceedings 85744 (microfilmed) and related 85751/85752 not digitized. Exact earlier Ignacio examination unresolved. Prior Dec 4 catalogue review identified 316A,317A/B/C as additional 1670 residencias; use targeted catalogue expansion. MEXICO,307 is a comparator containing documented Campeche interrogation of Juan Ake 1 Oct 1669 (ff.16–18v, published citation), not evidence of Ignacio. Prior 364655/364662 partial screening reported no explicit Cayman; no duplicate credit. Search Dutch, legless, baptized at Merida around 1669, Luis Ricardo, Juan Ygnacio. Revision 19: all five catalogue requests HTTP 502; exact examination unresolved. Retry via alternate access route. Revision 20 individual retry resolved MEXICO,307 parent 369461, 1667–1670, not digitized, no item inventory; Ignacio presence unverified. Revision 21 confirms 316A, 1670 Delgado residencia of Aldana, third legajo, twelve pieces primarily named claims, no viewer or inventory link. Juan Ignacio unresolved.",
       "individual_retry_queue": [
         "MEXICO,307",
         "ESCRIBANIA,316A",
@@ -404,6 +404,13 @@
           "parent_catalogue_id": "369461",
           "former_signature": "MEXICO,60-3-7",
           "revision": 20
+        },
+        {
+          "signature": "ESCRIBANIA,316A",
+          "status": "parent_verified_no_digital_link",
+          "parent_catalogue_id": "85746",
+          "revision": 21,
+          "pieces": 12
         }
       ]
     },
@@ -855,7 +862,7 @@
     "effort_is_quota": false
   },
   "catalogue_resolution": {
-    "status": "pending",
+    "status": "resolved_partial",
     "request_commit": "3110dfe65b9ce8b2051a255f87430cbb7d90a758",
     "revision": 21,
     "signatures": [
@@ -865,7 +872,11 @@
       "juan-ignacio"
     ],
     "submitted_utc": "2026-12-09T02:47:48.810Z",
-    "note": "Second individual retry under user-authorized sequence; general retrieval remains paused."
+    "note": "Downloaded ZIP, verified SHA256, inspected catalogue.json. ESCRIBANIA,316A parent 85746, 1670, third legajo, twelve pieces, residencia Rodrigo Flores de Aldana by Frutos Delgado, claims of Pedro Velazquez, Mariana Perea Pantoja, Antonio Munoz, Ignacio de Vargas, Pedro de Estrada. No digital viewer or unique inventory link; cannot conclude non-digitized solely from absence of link. No Ignacio examination located. No manuscript examined.",
+    "run_id": 48215919850,
+    "artifact_id": 16243036705,
+    "artifact_sha256": "79f9d0b8529730d2925037933fd37886bb71dfa4f719ff964e0fab9420dcc6af",
+    "resolved_utc": "2026-12-09T02:49:33.097Z"
   },
   "catalogue_history": [
     {
