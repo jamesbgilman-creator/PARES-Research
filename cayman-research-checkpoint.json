@@ -63,22 +63,48 @@
     "record_id": "388988",
     "signature": "SANTA_FE,43,R.7,N.37",
     "total_images": 88,
-    "status": "retrieval_requested",
+    "status": "review_in_progress",
     "next_range": [
-      1,
+      45,
       88
     ],
     "next_commit": "5387556db2adff0ecf88d3cd074790fb9b3a9050",
-    "reviewed_ranges": [],
-    "retrieved_ranges": [],
-    "unexamined_ranges": [
+    "reviewed_ranges": [
+      [
+        1,
+        44
+      ]
+    ],
+    "retrieved_ranges": [
       [
         1,
         88
       ]
     ],
+    "unexamined_ranges": [
+      [
+        45,
+        88
+      ]
+    ],
     "blocked_ranges": [],
-    "priority_score": 92
+    "priority_score": 92,
+    "reviewed": [
+      1,
+      44
+    ],
+    "fresh_reviewed_ranges": [
+      [
+        1,
+        44
+      ]
+    ],
+    "retrieved": [
+      1,
+      88
+    ],
+    "last_artifact_id": 16244121516,
+    "last_run_id": 48217315002
   },
   "queue": [
     "388988",
@@ -171,11 +197,11 @@
     "unknown_count_records": [],
     "source_register_commit": "850acd4e16bf7a8a7073b7d0bc0b773d377bc5ea",
     "note": "Adoption snapshot only; recompute live coverage each cycle. Current retrieval unchanged; historical deferrals retained in register.",
-    "known_completion_remaining": 88,
+    "known_completion_remaining": 44,
     "mandatory_remaining": 0,
-    "priority_remaining": 88,
+    "priority_remaining": 44,
     "large_reserve_remaining": 0,
-    "last_reconciled_utc": "2026-12-09T02:58:40.006Z",
+    "last_reconciled_utc": "2026-12-09T03:07:54.556Z",
     "additional_completion_records": {
       "399586": {
         "new_outstanding_at_screening": 11
@@ -750,7 +776,7 @@
       "priority_score": 89,
       "signature": null,
       "date": "1670 or earlier",
-      "status": "candidate_retrieval_requested",
+      "status": "candidate_review_in_progress",
       "record_id": null,
       "identity_verified": false,
       "novelty_check": "pending",
@@ -1238,7 +1264,7 @@
     "updated_utc": "2026-12-08T03:14:22.419Z"
   },
   "lease": null,
-  "last_reconciled_utc": "2026-12-09T00:17:06.145Z",
+  "last_reconciled_utc": "2026-12-09T03:07:54.556Z",
   "completed_discoveries": [
     {
       "record_id": "347734",
