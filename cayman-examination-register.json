@@ -1229,7 +1229,7 @@
       "catalogue_url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/388986",
       "identity_status": "verified_viewer",
       "total_images": 4,
-      "status": "retrieval_requested",
+      "status": "reviewed_complete",
       "priority": {
         "components": {
           "chronology": 25,
@@ -1241,19 +1241,53 @@
         "score": 82,
         "basis": "December 1669 Cartagena governor dispatch, third distinct digitized candidate for referenced French prisoner examinations. Viewer confirms four images; exact contents unknown."
       },
-      "screening": [],
-      "retrieved_ranges": [],
-      "unexamined_ranges": [
-        [
-          1,
-          4
-        ]
+      "screening": [
+        {
+          "range": [
+            1,
+            4
+          ],
+          "status": "screened",
+          "direct_cayman": "none_identified",
+          "method": "Verified ZIP SHA256, manifest record/signature/range, all four image SHA256 hashes, byte lengths and decoded dimensions. Opened and visually examined each image separately.",
+          "blank_images": [
+            3
+          ],
+          "note": "Images 1–2 governor Ulloa Rivadeneyra letter Cartagena 15 December 1669: dispute concerning Dominican religious granted permission by their general to travel to Rome, provincial Fray Juan de Castañeda (reading provisional), Royal Audiencia provisions protecting their departure; governor explains compliance and transmits supporting testimony. No privateer or Cayman material. Image 3 PARES blank placeholder. Image 4 administrative docket. Tears/bleed-through but main letter readable; thematic screening, not diplomatic transcription.",
+          "provenance": {
+            "artifact_id": 16245462011,
+            "run_id": 48220058360,
+            "request_commit": "f31097a679d4f15f2e1be841802aa72399b9e25c",
+            "zip_sha256": "f3d3147f5d106a216776c758acf24279396342b839bad54d54f62e65161c1e33",
+            "hashes_verified": true,
+            "manifest_identity_range_verified": true,
+            "all_4_image_hashes_verified": true
+          },
+          "reviewed_utc": "2026-12-09T03:41:38.221Z"
+        }
       ],
+      "retrieved_ranges": [
+        {
+          "range": [
+            1,
+            4
+          ],
+          "artifact_id": 16245462011,
+          "run_id": 48220058360,
+          "request_commit": "f31097a679d4f15f2e1be841802aa72399b9e25c",
+          "zip_sha256": "f3d3147f5d106a216776c758acf24279396342b839bad54d54f62e65161c1e33",
+          "hashes_verified": true,
+          "manifest_identity_range_verified": true,
+          "all_4_image_hashes_verified": true
+        }
+      ],
+      "unexamined_ranges": [],
       "catalogue_provenance": {
         "method": "Official PARES description and viewer verified through alternative catalogue access",
         "parent_id": "388951",
         "verified_utc": "2026-12-09T03:19:50.769Z"
-      }
+      },
+      "completion_note": "4/4 visually accounted for, three manuscript images and one blank; ecclesiastical matter unrelated to target."
     },
     "388987": {
       "signature": "SANTA_FE,43,R.7,N.36",
