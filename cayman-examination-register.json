@@ -1222,6 +1222,39 @@
       ],
       "unexamined_ranges": []
     },
+    "388988": {
+      "signature": "SANTA_FE,43,R.7,N.37",
+      "catalogue_title": "CARTAS DE GOBERNADORES — Carta de D. Pedro de Ulloa Rivadeneyra, Gobernador de Cartagena",
+      "catalogue_date": "1670-07-21",
+      "catalogue_url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/388988",
+      "identity_status": "verified_viewer",
+      "total_images": 88,
+      "status": "retrieval_requested",
+      "priority": {
+        "components": {
+          "chronology": 25,
+          "source_type": 22,
+          "geography": 25,
+          "entities": 10,
+          "enclosures": 10
+        },
+        "score": 92,
+        "basis": "Cartagena governor dispatch July 21 1670, immediately preceding September 22 Medina Coto reference to French prisoner examinations. Verified digitized 88-image viewer with second document block 5–88. No evidence yet that prisoners' declarations are included; author Ulloa not Villalta."
+      },
+      "screening": [],
+      "retrieved_ranges": [],
+      "unexamined_ranges": [
+        [
+          1,
+          88
+        ]
+      ],
+      "catalogue_provenance": {
+        "method": "Official PARES description and viewer via alternate direct catalogue access",
+        "parent_id": "388951",
+        "verified_utc": "2026-12-09T02:58:40.006Z"
+      }
+    },
     "399144": {
       "signature": "SANTO_DOMINGO,104,R.4,N.29",
       "catalogue_date": "1666-01-30",
