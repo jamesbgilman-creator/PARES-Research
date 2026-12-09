@@ -1,5 +1,5 @@
 {
-  "state": "ACTIVE",
+  "state": "PAUSED",
   "catalogue_coverage": {
     "108": [
       62,
@@ -62,35 +62,22 @@
   "current": {
     "record_id": "347734",
     "signature": "GUATEMALA,22,R.1,N.11",
-    "status": "label_exception_pending",
-    "next_range": [
-      1,
-      1
-    ],
+    "status": "reviewed_complete",
+    "next_range": null,
     "total_images": 813,
     "next_commit": "3093384394dcff43c5c335938be7d6123d8476ba",
     "reviewed": [
-      2,
+      1,
       813
     ],
     "retrieved": [
       2,
       813
     ],
-    "unexamined_ranges": [
-      [
-        1,
-        1
-      ]
-    ],
+    "unexamined_ranges": [],
     "priority_score": 90,
     "last_artifact_id": 16232402755,
-    "blocked_ranges": [
-      [
-        1,
-        1
-      ]
-    ],
+    "blocked_ranges": [],
     "retrieved_ranges": [
       [
         2,
@@ -99,7 +86,7 @@
     ],
     "reviewed_ranges": [
       [
-        2,
+        1,
         813
       ]
     ],
@@ -115,6 +102,18 @@
         50,
         813
       ]
+    ],
+    "diagnostic_reviewed_ranges": [
+      [
+        1,
+        1
+      ]
+    ],
+    "original_file_exceptions": [
+      [
+        1,
+        1
+      ]
     ]
   },
   "queue": [
@@ -122,37 +121,13 @@
   ],
   "direct_cayman_found": false,
   "last_completed": {
-    "record_id": "381456",
-    "signature": "PANAMA,24,R.1,N.8",
-    "status": "reviewed_complete",
-    "next_range": null,
-    "total_images": 72,
-    "next_commit": "78a08d9ec6e172ab488b5dde44bbadfb678dd8ba",
-    "reviewed": [
-      1,
-      72
-    ],
-    "retrieved": [
-      1,
-      72
-    ],
-    "unexamined_ranges": [],
-    "priority_score": 95,
-    "reviewed_ranges": [
-      [
-        1,
-        72
-      ]
-    ],
-    "retrieved_ranges": [
-      [
-        1,
-        72
-      ]
-    ],
-    "last_artifact_id": 16128129772,
-    "last_run_id": 47974439937,
-    "observation": "72/72 accounted for. N.8A at image 5. Matina depositions; nationality discrepancy French/English; no explicit Cayman/Roc/Reyning. Later vessel identity unconfirmed."
+    "record_id": "347734",
+    "signature": "GUATEMALA,22,R.1,N.11",
+    "reviewed_images": 813,
+    "original_facsimile_count": 812,
+    "diagnostic_label_count": 1,
+    "completed_utc": "2026-12-09T00:17:06.145Z",
+    "status": "reviewed_complete"
   },
   "opening_screening_followups": {
     "399588-february-letter": {
@@ -230,11 +205,11 @@
     "unknown_count_records": [],
     "source_register_commit": "850acd4e16bf7a8a7073b7d0bc0b773d377bc5ea",
     "note": "Adoption snapshot only; recompute live coverage each cycle. Current retrieval unchanged; historical deferrals retained in register.",
-    "known_completion_remaining": 1,
+    "known_completion_remaining": 0,
     "mandatory_remaining": 0,
     "priority_remaining": 0,
     "large_reserve_remaining": 0,
-    "last_reconciled_utc": "2026-12-09T00:16:05.038Z",
+    "last_reconciled_utc": "2026-12-09T00:17:06.145Z",
     "additional_completion_records": {
       "399586": {
         "new_outstanding_at_screening": 11
@@ -259,7 +234,7 @@
       ],
       "completed_utc": "2026-12-07T19:05:00.315Z"
     },
-    "large_completion_remaining": 1,
+    "large_completion_remaining": 0,
     "full_backlog_required": true,
     "full_backlog_adoption_utc": "2026-12-07T19:31:41.800Z",
     "full_backlog_remaining_at_adoption": 716,
@@ -285,6 +260,10 @@
       },
       "resumed_utc": "2026-12-07T17:21:37.562Z",
       "authorization": "Continue search"
+    },
+    {
+      "utc": "2026-12-09T00:17:06.145Z",
+      "reason": "Manuscript thematic screening complete; user directed diplomatic transcription of preserved Cayman and Roque testimony after complete review. Hold new-target retrieval pending that phase."
     }
   ],
   "retrieval_policy": {
@@ -1111,7 +1090,7 @@
     "updated_utc": "2026-12-08T03:14:22.419Z"
   },
   "lease": null,
-  "last_reconciled_utc": "2026-12-08T21:32:40.251Z",
+  "last_reconciled_utc": "2026-12-09T00:17:06.145Z",
   "completed_discoveries": [
     {
       "record_id": "347734",
