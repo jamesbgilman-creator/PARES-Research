@@ -1076,7 +1076,7 @@
       "catalogue_provenance": {
         "method": "Direct official catalogue and viewer fetched through alternate browser; exact signature, digitized unrestricted, 267 imgs in viewer; final displayed label 267–270."
       },
-      "status": "full_reexamination_in_progress",
+      "status": "full_reexamination_complete",
       "priority": {
         "components": {
           "chronology": 25,
@@ -1092,15 +1092,10 @@
       "retrieved_ranges": [
         [
           1,
-          205
-        ]
-      ],
-      "unexamined_ranges": [
-        [
-          206,
           267
         ]
       ],
+      "unexamined_ranges": [],
       "prior_review_note": "Checkpoint target_queue records prior review including image 74/f36v; no complete prior coverage established by this register. Existing saved viewer-print PDF found privately; raw materialization unavailable in current context. No duplicate full retrieval requested.",
       "targeted_reexaminations": [
         {
@@ -1346,6 +1341,31 @@
             ]
           },
           "reviewed_utc": "2026-12-10T00:36:51.570Z"
+        },
+        {
+          "key": "362709:206-267:16350899376:full-extension",
+          "range": [
+            206,
+            267
+          ],
+          "status": "full_extension_visual_rereading",
+          "verification_status": "original_facsimile_verified",
+          "unique_new_images": 0,
+          "direct_cayman": "none_identified",
+          "method": "All 62 images opened in 31 consecutive paired original-derived views; ZIP SHA256, manifest identity/range, all original JPEG hashes, byte sizes and decoded dimensions verified. 267 archival blank.",
+          "note": "206–217 separate Sevillano seizures and Teresa wreck; 217–230 December 1673 examinations of Englishmen rescued on Isla de Aves, no Cayman. 231–239 January 31 1674 French soldier Esteban Somor de la Gordinera (provisional) surrendered at Champoton, reports raids, seven vessels, 350 men, and coercion of Alonso Matheos on separate expedition (236 f117v), not proof of innocence/guilt in May 1673 affair. 240–244 fiscal recommendations and governor correspondence. 244–246 Pablo de Yta Salazar letter 12 Jan 1674: Juan Lucas after seizing cacao vessel from Tabasco joined with master Domingo de la Piedra, Frenchmen put ashore, others proceeded to Campeche and Veracruz; Lucas desired Spanish service, expert in Terminos and Catoche. 246–252 raids report names captive Juan Ignacio (247), escaped with two others (250); not proven same as earlier Dutch Cayman witness. 252–259 second examination of French soldier Feb 14, repeats January testimony and coercion (254); no independent witness. 259–262 fiscal opinion Feb 25 recommends Lucas's knowledge be used and discreet inquiry of Mateos based on Lucas's allegation of spying. 262–265 general treasury junta Feb 27 orders Lucas brought to Mexico City for further examination, 265 confirms arrival; order to apprehend Mateos dispatched and cases of 36 prisoners sent to fiscal. 266 certification May 8 1674 matches catalogue. 267 blank. Alternate ESTADO,52,N.25 watermark at 262 flagged. No new direct Cayman, no explicit death circumstances or Remes presence. Private notes and originals preserved.",
+          "provenance": {
+            "artifact_id": 16350899376,
+            "run_id": 48441299792,
+            "zip_sha256": "bfebfe99721ee3a86f0430b50edc5df56391b818673b8606f142edd0b08652e8",
+            "all_62_image_hashes_verified": true,
+            "manifest_identity_range_verified": true,
+            "actual_retrieved_range": [
+              206,
+              267
+            ]
+          },
+          "reviewed_utc": "2026-12-10T00:53:25.740Z"
         }
       ],
       "targeted_reexamination": {
@@ -1388,26 +1408,20 @@
         "completion_note": "113/267 in current targeted pass; all originally requested named declarations located, Wooders candidate provisional, not full manuscript review or full diplomatic edition. Prior documented Cayman encounter reconfirmed, no novel encounter. Incidental Juan Orin continues beyond 70; further targeted review optional. Next independent target Reeves–Byndloss letter, locator unresolved."
       },
       "full_examination_extension": {
-        "status": "in_progress",
+        "status": "complete",
         "scope": "User directs complete manuscript reexamination before independent correspondence research. Continue original verified images without duplicating previous targeted ranges.",
         "screened_ranges": [
           [
             1,
-            205
-          ]
-        ],
-        "remaining_ranges": [
-          [
-            206,
             267
           ]
         ],
-        "next_priority": [
-          206,
-          267
-        ],
+        "remaining_ranges": [],
+        "next_priority": null,
         "started_utc": "2026-12-10T00:08:32.051Z",
-        "retrieval_error": null
+        "retrieval_error": null,
+        "completed_utc": "2026-12-10T00:53:25.742Z",
+        "completion_note": "267/267 images reviewed in aggregate, including archival blanks 2 and 267. Existing Cayman accounts at 67 and 72 reconfirmed, no novel encounter. Exact 5 May 1673 departure, approximate mid-May capture, 3 May probable Reeves commission to Lucas, later Spanish service of Lucas, and order for his further Mexico City examination. Death circumstances and Reyning aboard remain unresolved. Full diplomatic collation and consolidated dossier not yet complete. Prior review credit not duplicated."
       }
     },
     "362712": {
