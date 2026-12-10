@@ -139,7 +139,16 @@
       ],
       "retrieval_error": null,
       "completed_utc": "2026-12-10T00:53:30.438Z",
-      "next_stage": "Consolidate source notes and prepare lossless English reading dossier; retain provisional readings and source dependencies"
+      "next_stage": "Research dossier complete; independent archival leads remain unresolved; no new target selected"
+    },
+    "final_collation": {
+      "status": "research_dossier_complete_selected_passages",
+      "historical_dossier_status": "complete",
+      "historical_dossier_filename": "PARES-362709_English_Reading_Edition_Lossless.pdf",
+      "historical_dossier_pages": 162,
+      "source_notes_filename": "PARES-362709_Research_Source_Notes.md",
+      "register_commit": "ce73e7f34376e675c9b2d145564ca084a6711e21",
+      "scope": "English reading edition with selected translated passages and summaries from full examination, not a complete diplomatic edition or full translation. Critical originals 115,116,150,190 reread in this compilation; other working extracts carried forward. All 18 reading pages visually checked; selected original JPEGs direct embedded and byte-verified. All 267 originals preserved separately in private ZIPs. Watermark anomalies and provisional identities retained."
     }
   },
   "queue": [
