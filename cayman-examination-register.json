@@ -1076,7 +1076,7 @@
       "catalogue_provenance": {
         "method": "Direct official catalogue and viewer fetched through alternate browser; exact signature, digitized unrestricted, 267 imgs in viewer; final displayed label 267–270."
       },
-      "status": "targeted_reexamination_in_progress",
+      "status": "targeted_priority_reexamination_complete",
       "priority": {
         "components": {
           "chronology": 25,
@@ -1092,7 +1092,7 @@
       "retrieved_ranges": [
         [
           20,
-          64
+          70
         ],
         [
           144,
@@ -1105,7 +1105,7 @@
           19
         ],
         [
-          65,
+          71,
           143
         ],
         [
@@ -1258,10 +1258,35 @@
             ]
           },
           "reviewed_utc": "2026-12-09T23:59:06.496Z"
+        },
+        {
+          "key": "362709:65-70:16349349784:targeted",
+          "range": [
+            65,
+            70
+          ],
+          "status": "targeted_visual_rereading",
+          "verification_status": "original_facsimile_verified",
+          "unique_new_images": 0,
+          "direct_cayman": "confirmed_previously_documented_duplicate",
+          "method": "All six original JPEGs individually opened. ZIP SHA256 and manifest identity/range verified, individual hashes, sizes and decoder dimensions verified.",
+          "note": "65–66 concludes maritime intelligence of Guliett. 67 f33r explicitly states eyewitness turtle fishing at Caimanes circa early 1669 and arrival of Jamaica balandra; novelty check matches already documented same witness and folio in previous research, not independent event. 68–70 Juan Orin (provisional), separate corroboration of capture of English pink by Yeles Delecate (provisional) off Campeche; one companion killed, not Yallahs. Incidental declaration continues beyond 70. Original target declarations located, Wooders identification remains probable. No new direct Cayman. Originals and notes preserved privately. Temporary discovery stop classified duplicate; return to prior PAUSED, not ACTIVE.",
+          "provenance": {
+            "artifact_id": 16349349784,
+            "run_id": 48435563441,
+            "zip_sha256": "0912821d17b617301eaa004210089ab023e03adab0069b610b83b00109c4575f",
+            "all_6_image_hashes_verified": true,
+            "manifest_identity_range_verified": true,
+            "actual_retrieved_range": [
+              65,
+              70
+            ]
+          },
+          "reviewed_utc": "2026-12-10T00:06:28.628Z"
         }
       ],
       "targeted_reexamination": {
-        "status": "artifact_consumed",
+        "status": "priority_targets_complete",
         "requested_range": [
           20,
           62
@@ -1277,23 +1302,15 @@
         "screened_ranges": [
           [
             20,
-            64
+            70
           ],
           [
             144,
             205
           ]
         ],
-        "remaining_priority_ranges": [
-          [
-            65,
-            70
-          ]
-        ],
-        "next_priority": [
-          65,
-          70
-        ],
+        "remaining_priority_ranges": [],
+        "next_priority": null,
         "retrieval_error": null,
         "wooders_candidate": {
           "images": [
@@ -1303,7 +1320,9 @@
           "folios": "93v–94r",
           "date": "1673-10-18",
           "status": "probable identification; spelling pending"
-        }
+        },
+        "completed_utc": "2026-12-10T00:06:28.631Z",
+        "completion_note": "113/267 in current targeted pass; all originally requested named declarations located, Wooders candidate provisional, not full manuscript review or full diplomatic edition. Prior documented Cayman encounter reconfirmed, no novel encounter. Incidental Juan Orin continues beyond 70; further targeted review optional. Next independent target Reeves–Byndloss letter, locator unresolved."
       }
     },
     "362712": {
