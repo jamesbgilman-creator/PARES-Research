@@ -1,8 +1,6 @@
 name: PARES manuscript retrieval
 
 on:
-  schedule:
-    - cron: '7,17,27,37,47,57 * * * *'
   push:
     branches:
       - main
