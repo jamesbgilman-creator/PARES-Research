@@ -72,9 +72,12 @@
     "record_id": "362709",
     "signature": "MEXICO,48,R.1,N.39",
     "total_images": 267,
-    "status": "targeted_priority_reexamination_complete",
-    "next_range": null,
-    "next_commit": "fd539b96dab8dc8ada9609b5363e42c4684e924d",
+    "status": "full_reexamination_in_progress",
+    "next_range": [
+      1,
+      19
+    ],
+    "next_commit": "0963b3b819d0447ae52b6a8c1ff1c43fca84d664",
     "reviewed_ranges": [
       [
         20,
@@ -134,6 +137,44 @@
       "image": 67,
       "folio": "33r",
       "status": "confirmed previously documented duplicate; not new event"
+    },
+    "full_examination_extension": {
+      "status": "in_progress",
+      "reviewed_ranges": [
+        [
+          20,
+          70
+        ],
+        [
+          144,
+          205
+        ]
+      ],
+      "remaining_ranges": [
+        [
+          1,
+          19
+        ],
+        [
+          71,
+          143
+        ],
+        [
+          206,
+          267
+        ]
+      ],
+      "next_range": [
+        1,
+        19
+      ],
+      "retrieval_status": "requested",
+      "requested_range": [
+        1,
+        19
+      ],
+      "request_commit": "0963b3b819d0447ae52b6a8c1ff1c43fca84d664",
+      "register_commit": "5160d2b270b80398242ed232b21b492a6646fffd"
     }
   },
   "queue": [
