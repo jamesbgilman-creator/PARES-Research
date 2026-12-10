@@ -1076,7 +1076,7 @@
       "catalogue_provenance": {
         "method": "Direct official catalogue and viewer fetched through alternate browser; exact signature, digitized unrestricted, 267 imgs in viewer; final displayed label 267–270."
       },
-      "status": "targeted_priority_reexamination_complete",
+      "status": "full_reexamination_in_progress",
       "priority": {
         "components": {
           "chronology": 25,
@@ -1323,6 +1323,39 @@
         },
         "completed_utc": "2026-12-10T00:06:28.631Z",
         "completion_note": "113/267 in current targeted pass; all originally requested named declarations located, Wooders candidate provisional, not full manuscript review or full diplomatic edition. Prior documented Cayman encounter reconfirmed, no novel encounter. Incidental Juan Orin continues beyond 70; further targeted review optional. Next independent target Reeves–Byndloss letter, locator unresolved."
+      },
+      "full_examination_extension": {
+        "status": "in_progress",
+        "scope": "User directs complete manuscript reexamination before independent correspondence research. Continue original verified images without duplicating previous targeted ranges.",
+        "screened_ranges": [
+          [
+            20,
+            70
+          ],
+          [
+            144,
+            205
+          ]
+        ],
+        "remaining_ranges": [
+          [
+            1,
+            19
+          ],
+          [
+            71,
+            143
+          ],
+          [
+            206,
+            267
+          ]
+        ],
+        "next_priority": [
+          1,
+          19
+        ],
+        "started_utc": "2026-12-10T00:08:32.051Z"
       }
     },
     "362712": {
