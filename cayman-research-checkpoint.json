@@ -74,35 +74,23 @@
     "total_images": 267,
     "status": "full_reexamination_in_progress",
     "next_range": [
-      111,
-      143
+      206,
+      267
     ],
-    "next_commit": "d9166451709c0cede25e983ecb5796c1874417c9",
+    "next_commit": "156165d5097c1f105135d950d4e28242527aa068",
     "reviewed_ranges": [
       [
         1,
-        110
-      ],
-      [
-        144,
         205
       ]
     ],
     "retrieved_ranges": [
       [
         1,
-        110
-      ],
-      [
-        144,
         205
       ]
     ],
     "unexamined_ranges": [
-      [
-        111,
-        143
-      ],
       [
         206,
         267
@@ -139,41 +127,33 @@
       "reviewed_ranges": [
         [
           1,
-          110
-        ],
-        [
-          144,
           205
         ]
       ],
       "remaining_ranges": [
-        [
-          111,
-          143
-        ],
         [
           206,
           267
         ]
       ],
       "next_range": [
-        111,
-        143
+        206,
+        267
       ],
-      "retrieval_status": "requested_recovery",
+      "retrieval_status": "requested",
       "requested_range": [
+        206,
+        267
+      ],
+      "request_commit": "156165d5097c1f105135d950d4e28242527aa068",
+      "register_commit": "eaaeab7f1c213b027a0b852c9830b5b725e21664",
+      "artifact_id": 16352556634,
+      "run_id": 48440339253,
+      "actual_retrieved_range": [
         111,
         143
       ],
-      "request_commit": "d9166451709c0cede25e983ecb5796c1874417c9",
-      "register_commit": "f7f57e26c4451931da6b0a88ba0c468333238fe9",
-      "artifact_id": 16350826739,
-      "run_id": 48438459915,
-      "actual_retrieved_range": [
-        71,
-        110
-      ],
-      "retrieval_error": "Print form locator timeout"
+      "retrieval_error": null
     }
   },
   "queue": [
