@@ -1091,7 +1091,7 @@
       "screening": [],
       "retrieved_ranges": [
         [
-          20,
+          1,
           70
         ],
         [
@@ -1100,10 +1100,6 @@
         ]
       ],
       "unexamined_ranges": [
-        [
-          1,
-          19
-        ],
         [
           71,
           143
@@ -1283,6 +1279,31 @@
             ]
           },
           "reviewed_utc": "2026-12-10T00:06:28.628Z"
+        },
+        {
+          "key": "362709:1-19:16350072367:full-extension",
+          "range": [
+            1,
+            19
+          ],
+          "status": "full_extension_visual_rereading",
+          "verification_status": "original_facsimile_verified",
+          "unique_new_images": 0,
+          "direct_cayman": "none_identified",
+          "method": "All 19 images opened in nine consecutive paired original-derived views and one individual view; 2 archive blank; substantial top-edge damage on other pages. ZIP SHA256, manifest identity, all image hashes, byte sizes and decoder dimensions verified.",
+          "note": "3–4 opening letter extract reports capture of both vessels of squadron, loss of fourteen-gun prize, half men prisoners and half escaped ashore, prize armed in corso with 80 men and dispatched Rio de Palmas to Tampico, prizes to Tortuga. Date and commander not visible in extract; context consistent with June 1673 accounts, not independent dating. Separate May 19 1672 proceeding begins on 4. 5–8 Andres Velarde, mate of Bartolome Potes ketch, seizure and Pedro Arques intervention; English logwood trade. 9–10 letter aboard Africa May 15 1672 and certification. 11–13 Alonso Matheos examined under May 27 1672 order, age 27, reports captivity forty days by English Captain Simon and estimate 350 English, eleven vessels including Patraquina (provisional) and Sevillano; no proof of later allegations. 14–16 Juan de los Santos age 18, separate June 20 order. 17–19 Alonso Ximenez age 50, seizure of chata; July 19 1672 order and arrivals Alonso Matheos el mozo and Juan Bautista Cauchen (provisional), Mallorquin. No new Cayman, Remes or death circumstances; top edge missing text not reconstructed. Originals and working notes privately preserved.",
+          "provenance": {
+            "artifact_id": 16350072367,
+            "run_id": 48437022284,
+            "zip_sha256": "4e4e38981dca67a558af36e66afab86e0cba3c76affef365ecb73910bc537b9d",
+            "all_19_image_hashes_verified": true,
+            "manifest_identity_range_verified": true,
+            "actual_retrieved_range": [
+              1,
+              19
+            ]
+          },
+          "reviewed_utc": "2026-12-10T00:17:49.519Z"
         }
       ],
       "targeted_reexamination": {
@@ -1329,7 +1350,7 @@
         "scope": "User directs complete manuscript reexamination before independent correspondence research. Continue original verified images without duplicating previous targeted ranges.",
         "screened_ranges": [
           [
-            20,
+            1,
             70
           ],
           [
@@ -1338,10 +1359,6 @@
           ]
         ],
         "remaining_ranges": [
-          [
-            1,
-            19
-          ],
           [
             71,
             143
@@ -1352,8 +1369,8 @@
           ]
         ],
         "next_priority": [
-          1,
-          19
+          71,
+          143
         ],
         "started_utc": "2026-12-10T00:08:32.051Z"
       }
