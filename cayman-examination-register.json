@@ -1092,7 +1092,7 @@
       "retrieved_ranges": [
         [
           1,
-          70
+          110
         ],
         [
           144,
@@ -1101,7 +1101,7 @@
       ],
       "unexamined_ranges": [
         [
-          71,
+          111,
           143
         ],
         [
@@ -1304,6 +1304,31 @@
             ]
           },
           "reviewed_utc": "2026-12-10T00:17:49.519Z"
+        },
+        {
+          "key": "362709:71-110:16350826739:full-extension",
+          "range": [
+            71,
+            110
+          ],
+          "status": "full_extension_visual_rereading",
+          "verification_status": "original_facsimile_verified",
+          "unique_new_images": 0,
+          "direct_cayman": "confirmed_previously_documented_duplicate",
+          "method": "All 40 original facsimiles actually opened in 20 consecutive paired views. ZIP SHA256, manifest identity/range, per-image hashes, sizes and decoder dimensions verified.",
+          "note": "71–74 Juan Ignacio deposition, 20 Aug 1672, image 72 f35v confirms previously documented Cayman turtle fishing, salt grinding and six-month stay circa 1667; no new event. 74 prior examination before Don Frutos and surgeon Luis Ricardo, earlier source unresolved. 75–76 June 15 1673 order for six prisoners. 77–85 Gabriel de Borgona, Herve (provisional), Luis Blen/Blain, voyages and escape with Manuel Moreno and Francisco Rodriguez, turtle fishery at Tortuga not Cayman. 85–88 Juan Calivan (provisional), English age 30, image 87 firsthand capture of logwood vessel by Paja Larga in balandra with 30 men, forty leagues windward of Campeche; after Dec 1672 and before June 1673 declaration. 89–91 Ambrosio Brond (provisional); 91–93 Ricardo Juan, English age 25, image 92 firsthand Paja Larga capture with 29 men; relation to Calivan episode unresolved. 93–94 order June 16 and certification Oct 10 1673. 94–110 second copy of same June proceedings, not independent testimony. 108 copied attestation appears John Collison for Juan Calivan; spelling provisional. 110 continuation of Ambrosio. No novel direct Cayman encounter or new death circumstances. Originals and notes preserved privately; 111–143 unattempted after print form locator timeout.",
+          "provenance": {
+            "artifact_id": 16350826739,
+            "run_id": 48438459915,
+            "zip_sha256": "3f0971c1ee156604379f934c2ea211642f3f1152756e88936895755f454052a1",
+            "all_40_image_hashes_verified": true,
+            "manifest_identity_range_verified": true,
+            "actual_retrieved_range": [
+              71,
+              110
+            ]
+          },
+          "reviewed_utc": "2026-12-10T00:30:21.635Z"
         }
       ],
       "targeted_reexamination": {
@@ -1351,7 +1376,7 @@
         "screened_ranges": [
           [
             1,
-            70
+            110
           ],
           [
             144,
@@ -1360,7 +1385,7 @@
         ],
         "remaining_ranges": [
           [
-            71,
+            111,
             143
           ],
           [
@@ -1369,10 +1394,11 @@
           ]
         ],
         "next_priority": [
-          71,
+          111,
           143
         ],
-        "started_utc": "2026-12-10T00:08:32.051Z"
+        "started_utc": "2026-12-10T00:08:32.051Z",
+        "retrieval_error": "Print form locator timeout, images 111–143 unattempted"
       }
     },
     "362712": {
