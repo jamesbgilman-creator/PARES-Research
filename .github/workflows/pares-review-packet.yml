@@ -4,8 +4,6 @@ on:
     branches: [main]
     paths: ['pares-packet-request.json']
   workflow_dispatch:
-  schedule:
-    - cron: '2,12,22,32,42,52 * * * *'
 permissions:
   contents: read
   actions: read
