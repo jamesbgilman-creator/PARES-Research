@@ -1,11 +1,8 @@
 {
   "signatures": [
-    "ESCRIBANIA,317B"
+    "ESCRIBANIA,307B"
   ],
-  "verified_parent_ids": {
-    "ESCRIBANIA,317B": "85749"
-  },
   "expand_parents": true,
-  "revision": 23,
-  "purpose": "Next individual retry authorized by user. Verify ESCRIBANIA,317B 1670 Yucatan residencia, scope, inventory and digitization for Juan Ignacio earlier examination. No inference of witness presence."
+  "revision": 24,
+  "purpose": "User-directed target. Verify exact catalogue identity, digitization and inventory for 12 July 1672 privateering licence f.2r, Santiago muster 13 July ff.3r-3v, related piece 3 depositions and September 1672 ruling. No inferred PARES ID."
 }
