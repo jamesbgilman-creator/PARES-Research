@@ -1,5 +1,5 @@
 {
-  "state": "PAUSED",
+  "state": "STOP_FOUND",
   "catalogue_coverage": {
     "108": [
       62,
@@ -72,7 +72,7 @@
     "record_id": "362709",
     "signature": "MEXICO,48,R.1,N.39",
     "total_images": 267,
-    "status": "targeted_reexamination_in_progress",
+    "status": "discovery_stop",
     "next_range": [
       65,
       70
@@ -120,7 +120,7 @@
         70
       ],
       "request_commit": "fd539b96dab8dc8ada9609b5363e42c4684e924d",
-      "status": "requested",
+      "status": "discovery_stop",
       "purpose": "Locate Cavechen, Magalen and Bernabe de Camara; verify capture evidence; follow with Juan Lucas and Wooders once folio map confirmed",
       "register_commit": "1a7937e5683601f4ad398b67bce29bc61810169b",
       "artifact_id": 16348791786,
@@ -129,6 +129,13 @@
         186,
         205
       ]
+    },
+    "discovery_locator": {
+      "record_id": "362709",
+      "signature": "MEXICO,48,R.1,N.39",
+      "image": 67,
+      "folio": "33r",
+      "status": "direct Cayman wording verified; novelty check pending"
     }
   },
   "queue": [
@@ -137,7 +144,7 @@
     "388988",
     "347734"
   ],
-  "direct_cayman_found": false,
+  "direct_cayman_found": true,
   "last_completed": {
     "record_id": "388986",
     "signature": "SANTA_FE,43,R.7,N.35",
