@@ -575,7 +575,17 @@
       "identity_verified": false,
       "novelty_check": "pending",
       "catalogue_note": "ESCRIBANIA 50A–51B descriptions inspected; no exact match. 51A contains distinct Batabanó port abandonment case. Prioritize source-specific citations, alternate copies and English diplomatic correspondence; no direct digital target identified. English web name searches returned secondary account but no original match; identified Calendar of State Papers Colonial vols 12 (1685–1688) and 13 (1689–1692) as targeted alternative, online text access failed this cycle; full index screening not completed.",
-      "published_source_url": "https://benersonlittle.com/2023/01/23/a-corsican-vendetta-against-the-pirates-of-the-caribbean/"
+      "published_source_url": "https://benersonlittle.com/2023/01/23/a-corsican-vendetta-against-the-pirates-of-the-caribbean/",
+      "source_followup": {
+        "published_source": "Benerson Little, A Corsican Vendetta — Against the Pirates of the Caribbean!, 2023, updated 2024",
+        "url": "https://benersonlittle.com/2023/01/23/a-corsican-vendetta-against-the-pirates-of-the-caribbean/",
+        "bibliographic_leads": [
+          "César García del Pino, El corso en Cuba, siglo XVII (2001), ISBN 9789590604515",
+          "Francisco Castillo Meléndez, La defensa de la isla de Cuba en la segunda mitad del siglo XVII (1986)"
+        ],
+        "related_record": "399583 images 17, 29–32; distinct Trinidad seizure; Juan Nicolás and El Cachimbo, possible identity match; no original turtle-fishing capture proceedings located",
+        "access_note": "British History Online volumes 12–13 and Internet Archive text endpoints inaccessible in current web route; exact item citation unresolved."
+      }
     },
     {
       "target_id": "portete-barco-1668",
@@ -990,6 +1000,19 @@
       "basis": "Distinct named judicial case in recovered SD109 inventory; investigate maritime routes and testimony as possible context for southern Cuba seizures; no direct Nicolao or Cayman link established.",
       "total_images": 52,
       "catalogue_note": "No explicit Cayman/Nicolao; separate proceedings and named April 1687 English balandra lead preserved."
+    },
+    {
+      "target_id": "carlisle-coventry-1679-turtlers",
+      "priority_score": 96,
+      "title": "Carlisle to Coventry — Spanish seizures of turtle fishermen, January/February 1679",
+      "signature": "Longleat House, Coventry Papers, CO, vol. LXXV, ff.279–280",
+      "date": "1679-01-26 OS / 1679-02-05 NS",
+      "basis": "Raynald Laprise, Roving in Troubled Waters, footnote 17, cites letter of Earl of Carlisle to Henry Coventry, Saint Jago de la Vega, in support of statement on seizures of fishermen in Caymans or southern Cuban cays. Original wording, novelty, event details and access unverified.",
+      "status": "published_exact_citation_candidate",
+      "record_id": null,
+      "identity_verified": false,
+      "novelty_check": "pending",
+      "next_action": "Check existing Field Atlas and prior sources; locate catalogue and accessible manuscript or calendar summary; no paid order without authorization."
     }
   ],
   "target_queue_policy": {
