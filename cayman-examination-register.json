@@ -1424,7 +1424,7 @@
         "completion_note": "267/267 images reviewed in aggregate, including archival blanks 2 and 267. Existing Cayman accounts at 67 and 72 reconfirmed, no novel encounter. Exact 5 May 1673 departure, approximate mid-May capture, 3 May probable Reeves commission to Lucas, later Spanish service of Lucas, and order for his further Mexico City examination. Death circumstances and Reyning aboard remain unresolved. Full diplomatic collation and consolidated dossier not yet complete. Prior review credit not duplicated."
       },
       "final_collation": {
-        "status": "selected_critical_passages_verified",
+        "status": "working_diplomatic_priority_documents_compiled",
         "freshly_reread_images": [
           115,
           116,
@@ -1498,6 +1498,64 @@
           "notes_filename": "PARES-362709_Research_Source_Notes.md",
           "notes_library_file_id": "libfile_2e738b3ef90c8191b6eadc38dc7e076f",
           "compiled_utc": "2026-12-10T01:03:28.991Z"
+        },
+        "focused_edition": {
+          "status": "compiled_private",
+          "filename": "PARES-362709_English_Reading_Edition_Focused_Lossless.pdf",
+          "library_file_id": "libfile_8aeb3a1f30a08191956989713f4807aa",
+          "pages": 60,
+          "facsimiles": 35,
+          "bytes": 11642619,
+          "sha256": "a08064a51344cb8ba2cad5880f562f314767a74c566ef599d6bab6682a7e4067",
+          "selected_images": [
+            51,
+            52,
+            55,
+            57,
+            58,
+            60,
+            63,
+            64,
+            67,
+            71,
+            72,
+            87,
+            92,
+            108,
+            114,
+            115,
+            116,
+            117,
+            118,
+            119,
+            123,
+            127,
+            144,
+            150,
+            151,
+            155,
+            158,
+            188,
+            189,
+            190,
+            236,
+            245,
+            246,
+            264,
+            265
+          ],
+          "embedded_jpegs_byte_identical": true,
+          "documentary_translation_pages": 7,
+          "companion": {
+            "filename": "PARES-362709_Diplomatic_Transcription_Companion.pdf",
+            "library_file_id": "libfile_7ebaf6bbb4548191b7d89cbbbf2b96f1",
+            "pages": 18,
+            "sha256": "b223cfc9cb6515f3b722bc5c567be0e8260df2973748171c5ac8f1c8155474c8",
+            "editable_filename": "PARES-362709_Diplomatic_Transcription_and_Translation.md",
+            "editable_library_file_id": "libfile_77bd82cc79008191a794c7ea515021c9"
+          },
+          "scope": "17 working semi-diplomatic entries from 16 distinct original images, complete individual Lopez and probable Wooders declarations and Spanish translation of Reeves commission with introduction and attestation; other named witnesses selected extracts only. Full 267-image archive and previous 162-page edition retained; no claim of full manuscript transcription. All 35 selected embedded JPEG streams compared byte-for-byte with originals; new text pages visually checked.",
+          "compiled_utc": "2026-12-10T01:18:34.173Z"
         }
       }
     },
