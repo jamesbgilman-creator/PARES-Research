@@ -1008,11 +1008,29 @@
       "signature": "Longleat House, Coventry Papers, CO, vol. LXXV, ff.279–280",
       "date": "1679-01-26 OS / 1679-02-05 NS",
       "basis": "Raynald Laprise, Roving in Troubled Waters, footnote 17, cites letter of Earl of Carlisle to Henry Coventry, Saint Jago de la Vega, in support of statement on seizures of fishermen in Caymans or southern Cuban cays. Original wording, novelty, event details and access unverified.",
-      "status": "published_exact_citation_candidate",
+      "status": "parallel_citations_located_original_pending",
       "record_id": null,
       "identity_verified": false,
-      "novelty_check": "pending",
-      "next_action": "Check existing Field Atlas and prior sources; locate catalogue and accessible manuscript or calendar summary; no paid order without authorization."
+      "novelty_check": "No matching letter surfaced in accessible Library search; full Field Atlas not verified.",
+      "next_action": "Locate complete CSP no.869 and compare full CO 138/3 p.287 entry and Longleat ff.279–280; verify Cayman wording, distinction between general threat and specific encounter, and novelty. Watch Bodden and Bawden only.",
+      "parallel_citations": [
+        {
+          "signature": "CO 138/3",
+          "page": 287,
+          "archive": "The National Archives, Kew",
+          "basis": "Jonathan Barth, The Currency of Empire, chapter 7 note 1, printed notes page 346; Carlisle to Secretary Coventry, January 26, 1679",
+          "status": "published citation verified; manuscript not inspected"
+        },
+        {
+          "signature": "CSP Colonial America and West Indies vol.10 (1677–1680), no.869",
+          "basis": "City upon the Atlantic Tides: Merchants, Pirates, and the Seafaring Community of Boston, pp.163–164, note 7 cites same date and parties; quoted calendar extract concerns Trist logwood trade, no direct Cayman wording established.",
+          "status": "published citation verified; full calendar entry not inspected"
+        }
+      ],
+      "access_routes": {
+        "longleat_microfilm": "British Online Archives R96699 Coventry papers, 83 reels; Longleat confirms holdings at IHR and British Library; specific reel guide unavailable in web route",
+        "kew": "CO 138/3 p.287; request surrounding pages if needed; no copies ordered"
+      }
     }
   ],
   "target_queue_policy": {
