@@ -360,12 +360,15 @@
       "signature": "ESCRIBANIA,307B",
       "date": "1672-07-12/1672-07-13",
       "basis": "Rodrigo de la O Torres, La Laguna de Términos: temor, frontera, territorio y palo de tinte, 1669–1717, p. 186, n. 35; Consideraciones para el estudio de las violencias, p. 217, nn. 70–71; commission f. 2r, Santiago muster ff. 3r–3v; related piece 3 English prisoner depositions and September ruling. Published archival citations only, no original facsimile examined.",
-      "status": "catalogue_lookup_submitted",
+      "status": "parent_and_case_verified_not_digitized",
       "record_id": null,
       "total_images": null,
       "identity_verified": false,
       "novelty_check": "pending",
-      "next_action": "Audit revision 24 catalogue result; verify exact PARES identity and availability before retrieving or requesting copies."
+      "next_action": "Seek reproduction of the one relevant pieza, with folio count and price quotation; no paid order without authorization.",
+      "parent_catalogue_id": "85726",
+      "parent_catalogue_url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/85726",
+      "catalogue_note": "One relevant pieza, lawsuit 1672–1683. Exact individual folios supported by published citations, not independently inspected. No child record verified."
     },
     {
       "target_id": "english-spy",
@@ -1003,7 +1006,7 @@
     "effort_is_quota": false
   },
   "catalogue_resolution": {
-    "status": "submitted",
+    "status": "resolved_parent_and_case_not_digitized",
     "request_commit": "eec12e150d03b3945cf0e761213062c24fb1aca2",
     "revision": 24,
     "signatures": [
@@ -1012,7 +1015,11 @@
     "target_ids": [
       "yallahs-commission-1672"
     ],
-    "purpose": "Verify exact catalogue identity, access, and piece-level inventory before manuscript retrieval."
+    "purpose": "Verify exact catalogue identity, access, and piece-level inventory before manuscript retrieval.",
+    "run_id": 48459323843,
+    "artifact_id": 16361050570,
+    "artifact_sha256": "5804c49da56d34e94cd22fcc1058357dc0085bf184ab6e3dd89a5c9af057a231",
+    "note": "Official exact signature search returned one record, explicitly No Digitalizadas. Parent PARES 85726 ESCRIBANIA,307B, 1670–1676, 1 legajo. Scope explicitly identifies 1672 Bartolomé Pote de Lima v fiscal for award of six English vessels captured off Yucatán, concluded 1683, one pieza. Verified via workflow job logs; artifact ZIP digest reported by GitHub, not independently checked; no child inventory link, no facsimile accessed."
   },
   "catalogue_history": [
     {
