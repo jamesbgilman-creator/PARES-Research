@@ -1422,6 +1422,83 @@
         "retrieval_error": null,
         "completed_utc": "2026-12-10T00:53:25.742Z",
         "completion_note": "267/267 images reviewed in aggregate, including archival blanks 2 and 267. Existing Cayman accounts at 67 and 72 reconfirmed, no novel encounter. Exact 5 May 1673 departure, approximate mid-May capture, 3 May probable Reeves commission to Lucas, later Spanish service of Lucas, and order for his further Mexico City examination. Death circumstances and Reyning aboard remain unresolved. Full diplomatic collation and consolidated dossier not yet complete. Prior review credit not duplicated."
+      },
+      "final_collation": {
+        "status": "selected_critical_passages_verified",
+        "freshly_reread_images": [
+          115,
+          116,
+          150,
+          190
+        ],
+        "note": "Critical passage rereading completed for research reading edition; not full diplomatic collation. Image 116 reports challenge addressed to Paja Larga through released prisoners on eve of St Peter, not proof of his survival. Retain conflict between 362712 Champoton stop and 362709 three days from Campeche to Terminos, witness age discrepancies, source dependencies, and watermark discrepancies.",
+        "historical_dossier": {
+          "status": "compiled_private",
+          "filename": "PARES-362709_English_Reading_Edition_Lossless.pdf",
+          "library_file_id": "libfile_cbf734e2f2ac8191aa3c7d1aa515d05b",
+          "pages": 162,
+          "reading_pages": 18,
+          "facsimiles": 144,
+          "bookmarks": 163,
+          "bytes": 45295203,
+          "sha256": "a03611cd531aade12b3df985207664dc540416bc1b82b657805751850c414e16",
+          "selected_ranges": [
+            [
+              1,
+              4
+            ],
+            [
+              11,
+              13
+            ],
+            [
+              23,
+              32
+            ],
+            [
+              49,
+              74
+            ],
+            [
+              85,
+              93
+            ],
+            [
+              105,
+              108
+            ],
+            [
+              111,
+              129
+            ],
+            [
+              134,
+              134
+            ],
+            [
+              138,
+              164
+            ],
+            [
+              185,
+              192
+            ],
+            [
+              231,
+              239
+            ],
+            [
+              244,
+              267
+            ]
+          ],
+          "embedded_jpegs_byte_identical": true,
+          "all_267_originals_manifest_verified": true,
+          "scope": "English reading edition with selected translated passages and summaries from full examination, not a complete diplomatic edition or full translation. Critical originals 115,116,150,190 reread in this compilation; other working extracts carried forward. All 18 reading pages visually checked; selected original JPEGs direct embedded and byte-verified. All 267 originals preserved separately in private ZIPs. Watermark anomalies and provisional identities retained.",
+          "notes_filename": "PARES-362709_Research_Source_Notes.md",
+          "notes_library_file_id": "libfile_2e738b3ef90c8191b6eadc38dc7e076f",
+          "compiled_utc": "2026-12-10T01:03:28.991Z"
+        }
       }
     },
     "362712": {
