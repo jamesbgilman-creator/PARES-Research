@@ -1092,18 +1092,10 @@
       "retrieved_ranges": [
         [
           1,
-          110
-        ],
-        [
-          144,
           205
         ]
       ],
       "unexamined_ranges": [
-        [
-          111,
-          143
-        ],
         [
           206,
           267
@@ -1329,6 +1321,31 @@
             ]
           },
           "reviewed_utc": "2026-12-10T00:30:21.635Z"
+        },
+        {
+          "key": "362709:111-143:16352556634:full-extension",
+          "range": [
+            111,
+            143
+          ],
+          "status": "full_extension_visual_rereading",
+          "verification_status": "original_facsimile_verified",
+          "unique_new_images": 0,
+          "direct_cayman": "none_identified",
+          "method": "All 33 originals opened in 16 consecutive paired views and one single view. ZIP SHA256, manifest identity/range, per-image hashes, sizes and decoder dimensions verified.",
+          "note": "111–113 copied Ricardo Juan deposition and June order. 114–129 four July 11 1673 returned-prisoner depositions: Manuel Lopez (age c40), Joseph de Guzman (over 30), Juan de Montesdeoca (provisional, c25), Francisco de Arze (provisional, 36), concordant near-verbatim wording, do not count as independent verbal accounts. 115 f57r explicitly 5 May 1673 departure of Gil de las Casas's two vessels from Campeche; 119 f59r three days to lagoon and five days there, capture inferred mid-May c13 May, not exact. 116,123,127 vessel carrying Paja Larga ran aground, people went into woods, other vessel taken; no explicit Gil personal escape or death. Prisoners taken to Guazagualco, 31 days careening/repair; captor sails St Peter's day after putting them ashore. 1674 witness ages differ, identities require collation. 130–137 Oct 10 inquiry on separate June Havana-Campeche capture; 134 unexpected QUITO watermark flagged. 138–141 Oct 12 Francisco Rodriguez Leyton (provisional), Lisbon sailor; image 140 possible Flemish gunner relative of Paja Larga, name and referent unresolved; Cayo de Cosina not identified as Cayman. 142–143 Oct 16 order, interpreter, links to prior reviewed Juan Lucas. No new Cayman or death confirmation. Originals and private working notes preserved.",
+          "provenance": {
+            "artifact_id": 16352556634,
+            "run_id": 48440339253,
+            "zip_sha256": "b4226c21e95101464ba0ee2b1b597591a79ab0f6d52aa48bf3bc30d7e9187e32",
+            "all_33_image_hashes_verified": true,
+            "manifest_identity_range_verified": true,
+            "actual_retrieved_range": [
+              111,
+              143
+            ]
+          },
+          "reviewed_utc": "2026-12-10T00:36:51.570Z"
         }
       ],
       "targeted_reexamination": {
@@ -1376,29 +1393,21 @@
         "screened_ranges": [
           [
             1,
-            110
-          ],
-          [
-            144,
             205
           ]
         ],
         "remaining_ranges": [
-          [
-            111,
-            143
-          ],
           [
             206,
             267
           ]
         ],
         "next_priority": [
-          111,
-          143
+          206,
+          267
         ],
         "started_utc": "2026-12-10T00:08:32.051Z",
-        "retrieval_error": "Print form locator timeout, images 111–143 unattempted"
+        "retrieval_error": null
       }
     },
     "362712": {
