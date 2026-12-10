@@ -1,5 +1,5 @@
 {
-  "state": "STOP_FOUND",
+  "state": "PAUSED",
   "catalogue_coverage": {
     "108": [
       62,
@@ -72,16 +72,13 @@
     "record_id": "362709",
     "signature": "MEXICO,48,R.1,N.39",
     "total_images": 267,
-    "status": "discovery_stop",
-    "next_range": [
-      65,
-      70
-    ],
+    "status": "targeted_priority_reexamination_complete",
+    "next_range": null,
     "next_commit": "fd539b96dab8dc8ada9609b5363e42c4684e924d",
     "reviewed_ranges": [
       [
         20,
-        64
+        70
       ],
       [
         144,
@@ -91,7 +88,7 @@
     "retrieved_ranges": [
       [
         20,
-        64
+        70
       ],
       [
         144,
@@ -104,7 +101,7 @@
         19
       ],
       [
-        65,
+        71,
         143
       ],
       [
@@ -120,22 +117,23 @@
         70
       ],
       "request_commit": "fd539b96dab8dc8ada9609b5363e42c4684e924d",
-      "status": "discovery_stop",
+      "status": "priority_targets_complete",
       "purpose": "Locate Cavechen, Magalen and Bernabe de Camara; verify capture evidence; follow with Juan Lucas and Wooders once folio map confirmed",
-      "register_commit": "1a7937e5683601f4ad398b67bce29bc61810169b",
-      "artifact_id": 16348791786,
-      "run_id": 48434832509,
+      "register_commit": "efcab8077c2ed017ed14b1b0ec319085e86a6a53",
+      "artifact_id": 16349349784,
+      "run_id": 48435563441,
       "actual_retrieved_range": [
-        186,
-        205
-      ]
+        65,
+        70
+      ],
+      "next_stage": "Locate Reeves–Byndloss correspondence; exact reference unverified"
     },
     "discovery_locator": {
       "record_id": "362709",
       "signature": "MEXICO,48,R.1,N.39",
       "image": 67,
       "folio": "33r",
-      "status": "direct Cayman wording verified; novelty check pending"
+      "status": "confirmed previously documented duplicate; not new event"
     }
   },
   "queue": [
@@ -144,7 +142,7 @@
     "388988",
     "347734"
   ],
-  "direct_cayman_found": true,
+  "direct_cayman_found": false,
   "last_completed": {
     "record_id": "388986",
     "signature": "SANTA_FE,43,R.7,N.35",
