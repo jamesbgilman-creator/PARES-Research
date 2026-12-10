@@ -72,30 +72,22 @@
     "record_id": "362709",
     "signature": "MEXICO,48,R.1,N.39",
     "total_images": 267,
-    "status": "full_reexamination_in_progress",
-    "next_range": [
-      206,
-      267
-    ],
+    "status": "full_reexamination_complete",
+    "next_range": null,
     "next_commit": "156165d5097c1f105135d950d4e28242527aa068",
     "reviewed_ranges": [
       [
         1,
-        205
+        267
       ]
     ],
     "retrieved_ranges": [
       [
         1,
-        205
-      ]
-    ],
-    "unexamined_ranges": [
-      [
-        206,
         267
       ]
     ],
+    "unexamined_ranges": [],
     "blocked_ranges": [],
     "priority_score": 96,
     "targeted_retrieval": {
@@ -123,37 +115,31 @@
       "status": "confirmed previously documented duplicate; not new event"
     },
     "full_examination_extension": {
-      "status": "in_progress",
+      "status": "complete",
       "reviewed_ranges": [
         [
           1,
-          205
-        ]
-      ],
-      "remaining_ranges": [
-        [
-          206,
           267
         ]
       ],
-      "next_range": [
-        206,
-        267
-      ],
-      "retrieval_status": "requested",
+      "remaining_ranges": [],
+      "next_range": null,
+      "retrieval_status": "artifact_consumed",
       "requested_range": [
         206,
         267
       ],
       "request_commit": "156165d5097c1f105135d950d4e28242527aa068",
-      "register_commit": "eaaeab7f1c213b027a0b852c9830b5b725e21664",
-      "artifact_id": 16352556634,
-      "run_id": 48440339253,
+      "register_commit": "adab72a5ed4267fea3c250576ee0fdcb832b88ed",
+      "artifact_id": 16350899376,
+      "run_id": 48441299792,
       "actual_retrieved_range": [
-        111,
-        143
+        206,
+        267
       ],
-      "retrieval_error": null
+      "retrieval_error": null,
+      "completed_utc": "2026-12-10T00:53:30.438Z",
+      "next_stage": "Consolidate source notes and prepare lossless English reading dossier; retain provisional readings and source dependencies"
     }
   },
   "queue": [
