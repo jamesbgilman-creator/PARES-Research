@@ -360,13 +360,18 @@
       "signature": "PANAMA,96",
       "date": "1686 (English examination 4 August; event 1684)",
       "basis": "Ferran Vives Via (2022), La extracción de oro en el Darién del siglo XVII, notes 66 and 68, cites Traducción de la declaración de Ricardo Arnold, tomada en la isla de Jamaica, 1686, leg.96. English parallels CO 1/60 no.20(i) pp.34–37 (Barth citation), BL Add MS 12429 (catalogue), Huntington BL 327 (catalogue). Same witness, not independent accounts. Existing research indicates Grand Cayman passage and transfer of vessel in 1684, Spanish wording not verified.",
-      "status": "catalogue_access_rate_limited",
-      "identity_verified": false,
+      "status": "parent_catalogue_confirmed_user_screenshot_no_viewer",
+      "identity_verified": true,
       "record_id": null,
       "total_images": null,
       "novelty_check": "Known encounter in earlier research; Spanish witness and additional context pending",
-      "next_action": "Avoid immediate repeated GitHub requests after two HTTP 429 responses. Resolve via indexed catalogue or English parallel manuscript references, or retry after backoff on user instruction.",
-      "additional_bibliography": "Aproximación al período colonial del Archipiélago de Las Perlas, Panamá (2012/2013), lists PANAMA,95 and PANAMA,96 for 1679–1682 piracy and identifies PANAMA,96 among legajos consulted physically or on microfilm, rather than establishing current online digitization. https://dialnet.unirioja.es/descarga/articulo/4653902.pdf"
+      "next_action": "Request exact Arnold declaration location and quotation for complete relevant document only, or confirm alternate online copy. No paid reproduction without authorization.",
+      "additional_bibliography": "Aproximación al período colonial del Archipiélago de Las Perlas, Panamá (2012/2013), lists PANAMA,95 and PANAMA,96 for 1679–1682 piracy and identifies PANAMA,96 among legajos consulted physically or on microfilm, rather than establishing current online digitization. https://dialnet.unirioja.es/descarga/articulo/4653902.pdf",
+      "catalogue_title": "Entrada de piratas en Portobelo, Darién y Mar del Sur",
+      "catalogue_date": "1682–1687",
+      "catalogue_reference_code": "ES.41091.AGI/7.3.11.17.2//PANAMA,96",
+      "former_signature": "PANAMA,69-4-27",
+      "catalogue_evidence": "User-supplied screenshot dated 2026-12-11 of official PARES parent description: 1 legajo, Junta de Guerra de Indias, unrestricted access and reproduction permitted, finding aid Inventario de la Sección de Panamá. No image viewer shown. Online digitization not explicitly stated; parent PARES numerical ID and exact Arnold item/folios unresolved. No original manuscript examined."
     },
     {
       "target_id": "yallahs-commission-1672",
