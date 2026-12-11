@@ -1366,6 +1366,44 @@
             ]
           },
           "reviewed_utc": "2026-12-10T00:53:25.740Z"
+        },
+        {
+          "key": "362709:67-71:third-prisoner-targeted-collation-20261210",
+          "range": [
+            67,
+            71
+          ],
+          "folios": "33r–35r",
+          "status": "targeted_visual_collation_complete",
+          "verification_status": "fresh_visual_original_facsimile_verified",
+          "unique_new_images": 0,
+          "direct_cayman": "no_new_reference; image 67 Guliett testimony previously documented",
+          "method": "Materialized two existing private original artifact ZIPs, independently verified both ZIP SHA-256 digests against previously registered provenance, exact manifest signature/record ID and each of the five target JPEG hashes, byte sizes and decoder dimensions. Opened all five individual original images, enlarged selected name, origin, capture and ratification passages. Working selected semi-diplomatic transcription, not full diplomatic edition.",
+          "note": "Third declaration begins bottom 67 immediately following Roberto Guliett, closes upper 71 before Juan Ignacio examination dated 20 August 1672. Juan Orin (surname provisional; repeated and ratified), English, England birthplace apparently Sanqueba (unresolved), Catholic Apostolic but not Roman; age and specific occupation/rank not stated. Date inferred 18 August 1672 from preceding deposition, not repeated in opening. Irish soldier interpreter Juan de Leni (provisional). Arrived Barbados from England about ten months earlier, then Puerto Real in small frigate; embarked there in pink with 15 or 16 English men, approximately 20 tons of logwood, some salt taken from a vessel going to Campeche. Captain Baquer (provisional; Baker possible, not verified). Off Campeche small vessel under Yeles Delecate (provisional) captured pink, brought survivors into Campeche; one companion killed in fight. Denied cruising as raiders but admitted salt seizure. Reports hearsay fleet preparation in England against Holland; estimated 18 or 19 small and large English/Dutch logwood vessels in response to combined question about Laguna de Terminos, Isla de Mugeres and Puerto Real; not separately allocated. Image 70 states never saw legless prisoner until after capture at Campeche, does not name him; question calls prisoner English; image 71 following witness self-identifies Dutch. No Orin claim of Cayman, turtle fishing, Tortuga, Roc, Reyning, Pedro Chonso or earlier acquaintance with Guliett; cannot resolve earlier Cayman chronology. No Bodden or Bawden identified within these five pages. No new encounter or coverage credited. Priorities 2 and 3 not newly examined.",
+          "provenance": {
+            "source_artifacts": [
+              {
+                "artifact_id": 16349349784,
+                "run_id": 48435563441,
+                "range": [
+                  65,
+                  70
+                ],
+                "zip_sha256": "0912821d17b617301eaa004210089ab023e03adab0069b610b83b00109c4575f"
+              },
+              {
+                "artifact_id": 16350826739,
+                "run_id": 48438459915,
+                "range": [
+                  71,
+                  110
+                ],
+                "zip_sha256": "3f0971c1ee156604379f934c2ea211642f3f1152756e88936895755f454052a1"
+              }
+            ],
+            "target_image_hashes_verified": true,
+            "manifest_identity_verified": true
+          }
         }
       ],
       "targeted_reexamination": {
