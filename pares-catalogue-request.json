@@ -1,8 +1,8 @@
 {
   "signatures": [
-    "ESCRIBANIA,307B"
+    "PANAMA,96"
   ],
   "expand_parents": true,
-  "revision": 24,
-  "purpose": "User-directed target. Verify exact catalogue identity, digitization and inventory for 12 July 1672 privateering licence f.2r, Santiago muster 13 July ff.3r-3v, related piece 3 depositions and September 1672 ruling. No inferred PARES ID."
+  "revision": 25,
+  "purpose": "Locate 1686 Spanish translation of Richard Arnold's Jamaica deposition, cited by Ferran Vives Via (2022), notes 66 and 68; verify exact parent, inventory, digitization and individual item. Do not infer IDs."
 }
