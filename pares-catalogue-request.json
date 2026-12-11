@@ -3,6 +3,6 @@
     "PANAMA,96"
   ],
   "expand_parents": true,
-  "revision": 25,
-  "purpose": "Locate 1686 Spanish translation of Richard Arnold's Jamaica deposition, cited by Ferran Vives Via (2022), notes 66 and 68; verify exact parent, inventory, digitization and individual item. Do not infer IDs."
+  "revision": 26,
+  "purpose": "User-directed single retry after revision 25 HTTP 429. Resolve exact parent catalogue and digitization for Ricardo Arnold 1686 Spanish declaration; respect rate-limit response and do not guess IDs."
 }
