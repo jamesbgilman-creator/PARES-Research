@@ -360,12 +360,12 @@
       "signature": "PANAMA,96",
       "date": "1686 (English examination 4 August; event 1684)",
       "basis": "Ferran Vives Via (2022), La extracción de oro en el Darién del siglo XVII, notes 66 and 68, cites Traducción de la declaración de Ricardo Arnold, tomada en la isla de Jamaica, 1686, leg.96. English parallels CO 1/60 no.20(i) pp.34–37 (Barth citation), BL Add MS 12429 (catalogue), Huntington BL 327 (catalogue). Same witness, not independent accounts. Existing research indicates Grand Cayman passage and transfer of vessel in 1684, Spanish wording not verified.",
-      "status": "catalogue_lookup_submitted",
+      "status": "catalogue_access_rate_limited",
       "identity_verified": false,
       "record_id": null,
       "total_images": null,
       "novelty_check": "Known encounter in earlier research; Spanish witness and additional context pending",
-      "next_action": "Audit revision 25. Locate exact piece and verify digitization before targeted retrieval. Compare with English variants; search only Bodden and Bawden."
+      "next_action": "After rate limit backoff, resolve exact catalogue via indexed public references or single manual retry. No inferred PARES ID; compare English parallels if accessible; watch Bodden and Bawden."
     },
     {
       "target_id": "yallahs-commission-1672",
@@ -1061,7 +1061,7 @@
     "effort_is_quota": false
   },
   "catalogue_resolution": {
-    "status": "submitted",
+    "status": "access_failed_rate_limited",
     "revision": 25,
     "request_commit": "8f7f00ab255f10a26dcbd57ad8792beba4c63f81",
     "signatures": [
@@ -1070,7 +1070,11 @@
     "target_ids": [
       "arnold-1686-spanish"
     ],
-    "purpose": "Locate exact parent and item, verify digitization and inventory; no inferred IDs."
+    "purpose": "Locate exact parent and item, verify digitization and inventory; no inferred IDs.",
+    "run_id": 48795446245,
+    "artifact_id": 16527448150,
+    "artifact_sha256": "92abe4c62c2de86d111c4a03a8e760b0c718a20e4df0b1f6ef6c2b9c77d3526b",
+    "note": "Workflow completed; job logs explicitly report RuntimeError HTTP 429 on exact PANAMA,96 signature query. No catalogue identity, inventory or digitization status recovered. Artifact digest reported by GitHub, not independently checked. No manuscript examination; respect rate limit and avoid immediate repeated requests."
   },
   "catalogue_history": [
     {
