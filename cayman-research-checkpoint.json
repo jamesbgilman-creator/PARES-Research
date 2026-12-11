@@ -360,12 +360,13 @@
       "signature": "PANAMA,96",
       "date": "1686 (English examination 4 August; event 1684)",
       "basis": "Ferran Vives Via (2022), La extracción de oro en el Darién del siglo XVII, notes 66 and 68, cites Traducción de la declaración de Ricardo Arnold, tomada en la isla de Jamaica, 1686, leg.96. English parallels CO 1/60 no.20(i) pp.34–37 (Barth citation), BL Add MS 12429 (catalogue), Huntington BL 327 (catalogue). Same witness, not independent accounts. Existing research indicates Grand Cayman passage and transfer of vessel in 1684, Spanish wording not verified.",
-      "status": "catalogue_access_rate_limited",
+      "status": "catalogue_retry_submitted",
       "identity_verified": false,
       "record_id": null,
       "total_images": null,
       "novelty_check": "Known encounter in earlier research; Spanish witness and additional context pending",
-      "next_action": "After rate limit backoff, resolve exact catalogue via indexed public references or single manual retry. No inferred PARES ID; compare English parallels if accessible; watch Bodden and Bawden."
+      "next_action": "Audit revision 26 before further retrieval; verify exact item and digitization.",
+      "additional_bibliography": "Aproximación al período colonial del Archipiélago de Las Perlas, Panamá (2012/2013), lists PANAMA,95 and PANAMA,96 for 1679–1682 piracy and identifies PANAMA,96 among legajos consulted physically or on microfilm, rather than establishing current online digitization. https://dialnet.unirioja.es/descarga/articulo/4653902.pdf"
     },
     {
       "target_id": "yallahs-commission-1672",
@@ -1061,20 +1062,16 @@
     "effort_is_quota": false
   },
   "catalogue_resolution": {
-    "status": "access_failed_rate_limited",
-    "revision": 25,
-    "request_commit": "8f7f00ab255f10a26dcbd57ad8792beba4c63f81",
+    "status": "submitted",
+    "revision": 26,
+    "request_commit": "29e81cb71ebf6760b056d2d1b64f7f040c2c152e",
     "signatures": [
       "PANAMA,96"
     ],
     "target_ids": [
       "arnold-1686-spanish"
     ],
-    "purpose": "Locate exact parent and item, verify digitization and inventory; no inferred IDs.",
-    "run_id": 48795446245,
-    "artifact_id": 16527448150,
-    "artifact_sha256": "92abe4c62c2de86d111c4a03a8e760b0c718a20e4df0b1f6ef6c2b9c77d3526b",
-    "note": "Workflow completed; job logs explicitly report RuntimeError HTTP 429 on exact PANAMA,96 signature query. No catalogue identity, inventory or digitization status recovered. Artifact digest reported by GitHub, not independently checked. No manuscript examination; respect rate limit and avoid immediate repeated requests."
+    "purpose": "User-directed single retry after revision 25 HTTP 429. Resolve exact parent catalogue and digitization for Ricardo Arnold 1686 Spanish declaration; respect rate-limit response and do not guess IDs."
   },
   "catalogue_history": [
     {
@@ -1439,6 +1436,22 @@
       "artifact_id": 16361050570,
       "artifact_sha256": "5804c49da56d34e94cd22fcc1058357dc0085bf184ab6e3dd89a5c9af057a231",
       "note": "Official exact signature search returned one record, explicitly No Digitalizadas. Parent PARES 85726 ESCRIBANIA,307B, 1670–1676, 1 legajo. Scope explicitly identifies 1672 Bartolomé Pote de Lima v fiscal for award of six English vessels captured off Yucatán, concluded 1683, one pieza. Verified via workflow job logs; artifact ZIP digest reported by GitHub, not independently checked; no child inventory link, no facsimile accessed."
+    },
+    {
+      "status": "access_failed_rate_limited",
+      "revision": 25,
+      "request_commit": "8f7f00ab255f10a26dcbd57ad8792beba4c63f81",
+      "signatures": [
+        "PANAMA,96"
+      ],
+      "target_ids": [
+        "arnold-1686-spanish"
+      ],
+      "purpose": "Locate exact parent and item, verify digitization and inventory; no inferred IDs.",
+      "run_id": 48795446245,
+      "artifact_id": 16527448150,
+      "artifact_sha256": "92abe4c62c2de86d111c4a03a8e760b0c718a20e4df0b1f6ef6c2b9c77d3526b",
+      "note": "Workflow completed; job logs explicitly report RuntimeError HTTP 429 on exact PANAMA,96 signature query. No catalogue identity, inventory or digitization status recovered. Artifact digest reported by GitHub, not independently checked. No manuscript examination; respect rate limit and avoid immediate repeated requests."
     }
   ],
   "research_focus": {
