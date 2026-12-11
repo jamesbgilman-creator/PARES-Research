@@ -360,12 +360,12 @@
       "signature": "PANAMA,96",
       "date": "1686 (English examination 4 August; event 1684)",
       "basis": "Ferran Vives Via (2022), La extracción de oro en el Darién del siglo XVII, notes 66 and 68, cites Traducción de la declaración de Ricardo Arnold, tomada en la isla de Jamaica, 1686, leg.96. English parallels CO 1/60 no.20(i) pp.34–37 (Barth citation), BL Add MS 12429 (catalogue), Huntington BL 327 (catalogue). Same witness, not independent accounts. Existing research indicates Grand Cayman passage and transfer of vessel in 1684, Spanish wording not verified.",
-      "status": "catalogue_retry_submitted",
+      "status": "catalogue_access_rate_limited",
       "identity_verified": false,
       "record_id": null,
       "total_images": null,
       "novelty_check": "Known encounter in earlier research; Spanish witness and additional context pending",
-      "next_action": "Audit revision 26 before further retrieval; verify exact item and digitization.",
+      "next_action": "Avoid immediate repeated GitHub requests after two HTTP 429 responses. Resolve via indexed catalogue or English parallel manuscript references, or retry after backoff on user instruction.",
       "additional_bibliography": "Aproximación al período colonial del Archipiélago de Las Perlas, Panamá (2012/2013), lists PANAMA,95 and PANAMA,96 for 1679–1682 piracy and identifies PANAMA,96 among legajos consulted physically or on microfilm, rather than establishing current online digitization. https://dialnet.unirioja.es/descarga/articulo/4653902.pdf"
     },
     {
@@ -1062,7 +1062,7 @@
     "effort_is_quota": false
   },
   "catalogue_resolution": {
-    "status": "submitted",
+    "status": "access_failed_rate_limited",
     "revision": 26,
     "request_commit": "29e81cb71ebf6760b056d2d1b64f7f040c2c152e",
     "signatures": [
@@ -1071,7 +1071,11 @@
     "target_ids": [
       "arnold-1686-spanish"
     ],
-    "purpose": "User-directed single retry after revision 25 HTTP 429. Resolve exact parent catalogue and digitization for Ricardo Arnold 1686 Spanish declaration; respect rate-limit response and do not guess IDs."
+    "purpose": "User-directed single retry after revision 25 HTTP 429. Resolve exact parent catalogue and digitization for Ricardo Arnold 1686 Spanish declaration; respect rate-limit response and do not guess IDs.",
+    "run_id": 48796056506,
+    "artifact_id": 16527696979,
+    "artifact_sha256": "2a41bf5489dd289e5fd6cf483c11bafa96fcb9dc389b4729302237dd8bd8d11c",
+    "note": "Revision 26 completed; job log explicitly reports HTTP 429 on exact PANAMA,96 query again. Catalogue identity and digitization unresolved. Artifact digest reported by GitHub, not independently verified. No manuscript examination or coverage credit."
   },
   "catalogue_history": [
     {
