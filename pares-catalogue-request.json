@@ -1,8 +1,8 @@
 {
   "signatures": [
-    "SANTO_DOMINGO,104,R.5,N.52"
+    "INDIFERENTE,2542"
   ],
-  "expand_parents": false,
-  "revision": 31,
-  "purpose": "Manual single-record retry; no scheduled retrieval."
+  "expand_parents": true,
+  "revision": 32,
+  "purpose": "One-time manual lookup for the Jean Pixon lead; identify related examinations or copies beyond the previously reviewed folios 10r–15v. No scheduled retrieval."
 }
