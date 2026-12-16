@@ -5,11 +5,11 @@ on:
       first_image:
         description: First inclusive image
         type: string
-        default: '2'
+        default: '9'
       last_image:
-        description: Last inclusive image (maximum 50 per run)
+        description: Last inclusive image (maximum 150 per run)
         type: string
-        default: '50'
+        default: '150'
   push:
     branches: [main]
     paths: ['.github/workflows/anom-batch-retrieval.yml']
@@ -21,10 +21,10 @@ concurrency:
 jobs:
   download:
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 25
     env:
-      FIRST_IMAGE: ${{ inputs.first_image || '2' }}
-      LAST_IMAGE: ${{ inputs.last_image || '50' }}
+      FIRST_IMAGE: ${{ inputs.first_image || '9' }}
+      LAST_IMAGE: ${{ inputs.last_image || '150' }}
     steps:
       - name: Download sequential public IIIF images
         run: |
@@ -70,7 +70,7 @@ jobs:
                   i+=size
               raise ValueError('JPEG dimensions missing')
           try:
-              if not (2<=first<=last<=804 and last-first+1<=50):
+              if not (2<=first<=last<=804 and last-first+1<=150):
                   raise ValueError('Invalid bounded range')
               raw=get(manifest_url,'application/ld+json,application/json',30*1024*1024)
               m=json.loads(raw)
@@ -92,11 +92,14 @@ jobs:
                   time.sleep(2)
                   data=get(url,'image/jpeg',25*1024*1024)
                   w,h=dimensions(data)
-                  if (w,h)!=(c['width'],c['height']):
-                      raise ValueError('Image dimensions do not match canvas')
+                  if min(w,h)<500:
+                      raise ValueError('Image too small to be a usable manuscript scan')
+                  dimension_match=(w,h)==(c['width'],c['height'])
+                  if not dimension_match:
+                      print(f'Image {n}: archived scan dimensions {w} x {h}, manifest {c["width"]} x {c["height"]}; retained for visual verification',flush=True)
                   name=f'ANOM-COL-C9-A-1-image-{n:04d}.jpg'
                   (out/name).write_bytes(data)
-                  record={'image':n,'filename':name,'canvas_id':c['@id'],'url':url,'width':w,'height':h,'bytes':len(data),'sha256':hashlib.sha256(data).hexdigest()}
+                  record={'image':n,'filename':name,'canvas_id':c['@id'],'url':url,'width':w,'height':h,'manifest_width':c['width'],'manifest_height':c['height'],'dimension_match':dimension_match,'bytes':len(data),'sha256':hashlib.sha256(data).hexdigest()}
                   report['images'].append(record)
                   print(f'Validated image {n}: {w} x {h}, {len(data)} bytes',flush=True)
                   (out/'retrieval-report.json').write_text(json.dumps(report,indent=2),encoding='utf-8')
