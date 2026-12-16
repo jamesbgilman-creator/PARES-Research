@@ -1,0 +1,121 @@
+name: ANOM bounded IIIF batch retrieval
+on:
+  workflow_dispatch:
+    inputs:
+      first_image:
+        description: First inclusive image
+        type: string
+        default: '2'
+      last_image:
+        description: Last inclusive image (maximum 50 per run)
+        type: string
+        default: '50'
+  push:
+    branches: [main]
+    paths: ['.github/workflows/anom-batch-retrieval.yml']
+permissions:
+  contents: read
+concurrency:
+  group: anom-batch-retrieval
+  cancel-in-progress: false
+jobs:
+  download:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    env:
+      FIRST_IMAGE: ${{ inputs.first_image || '2' }}
+      LAST_IMAGE: ${{ inputs.last_image || '50' }}
+    steps:
+      - name: Download sequential public IIIF images
+        run: |
+          mkdir -p anom-batch
+          python3 - <<'PY'
+          import urllib.request, urllib.error, urllib.parse, hashlib, json, pathlib, sys, os, time, struct
+          out=pathlib.Path('anom-batch')
+          manifest_url='https://recherche-anom.culture.gouv.fr/ark:/61561/663871.1247927/manifest'
+          first,last=int(os.environ['FIRST_IMAGE']),int(os.environ['LAST_IMAGE'])
+          report={'archive':'ANOM','signature':'COL C9 A 1','manifest_url':manifest_url,'range':[first,last],'expected_count':last-first+1,'images':[],'result':'incomplete'}
+          def get(url, accept, limit):
+              if urllib.parse.urlparse(url).hostname != 'recherche-anom.culture.gouv.fr':
+                  raise ValueError('Unexpected source host')
+              req=urllib.request.Request(url,headers={'User-Agent':'Cayman archival research (bounded IIIF retrieval)','Accept':accept})
+              with urllib.request.urlopen(req,timeout=35) as r:
+                  if urllib.parse.urlparse(r.geturl()).hostname != 'recherche-anom.culture.gouv.fr':
+                      raise ValueError('Unexpected redirect host')
+                  typ=r.headers.get('Content-Type','').lower()
+                  if 'text/html' in typ:
+                      raise ValueError('HTML response; stopping without retry')
+                  if accept=='image/jpeg' and 'image/jpeg' not in typ:
+                      raise ValueError('Unexpected image content type: '+typ)
+                  data=r.read(limit+1)
+              if len(data)>limit:
+                  raise ValueError('Response exceeds limit')
+              return data
+          def dimensions(data):
+              if not data.startswith(b'\xff\xd8\xff') or not data.endswith(b'\xff\xd9'):
+                  raise ValueError('Incomplete JPEG')
+              i=2
+              sof={0xc0,0xc1,0xc2,0xc3,0xc5,0xc6,0xc7,0xc9,0xca,0xcb,0xcd,0xce,0xcf}
+              while i+4<len(data):
+                  if data[i]!=255: raise ValueError('Invalid JPEG marker')
+                  while i<len(data) and data[i]==255: i+=1
+                  marker=data[i];i+=1
+                  if marker==0xda: break
+                  if marker in (0xd8,0xd9,1) or 0xd0<=marker<=0xd7: continue
+                  size=struct.unpack_from('>H', data, i)[0]
+                  if size<2 or i+size>len(data): raise ValueError('Invalid JPEG segment')
+                  if marker in sof:
+                      h,w=struct.unpack_from('>HH',data,i+3)
+                      return w,h
+                  i+=size
+              raise ValueError('JPEG dimensions missing')
+          try:
+              if not (2<=first<=last<=804 and last-first+1<=50):
+                  raise ValueError('Invalid bounded range')
+              raw=get(manifest_url,'application/ld+json,application/json',30*1024*1024)
+              m=json.loads(raw)
+              canvases=m['sequences'][0]['canvases']
+              if m.get('@id')!=manifest_url or len(canvases)!=804:
+                  raise ValueError('Manifest identity/count changed')
+              (out/'manifest.json').write_bytes(raw)
+              report['manifest_sha256']=hashlib.sha256(raw).hexdigest()
+              report['canvas_count']=len(canvases)
+              for n in range(first,last+1):
+                  report['attempted_image']=n
+                  c=canvases[n-1]
+                  if c.get('@id')!=manifest_url.removesuffix('/manifest')+'/canvas/0/'+str(n):
+                      raise ValueError('Canvas identity mismatch')
+                  if c.get('ligeoRestrictedAccess') is not False:
+                      raise ValueError('Image not explicitly unrestricted')
+                  service=c['images'][0]['resource']['service']['@id']
+                  url=service.rstrip('/')+'/full/full/0/default.jpg'
+                  time.sleep(2)
+                  data=get(url,'image/jpeg',25*1024*1024)
+                  w,h=dimensions(data)
+                  if (w,h)!=(c['width'],c['height']):
+                      raise ValueError('Image dimensions do not match canvas')
+                  name=f'ANOM-COL-C9-A-1-image-{n:04d}.jpg'
+                  (out/name).write_bytes(data)
+                  record={'image':n,'filename':name,'canvas_id':c['@id'],'url':url,'width':w,'height':h,'bytes':len(data),'sha256':hashlib.sha256(data).hexdigest()}
+                  report['images'].append(record)
+                  print(f'Validated image {n}: {w} x {h}, {len(data)} bytes',flush=True)
+                  (out/'retrieval-report.json').write_text(json.dumps(report,indent=2),encoding='utf-8')
+              report['result']='complete'
+          except Exception as e:
+              report['error']=str(e)
+              print('Stopped:',str(e),flush=True)
+          finally:
+              report['retrieved_count']=len(report['images'])
+              (out/'retrieval-report.json').write_text(json.dumps(report,indent=2),encoding='utf-8')
+              print('Retrieved:',report['retrieved_count'],'of',report['expected_count'],flush=True)
+          if report['result']!='complete':
+              sys.exit(1)
+          PY
+      - name: Preserve facsimiles and manifest
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ANOM-COL-C9-A-1-images-${{ env.FIRST_IMAGE }}-${{ env.LAST_IMAGE }}
+          path: anom-batch/
+          retention-days: 3
+          if-no-files-found: error
