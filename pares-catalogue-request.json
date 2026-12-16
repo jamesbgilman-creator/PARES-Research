@@ -1,8 +1,11 @@
 {
   "signatures": [
-    "PANAMA,96"
+    "SANTO_DOMINGO,104"
   ],
   "expand_parents": true,
-  "revision": 26,
-  "purpose": "User-directed single retry after revision 25 HTTP 429. Resolve exact parent catalogue and digitization for Ricardo Arnold 1686 Spanish declaration; respect rate-limit response and do not guess IDs."
+  "verified_parent_ids": {
+    "SANTO_DOMINGO,104": "399115"
+  },
+  "revision": 27,
+  "purpose": "User-directed single catalogue retrieval of parent 399115 subordinate inventory; verify signature and child IDs, respect HTTP rate limits; no scheduled retrieval."
 }
