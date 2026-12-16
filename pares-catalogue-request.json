@@ -1,12 +1,8 @@
 {
   "signatures": [
-    "SANTO_DOMINGO,104,R.5,N.52",
-    "SANTO_DOMINGO,104,R.4,N.42",
-    "SANTO_DOMINGO,104,R.4,N.43",
-    "SANTO_DOMINGO,104,R.4,N.27",
-    "SANTO_DOMINGO,104,R.5,N.50"
+    "SANTO_DOMINGO,104,R.5,N.52"
   ],
   "expand_parents": false,
-  "revision": 28,
-  "purpose": "User-directed exact signature lookup for screenshot-confirmed unreviewed priority records; resolve numeric IDs before facsimile retrieval."
+  "revision": 29,
+  "purpose": "Explicit user-directed single-record retry; stop on archive access refusal."
 }
