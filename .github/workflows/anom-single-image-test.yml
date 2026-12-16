@@ -1,0 +1,67 @@
+name: ANOM single-image retrieval test
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/anom-single-image-test.yml']
+permissions:
+  contents: read
+concurrency:
+  group: anom-single-image-test
+  cancel-in-progress: false
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - name: Retrieve one publicly offered original image
+        run: |
+          mkdir -p anom-test
+          python3 - <<'PY'
+          import urllib.request, urllib.error, urllib.parse, hashlib, json, pathlib, sys
+          base = 'https://recherche-anom.culture.gouv.fr'
+          source = base + '/data/files/anom.diffusion/images/MINISTERES/SEM/C9/213MIOM_C9A/213MIOM001_C9A_001//FRANOM78_213MIOM001_C9A_001_001.jpg'
+          url = base + '/archive/download?file=' + urllib.parse.quote(source, safe='')
+          out = pathlib.Path('anom-test')
+          report = {'archive':'ANOM', 'signature':'COL C9 A 1', 'ark':'61561/663871.1247927', 'image_number':1, 'requested_url':url, 'result':'failed'}
+          try:
+              req = urllib.request.Request(url, headers={'User-Agent':'Cayman archival research (single public image test)', 'Accept':'image/jpeg,application/octet-stream'})
+              with urllib.request.urlopen(req, timeout=45) as r:
+                  report.update(status=r.status, content_type=r.headers.get('Content-Type'), final_url=r.geturl())
+                  data = r.read(25 * 1024 * 1024 + 1)
+              if len(data) > 25 * 1024 * 1024:
+                  raise ValueError('Response exceeds 25 MiB test limit')
+              if not data.startswith(b'\xff\xd8\xff') or not data.endswith(b'\xff\xd9'):
+                  raise ValueError('Response does not contain a complete JPEG; no retry')
+              path = out / 'ANOM-COL-C9-A-1-image-0001.jpg'
+              path.write_bytes(data)
+              report.update(result='jpeg_received', bytes=len(data), sha256=hashlib.sha256(data).hexdigest())
+          except urllib.error.HTTPError as e:
+              report.update(status=e.code, error=str(e))
+          except Exception as e:
+              report.update(error=str(e))
+          finally:
+              (out/'retrieval-report.json').write_text(json.dumps(report, indent=2), encoding='utf-8')
+              print(json.dumps(report, indent=2))
+          if report['result'] != 'jpeg_received':
+              sys.exit(1)
+          PY
+      - name: Validate image decoder
+        run: |
+          file anom-test/ANOM-COL-C9-A-1-image-0001.jpg
+          python3 - <<'PY'
+          from PIL import Image
+          p='anom-test/ANOM-COL-C9-A-1-image-0001.jpg'
+          with Image.open(p) as im:
+              print('Image dimensions:', im.size)
+              assert im.format == 'JPEG' and min(im.size) >= 500
+              im.verify()
+          PY
+      - name: Preserve scan and diagnostic
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ANOM-COL-C9-A-1-single-image-test
+          path: anom-test/
+          retention-days: 3
+          if-no-files-found: error
