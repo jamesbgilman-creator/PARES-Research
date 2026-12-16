@@ -1,5 +1,5 @@
 {
-  "state": "STOP_FOUND",
+  "state": "ACTIVE",
   "catalogue_coverage": {
     "108": [
       62,
@@ -161,7 +161,7 @@
     "388988",
     "347734"
   ],
-  "direct_cayman_found": true,
+  "direct_cayman_found": false,
   "last_completed": {
     "record_id": "388986",
     "signature": "SANTA_FE,43,R.7,N.35",
@@ -1646,5 +1646,21 @@
       "historical_dossier_filename": "PARES-362712_Final_Historical_Dossier.pdf",
       "historical_dossier_pages": 132
     }
-  }
+  },
+  "resume_history": [
+    {
+      "utc": "2026-12-16T21:35:25Z",
+      "authorization": "User explicitly said Continue search",
+      "preserved_discoveries": [
+        {
+          "record_id": "347734",
+          "image": 407,
+          "artifact_id": 16216051008,
+          "run_id": 48160627256,
+          "status": "direct_reference_verified_evidence_preserved_novelty_pending"
+        }
+      ],
+      "manual_scope": "Resume examination after preserving the existing direct-reference discovery; do not re-enable scheduled ChatGPT research or GitHub schedules."
+    }
+  ]
 }
