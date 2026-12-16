@@ -1,8 +1,11 @@
 {
   "signatures": [
-    "SANTO_DOMINGO,104,R.5,N.52"
+    "MEXICO,48,R.1,N.39"
   ],
+  "verified_parent_ids": {
+    "MEXICO,48,R.1,N.39": "362709"
+  },
   "expand_parents": false,
-  "revision": 29,
-  "purpose": "Explicit user-directed single-record retry; stop on archive access refusal."
+  "revision": 30,
+  "purpose": "Single known-record direct description diagnostic, bypass catalogue search; no workflow changes."
 }
