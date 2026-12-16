@@ -1,5 +1,5 @@
 {
-  "state": "PAUSED",
+  "state": "STOP_FOUND",
   "catalogue_coverage": {
     "108": [
       62,
@@ -161,7 +161,7 @@
     "388988",
     "347734"
   ],
-  "direct_cayman_found": false,
+  "direct_cayman_found": true,
   "last_completed": {
     "record_id": "388986",
     "signature": "SANTA_FE,43,R.7,N.35",
