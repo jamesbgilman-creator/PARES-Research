@@ -5,11 +5,11 @@ on:
       first_image:
         description: First inclusive image
         type: string
-        default: '9'
+        default: '151'
       last_image:
         description: Last inclusive image (maximum 150 per run)
         type: string
-        default: '150'
+        default: '300'
   push:
     branches: [main]
     paths: ['.github/workflows/anom-batch-retrieval.yml']
@@ -23,8 +23,8 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 25
     env:
-      FIRST_IMAGE: ${{ inputs.first_image || '9' }}
-      LAST_IMAGE: ${{ inputs.last_image || '150' }}
+      FIRST_IMAGE: ${{ inputs.first_image || '151' }}
+      LAST_IMAGE: ${{ inputs.last_image || '300' }}
     steps:
       - name: Download sequential public IIIF images
         run: |
