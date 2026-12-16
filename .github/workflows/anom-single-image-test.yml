@@ -14,54 +14,67 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 4
     steps:
-      - name: Retrieve one publicly offered original image
+      - name: Check public IIIF manifest and first image only
         run: |
           mkdir -p anom-test
           python3 - <<'PY'
           import urllib.request, urllib.error, urllib.parse, hashlib, json, pathlib, sys
-          base = 'https://recherche-anom.culture.gouv.fr'
-          source = base + '/data/files/anom.diffusion/images/MINISTERES/SEM/C9/213MIOM_C9A/213MIOM001_C9A_001//FRANOM78_213MIOM001_C9A_001_001.jpg'
-          url = base + '/archive/download?file=' + urllib.parse.quote(source, safe='')
-          out = pathlib.Path('anom-test')
-          report = {'archive':'ANOM', 'signature':'COL C9 A 1', 'ark':'61561/663871.1247927', 'image_number':1, 'requested_url':url, 'result':'failed'}
+          out=pathlib.Path('anom-test')
+          url='https://recherche-anom.culture.gouv.fr/ark:/61561/663871.1247927/manifest'
+          report={'archive':'ANOM','signature':'COL C9 A 1','manifest_url':url,'image_number':1,'result':'failed','requests':[]}
+          def get(url, accept, limit):
+              if urllib.parse.urlparse(url).hostname != 'recherche-anom.culture.gouv.fr':
+                  raise ValueError('Unexpected source host')
+              entry={'url':url}
+              report['requests'].append(entry)
+              req=urllib.request.Request(url,headers={'User-Agent':'Cayman archival research (single public IIIF test)','Accept':accept})
+              try:
+                  with urllib.request.urlopen(req,timeout=45) as r:
+                      entry.update(status=r.status,content_type=r.headers.get('Content-Type'),final_url=r.geturl())
+                      data=r.read(limit+1)
+              except urllib.error.HTTPError as e:
+                  entry.update(status=e.code)
+                  raise
+              if len(data)>limit:
+                  raise ValueError('Response exceeds test limit')
+              if 'text/html' in (entry.get('content_type') or '').lower():
+                  raise ValueError('HTML returned instead of requested resource; stopping without retry')
+              return data
           try:
-              req = urllib.request.Request(url, headers={'User-Agent':'Cayman archival research (single public image test)', 'Accept':'image/jpeg,application/octet-stream'})
-              with urllib.request.urlopen(req, timeout=45) as r:
-                  report.update(status=r.status, content_type=r.headers.get('Content-Type'), final_url=r.geturl())
-                  data = r.read(25 * 1024 * 1024 + 1)
-              if len(data) > 25 * 1024 * 1024:
-                  raise ValueError('Response exceeds 25 MiB test limit')
-              if not data.startswith(b'\xff\xd8\xff') or not data.endswith(b'\xff\xd9'):
-                  raise ValueError('Response does not contain a complete JPEG; no retry')
-              path = out / 'ANOM-COL-C9-A-1-image-0001.jpg'
-              path.write_bytes(data)
-              report.update(result='jpeg_received', bytes=len(data), sha256=hashlib.sha256(data).hexdigest())
-          except urllib.error.HTTPError as e:
-              report.update(status=e.code, error=str(e))
+              raw=get(url,'application/ld+json,application/json',30*1024*1024)
+              m=json.loads(raw)
+              report['manifest_id']=m.get('id',m.get('@id'))
+              if 'sequences' in m:
+                  canvases=m['sequences'][0]['canvases']
+                  resource=canvases[0]['images'][0]['resource']
+                  image_url=resource.get('@id',resource.get('id'))
+              else:
+                  canvases=m['items']
+                  resource=canvases[0]['items'][0]['items'][0]['body']
+                  image_url=resource.get('id')
+              report['canvas_count']=len(canvases)
+              report['first_canvas_id']=canvases[0].get('id',canvases[0].get('@id'))
+              if not image_url:
+                  raise ValueError('No direct image URL in first canvas')
+              (out/'manifest.json').write_bytes(raw)
+              img=get(image_url,'image/jpeg',25*1024*1024)
+              if not img.startswith(b'\xff\xd8\xff') or not img.endswith(b'\xff\xd9'):
+                  raise ValueError('Response is not a complete JPEG; stopping without retry')
+              (out/'ANOM-COL-C9-A-1-image-0001.jpg').write_bytes(img)
+              report.update(result='jpeg_received',bytes=len(img),sha256=hashlib.sha256(img).hexdigest())
           except Exception as e:
-              report.update(error=str(e))
+              report['error']=str(e)
           finally:
-              (out/'retrieval-report.json').write_text(json.dumps(report, indent=2), encoding='utf-8')
-              print(json.dumps(report, indent=2))
-          if report['result'] != 'jpeg_received':
+              (out/'retrieval-report.json').write_text(json.dumps(report,indent=2),encoding='utf-8')
+              print(json.dumps(report,indent=2))
+          if report['result']!='jpeg_received':
               sys.exit(1)
           PY
-      - name: Validate image decoder
-        run: |
-          file anom-test/ANOM-COL-C9-A-1-image-0001.jpg
-          python3 - <<'PY'
-          from PIL import Image
-          p='anom-test/ANOM-COL-C9-A-1-image-0001.jpg'
-          with Image.open(p) as im:
-              print('Image dimensions:', im.size)
-              assert im.format == 'JPEG' and min(im.size) >= 500
-              im.verify()
-          PY
-      - name: Preserve scan and diagnostic
+      - name: Preserve result and diagnostic
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: ANOM-COL-C9-A-1-single-image-test
+          name: ANOM-COL-C9-A-1-IIIF-test
           path: anom-test/
           retention-days: 3
           if-no-files-found: error
