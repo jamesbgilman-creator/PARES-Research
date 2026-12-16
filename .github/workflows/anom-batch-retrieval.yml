@@ -5,11 +5,11 @@ on:
       first_image:
         description: First inclusive image
         type: string
-        default: '451'
+        default: '584'
       last_image:
         description: Last inclusive image (maximum 150 per run)
         type: string
-        default: '600'
+        default: '733'
   push:
     branches: [main]
     paths: ['.github/workflows/anom-batch-retrieval.yml']
@@ -23,8 +23,8 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 25
     env:
-      FIRST_IMAGE: ${{ inputs.first_image || '451' }}
-      LAST_IMAGE: ${{ inputs.last_image || '600' }}
+      FIRST_IMAGE: ${{ inputs.first_image || '584' }}
+      LAST_IMAGE: ${{ inputs.last_image || '733' }}
     steps:
       - name: Download sequential public IIIF images
         run: |
@@ -89,7 +89,7 @@ jobs:
                       raise ValueError('Image not explicitly unrestricted')
                   service=c['images'][0]['resource']['service']['@id']
                   url=service.rstrip('/')+'/full/full/0/default.jpg'
-                  time.sleep(2)
+                  time.sleep(4)
                   data=get(url,'image/jpeg',25*1024*1024)
                   w,h=dimensions(data)
                   if min(w,h)<500:
