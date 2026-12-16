@@ -5,7 +5,7 @@ on:
       first_image:
         description: First inclusive image
         type: string
-        default: '701'
+        default: '715'
       last_image:
         description: Last inclusive image (maximum 150 per run)
         type: string
@@ -21,9 +21,9 @@ concurrency:
 jobs:
   download:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 35
     env:
-      FIRST_IMAGE: ${{ inputs.first_image || '701' }}
+      FIRST_IMAGE: ${{ inputs.first_image || '715' }}
       LAST_IMAGE: ${{ inputs.last_image || '804' }}
     steps:
       - name: Download sequential public IIIF images
@@ -89,7 +89,7 @@ jobs:
                       raise ValueError('Image not explicitly unrestricted')
                   service=c['images'][0]['resource']['service']['@id']
                   url=service.rstrip('/')+'/full/full/0/default.jpg'
-                  time.sleep(6)
+                  time.sleep(9)
                   data=get(url,'image/jpeg',25*1024*1024)
                   w,h=dimensions(data)
                   if min(w,h)<500:
