@@ -3,5 +3,5 @@
   "signature": "MEXICO,48,R.1,N.39",
   "first_image": 206,
   "last_image": 206,
-  "manual_test": "One-page live recheck after access denial; recurring schedule unchanged"
+  "manual_test": "One-time direct GitHub comparison after TinyFish confirmed record and viewer; respect HTTP 429 and do not retry automatically; schedule unchanged; 2026-12-17"
 }
